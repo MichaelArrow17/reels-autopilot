@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau bikin animasi gratis pakai AI?",
+      "isi": "Gunakan alat AI gratis untuk membuat animasi dengan mudah tanpa perlu keahlian khusus.",
+      "cta": "Simpan video ini untuk dicobain nanti.",
+      "pertanyaan": "Apa ide animasi pertama yang mau kamu buat pakai AI?",
+      "hashtag": [
+        "#AIGratis",
+        "#BelajarAI",
+        "#AnimasiAI",
+        "#AIAnimation"
+      ]
+    }
+  ],
+  "cover": "Bikin Animasi Gratis Pakai AI",
+  "komentar_pin": "Simpan video ini biar nggak lupa cara bikinnya!",
+  "llm_provider": "gemini"
+}

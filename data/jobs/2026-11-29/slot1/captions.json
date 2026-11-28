@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Bisakah AI menyelamatkan satu wilayah dari ancaman banjir?",
+      "isi": "Di Delta Mekong, teknologi kecerdasan buatan dipakai untuk membaca curah hujan ekstrem dan menganalisis cuaca agar warga bisa diperingatkan lebih cepat.",
+      "cta": "Simpan video ini buat tahu info teknologi lainnya.",
+      "pertanyaan": "Menurutmu, bidang apa lagi yang paling butuh bantuan AI saat ini?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiMasaDepan",
+        "#DeltaMekong",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kira-kira, gimana AI bisa cegah jatuhnya korban akibat banjir?",
+      "isi": "Sistem pintar di Delta Mekong menganalisis cuaca untuk memperingatkan warga lebih cepat sehingga persiapan evakuasi bisa dilakukan sebelum air datang.",
+      "cta": "Simpan video ini buat tahu info teknologi lainnya.",
+      "pertanyaan": "Kapan terakhir kali kamu takjub sama perkembangan teknologi AI?",
+      "hashtag": [
+        "#InovasiTeknologi",
+        "#InfoTeknologi",
+        "#PencegahanBanjir",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Benarkah AI bukan cuma buat bikin teks dan gambar saja?",
+      "isi": "Lewat pemanfaatan di Delta Mekong, sistem pintar ini menganalisis curah hujan ekstrem untuk memperingatkan warga dan menyiapkan evakuasi sebelum air datang.",
+      "cta": "Simpan video ini buat tahu info teknologi lainnya.",
+      "pertanyaan": "Apa hal paling mengejutkan yang pernah kamu tahu tentang AI?",
+      "hashtag": [
+        "#PerkembanganAI",
+        "#TeknologiAI",
+        "#FaktaUnik",
+        "#AITrends"
+      ]
+    }
+  ],
+  "cover": "AI Prediksi Banjir Delta Mekong",
+  "komentar_pin": "Tulis pendapatmu di komentar ya, dan jangan lupa simpan videonya!",
+  "llm_provider": "gemini"
+}

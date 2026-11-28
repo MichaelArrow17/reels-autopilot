@@ -1,0 +1,226 @@
+{
+  "judul": "AI Gratis Generate Video",
+  "hook": "Mau bikin video pakai AI tapi males bayar?",
+  "angle": "Sudut kreator Indonesia: AI gratis generate video",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau bikin video pakai AI tapi males bayar? Tenang, kebanyakan orang ngira alat gratisan itu jelek dan ribet. Padahal, ada cara gampang buat bikin video keren tanpa keluar duit sepeser pun. Cukup pilih alat yang tepat, masukkan ide kamu, biar AI yang kerja. Hasilnya langsung siap tonton. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau bikin video pakai AI tapi males bayar?",
+      "teks_layar": "AI GRATIS GENERATE VIDEO?",
+      "pose": "think",
+      "keyword": "AI gratis",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking about free ai video generator"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Tenang, kebanyakan orang ngira alat gratisan itu jelek dan ribet.",
+      "teks_layar": "GAK PERLU BAYAR",
+      "pose": "shrug",
+      "keyword": "gratisan",
+      "latar": "studio minimalis",
+      "image_query": "stickman shrugging facing common misconception"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Padahal, ada cara gampang buat bikin video keren tanpa keluar duit sepeser pun.",
+      "teks_layar": "CARA GAMPANG",
+      "pose": "point",
+      "keyword": "keren",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at easy solution"
+    },
+    {
+      "id": 4,
+      "nama": "eksekusi",
+      "narasi": "Cukup pilih alat yang tepat, masukkan ide kamu, biar AI yang kerja.",
+      "teks_layar": "MASUKKAN IDE",
+      "pose": "typing",
+      "keyword": "AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on computer"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Hasilnya langsung siap tonton. Follow buat part dua.",
+      "teks_layar": "FOLLOW BUAT PART 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering with cta text"
+    }
+  ],
+  "caption": "Mau bikin video pakai AI tapi males bayar? Simpan video ini dan coba sekarang juga!",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#AIGratis",
+    "#BikinVideo",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Jangan mengarang angka; cek klaim sebelum naskah final."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI GRATIS BIKIN VIDEO",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau bikin video pakai AI tapi males bayar?",
+        "layout": "kinetic_title",
+        "judul_layar": "AI GRATIS GENERATE VIDEO?",
+        "subjudul": "Tanpa keluar duit",
+        "kata_kunci": [
+          {
+            "kata": "AI gratis",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Tenang, kebanyakan orang ngira alat gratisan itu jelek dan ribet.",
+        "layout": "comparison",
+        "judul_layar": "Mitos vs Fakta",
+        "subjudul": "Alat gratisan",
+        "kata_kunci": [
+          {
+            "kata": "gratisan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "close",
+          "check"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Padahal, ada cara gampang buat bikin video keren tanpa keluar duit sepeser pun.",
+        "layout": "steps",
+        "judul_layar": "Cara Gampang",
+        "subjudul": "Tanpa keluar duit",
+        "kata_kunci": [
+          {
+            "kata": "keren",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Pilih alat",
+          "Masukkan ide",
+          "AI bekerja"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "eksekusi",
+        "narasi": "Cukup pilih alat yang tepat, masukkan ide kamu, biar AI yang kerja.",
+        "layout": "card",
+        "judul_layar": "Eksekusi Cepat",
+        "subjudul": "Biar AI yang kerja",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Hasilnya langsung siap tonton. Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Siap Tonton",
+        "subjudul": "Follow buat part dua",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "arrow_right"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,397 @@
+[
+  {
+    "text": "Kenapa saham teknologi di",
+    "start": 0.0,
+    "end": 1.6148295686274508,
+    "words": [
+      {
+        "word": "Kenapa",
+        "start": 0.244792,
+        "duration": 0.3952031447963801
+      },
+      {
+        "word": "saham",
+        "start": 0.6399951447963801,
+        "duration": 0.28981563951734535
+      },
+      {
+        "word": "teknologi",
+        "start": 0.9298107843137254,
+        "duration": 0.5532844027149321
+      },
+      {
+        "word": "di",
+        "start": 1.4830951870286575,
+        "duration": 0.13173438159879325
+      }
+    ]
+  },
+  {
+    "text": "Wall Street bisa melesat naik tajam?",
+    "start": 1.6148295686274508,
+    "end": 3.195642147812971,
+    "words": [
+      {
+        "word": "Wall",
+        "start": 1.6148295686274508,
+        "duration": 0.18442813423831073
+      },
+      {
+        "word": "Street",
+        "start": 1.7992577028657615,
+        "duration": 0.2371218868778282
+      },
+      {
+        "word": "bisa",
+        "start": 2.0363795897435897,
+        "duration": 0.2634687631975865
+      },
+      {
+        "word": "melesat",
+        "start": 2.299848352941176,
+        "duration": 0.42155002111613893
+      },
+      {
+        "word": "naik",
+        "start": 2.721398374057315,
+        "duration": 0.18442813423831073
+      },
+      {
+        "word": "tajam?",
+        "start": 2.905826508295626,
+        "duration": 0.28981563951734524
+      }
+    ]
+  },
+  {
+    "text": "Kamu mungkin pikir ini",
+    "start": 3.195642147812971,
+    "end": 5.374348829562594,
+    "words": [
+      {
+        "word": "Kamu",
+        "start": 3.195642147812971,
+        "duration": 1.3092597631975869
+      },
+      {
+        "word": "mungkin",
+        "start": 4.504901911010558,
+        "duration": 0.34250939215686316
+      },
+      {
+        "word": "pikir",
+        "start": 4.847411303167421,
+        "duration": 0.2898156395173448
+      },
+      {
+        "word": "ini",
+        "start": 5.137226942684766,
+        "duration": 0.2371218868778282
+      }
+    ]
+  },
+  {
+    "text": "cuma tren sesaat yang",
+    "start": 5.374348829562594,
+    "end": 6.322836377073906,
+    "words": [
+      {
+        "word": "cuma",
+        "start": 5.374348829562594,
+        "duration": 0.2634687631975865
+      },
+      {
+        "word": "tren",
+        "start": 5.637817592760181,
+        "duration": 0.18442813423831073
+      },
+      {
+        "word": "sesaat",
+        "start": 5.822245726998491,
+        "duration": 0.316162515837104
+      },
+      {
+        "word": "yang",
+        "start": 6.138408242835595,
+        "duration": 0.18442813423831073
+      }
+    ]
+  },
+  {
+    "text": "nggak ada hubungannya sama",
+    "start": 6.322836377073906,
+    "end": 7.640180193061839,
+    "words": [
+      {
+        "word": "nggak",
+        "start": 6.322836377073906,
+        "duration": 0.21077501055806902
+      },
+      {
+        "word": "ada",
+        "start": 6.533611387631975,
+        "duration": 0.2371218868778282
+      },
+      {
+        "word": "hubungannya",
+        "start": 6.770733274509803,
+        "duration": 0.6059781553544497
+      },
+      {
+        "word": "sama",
+        "start": 7.376711429864253,
+        "duration": 0.2634687631975865
+      }
+    ]
+  },
+  {
+    "text": "kamu. Padahal, pergerakan ini",
+    "start": 7.640180193061839,
+    "end": 10.624516143288083,
+    "words": [
+      {
+        "word": "kamu.",
+        "start": 7.640180193061839,
+        "duration": 1.2941777631975864
+      },
+      {
+        "word": "Padahal,",
+        "start": 8.934357956259426,
+        "duration": 0.8734050211161382
+      },
+      {
+        "word": "pergerakan",
+        "start": 9.807762977375564,
+        "duration": 0.5796312790346914
+      },
+      {
+        "word": "ini",
+        "start": 10.387394256410255,
+        "duration": 0.2371218868778282
+      }
+    ]
+  },
+  {
+    "text": "sering jadi sinyal arah",
+    "start": 10.624516143288083,
+    "end": 11.783778701357466,
+    "words": [
+      {
+        "word": "sering",
+        "start": 10.624516143288083,
+        "duration": 0.31616251583710486
+      },
+      {
+        "word": "jadi",
+        "start": 10.940678659125188,
+        "duration": 0.2634687631975865
+      },
+      {
+        "word": "sinyal",
+        "start": 11.204147422322775,
+        "duration": 0.31616251583710486
+      },
+      {
+        "word": "arah",
+        "start": 11.52030993815988,
+        "duration": 0.2634687631975865
+      }
+    ]
+  },
+  {
+    "text": "pasar global berikutnya.",
+    "start": 11.783778701357466,
+    "end": 13.967325135746606,
+    "words": [
+      {
+        "word": "pasar",
+        "start": 11.783778701357466,
+        "duration": 0.2898156395173448
+      },
+      {
+        "word": "global",
+        "start": 12.073594340874811,
+        "duration": 0.31616251583710486
+      },
+      {
+        "word": "berikutnya.",
+        "start": 12.389756856711916,
+        "duration": 1.5775682790346899
+      }
+    ]
+  },
+  {
+    "text": "Alih-alih ikut panik beli",
+    "start": 13.967325135746606,
+    "end": 15.311015828054297,
+    "words": [
+      {
+        "word": "Alih-alih",
+        "start": 13.967325135746606,
+        "duration": 0.526937526395173
+      },
+      {
+        "word": "ikut",
+        "start": 14.494262662141779,
+        "duration": 0.2634687631975865
+      },
+      {
+        "word": "panik",
+        "start": 14.757731425339365,
+        "duration": 0.2898156395173448
+      },
+      {
+        "word": "beli",
+        "start": 15.04754706485671,
+        "duration": 0.2634687631975865
+      }
+    ]
+  },
+  {
+    "text": "atau jual, fokus saja",
+    "start": 15.311015828054297,
+    "end": 16.770572128205124,
+    "words": [
+      {
+        "word": "atau",
+        "start": 15.311015828054297,
+        "duration": 0.7218437631975885
+      },
+      {
+        "word": "jual,",
+        "start": 16.032859591251885,
+        "duration": 0.18442813423830984
+      },
+      {
+        "word": "fokus",
+        "start": 16.217287725490195,
+        "duration": 0.289815639517343
+      },
+      {
+        "word": "saja",
+        "start": 16.507103365007538,
+        "duration": 0.2634687631975865
+      }
+    ]
+  },
+  {
+    "text": "pada cara industri besar",
+    "start": 16.770572128205124,
+    "end": 18.035222191553544,
+    "words": [
+      {
+        "word": "pada",
+        "start": 16.770572128205124,
+        "duration": 0.2634687631975865
+      },
+      {
+        "word": "cara",
+        "start": 17.03404089140271,
+        "duration": 0.2634687631975865
+      },
+      {
+        "word": "industri",
+        "start": 17.297509654600297,
+        "duration": 0.4478968974358999
+      },
+      {
+        "word": "besar",
+        "start": 17.745406552036197,
+        "duration": 0.28981563951734657
+      }
+    ]
+  },
+  {
+    "text": "membaca peluang.",
+    "start": 18.035222191553544,
+    "end": 19.853177604826545,
+    "words": [
+      {
+        "word": "membaca",
+        "start": 18.035222191553544,
+        "duration": 1.475446021116138
+      },
+      {
+        "word": "peluang.",
+        "start": 19.51066821266968,
+        "duration": 0.34250939215686316
+      }
+    ]
+  },
+  {
+    "text": "Coba cek ulang portofolio",
+    "start": 19.853177604826545,
+    "end": 21.144174544494717,
+    "words": [
+      {
+        "word": "Coba",
+        "start": 19.853177604826545,
+        "duration": 0.2634687631975865
+      },
+      {
+        "word": "cek",
+        "start": 20.11664636802413,
+        "duration": 0.15808125791854977
+      },
+      {
+        "word": "ulang",
+        "start": 20.27472762594268,
+        "duration": 0.28981563951734657
+      },
+      {
+        "word": "portofolio",
+        "start": 20.564543265460028,
+        "duration": 0.5796312790346896
+      }
+    ]
+  },
+  {
+    "text": "kamu hari ini.",
+    "start": 21.144174544494717,
+    "end": 23.00367095776772,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 21.144174544494717,
+        "duration": 0.26346876319759005
+      },
+      {
+        "word": "hari",
+        "start": 21.407643307692307,
+        "duration": 1.358905763197587
+      },
+      {
+        "word": "ini.",
+        "start": 22.766549070889894,
+        "duration": 0.23712188687782643
+      }
+    ]
+  },
+  {
+    "text": "Follow buat part dua.",
+    "start": 23.00367095776772,
+    "end": 23.846770999999997,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 23.00367095776772,
+        "duration": 0.3161625158371031
+      },
+      {
+        "word": "buat",
+        "start": 23.319833473604824,
+        "duration": 0.18442813423830984
+      },
+      {
+        "word": "part",
+        "start": 23.504261607843134,
+        "duration": 0.18442813423830984
+      },
+      {
+        "word": "dua.",
+        "start": 23.688689742081444,
+        "duration": 0.15808125791855332
+      }
+    ]
+  }
+]

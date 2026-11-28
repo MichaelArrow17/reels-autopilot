@@ -1,0 +1,201 @@
+{
+  "judul": "Wall Street Menguat Tajam Dipimpin Saham Teknologi",
+  "hook": "Kenapa saham teknologi di Wall Street bisa melesat naik tajam?",
+  "angle": "Sudut kreator Indonesia: Memahami lonjakan saham teknologi Wall Street",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kenapa saham teknologi di Wall Street bisa melesat naik tajam? Kamu mungkin pikir ini cuma tren sesaat yang nggak ada hubungannya sama kamu. Padahal, pergerakan ini sering jadi sinyal arah pasar global berikutnya. Alih-alih ikut panik beli atau jual, fokus saja pada cara industri besar membaca peluang. Coba cek ulang portofolio kamu hari ini. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kenapa saham teknologi di Wall Street bisa melesat naik tajam?",
+      "teks_layar": "Saham Teknologi Wall Street Melesat!",
+      "pose": "idle",
+      "keyword": "Wall Street",
+      "latar": "Grafik saham hijau",
+      "image_query": "stock market green chart"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Kamu mungkin pikir ini cuma tren sesaat yang nggak ada hubungannya sama kamu.",
+      "teks_layar": "Kira-kira cuma tren biasa?",
+      "pose": "think",
+      "keyword": "tren sesaat",
+      "latar": "Tanda tanya besar",
+      "image_query": "question mark icon motion"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Padahal, pergerakan ini sering jadi sinyal arah pasar global berikutnya.",
+      "teks_layar": "Sinyal Pasar Global",
+      "pose": "point",
+      "keyword": "pasar global",
+      "latar": "Peta dunia digital",
+      "image_query": "global market network"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Alih-alih ikut panik beli atau jual, fokus saja pada cara industri besar membaca peluang.",
+      "teks_layar": "Jangan Panik, Baca Peluang",
+      "pose": "typing",
+      "keyword": "peluang",
+      "latar": "Analisis data",
+      "image_query": "data analysis graph"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Coba cek ulang portofolio kamu hari ini. Follow buat part dua.",
+      "teks_layar": "Cek Portofolio Kamu!",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "Tombol follow",
+      "image_query": "follow button icon"
+    }
+  ],
+  "caption": "Pernah penasaran kenapa saham teknologi di Wall Street bisa melesat tajam? Simak pembahasannya biar nggak ketinggalan arah pasar global.",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#WallStreet",
+    "#SahamTeknologi",
+    "#EdukasiFinansial",
+    "#PasarGlobal"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Jangan mengarang angka; cek klaim sebelum naskah final."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Kenapa Saham Teknologi Wall Street Melesat?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kenapa saham teknologi di Wall Street bisa melesat naik tajam?",
+        "layout": "kinetic_title",
+        "judul_layar": "Saham Teknologi Wall Street Melesat!",
+        "subjudul": "Kenapa saham teknologi di Wall Street bisa melesat naik tajam?",
+        "kata_kunci": [
+          {
+            "kata": "Wall Street",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Kamu mungkin pikir ini cuma tren sesaat yang nggak ada hubungannya sama kamu.",
+        "layout": "bullets",
+        "judul_layar": "Kira-kira cuma tren biasa?",
+        "subjudul": "Kamu mungkin pikir ini cuma tren sesaat yang nggak ada hubungannya sama kamu.",
+        "kata_kunci": [
+          {
+            "kata": "tren sesaat",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Padahal, pergerakan ini sering jadi sinyal arah pasar global berikutnya.",
+        "layout": "bullets",
+        "judul_layar": "Sinyal Pasar Global",
+        "subjudul": "Padahal, pergerakan ini sering jadi sinyal arah pasar global berikutnya.",
+        "kata_kunci": [
+          {
+            "kata": "pasar global",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Alih-alih ikut panik beli atau jual, fokus saja pada cara industri besar membaca peluang.",
+        "layout": "bullets",
+        "judul_layar": "Jangan Panik, Baca Peluang",
+        "subjudul": "Alih-alih ikut panik beli atau jual, fokus saja pada cara industri besar membaca peluang.",
+        "kata_kunci": [
+          {
+            "kata": "peluang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Coba cek ulang portofolio kamu hari ini. Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Cek Portofolio Kamu!",
+        "subjudul": "Coba cek ulang portofolio kamu hari ini. Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

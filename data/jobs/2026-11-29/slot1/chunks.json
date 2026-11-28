@@ -1,0 +1,404 @@
+[
+  {
+    "text": "Pernah bayangkan kecerdasan buatan",
+    "start": 0.0,
+    "end": 1.9816385319148935,
+    "words": [
+      {
+        "word": "Pernah",
+        "start": 0.232729,
+        "duration": 0.3279205372340426
+      },
+      {
+        "word": "bayangkan",
+        "start": 0.5606495372340425,
+        "duration": 0.49188080585106375
+      },
+      {
+        "word": "kecerdasan",
+        "start": 1.0525303430851063,
+        "duration": 0.6011876515957446
+      },
+      {
+        "word": "buatan",
+        "start": 1.653717994680851,
+        "duration": 0.3279205372340426
+      }
+    ]
+  },
+  {
+    "text": "bisa menyelamatkan satu wilayah",
+    "start": 1.9816385319148935,
+    "end": 3.730548063829787,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 1.9816385319148935,
+        "duration": 0.27326711436170226
+      },
+      {
+        "word": "menyelamatkan",
+        "start": 2.2549056462765957,
+        "duration": 0.7651479202127658
+      },
+      {
+        "word": "satu",
+        "start": 3.0200535664893615,
+        "duration": 0.27326711436170203
+      },
+      {
+        "word": "wilayah",
+        "start": 3.2933206808510636,
+        "duration": 0.43722738297872343
+      }
+    ]
+  },
+  {
+    "text": "dari banjir?",
+    "start": 3.730548063829787,
+    "end": 5.400464715425532,
+    "words": [
+      {
+        "word": "dari",
+        "start": 3.730548063829787,
+        "duration": 0.2732671143617025
+      },
+      {
+        "word": "banjir?",
+        "start": 4.0038151781914895,
+        "duration": 1.3966495372340422
+      }
+    ]
+  },
+  {
+    "text": "Di Delta Mekong, teknologi",
+    "start": 5.400464715425532,
+    "end": 7.180265575797872,
+    "words": [
+      {
+        "word": "Di",
+        "start": 5.400464715425532,
+        "duration": 0.13663355718085146
+      },
+      {
+        "word": "Delta",
+        "start": 5.537098272606383,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "Mekong,",
+        "start": 5.837692098404255,
+        "duration": 0.7687125372340429
+      },
+      {
+        "word": "teknologi",
+        "start": 6.606404635638298,
+        "duration": 0.573860940159574
+      }
+    ]
+  },
+  {
+    "text": "ini dipakai untuk membaca",
+    "start": 7.180265575797872,
+    "end": 8.601254570478723,
+    "words": [
+      {
+        "word": "ini",
+        "start": 7.180265575797872,
+        "duration": 0.2459404029255321
+      },
+      {
+        "word": "dipakai",
+        "start": 7.426205978723404,
+        "duration": 0.43722738297872343
+      },
+      {
+        "word": "untuk",
+        "start": 7.8634333617021275,
+        "duration": 0.30059382579787286
+      },
+      {
+        "word": "membaca",
+        "start": 8.1640271875,
+        "duration": 0.43722738297872255
+      }
+    ]
+  },
+  {
+    "text": "curah hujan ekstrem.",
+    "start": 8.601254570478723,
+    "end": 10.59189747074468,
+    "words": [
+      {
+        "word": "curah",
+        "start": 8.601254570478723,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "hujan",
+        "start": 8.901848396276595,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "ekstrem.",
+        "start": 9.202442222074467,
+        "duration": 1.3894552486702132
+      }
+    ]
+  },
+  {
+    "text": "Biasanya orang mengira AI",
+    "start": 10.59189747074468,
+    "end": 11.930906331117018,
+    "words": [
+      {
+        "word": "Biasanya",
+        "start": 10.59189747074468,
+        "duration": 0.46455409441489337
+      },
+      {
+        "word": "orang",
+        "start": 11.056451565159573,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "mengira",
+        "start": 11.357045390957445,
+        "duration": 0.43722738297872255
+      },
+      {
+        "word": "AI",
+        "start": 11.794272773936168,
+        "duration": 0.13663355718085057
+      }
+    ]
+  },
+  {
+    "text": "cuma buat bikin gambar",
+    "start": 11.930906331117018,
+    "end": 13.023974788563828,
+    "words": [
+      {
+        "word": "cuma",
+        "start": 11.930906331117018,
+        "duration": 0.2732671143617029
+      },
+      {
+        "word": "buat",
+        "start": 12.204173445478721,
+        "duration": 0.19128698005319222
+      },
+      {
+        "word": "bikin",
+        "start": 12.395460425531914,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "gambar",
+        "start": 12.696054251329786,
+        "duration": 0.3279205372340428
+      }
+    ]
+  },
+  {
+    "text": "atau teks doang.",
+    "start": 13.023974788563828,
+    "end": 14.732288574468084,
+    "words": [
+      {
+        "word": "atau",
+        "start": 13.023974788563828,
+        "duration": 0.2732671143617029
+      },
+      {
+        "word": "teks",
+        "start": 13.297241902925531,
+        "duration": 0.19128698005319222
+      },
+      {
+        "word": "doang.",
+        "start": 13.488528882978724,
+        "duration": 1.2437596914893607
+      }
+    ]
+  },
+  {
+    "text": "Padahal, sistem pintar ini",
+    "start": 14.732288574468084,
+    "end": 16.517506434840424,
+    "words": [
+      {
+        "word": "Padahal,",
+        "start": 14.732288574468084,
+        "duration": 0.8834363829787222
+      },
+      {
+        "word": "sistem",
+        "start": 15.615724957446806,
+        "duration": 0.3279205372340428
+      },
+      {
+        "word": "pintar",
+        "start": 15.94364549468085,
+        "duration": 0.327920537234041
+      },
+      {
+        "word": "ini",
+        "start": 16.27156603191489,
+        "duration": 0.24594040292553387
+      }
+    ]
+  },
+  {
+    "text": "menganalisis cuaca untuk memperingatkan",
+    "start": 16.517506434840424,
+    "end": 18.6489899268617,
+    "words": [
+      {
+        "word": "menganalisis",
+        "start": 16.517506434840424,
+        "duration": 0.7378212087765945
+      },
+      {
+        "word": "cuaca",
+        "start": 17.25532764361702,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "untuk",
+        "start": 17.55592146941489,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "memperingatkan",
+        "start": 17.856515295212763,
+        "duration": 0.7924746316489362
+      }
+    ]
+  },
+  {
+    "text": "warga lebih cepat.",
+    "start": 18.6489899268617,
+    "end": 20.603604404255314,
+    "words": [
+      {
+        "word": "warga",
+        "start": 18.6489899268617,
+        "duration": 0.30059382579787197
+      },
+      {
+        "word": "lebih",
+        "start": 18.94958375265957,
+        "duration": 1.3534268257978717
+      },
+      {
+        "word": "cepat.",
+        "start": 20.303010578457442,
+        "duration": 0.30059382579787197
+      }
+    ]
+  },
+  {
+    "text": "Hasilnya, evakuasi bisa disiapkan",
+    "start": 20.603604404255314,
+    "end": 22.84715264760638,
+    "words": [
+      {
+        "word": "Hasilnya,",
+        "start": 20.603604404255314,
+        "duration": 0.9318660944148931
+      },
+      {
+        "word": "evakuasi",
+        "start": 21.535470498670207,
+        "duration": 0.5465342287234094
+      },
+      {
+        "word": "bisa",
+        "start": 22.082004727393617,
+        "duration": 0.27326711436170115
+      },
+      {
+        "word": "disiapkan",
+        "start": 22.355271841755318,
+        "duration": 0.49188080585106064
+      }
+    ]
+  },
+  {
+    "text": "sebelum air datang.",
+    "start": 22.84715264760638,
+    "end": 24.811073836436165,
+    "words": [
+      {
+        "word": "sebelum",
+        "start": 22.84715264760638,
+        "duration": 0.4372273829787261
+      },
+      {
+        "word": "air",
+        "start": 23.284380030585105,
+        "duration": 0.16396026861701785
+      },
+      {
+        "word": "datang.",
+        "start": 23.448340299202123,
+        "duration": 1.3627335372340426
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini buat",
+    "start": 24.811073836436165,
+    "end": 25.876815582446802,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 24.811073836436165,
+        "duration": 0.3279205372340428
+      },
+      {
+        "word": "video",
+        "start": 25.138994373670208,
+        "duration": 0.3005938257978755
+      },
+      {
+        "word": "ini",
+        "start": 25.439588199468083,
+        "duration": 0.24594040292552677
+      },
+      {
+        "word": "buat",
+        "start": 25.68552860239361,
+        "duration": 0.19128698005319222
+      }
+    ]
+  },
+  {
+    "text": "tahu info teknologi lainnya.",
+    "start": 25.876815582446802,
+    "end": 27.35245799999999,
+    "words": [
+      {
+        "word": "tahu",
+        "start": 25.876815582446802,
+        "duration": 0.27326711436170115
+      },
+      {
+        "word": "info",
+        "start": 26.150082696808504,
+        "duration": 0.27326711436170115
+      },
+      {
+        "word": "teknologi",
+        "start": 26.423349811170205,
+        "duration": 0.5738609401595767
+      },
+      {
+        "word": "lainnya.",
+        "start": 26.99721075132978,
+        "duration": 0.35524724867021007
+      }
+    ]
+  }
+]

@@ -419,6 +419,36 @@
       "tanggal": "2026-11-28",
       "angle": "Sudut kreator Indonesia: AI gratis untuk edit foto",
       "slot": 5
+    },
+    {
+      "judul": "AI Prediksi Banjir Delta Mekong",
+      "tanggal": "2026-11-29",
+      "angle": "Sudut kreator Indonesia: Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong.",
+      "slot": 1
+    },
+    {
+      "judul": "Wall Street Menguat Tajam Dipimpin Saham Teknologi",
+      "tanggal": "2026-11-29",
+      "angle": "Sudut kreator Indonesia: Memahami lonjakan saham teknologi Wall Street",
+      "slot": 2
+    },
+    {
+      "judul": "chatgpt without subscription",
+      "tanggal": "2026-11-29",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 3
+    },
+    {
+      "judul": "AI Gratis Animasi",
+      "tanggal": "2026-11-29",
+      "angle": "Sudut kreator Indonesia: ai gratis untuk membuat video animasi",
+      "slot": 4
+    },
+    {
+      "judul": "AI Gratis Generate Video",
+      "tanggal": "2026-11-29",
+      "angle": "Sudut kreator Indonesia: AI gratis generate video",
+      "slot": 5
     }
   ],
   "days": {
@@ -13798,7 +13828,7 @@
           "id": "2026-11-29-s1-d138ba",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong. - Vietnam.vn",
+          "judul": "AI Prediksi Banjir Delta Mekong",
           "hook": "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko?",
           "topic": {
             "judul": "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong. - Vietnam.vn",
@@ -13831,14 +13861,28 @@
             "sinyal": null,
             "rank": 1
           },
-          "status": "pending",
-          "created_at": "2026-11-29T06:01:15+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-29T06:01:15+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot1/script.json",
+          "caption": "Bisakah AI menyelamatkan satu wilayah dari ancaman banjir?\nDi Delta Mekong, teknologi kecerdasan buatan dipakai untuk membaca curah hujan ekstrem dan menganalisis cuaca agar warga bisa diperingatkan lebih cepat.\nSimpan video ini buat tahu info teknologi lainnya.\nMenurutmu, bidang apa lagi yang paling butuh bantuan AI saat ini?\n#KecerdasanBuatan #TeknologiMasaDepan #DeltaMekong #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 28.266667,
+            "errors": []
+          }
         },
         {
           "id": "2026-11-29-s2-f6a81c",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Wall Street Menguat Tajam Dipimpin Saham Teknologi - cwibc.co.id",
+          "judul": "Wall Street Menguat Tajam Dipimpin Saham Teknologi",
           "hook": "Wall Street Menguat Tajam Dipimpin Saham Teknologi - cwibc.co.id?",
           "topic": {
             "judul": "Wall Street Menguat Tajam Dipimpin Saham Teknologi - cwibc.co.id",
@@ -13871,8 +13915,22 @@
             "sinyal": null,
             "rank": 2
           },
-          "status": "pending",
-          "created_at": "2026-11-29T06:01:15+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-29T06:01:15+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot2/script.json",
+          "caption": "Kenapa saham teknologi di Wall Street bisa melesat naik tajam?\nPergerakan pasar global ini sering jadi sinyal arah ekonomi berikutnya bagi kita semua. Alih-alih panik, fokuslah memahami cara industri besar membaca peluang.\nFollow buat part dua.\nMenurut kamu, apakah tren ini bakal bertahan lama?\n#WallStreet #SahamTeknologi #InvestasiGlobal #FinancialFreedom #StockMarket",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 24.766667,
+            "errors": []
+          }
         },
         {
           "id": "2026-11-29-s3-04b926",
@@ -13910,14 +13968,30 @@
             "sinyal": "chatgpt",
             "rank": 3
           },
-          "status": "pending",
-          "created_at": "2026-11-29T06:01:15+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-29T06:01:15+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot3/script.json",
+          "caption": "Kenapa banyak video profil orang terkenal terdengar lancar tapi kosong?\nBanyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Selalu cek tautan resmi sebelum percaya kabar skandal atau mundur jabatan.\nSimpan video ini\nPernah hampir percaya info tanpa sumber yang jelas?\n#LiterasiDigital #CekFakta #AntiHoaks #FactCheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-11-29-s4-da04b4",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "ai gratis untuk membuat video animasi",
+          "judul": "AI Gratis Animasi",
           "hook": "ai gratis untuk membuat video animasi?",
           "topic": {
             "judul": "ai gratis untuk membuat video animasi",
@@ -13949,14 +14023,29 @@
             "sinyal": "ai gratis",
             "rank": 4
           },
-          "status": "pending",
-          "created_at": "2026-11-29T06:01:15+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-29T06:01:15+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 74)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot4/script.json",
+          "caption": "Mau bikin animasi gratis pakai AI?\nGunakan alat AI gratis untuk membuat animasi dengan mudah tanpa perlu keahlian khusus.\nSimpan video ini untuk dicobain nanti.\nApa ide animasi pertama yang mau kamu buat pakai AI?\n#AIGratis #BelajarAI #AnimasiAI #AIAnimation",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-11-29-s5-cb4c51",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "ai gratis generate video",
+          "judul": "AI Gratis Generate Video",
           "hook": "ai gratis generate video?",
           "topic": {
             "judul": "ai gratis generate video",
@@ -13988,8 +14077,22 @@
             "sinyal": "ai gratis",
             "rank": 5
           },
-          "status": "pending",
-          "created_at": "2026-11-29T06:01:15+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-29T06:01:15+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-29/slot5/script.json",
+          "caption": "Benarkah alat AI gratisan untuk bikin video selalu jelek dan ribet?\nBanyak orang mengira alat gratisan itu buruk, padahal ada cara gampang bikin video keren tanpa keluar duit sepeser pun cukup masukkan ide dan biarkan AI bekerja.\nSimpan postingan ini.\nApa kendala terbesar kamu saat mencoba membuat video pakai AI?\n#AIGratis #BuatVideoAI #TipsAI #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 23.0,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-11-29T06:01:14+08:00",
@@ -14470,6 +14573,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "AI Gratis untuk Edit Foto",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "AI Prediksi Banjir Delta Mekong",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Wall Street Menguat Tajam Dipimpin Saham Teknologi",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": 3,
+      "style": "kolase",
+      "judul": "chatgpt without subscription",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": 4,
+      "style": "cerita",
+      "judul": "AI Gratis Animasi",
+      "reason": "keragaman batch (dari penjelas, yakin 74)"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "AI Gratis Generate Video",
       "reason": "topik info"
     }
   ]

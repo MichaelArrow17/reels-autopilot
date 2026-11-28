@@ -1,0 +1,201 @@
+{
+  "judul": "AI Prediksi Banjir Delta Mekong",
+  "hook": "Pernah bayangkan kecerdasan buatan bisa menyelamatkan satu wilayah dari banjir?",
+  "angle": "Sudut kreator Indonesia: Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah bayangkan kecerdasan buatan bisa menyelamatkan satu wilayah dari banjir? Di Delta Mekong, teknologi ini dipakai untuk membaca curah hujan ekstrem. Biasanya orang mengira AI cuma buat bikin gambar atau teks doang. Padahal, sistem pintar ini menganalisis cuaca untuk memperingatkan warga lebih cepat. Hasilnya, evakuasi bisa disiapkan sebelum air datang. Simpan video ini buat tahu info teknologi lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah bayangkan kecerdasan buatan bisa menyelamatkan satu wilayah dari banjir?",
+      "teks_layar": "AI Selamatkan Warga dari Banjir?",
+      "pose": "idle",
+      "keyword": "banjir",
+      "latar": "studio minimalis",
+      "image_query": "stickman wondering about flood warning"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Di Delta Mekong, teknologi ini dipakai untuk membaca curah hujan ekstrem.",
+      "teks_layar": "Delta Mekong",
+      "pose": "point",
+      "keyword": "curah hujan",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at heavy rain data"
+    },
+    {
+      "id": 3,
+      "nama": "miskonsepsi",
+      "narasi": "Biasanya orang mengira AI cuma buat bikin gambar atau teks doang.",
+      "teks_layar": "Bukan Cuma Buat Gambar!",
+      "pose": "shrug",
+      "keyword": "gambar",
+      "latar": "studio minimalis",
+      "image_query": "stickman shrugging confused"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Padahal, sistem pintar ini menganalisis cuaca untuk memperingatkan warga lebih cepat. Hasilnya, evakuasi bisa disiapkan sebelum air datang.",
+      "teks_layar": "Peringatan Dini Akurat",
+      "pose": "typing",
+      "keyword": "evakuasi",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing fast on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini buat tahu info teknologi lainnya.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering happy"
+    }
+  ],
+  "caption": "Kecerdasan buatan kini diandalkan untuk memprediksi curah hujan ekstrem dan memperingatkan risiko banjir di Delta Mekong. Teknologi nyata untuk keselamatan bersama! Simpan video ini buat tahu info teknologi lainnya.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#Teknologi",
+    "#DeltaMekong",
+    "#KecerdasanBuatan",
+    "#Edukasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Prediksi Banjir Ekstrem!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah bayangkan kecerdasan buatan bisa menyelamatkan satu wilayah dari banjir?",
+        "layout": "kinetic_title",
+        "judul_layar": "AI Selamatkan Warga dari Banjir?",
+        "subjudul": "Pernah bayangkan kecerdasan buatan bisa menyelamatkan satu wilayah dari banjir?",
+        "kata_kunci": [
+          {
+            "kata": "banjir",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Di Delta Mekong, teknologi ini dipakai untuk membaca curah hujan ekstrem.",
+        "layout": "bullets",
+        "judul_layar": "Delta Mekong",
+        "subjudul": "Di Delta Mekong, teknologi ini dipakai untuk membaca curah hujan ekstrem.",
+        "kata_kunci": [
+          {
+            "kata": "curah hujan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "miskonsepsi",
+        "narasi": "Biasanya orang mengira AI cuma buat bikin gambar atau teks doang.",
+        "layout": "bullets",
+        "judul_layar": "Bukan Cuma Buat Gambar!",
+        "subjudul": "Biasanya orang mengira AI cuma buat bikin gambar atau teks doang.",
+        "kata_kunci": [
+          {
+            "kata": "gambar",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Padahal, sistem pintar ini menganalisis cuaca untuk memperingatkan warga lebih cepat. Hasilnya, evakuasi bisa disiapkan sebelum air datang.",
+        "layout": "bullets",
+        "judul_layar": "Peringatan Dini Akurat",
+        "subjudul": "Padahal, sistem pintar ini menganalisis cuaca untuk memperingatkan warga lebih cepat. Hasi",
+        "kata_kunci": [
+          {
+            "kata": "evakuasi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini buat tahu info teknologi lainnya.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini buat tahu info teknologi lainnya.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

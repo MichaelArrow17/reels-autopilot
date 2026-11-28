@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah alat AI gratisan untuk bikin video selalu jelek dan ribet?",
+      "isi": "Banyak orang mengira alat gratisan itu buruk, padahal ada cara gampang bikin video keren tanpa keluar duit sepeser pun cukup masukkan ide dan biarkan AI bekerja.",
+      "cta": "Simpan postingan ini.",
+      "pertanyaan": "Apa kendala terbesar kamu saat mencoba membuat video pakai AI?",
+      "hashtag": [
+        "#AIGratis",
+        "#BuatVideoAI",
+        "#TipsAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa banyak yang mengira alat AI gratis itu jelek dan ribet?",
+      "isi": "Padahal kamu bisa membuat video keren tanpa keluar duit sepeser pun dengan memilih alat yang tepat dan membiarkan AI yang mengerjakan semuanya.",
+      "cta": "Komentar jawaban kamu.",
+      "pertanyaan": "Sudah pernah coba tools AI gratis yang mana nih?",
+      "hashtag": [
+        "#VideoMakerAI",
+        "#AITools",
+        "#KreatorAI",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya bikin video pakai AI tanpa keluar duit sepeser pun?",
+      "isi": "Cukup pilih alat yang tepat, masukkan ide kamu, dan biarkan AI yang kerja sampai hasilnya siap tonton tanpa harus berlangganan mahal.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Lebih suka bikin video tema apa pakai AI?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#TipsKreator",
+        "#AIGenerator",
+        "#TechTips"
+      ]
+    }
+  ],
+  "cover": "Bikin Video AI Tanpa Bayar",
+  "komentar_pin": "Tulis di komentar, tools AI apa yang paling sering kamu pakai selama ini!",
+  "llm_provider": "gemini"
+}
