@@ -1,0 +1,221 @@
+{
+  "judul": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong",
+  "hook": "Teknologi mahal bukan jaminan menang telak.",
+  "angle": "Sudut kreator Indonesia tentang teknologi AI dan prediksi",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Teknologi mahal bukan jaminan menang telak. Padahal investasi fintech AI global meningkat tajam tiap tahun. Banyak yang mengira sistem canggih pasti selalu benar. Padahal pola acak tetap punya celah tersendiri. Fokus saja pada analisis dasar yang masuk akal. Simpan video ini supaya kamu tidak salah langkah.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Teknologi mahal bukan jaminan menang telak.",
+      "teks_layar": "Teknologi Mahal?",
+      "pose": "shrug",
+      "keyword": "mahal",
+      "latar": "studio minimalis",
+      "image_query": "expensive technology vs simple result"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Padahal investasi fintech AI global meningkat tajam tiap tahun.",
+      "teks_layar": "Investasi AI Naik",
+      "pose": "point",
+      "keyword": "meningkat",
+      "latar": "studio minimalis",
+      "image_query": "global fintech ai investment chart"
+    },
+    {
+      "id": 3,
+      "nama": "pemahaman",
+      "narasi": "Banyak yang mengira sistem canggih pasti selalu benar.",
+      "teks_layar": "Sistem Canggih",
+      "pose": "think",
+      "keyword": "canggih",
+      "latar": "studio minimalis",
+      "image_query": "AI system data analysis"
+    },
+    {
+      "id": 4,
+      "nama": "realita",
+      "narasi": "Padahal pola acak tetap punya celah tersendiri.",
+      "teks_layar": "Pola Acak",
+      "pose": "idle",
+      "keyword": "pola",
+      "latar": "studio minimalis",
+      "image_query": "random pattern puzzle"
+    },
+    {
+      "id": 5,
+      "nama": "payoff",
+      "narasi": "Fokus saja pada analisis dasar yang masuk akal. Simpan video ini supaya kamu tidak salah langkah.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "save video icon concept"
+    }
+  ],
+  "caption": "Teknologi mahal tidak selalu jadi penentu utama. Pahami polanya sebelum mencoba.",
+  "cta": "Simpan video ini supaya kamu tidak salah langkah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#FintechAI",
+    "#EdukasiAI",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Investasi Fintech AI Global Meningkat"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Teknologi Mahal Jamin Menang?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Teknologi mahal bukan jaminan menang telak.",
+        "layout": "kinetic_title",
+        "judul_layar": "Teknologi Mahal?",
+        "subjudul": "Apakah pasti menang?",
+        "kata_kunci": [
+          {
+            "kata": "mahal",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Padahal investasi fintech AI global meningkat tajam tiap tahun.",
+        "layout": "icons",
+        "judul_layar": "Investasi AI Naik",
+        "subjudul": "Tren global meningkat",
+        "kata_kunci": [
+          {
+            "kata": "meningkat",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "trending_up"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "pemahaman",
+        "narasi": "Banyak yang mengira sistem canggih pasti selalu benar.",
+        "layout": "bullets",
+        "judul_layar": "Sistem Canggih",
+        "subjudul": "Asumsi keliru",
+        "kata_kunci": [
+          {
+            "kata": "canggih",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "settings"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "realita",
+        "narasi": "Padahal pola acak tetap punya celah tersendiri.",
+        "layout": "comparison",
+        "judul_layar": "Pola Acak",
+        "subjudul": "Realita lapangan",
+        "kata_kunci": [
+          {
+            "kata": "pola",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "shuffle"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "payoff",
+        "narasi": "Fokus saja pada analisis dasar yang masuk akal. Simpan video ini supaya kamu tidak salah langkah.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Agar tidak lupa",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "style": "cerita",
+  "environment": "underwater",
+  "durasi_detik": 24.0,
+  "label_kiri": "MENYERAH",
+  "label_kanan": "BERUSAHA",
+  "judul": "Haptic Getaran",
+  "hook": "Getaran HP dari mana?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sink",
+        "x": 0.3,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "swim",
+        "x": 0.6,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "Ah, pasrah...",
+      "gelembung_b": "Cari tahu yuk!",
+      "efek": [
+        "bubbles"
+      ],
+      "sfx": [
+        "bubble"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.7,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.4,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "rope",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Biarin aja.",
+      "gelembung_b": "Mesin yg getar!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "spark"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.8,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.7,
+        "y": 0.3,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "rope",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Males mikir.",
+      "gelembung_b": "Haptic feedback!",
+      "efek": [
+        "bubbles"
+      ],
+      "sfx": [
+        "whoosh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.8,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.7,
+        "y": 0.2,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "",
+      "gelembung_b": "Bukan dari game!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.8,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.15,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Oh begitu...",
+      "gelembung_b": "Paham sekarang!",
+      "efek": [
+        "break",
+        "glow"
+      ],
+      "sfx": [
+        "success"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "Rantai Kebingungan Putus!"
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "stand",
+        "x": 0.3,
+        "y": 0.8,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "wave",
+        "x": 0.7,
+        "y": 0.15,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Mau coba juga.",
+      "gelembung_b": "Mantap!",
+      "efek": [],
+      "sfx": [
+        "chime"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "break_chain",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Pahami sistemmu"
+}

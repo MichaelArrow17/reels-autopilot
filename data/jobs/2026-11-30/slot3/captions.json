@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernahkah ilustrasi buatanmu dicuri orang lain tanpa izin?",
+      "isi": "Ilustrasi keren bertema Mahjong Ways milikmu sering disalahgunakan di internet. Padahal ada teknologi digital watermark yang menyematkan identitas tak terlihat di dalam gambar agar asal-usul karyamu tetap terlindungi.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Apakah kamu sudah pernah mencoba menyematkan digital watermark pada karya ilustrasimu?",
+      "hashtag": [
+        "#digitalwatermark",
+        "#ilustrasiindonesia",
+        "#mahjongways",
+        "#aiartgenerator",
+        "#contentcreator"
+      ]
+    },
+    {
+      "baris1": "Kenapa ilustrasi Mahjong Ways buatanmu sering disalahgunakan di internet?",
+      "isi": "Karya kerenmu bisa dicuri tanpa izin, padahal ada cara baru yang aman. Teknologi digital watermark menyematkan identitas tak terlihat di dalam gambar sehingga asal-usulnya tetap terlindungi meski dibagikan siapa saja.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Bagaimana biasanya kamu melindungi karya digital dari penyalahgunaan?",
+      "hashtag": [
+        "#lindungikarya",
+        "#ilustratorindonesia",
+        "#digitalart",
+        "#senidigital",
+        "#watermarkteknologi"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara melindungi ilustrasi Mahjong Ways dari pencurian karya?",
+      "isi": "Teknologi digital watermark menyematkan identitas tak terlihat di dalam gambar. Dengan cara ini, asal-usul karyamu tetap terlindungi meski dibagikan oleh siapa saja di internet.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Seberapa penting penggunaan digital watermark untuk karya yang kamu buat?",
+      "hashtag": [
+        "#hakcipta",
+        "#karyadigital",
+        "#ilustrasidigital",
+        "#aiartindonesia",
+        "#digitalwatermark"
+      ]
+    }
+  ],
+  "cover": "Lindungi Ilustrasi Dengan Digital Watermark",
+  "komentar_pin": "Simpan video ini supaya kamu tidak lupa cara melindungi ilustrasi buatanmu!",
+  "llm_provider": "gemini"
+}

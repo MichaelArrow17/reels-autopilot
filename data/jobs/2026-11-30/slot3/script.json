@@ -1,0 +1,224 @@
+{
+  "judul": "Digital Watermark untuk Ilustrasi Mahjong Ways",
+  "hook": "Pernahkah ilustrasi buatanmu dicuri orang lain tanpa izin?",
+  "angle": "Sudut kreator Indonesia: Teknologi Digital Watermark Membawa Cara Baru untuk Mengenali Asal Sebuah Ilustrasi Bertema Mahjong Ways",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernahkah ilustrasi buatanmu dicuri orang lain tanpa izin? Karya keren bertema Mahjong Ways milikmu sering disalahgunakan di internet. Padahal ada cara baru yang aman untuk melindungi semuanya. Teknologi digital watermark menyematkan identitas tak terlihat di dalam gambar. Asal-usul karyamu tetap terlindungi meski dibagikan siapa saja. Simpan video ini buat dicoba nanti.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernahkah ilustrasi buatanmu dicuri orang lain tanpa izin?",
+      "teks_layar": "Ilustrasi Dicuri?",
+      "pose": "shrug",
+      "keyword": "dicuri",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at stolen art"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Karya keren bertema Mahjong Ways milikmu sering disalahgunakan di internet.",
+      "teks_layar": "Karya Mahjong Ways Disalahgunakan",
+      "pose": "think",
+      "keyword": "Mahjong Ways",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking about digital art"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Padahal ada cara baru yang aman untuk melindungi semuanya.",
+      "teks_layar": "Cara Baru yang Aman",
+      "pose": "point",
+      "keyword": "aman",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at glowing shield"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan",
+      "narasi": "Teknologi digital watermark menyematkan identitas tak terlihat di dalam gambar.",
+      "teks_layar": "Digital Watermark Tersembunyi",
+      "pose": "typing",
+      "keyword": "watermark",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing digital watermark code"
+    },
+    {
+      "id": 5,
+      "nama": "payoff",
+      "narasi": "Asal-usul karyamu tetap terlindungi meski dibagikan siapa saja. Simpan video ini buat dicoba nanti.",
+      "teks_layar": "Karya Terlindungi!",
+      "pose": "cheer",
+      "keyword": "terlindungi",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering with secured shield"
+    }
+  ],
+  "caption": "Lindungi karya ilustrasimu sekarang juga dengan teknologi digital watermark terbaru! Simpan video ini biar tidak lupa. #KreatorAI #DigitalWatermark #MahjongWays #TipsKreatif",
+  "cta": "Simpan video ini buat dicoba nanti.",
+  "hashtag": [
+    "#KreatorAI",
+    "#DigitalWatermark",
+    "#MahjongWays",
+    "#TipsKreatif"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Jangan mengarang angka; cek klaim sebelum naskah final."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Amankan Ilustrasi Mahjong Ways!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernahkah ilustrasi buatanmu dicuri orang lain tanpa izin?",
+        "layout": "kinetic_title",
+        "judul_layar": "Ilustrasi Dicuri?",
+        "subjudul": "Masalah Kreator",
+        "kata_kunci": [
+          {
+            "kata": "dicuri",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Karya keren bertema Mahjong Ways milikmu sering disalahgunakan di internet.",
+        "layout": "card",
+        "judul_layar": "Mahjong Ways",
+        "subjudul": "Karya Seni",
+        "kata_kunci": [
+          {
+            "kata": "Mahjong Ways",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "image"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Padahal ada cara baru yang aman untuk melindungi semuanya.",
+        "layout": "comparison",
+        "judul_layar": "Solusi Keamanan",
+        "subjudul": "Perlindungan",
+        "kata_kunci": [
+          {
+            "kata": "aman",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan",
+        "narasi": "Teknologi digital watermark menyematkan identitas tak terlihat di dalam gambar.",
+        "layout": "steps",
+        "judul_layar": "Cara Kerja",
+        "subjudul": "Identitas Tak Terlihat",
+        "kata_kunci": [
+          {
+            "kata": "watermark",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "code"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Sematkan ID",
+          "Lindungi Gambar"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "payoff",
+        "narasi": "Asal-usul karyamu tetap terlindungi meski dibagikan siapa saja. Simpan video ini buat dicoba nanti.",
+        "layout": "cta",
+        "judul_layar": "Karya Terlindungi",
+        "subjudul": "Simpan Video",
+        "kata_kunci": [
+          {
+            "kata": "terlindungi",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

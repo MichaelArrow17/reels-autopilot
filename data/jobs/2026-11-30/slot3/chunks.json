@@ -1,0 +1,355 @@
+[
+  {
+    "text": "Pernahkah ilustrasi buatanmu dicuri",
+    "start": 0.0,
+    "end": 2.1184471271428573,
+    "words": [
+      {
+        "word": "Pernahkah",
+        "start": 0.235937,
+        "duration": 0.4772560885714286
+      },
+      {
+        "word": "ilustrasi",
+        "start": 0.7131930885714286,
+        "duration": 0.5567987700000003
+      },
+      {
+        "word": "buatanmu",
+        "start": 1.269991858571429,
+        "duration": 0.4507418614285714
+      },
+      {
+        "word": "dicuri",
+        "start": 1.7207337200000004,
+        "duration": 0.39771340714285697
+      }
+    ]
+  },
+  {
+    "text": "orang lain tanpa izin?",
+    "start": 2.1184471271428573,
+    "end": 4.188625985714286,
+    "words": [
+      {
+        "word": "orang",
+        "start": 2.1184471271428573,
+        "duration": 0.2916564985714287
+      },
+      {
+        "word": "lain",
+        "start": 2.410103625714286,
+        "duration": 0.18559958999999981
+      },
+      {
+        "word": "tanpa",
+        "start": 2.595703215714286,
+        "duration": 0.2916564985714287
+      },
+      {
+        "word": "izin?",
+        "start": 2.8873597142857146,
+        "duration": 1.3012662714285717
+      }
+    ]
+  },
+  {
+    "text": "Karya keren bertema Mahjong",
+    "start": 4.188625985714286,
+    "end": 5.540851570000001,
+    "words": [
+      {
+        "word": "Karya",
+        "start": 4.188625985714286,
+        "duration": 0.2916564985714283
+      },
+      {
+        "word": "keren",
+        "start": 4.4802824842857145,
+        "duration": 0.29165649857142917
+      },
+      {
+        "word": "bertema",
+        "start": 4.771938982857144,
+        "duration": 0.42422763428571386
+      },
+      {
+        "word": "Mahjong",
+        "start": 5.1961666171428575,
+        "duration": 0.3446849528571434
+      }
+    ]
+  },
+  {
+    "text": "Ways milikmu sering disalahgunakan",
+    "start": 5.540851570000001,
+    "end": 7.3173047885714295,
+    "words": [
+      {
+        "word": "Ways",
+        "start": 5.540851570000001,
+        "duration": 0.18559958999999981
+      },
+      {
+        "word": "milikmu",
+        "start": 5.726451160000001,
+        "duration": 0.42422763428571475
+      },
+      {
+        "word": "sering",
+        "start": 6.1506787942857155,
+        "duration": 0.3181707257142854
+      },
+      {
+        "word": "disalahgunakan",
+        "start": 6.468849520000001,
+        "duration": 0.8484552685714286
+      }
+    ]
+  },
+  {
+    "text": "di internet.",
+    "start": 7.3173047885714295,
+    "end": 9.065325785714286,
+    "words": [
+      {
+        "word": "di",
+        "start": 7.3173047885714295,
+        "duration": 0.13257113571428558
+      },
+      {
+        "word": "internet.",
+        "start": 7.449875924285715,
+        "duration": 1.615449861428571
+      }
+    ]
+  },
+  {
+    "text": "Padahal ada cara baru",
+    "start": 9.065325785714286,
+    "end": 10.258466007142857,
+    "words": [
+      {
+        "word": "Padahal",
+        "start": 9.065325785714286,
+        "duration": 0.42422763428571564
+      },
+      {
+        "word": "ada",
+        "start": 9.489553420000002,
+        "duration": 0.23862804428571316
+      },
+      {
+        "word": "cara",
+        "start": 9.728181464285715,
+        "duration": 0.26514227142857294
+      },
+      {
+        "word": "baru",
+        "start": 9.993323735714288,
+        "duration": 0.2651422714285694
+      }
+    ]
+  },
+  {
+    "text": "yang aman untuk melindungi",
+    "start": 10.258466007142857,
+    "end": 11.584177364285715,
+    "words": [
+      {
+        "word": "yang",
+        "start": 10.258466007142857,
+        "duration": 0.1855995900000007
+      },
+      {
+        "word": "aman",
+        "start": 10.444065597142858,
+        "duration": 0.26514227142857116
+      },
+      {
+        "word": "untuk",
+        "start": 10.70920786857143,
+        "duration": 0.29165649857142917
+      },
+      {
+        "word": "melindungi",
+        "start": 11.000864367142858,
+        "duration": 0.5833129971428566
+      }
+    ]
+  },
+  {
+    "text": "semuanya. Teknologi digital watermark",
+    "start": 11.584177364285715,
+    "end": 14.550764718571429,
+    "words": [
+      {
+        "word": "semuanya.",
+        "start": 11.584177364285715,
+        "duration": 1.508304861428572
+      },
+      {
+        "word": "Teknologi",
+        "start": 13.092482225714287,
+        "duration": 0.5567987700000003
+      },
+      {
+        "word": "digital",
+        "start": 13.649280995714287,
+        "duration": 0.42422763428571386
+      },
+      {
+        "word": "watermark",
+        "start": 14.073508630000001,
+        "duration": 0.4772560885714281
+      }
+    ]
+  },
+  {
+    "text": "menyematkan identitas tak terlihat",
+    "start": 14.550764718571429,
+    "end": 16.32721793714286,
+    "words": [
+      {
+        "word": "menyematkan",
+        "start": 14.550764718571429,
+        "duration": 0.6098272242857146
+      },
+      {
+        "word": "identitas",
+        "start": 15.160591942857144,
+        "duration": 0.5567987700000003
+      },
+      {
+        "word": "tak",
+        "start": 15.717390712857144,
+        "duration": 0.1590853628571427
+      },
+      {
+        "word": "terlihat",
+        "start": 15.876476075714287,
+        "duration": 0.45074186142857187
+      }
+    ]
+  },
+  {
+    "text": "di dalam gambar.",
+    "start": 16.32721793714286,
+    "end": 18.136512297142858,
+    "words": [
+      {
+        "word": "di",
+        "start": 16.32721793714286,
+        "duration": 0.13257113571428647
+      },
+      {
+        "word": "dalam",
+        "start": 16.459789072857145,
+        "duration": 1.3585524985714308
+      },
+      {
+        "word": "gambar.",
+        "start": 17.818341571428576,
+        "duration": 0.31817072571428184
+      }
+    ]
+  },
+  {
+    "text": "Asal-usul karyamu tetap terlindungi",
+    "start": 18.136512297142858,
+    "end": 19.99250819714286,
+    "words": [
+      {
+        "word": "Asal-usul",
+        "start": 18.136512297142858,
+        "duration": 0.5302845428571459
+      },
+      {
+        "word": "karyamu",
+        "start": 18.666796840000003,
+        "duration": 0.42422763428571386
+      },
+      {
+        "word": "tetap",
+        "start": 19.091024474285717,
+        "duration": 0.2916564985714274
+      },
+      {
+        "word": "terlindungi",
+        "start": 19.382680972857145,
+        "duration": 0.6098272242857163
+      }
+    ]
+  },
+  {
+    "text": "meski dibagikan siapa saja.",
+    "start": 19.99250819714286,
+    "end": 22.436054235714288,
+    "words": [
+      {
+        "word": "meski",
+        "start": 19.99250819714286,
+        "duration": 0.2916564985714274
+      },
+      {
+        "word": "dibagikan",
+        "start": 20.28416469571429,
+        "duration": 0.5567987700000003
+      },
+      {
+        "word": "siapa",
+        "start": 20.84096346571429,
+        "duration": 0.2916564985714274
+      },
+      {
+        "word": "saja.",
+        "start": 21.132619964285716,
+        "duration": 1.3034342714285714
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini buat",
+    "start": 22.436054235714288,
+    "end": 23.470109094285714,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 22.436054235714288,
+        "duration": 0.3181707257142854
+      },
+      {
+        "word": "video",
+        "start": 22.754224961428573,
+        "duration": 0.2916564985714274
+      },
+      {
+        "word": "ini",
+        "start": 23.04588146,
+        "duration": 0.23862804428571494
+      },
+      {
+        "word": "buat",
+        "start": 23.284509504285715,
+        "duration": 0.18559958999999893
+      }
+    ]
+  },
+  {
+    "text": "dicoba nanti.",
+    "start": 23.470109094285714,
+    "end": 24.159478999999997,
+    "words": [
+      {
+        "word": "dicoba",
+        "start": 23.470109094285714,
+        "duration": 0.39771340714285586
+      },
+      {
+        "word": "nanti.",
+        "start": 23.86782250142857,
+        "duration": 0.2916564985714274
+      }
+    ]
+  }
+]

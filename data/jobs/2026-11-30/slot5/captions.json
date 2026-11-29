@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah mikir kenapa HP kamu panas pas main game berat?",
+      "isi": "Neural Engine di iPhone 18 Pro fokus mikir cepat buat pola data, bukan cuma gambar layar. Sementara grafis game kerja keras bikin visual tiap detik.",
+      "cta": "Simpan video ini buat paham teknologi HP.",
+      "pertanyaan": "Menurut kamu, fitur AI di HP sekarang benar-benar penting atau cuma sekadar gimmick?",
+      "hashtag": [
+        "#TeknologiHP",
+        "#NeuralEngine",
+        "#GadgetIndonesia",
+        "#SmartphoneTech",
+        "#TechTips"
+      ]
+    },
+    {
+      "baris1": "Pernah mikir kenapa HP kamu panas pas main game berat?",
+      "isi": "Otak AI bekerja beda dengan rendering grafis biasa untuk membuat HP kamu pintar sekaligus mulus.",
+      "cta": "Simpan video ini buat paham teknologi HP.",
+      "pertanyaan": "Bagian mana dari teknologi HP yang paling bikin kamu penasaran?",
+      "hashtag": [
+        "#TipsGadget",
+        "#iPhone18Pro",
+        "#InovasiTeknologi",
+        "#ArtificialIntelligence",
+        "#TechCommunity"
+      ]
+    },
+    {
+      "baris1": "Pernah mikir kenapa HP kamu panas pas main game berat?",
+      "isi": "Neural Engine punya tugas khusus mengurus pola data, sementara grafis fokus pada visual setiap detiknya.",
+      "cta": "Simpan video ini buat paham teknologi HP.",
+      "pertanyaan": "Seberapa sering HP kamu terasa panas pas dipake main game?",
+      "hashtag": [
+        "#SmartphoneTips",
+        "#TeknologiTerbaru",
+        "#AIChipset",
+        "#GadgetInfo",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Beda Otak AI dan Grafis HP",
+  "komentar_pin": "Gimana, sekarang sudah kebayang kan bedanya tugas AI sama grafis game di HP kamu? Coba tulis pendapatmu di komentar ya!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,220 @@
+{
+  "judul": "Beda Neural Engine dan Grafis Game",
+  "hook": "Pernah mikir kenapa HP kamu panas pas main game berat?",
+  "angle": "Sudut kreator Indonesia: Teknologi Neural Engine pada iPhone 18 Pro, Menelusuri Perbedaan Pemrosesan Kecerdasan Buatan dengan Rendering Grafis Mahjong Ways 3 - MMC Kabupaten Gunung Mas",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah mikir kenapa HP kamu panas pas main game berat? Neural Engine di iPhone 18 Pro itu beda banget cara kerjanya dibanding rendering grafis biasa. Otak AI ini fokus mikir cepat buat pola data, bukan cuma gambar layar. Sementara grafis game kerja keras bikin visual tiap detik. Dua hal ini punya tugas masing-masing yang bikin HP kamu pintar sekaligus mulus. Simpan video ini buat paham teknologi HP.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah mikir kenapa HP kamu panas pas main game berat?",
+      "teks_layar": "HP Panas Pas Main Game?",
+      "pose": "shrug",
+      "keyword": "panas",
+      "latar": "studio_clean",
+      "image_query": "hot smartphone warning"
+    },
+    {
+      "id": 2,
+      "nama": "konflik_1",
+      "narasi": "Neural Engine di iPhone 18 Pro itu beda banget cara kerjanya dibanding rendering grafis biasa.",
+      "teks_layar": "Neural Engine vs Grafis",
+      "pose": "point",
+      "keyword": "Neural Engine",
+      "latar": "studio_clean",
+      "image_query": "processor chip technology"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Otak AI ini fokus mikir cepat buat pola data, bukan cuma gambar layar.",
+      "teks_layar": "AI Fokus Pola Data",
+      "pose": "think",
+      "keyword": "pola data",
+      "latar": "studio_clean",
+      "image_query": "artificial intelligence data"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Sementara grafis game kerja keras bikin visual tiap detik. Dua hal ini punya tugas masing-masing yang bikin HP kamu pintar sekaligus mulus.",
+      "teks_layar": "Visual Tiap Detik",
+      "pose": "typing",
+      "keyword": "visual",
+      "latar": "studio_clean",
+      "image_query": "mobile gaming graphics"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini buat paham teknologi HP.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio_clean",
+      "image_query": "save button icon"
+    }
+  ],
+  "caption": "Pernah penasaran sama kerja otak HP kamu? Simpan video ini buat paham bedanya AI sama grafis game! #KreatorAI #TeknologiHP",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#TeknologiHP",
+    "#iPhone18Pro"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Jangan mengarang angka; cek klaim sebelum naskah final."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Beda AI & Grafis HP!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah mikir kenapa HP kamu panas pas main game berat?",
+        "layout": "kinetic_title",
+        "judul_layar": "HP Panas Pas Main Game?",
+        "subjudul": "Kenali perbedaannya",
+        "kata_kunci": [
+          {
+            "kata": "panas",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "smartphone"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik_1",
+        "narasi": "Neural Engine di iPhone 18 Pro itu beda banget cara kerjanya dibanding rendering grafis biasa.",
+        "layout": "comparison",
+        "judul_layar": "Neural Engine vs Grafis",
+        "subjudul": "Dua sistem berbeda",
+        "kata_kunci": [
+          {
+            "kata": "Neural Engine",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Otak AI ini fokus mikir cepat buat pola data, bukan cuma gambar layar.",
+        "layout": "icons",
+        "judul_layar": "AI Fokus Pola Data",
+        "subjudul": "Cara kerja cerdas",
+        "kata_kunci": [
+          {
+            "kata": "pola data",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "brain"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Sementara grafis game kerja keras bikin visual tiap detik. Dua hal ini punya tugas masing-masing yang bikin HP kamu pintar sekaligus mulus.",
+        "layout": "bullets",
+        "judul_layar": "Visual Tiap Detik",
+        "subjudul": "Beban kerja prosesor",
+        "kata_kunci": [
+          {
+            "kata": "visual",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "gamepad"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini buat paham teknologi HP.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Agar tidak lupa",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      }
+    ]
+  }
+}

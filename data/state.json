@@ -449,6 +449,36 @@
       "tanggal": "2026-11-29",
       "angle": "Sudut kreator Indonesia: AI gratis generate video",
       "slot": 5
+    },
+    {
+      "judul": "Cara Membuat Poster Hari KORPRI 2026 dengan Google Gemini - RRI.co.id",
+      "tanggal": "2026-11-30",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 1
+    },
+    {
+      "judul": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong",
+      "tanggal": "2026-11-30",
+      "angle": "Sudut kreator Indonesia tentang teknologi AI dan prediksi",
+      "slot": 2
+    },
+    {
+      "judul": "Digital Watermark untuk Ilustrasi Mahjong Ways",
+      "tanggal": "2026-11-30",
+      "angle": "Sudut kreator Indonesia: Teknologi Digital Watermark Membawa Cara Baru untuk Mengenali Asal Sebuah Ilustrasi Bertema Mahjong Ways",
+      "slot": 3
+    },
+    {
+      "judul": "Haptic Getaran",
+      "tanggal": "2026-11-30",
+      "angle": "Sudut kreator Indonesia: Teknologi Haptic Feedback pada Smartphone, Mengapa Getaran saat Membuka Gates of Gatot Kaca 1000 Belum Tentu Berasal dari Permainan - MMC Kabupaten Gunung Mas",
+      "slot": 4
+    },
+    {
+      "judul": "Beda Neural Engine dan Grafis Game",
+      "tanggal": "2026-11-30",
+      "angle": "Sudut kreator Indonesia: Teknologi Neural Engine pada iPhone 18 Pro, Menelusuri Perbedaan Pemrosesan Kecerdasan Buatan dengan Rendering Grafis Mahjong Ways 3 - MMC Kabupaten Gunung Mas",
+      "slot": 5
     }
   ],
   "days": {
@@ -14610,14 +14640,30 @@
             "sinyal": null,
             "rank": 1
           },
-          "status": "pending",
-          "created_at": "2026-11-30T06:01:16+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-30T06:01:16+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 98)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot1/script.json",
+          "caption": "Banyak video profil terdengar lancar, padahal sumbernya kosong.\n\nKalau ada tanggal atau jumlah, tanya sumbernya. Klaim berat tanpa tautan resmi jangan disebar.\n\nKalau ada yang mau kamu cek, tulis di komentar.\n\n#KreatorAI #PoChai #CekSumber #ReelsIndonesia",
+          "tts_provider": "edge_tts",
+          "llm_provider": "template",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-11-30-s2-fe0482",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong PGSOFT - MMC Kabupaten Gunung Mas",
+          "judul": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong",
           "hook": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong?",
           "topic": {
             "judul": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong PGSOFT - MMC Kabupaten Gunung Mas",
@@ -14649,14 +14695,28 @@
             "sinyal": null,
             "rank": 2
           },
-          "status": "pending",
-          "created_at": "2026-11-30T06:01:16+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-30T06:01:16+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot2/script.json",
+          "caption": "Kenapa teknologi mahal tidak menjamin prediksi Mahjong?\nInvestasi fintech AI global meningkat tajam tiap tahun. Padahal sistem canggih tidak selalu benar karena pola acak punya celah tersendiri.\nSimpan video ini supaya kamu tidak salah langkah.\nMenurutmu, seberapa penting teknologi AI dalam analisis saat ini?\n#fintechai #investasiglobal #kecerdasankuat #aietnis #tekno",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 21.933008,
+            "errors": []
+          }
         },
         {
           "id": "2026-11-30-s3-9c5cb3",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Teknologi Digital Watermark Membawa Cara Baru untuk Mengenali Asal Sebuah Ilustrasi Bertema Mahjong Ways - MMC Kabupaten Gunung Mas",
+          "judul": "Digital Watermark untuk Ilustrasi Mahjong Ways",
           "hook": "Teknologi Digital Watermark Membawa Cara Baru untuk Mengenali Asal Sebuah Ilustrasi Bertema?",
           "topic": {
             "judul": "Teknologi Digital Watermark Membawa Cara Baru untuk Mengenali Asal Sebuah Ilustrasi Bertema Mahjong Ways - MMC Kabupaten Gunung Mas",
@@ -14688,14 +14748,28 @@
             "sinyal": null,
             "rank": 3
           },
-          "status": "pending",
-          "created_at": "2026-11-30T06:01:16+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-30T06:01:16+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot3/script.json",
+          "caption": "Pernahkah ilustrasi buatanmu dicuri orang lain tanpa izin?\nIlustrasi keren bertema Mahjong Ways milikmu sering disalahgunakan di internet. Padahal ada teknologi digital watermark yang menyematkan identitas tak terlihat di dalam gambar agar asal-usul karyamu tetap terlindungi.\nSimpan video ini buat dicoba nanti.\nApakah kamu sudah pernah mencoba menyematkan digital watermark pada karya ilustrasimu?\n#digitalwatermark #ilustrasiindonesia #mahjongways #aiartgenerator #contentcreator",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 25.066016,
+            "errors": []
+          }
         },
         {
           "id": "2026-11-30-s4-75e6de",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "Teknologi Haptic Feedback pada Smartphone, Mengapa Getaran saat Membuka Gates of Gatot Kaca 1000 Belum Tentu Berasal dari Permainan - MMC Kabupaten Gunung Mas",
+          "judul": "Haptic Getaran",
           "hook": "Teknologi Haptic Feedback pada Smartphone, Mengapa Getaran saat Membuka Gates of Gatot?",
           "topic": {
             "judul": "Teknologi Haptic Feedback pada Smartphone, Mengapa Getaran saat Membuka Gates of Gatot Kaca 1000 Belum Tentu Berasal dari Permainan - MMC Kabupaten Gunung Mas",
@@ -14727,14 +14801,29 @@
             "sinyal": null,
             "rank": 4
           },
-          "status": "pending",
-          "created_at": "2026-11-30T06:01:16+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-30T06:01:16+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot4/script.json",
+          "caption": "Kenapa teknologi haptic getaran bisa terasa sangat nyata?\nTeknologi haptic getaran bekerja dengan memberikan sensasi sentuhan dan umpan balik fisik yang presisi ke kulit pengguna.\nKomentar jawaban\nMenurutmu, apa benda pertama yang wajib pakai teknologi ini?\n#Teknologi #HapticFeedback #GadgetUpdate #Inovasi #TechTrends",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -15.7,
+            "peak": -1.4,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-11-30-s5-e4b6e3",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Teknologi Neural Engine pada iPhone 18 Pro, Menelusuri Perbedaan Pemrosesan Kecerdasan Buatan dengan Rendering Grafis Mahjong Ways 3 - MMC Kabupaten Gunung Mas",
+          "judul": "Beda Neural Engine dan Grafis Game",
           "hook": "Teknologi Neural Engine pada iPhone 18 Pro, Menelusuri Perbedaan Pemrosesan Kecerdasan Buatan?",
           "topic": {
             "judul": "Teknologi Neural Engine pada iPhone 18 Pro, Menelusuri Perbedaan Pemrosesan Kecerdasan Buatan dengan Rendering Grafis Mahjong Ways 3 - MMC Kabupaten Gunung Mas",
@@ -14767,8 +14856,22 @@
             "sinyal": null,
             "rank": 5
           },
-          "status": "pending",
-          "created_at": "2026-11-30T06:01:16+08:00"
+          "status": "rendered",
+          "created_at": "2026-11-30T06:01:16+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-11-30/slot5/script.json",
+          "caption": "Pernah mikir kenapa HP kamu panas pas main game berat?\nNeural Engine di iPhone 18 Pro fokus mikir cepat buat pola data, bukan cuma gambar layar. Sementara grafis game kerja keras bikin visual tiap detik.\nSimpan video ini buat paham teknologi HP.\nMenurut kamu, fitur AI di HP sekarang benar-benar penting atau cuma sekadar gimmick?\n#TeknologiHP #NeuralEngine #GadgetIndonesia #SmartphoneTech #TechTips",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 27.333333,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-11-30T06:01:15+08:00",
@@ -15284,6 +15387,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "AI Gratis Generate Video",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": 1,
+      "style": "kolase",
+      "judul": "Cara Membuat Poster Hari KORPRI 2026 dengan Google Gemini - RRI.co.id",
+      "reason": "keragaman batch (dari penjelas, yakin 98)"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Digital Watermark untuk Ilustrasi Mahjong Ways",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": 4,
+      "style": "cerita",
+      "judul": "Haptic Getaran",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Beda Neural Engine dan Grafis Game",
       "reason": "topik info"
     }
   ]
