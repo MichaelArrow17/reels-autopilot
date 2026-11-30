@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa banyak profil orang terkenal terdengar lancar tapi sumbernya kosong?",
+      "isi": "Sebelum percaya tanggal, gelar, atau jumlah, pastikan selalu tanyakan asal angkanya dan cari tautan resmi terlebih dahulu.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Informasi apa yang paling sering bikin kamu ragu akhir-akhir ini?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AntiHoaks",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Jangan langsung percaya kabar skandal atau duka tanpa tautan resmi!",
+      "isi": "Tanpa sumber yang jelas, berita mengejutkan seperti mundur jabatan sebaiknya tidak disebar begitu saja.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Bagaimana cara biasanya kamu mengecek kebenaran suatu berita?",
+      "hashtag": [
+        "#SaringSebelumSharing",
+        "#MediaLiteracy",
+        "#JurnalismeWarga",
+        "#CriticalThinking"
+      ]
+    },
+    {
+      "baris1": "Yakin mau sebar kabar duka atau skandal tanpa sumber yang jelas?",
+      "isi": "Setiap klaim, terutama soal tanggal dan jumlah, wajib diverifikasi dulu kebenarannya lewat tautan resmi.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Pernahkah kamu hampir menyebarkan berita palsu?",
+      "hashtag": [
+        "#EdukasiDigital",
+        "#BijakMedsos",
+        "#CerdasBerinternet",
+        "#DigitalAwareness"
+      ]
+    }
+  ],
+  "cover": "Jangan Asal Percaya Tanpa Sumber!",
+  "komentar_pin": "Tulis di komentar kalau ada informasi yang mau kamu bantu cek kebenarannya!",
+  "llm_provider": "gemini"
+}

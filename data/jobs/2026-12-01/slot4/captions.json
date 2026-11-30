@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau bikin video animasi faceless tapi gak bisa gambar sama sekali?",
+      "isi": "Cukup masukkan teks cerita dan biarkan AI merender gerakannya otomatis.\nKarakter stickman langsung hidup dan bergerak sesuai naskah dengan gampang.",
+      "cta": "Simpan video ini biar gak lupa!",
+      "pertanyaan": "Tool AI apa yang biasanya jadi andalan kamu buat bikin konten?",
+      "hashtag": [
+        "#AITools",
+        "#AnimasiPemula",
+        "#KontenKreator",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Gimana cara bikin animasi otomatis tanpa perlu jago gambar?",
+      "isi": "Cukup masukkan teks cerita ke tool AI gratis dan biarkan AI yang merender.\nHasilnya karakter stickman langsung hidup dan bergerak sesuai naskah.",
+      "cta": "Simpan video ini biar gak lupa!",
+      "pertanyaan": "Udah pernah coba bikin animasi pakai bantuan AI belum?",
+      "hashtag": [
+        "#VideoAnimasi",
+        "#AIIndonesia",
+        "#TipsKreator",
+        "#AnimationAI"
+      ]
+    },
+    {
+      "baris1": "Bisa gak ya bikin animasi durasi panjang pakai AI gratis?",
+      "isi": "Kamu bisa bikin animasi otomatis hanya dengan memasukkan teks cerita.\nGerakan karakter stickman langsung dirender AI sesuai naskah dengan mudah.",
+      "cta": "Simpan video ini biar gak lupa!",
+      "pertanyaan": "Menurut kamu, tool AI kayak gini bakal bantu pemula gak?",
+      "hashtag": [
+        "#FacelessChannel",
+        "#BelajarAI",
+        "#IdeKonten",
+        "#TechTips"
+      ]
+    }
+  ],
+  "cover": "Bikin Animasi Otomatis Pakai AI",
+  "komentar_pin": "Simpan videonya sekarang biar gak lupa step-by-step nya, ya!",
+  "llm_provider": "gemini"
+}

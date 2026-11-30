@@ -1,0 +1,201 @@
+{
+  "judul": "AI Lokal vs Cloud di Smartphone",
+  "hook": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet?",
+  "angle": "Menjelaskan perbedaan AI di HP (Lokal) vs AI Cloud dengan bahasa tongkrongan yang mudah dicerna orang awam.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet? Kuota habis tapi fitur canggih tetap jalan terus. Bedanya, dulu AI pakai otak server luar negeri yang butuh internet. Sekarang, otaknya sudah ditanam langsung di dalam chip HP kamu. Makanya data pribadi lebih aman dan prosesnya jauh lebih cepat. Simpan video ini biar nggak ketinggalan info.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet?",
+      "teks_layar": "HP Pintar Tanpa Internet?",
+      "pose": "shrug",
+      "keyword": "internet",
+      "latar": "polos",
+      "image_query": "smartphone without internet connection stickman"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Kuota habis tapi fitur canggih tetap jalan terus.",
+      "teks_layar": "Kuota Habis, AI Tetap Jalan",
+      "pose": "think",
+      "keyword": "kuota",
+      "latar": "polos",
+      "image_query": "empty data quota icon stickman confused"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan_1",
+      "narasi": "Bedanya, dulu AI pakai otak server luar negeri yang butuh internet.",
+      "teks_layar": "AI Cloud: Butuh Server Luar",
+      "pose": "point",
+      "keyword": "server",
+      "latar": "polos",
+      "image_query": "cloud server data connection stickman"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan_2",
+      "narasi": "Sekarang, otaknya sudah ditanam langsung di dalam chip HP kamu. Makanya data pribadi lebih aman dan prosesnya jauh lebih cepat.",
+      "teks_layar": "AI Lokal: Di Dalam Chip HP",
+      "pose": "typing",
+      "keyword": "chip HP",
+      "latar": "polos",
+      "image_query": "smartphone microchip internal ai stickman"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar nggak ketinggalan info.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "polos",
+      "image_query": "bookmark save video icon stickman happy"
+    }
+  ],
+  "caption": "Pernah mikir nggak kenapa sekarang fitur AI di HP makin sat-set walau lagi offline? Jawabannya ada di chip HP kamu! #KreatorAI #AILokal",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#AILokal",
+    "#Teknologi",
+    "#Smartphone"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Perkembangan pemrosesan On-Device AI pada smartphone terbaru",
+    "Istilah teknis On-Device AI vs Cloud AI yang disederhanakan"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "RAHASIA AI DI HP KAMU!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet?",
+        "layout": "kinetic_title",
+        "judul_layar": "HP Pintar Tanpa Internet?",
+        "subjudul": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet?",
+        "kata_kunci": [
+          {
+            "kata": "internet",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Kuota habis tapi fitur canggih tetap jalan terus.",
+        "layout": "bullets",
+        "judul_layar": "Kuota Habis, AI Tetap Jalan",
+        "subjudul": "Kuota habis tapi fitur canggih tetap jalan terus.",
+        "kata_kunci": [
+          {
+            "kata": "kuota",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan_1",
+        "narasi": "Bedanya, dulu AI pakai otak server luar negeri yang butuh internet.",
+        "layout": "bullets",
+        "judul_layar": "AI Cloud: Butuh Server Luar",
+        "subjudul": "Bedanya, dulu AI pakai otak server luar negeri yang butuh internet.",
+        "kata_kunci": [
+          {
+            "kata": "server",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan_2",
+        "narasi": "Sekarang, otaknya sudah ditanam langsung di dalam chip HP kamu. Makanya data pribadi lebih aman dan prosesnya jauh lebih cepat.",
+        "layout": "bullets",
+        "judul_layar": "AI Lokal: Di Dalam Chip HP",
+        "subjudul": "Sekarang, otaknya sudah ditanam langsung di dalam chip HP kamu. Makanya data pribadi lebih",
+        "kata_kunci": [
+          {
+            "kata": "chip HP",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar nggak ketinggalan info.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini biar nggak ketinggalan info.",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

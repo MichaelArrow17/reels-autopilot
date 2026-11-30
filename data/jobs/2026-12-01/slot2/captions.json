@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah pusing bikin kata-kata promosi jualan yang menarik buat tokomu?",
+      "isi": "Sebanyak 50 UMKM kuliner kini dilatih langsung pakai ChatGPT. Kolaborasi Grab dan OpenAI ini membuktikan teknologi canggih juga untuk pedagang harian.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Kira-kira bisakah UMKM kuliner di kotamu ikutan pakai AI juga?",
+      "hashtag": [
+        "#UMKMKuliner",
+        "#ChatGPTIndonesia",
+        "#GrabOpenAI",
+        "#BisnisKuliner",
+        "#AIforBusiness"
+      ]
+    },
+    {
+      "baris1": "Mau tahu cara pedagang harian pakai ChatGPT buat jualan?",
+      "isi": "Sebanyak 50 UMKM kuliner telah dilatih langsung pakai ChatGPT. Kolaborasi Grab dan OpenAI ini membuktikan teknologi canggih bukan cuma buat pekerja kantoran saja.",
+      "cta": "Simpan",
+      "pertanyaan": "Apa tantangan terbesarmu saat bikin kata-kata promosi jualan?",
+      "hashtag": [
+        "#UMKMNaikKelas",
+        "#TeknologiAI",
+        "#TipsJualan",
+        "#GrabIndonesia",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Teknologi canggih bukan cuma buat pekerja kantoran saja?",
+      "isi": "Ada 50 UMKM kuliner yang dilatih langsung pakai ChatGPT melalui kolaborasi Grab dan OpenAI. Pedagang harian pun kini bisa membuat kata-kata promosi dengan mudah.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apakah AI bakal bantu pedagang harian jualan lebih laris?",
+      "hashtag": [
+        "#KulinerLokal",
+        "#InovasiUMKM",
+        "#OpenAI",
+        "#PromosiBisnis",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "UMKM Kuliner Dilatih ChatGPT",
+  "komentar_pin": "Tulis pendapatmu di bawah ya! Jangan lupa simpan video ini supaya tidak ketinggalan part 2.",
+  "llm_provider": "gemini"
+}

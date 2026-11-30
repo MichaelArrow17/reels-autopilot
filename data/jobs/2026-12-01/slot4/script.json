@@ -1,0 +1,202 @@
+{
+  "judul": "AI Gratis untuk Membuat Video Animasi & Durasi Panjang",
+  "hook": "Mau bikin video animasi faceless tapi gak bisa gambar sama sekali?",
+  "angle": "Solusi praktis bagi kreator pemula Indonesia yang ingin terjun ke dunia animasi tanpa modal software mahal.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau bikin video animasi faceless tapi gak bisa gambar sama sekali? Tenang, kamu bisa pakai tool AI gratis ini buat bikin animasi otomatis. Cukup masukkan teks cerita kamu, biarkan AI yang merender gerakannya. Hasilnya, karakter stickman langsung hidup dan bergerak sesuai naskah. Gampang banget dicoba buat pemula. Simpan video ini biar gak lupa!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau bikin video animasi faceless tapi gak bisa gambar sama sekali?",
+      "teks_layar": "Animasi Tanpa Jago Gambar?",
+      "pose": "idle",
+      "keyword": "animasi",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused drawing"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Tenang, kamu bisa pakai tool AI gratis ini buat bikin animasi otomatis.",
+      "teks_layar": "Tool AI Gratis",
+      "pose": "point",
+      "keyword": "AI gratis",
+      "latar": "studio minimalis",
+      "image_query": "ai tool screen"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Cukup masukkan teks cerita kamu, biarkan AI yang merender gerakannya.",
+      "teks_layar": "Ketik Teks Jadi Animasi",
+      "pose": "typing",
+      "keyword": "teks cerita",
+      "latar": "studio minimalis",
+      "image_query": "typing on laptop"
+    },
+    {
+      "id": 4,
+      "nama": "hasil",
+      "narasi": "Hasilnya, karakter stickman langsung hidup dan bergerak sesuai naskah. Gampang banget dicoba buat pemula.",
+      "teks_layar": "Otomatis Bergerak",
+      "pose": "cheer",
+      "keyword": "stickman",
+      "latar": "studio minimalis",
+      "image_query": "stickman happy dancing"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar gak lupa!",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "save button icon"
+    }
+  ],
+  "caption": "Mau bikin animasi tapi gak jago desain? Tool AI ini solusinya! Cukup ketik teks, animasi langsung jadi. Simpan video ini buat dicobain nanti ya!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#AnimasiAI",
+    "#VideoFaceless",
+    "#TipsKonten",
+    "#BelajarAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tool AI video gratis yang populer di kalangan kreator saat ini",
+    "Batasan watermark atau durasi dari versi gratis tool tersebut"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Animasi Pakai AI Gratis!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau bikin video animasi faceless tapi gak bisa gambar sama sekali?",
+        "layout": "kinetic_title",
+        "judul_layar": "Animasi Tanpa Jago Gambar?",
+        "subjudul": "Mau bikin video animasi faceless tapi gak bisa gambar sama sekali?",
+        "kata_kunci": [
+          {
+            "kata": "animasi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Tenang, kamu bisa pakai tool AI gratis ini buat bikin animasi otomatis.",
+        "layout": "bullets",
+        "judul_layar": "Tool AI Gratis",
+        "subjudul": "Tenang, kamu bisa pakai tool AI gratis ini buat bikin animasi otomatis.",
+        "kata_kunci": [
+          {
+            "kata": "AI gratis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Cukup masukkan teks cerita kamu, biarkan AI yang merender gerakannya.",
+        "layout": "bullets",
+        "judul_layar": "Ketik Teks Jadi Animasi",
+        "subjudul": "Cukup masukkan teks cerita kamu, biarkan AI yang merender gerakannya.",
+        "kata_kunci": [
+          {
+            "kata": "teks cerita",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "hasil",
+        "narasi": "Hasilnya, karakter stickman langsung hidup dan bergerak sesuai naskah. Gampang banget dicoba buat pemula.",
+        "layout": "bullets",
+        "judul_layar": "Otomatis Bergerak",
+        "subjudul": "Hasilnya, karakter stickman langsung hidup dan bergerak sesuai naskah. Gampang banget dico",
+        "kata_kunci": [
+          {
+            "kata": "stickman",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar gak lupa!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini biar gak lupa!",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

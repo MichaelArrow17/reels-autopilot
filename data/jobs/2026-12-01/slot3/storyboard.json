@@ -1,0 +1,142 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 20.0,
+  "label_kiri": "TEKS KAKU",
+  "label_kanan": "PROMPT SAKTI",
+  "judul": "Formula AI",
+  "hook": "Jangan asal nyuruh AI! Ini bedanya.",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "sit",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Kok kaku banget ya?",
+      "gelembung_b": "Pakai formula yuk!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "sigh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "struggle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.55,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Gak bisa dipakai...",
+      "gelembung_b": "Role + Context + Output",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "typing"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "fall",
+        "x": 0.3,
+        "y": 0.7,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Menyerah deh...",
+      "gelembung_b": "Wah langsung rapi!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "success"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 8.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.7,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "",
+      "gelembung_b": "Siap disalin!",
+      "efek": [],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "Hasil natural anti ribet!"
+    }
+  ],
+  "klimaks": {
+    "t": 12.0,
+    "jenis": "finish",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Gunakan formula yang tepat untuk hasil maksimal."
+}

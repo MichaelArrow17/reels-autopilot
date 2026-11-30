@@ -1,0 +1,202 @@
+{
+  "judul": "Grab dan OpenAI Latih 50 UMKM Kuliner Gunakan ChatGPT",
+  "hook": "Warung makan pinggir jalan sekarang pakai ChatGPT buat jualan? Ini buktinya!",
+  "angle": "Bagaimana teknologi AI kelas dunia mulai merambah pedagang kecil lokal di Indonesia untuk urusan promosi dan operasional.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah pusing bikin kata-kata promosi jualan yang menarik buat tokomu? Tenang, sekarang ada 50 UMKM kuliner yang dilatih langsung pakai ChatGPT. Kolaborasi Grab dan OpenAI ini membuktikan satu hal penting. Teknologi canggih bukan cuma buat pekerja kantoran saja, tapi pedagang harian juga. Mau tahu cara mereka melakukannya? Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah pusing bikin kata-kata promosi jualan yang menarik buat tokomu?",
+      "teks_layar": "Pusing Promosi Jualan?",
+      "pose": "shrug",
+      "keyword": "pusing",
+      "latar": "warung",
+      "image_query": "confused merchant thinking about promotion"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan_1",
+      "narasi": "Tenang, sekarang ada 50 UMKM kuliner yang dilatih langsung pakai ChatGPT.",
+      "teks_layar": "50 UMKM Kuliner Pakai ChatGPT",
+      "pose": "typing",
+      "keyword": "50",
+      "latar": "kantor",
+      "image_query": "small business owner using ai chat"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan_2",
+      "narasi": "Kolaborasi Grab dan OpenAI ini membuktikan satu hal penting.",
+      "teks_layar": "Grab & OpenAI",
+      "pose": "point",
+      "keyword": "Grab",
+      "latar": "modern",
+      "image_query": "tech collaboration grab openai"
+    },
+    {
+      "id": 4,
+      "nama": "poin_utama",
+      "narasi": "Teknologi canggih bukan cuma buat pekerja kantoran saja, tapi pedagang harian juga.",
+      "teks_layar": "Bukan Cuma Buat Kantoran",
+      "pose": "idle",
+      "keyword": "pedagang",
+      "latar": "jalan",
+      "image_query": "street food vendor using technology"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Mau tahu cara mereka melakukannya? Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "clean",
+      "image_query": "follow button animation"
+    }
+  ],
+  "caption": "Warung makan pinggir jalan sekarang pakai ChatGPT buat jualan! Gila nggak tuh? Simpan video ini dan tulis pendapatmu di kolom komentar.",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#UMKM",
+    "#Grab",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Berita kolaborasi Grab dan OpenAI untuk 50 UMKM kuliner",
+    "Penerapan nyata ChatGPT untuk warung makan"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Warung Makan Pakai AI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah pusing bikin kata-kata promosi jualan yang menarik buat tokomu?",
+        "layout": "kinetic_title",
+        "judul_layar": "Pusing Promosi Jualan?",
+        "subjudul": "Pernah pusing bikin kata-kata promosi jualan yang menarik buat tokomu?",
+        "kata_kunci": [
+          {
+            "kata": "pusing",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan_1",
+        "narasi": "Tenang, sekarang ada 50 UMKM kuliner yang dilatih langsung pakai ChatGPT.",
+        "layout": "steps",
+        "judul_layar": "50 UMKM Kuliner Pakai ChatGPT",
+        "subjudul": "Tenang, sekarang ada 50 UMKM kuliner yang dilatih langsung pakai ChatGPT.",
+        "kata_kunci": [
+          {
+            "kata": "50",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan_2",
+        "narasi": "Kolaborasi Grab dan OpenAI ini membuktikan satu hal penting.",
+        "layout": "bullets",
+        "judul_layar": "Grab & OpenAI",
+        "subjudul": "Kolaborasi Grab dan OpenAI ini membuktikan satu hal penting.",
+        "kata_kunci": [
+          {
+            "kata": "Grab",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "poin_utama",
+        "narasi": "Teknologi canggih bukan cuma buat pekerja kantoran saja, tapi pedagang harian juga.",
+        "layout": "bullets",
+        "judul_layar": "Bukan Cuma Buat Kantoran",
+        "subjudul": "Teknologi canggih bukan cuma buat pekerja kantoran saja, tapi pedagang harian juga.",
+        "kata_kunci": [
+          {
+            "kata": "pedagang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Mau tahu cara mereka melakukannya? Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Mau tahu cara mereka melakukannya? Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

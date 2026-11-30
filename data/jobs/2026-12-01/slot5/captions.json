@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet?",
+      "isi": "Dulu AI pakai otak server luar negeri yang butuh internet, sekarang otaknya sudah ditanam langsung di dalam chip HP kamu. Makanya data pribadi lebih aman dan prosesnya jauh lebih cepat.",
+      "cta": "Simpan video ini biar nggak ketinggalan info.",
+      "pertanyaan": "Menurutmu, fitur AI apa yang paling sering kamu pakai di HP?",
+      "hashtag": [
+        "#AILokal",
+        "#TeknologiHP",
+        "#KecerdasanBuatan",
+        "#SmartphoneTech",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kok bisa fitur canggih tetap jalan terus walau kuota habis?",
+      "isi": "Perbedaannya ada pada prosesornya. Sekarang chip HP sudah punya otak AI sendiri di dalamnya, tidak perlu lagi bergantung pada server luar negeri.",
+      "cta": "Simpan video ini biar nggak ketinggalan info.",
+      "pertanyaan": "Lebih pilih AI yang butuh internet atau yang offline seperti ini?",
+      "hashtag": [
+        "#TipsHP",
+        "#GadgetIndonesia",
+        "#TeknologiTerbaru",
+        "#InovasiTeknologi",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Bagaimana data pribadi bisa lebih aman saat pakai AI di HP?",
+      "isi": "Karena prosesor AI sudah ditanam langsung di dalam chip HP, prosesnya jadi jauh lebih cepat dan tidak perlu kirim data ke server luar negeri.",
+      "cta": "Simpan video ini biar nggak ketinggalan info.",
+      "pertanyaan": "Seberapa penting keamanan data pribadi buat kamu saat pakai HP?",
+      "hashtag": [
+        "#PrivasiData",
+        "#ChipsetHP",
+        "#AISmartphone",
+        "#BeritaTeknologi",
+        "#TechTalk"
+      ]
+    }
+  ],
+  "cover": "AI Lokal vs Cloud di HP",
+  "komentar_pin": "Tulis di komentar: Fitur AI apa yang paling bikin hidupmu terbantu?",
+  "llm_provider": "gemini"
+}

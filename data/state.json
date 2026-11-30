@@ -479,6 +479,36 @@
       "tanggal": "2026-11-30",
       "angle": "Sudut kreator Indonesia: Teknologi Neural Engine pada iPhone 18 Pro, Menelusuri Perbedaan Pemrosesan Kecerdasan Buatan dengan Rendering Grafis Mahjong Ways 3 - MMC Kabupaten Gunung Mas",
       "slot": 5
+    },
+    {
+      "judul": "Claude AI Gratis, Unlimited, & Fitur Tersembunyi",
+      "tanggal": "2026-12-01",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 1
+    },
+    {
+      "judul": "Grab dan OpenAI Latih 50 UMKM Kuliner Gunakan ChatGPT",
+      "tanggal": "2026-12-01",
+      "angle": "Bagaimana teknologi AI kelas dunia mulai merambah pedagang kecil lokal di Indonesia untuk urusan promosi dan operasional.",
+      "slot": 2
+    },
+    {
+      "judul": "Formula AI",
+      "tanggal": "2026-12-01",
+      "angle": "Memberikan formula prompt spesifik yang sangat dibutuhkan mahasiswa dan guru di Indonesia agar hasil AI tidak kaku.",
+      "slot": 3
+    },
+    {
+      "judul": "AI Gratis untuk Membuat Video Animasi & Durasi Panjang",
+      "tanggal": "2026-12-01",
+      "angle": "Solusi praktis bagi kreator pemula Indonesia yang ingin terjun ke dunia animasi tanpa modal software mahal.",
+      "slot": 4
+    },
+    {
+      "judul": "AI Lokal vs Cloud di Smartphone",
+      "tanggal": "2026-12-01",
+      "angle": "Menjelaskan perbedaan AI di HP (Lokal) vs AI Cloud dengan bahasa tongkrongan yang mudah dicerna orang awam.",
+      "slot": 5
     }
   ],
   "days": {
@@ -15242,8 +15272,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-01T06:01:35+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-01T06:01:35+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 98)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot1/script.json",
+          "caption": "Kenapa banyak profil orang terkenal terdengar lancar tapi sumbernya kosong?\nSebelum percaya tanggal, gelar, atau jumlah, pastikan selalu tanyakan asal angkanya dan cari tautan resmi terlebih dahulu.\nSimpan video ini\nInformasi apa yang paling sering bikin kamu ragu akhir-akhir ini?\n#LiterasiDigital #CekFakta #AntiHoaks #FactCheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-01-s2-098e65",
@@ -15281,14 +15327,28 @@
             ],
             "angle_baru": false
           },
-          "status": "pending",
-          "created_at": "2026-12-01T06:01:35+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-01T06:01:35+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot2/script.json",
+          "caption": "Pernah pusing bikin kata-kata promosi jualan yang menarik buat tokomu?\nSebanyak 50 UMKM kuliner kini dilatih langsung pakai ChatGPT. Kolaborasi Grab dan OpenAI ini membuktikan teknologi canggih juga untuk pedagang harian.\nFollow untuk part berikutnya\nKira-kira bisakah UMKM kuliner di kotamu ikutan pakai AI juga?\n#UMKMKuliner #ChatGPTIndonesia #GrabOpenAI #BisnisKuliner #AIforBusiness",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.792,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-01-s3-139da1",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Prompt ChatGPT untuk Skripsi & Modul Ajar Deep Learning",
+          "judul": "Formula AI",
           "hook": "Jangan asal nyuruh ChatGPT! Ini formula prompt sakti buat bikin skripsi dan modul ajar anti-deteksi.",
           "topic": {
             "rank": 3,
@@ -15320,8 +15380,23 @@
             ],
             "angle_baru": false
           },
-          "status": "pending",
-          "created_at": "2026-12-01T06:01:35+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-01T06:01:35+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot3/script.json",
+          "caption": "Bagaimana cara kerja formula AI yang sebenarnya?\nPemahaman tentang formula AI membantu kita melihat bagaimana teknologi ini memproses berbagai informasi secara sistematis setiap hari.\nSimpan video ini untuk dipelajari nanti.\nApa hal paling menarik yang kamu ketahui tentang AI?\n#FormulaAI #KecerdasanBuatan #TeknologiMasaDepan #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.3,
+            "peak": -1.4,
+            "duration": 20.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-01-s4-0bf017",
@@ -15359,14 +15434,28 @@
             ],
             "angle_baru": false
           },
-          "status": "pending",
-          "created_at": "2026-12-01T06:01:35+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-01T06:01:35+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot4/script.json",
+          "caption": "Mau bikin video animasi faceless tapi gak bisa gambar sama sekali?\nCukup masukkan teks cerita dan biarkan AI merender gerakannya otomatis.\nKarakter stickman langsung hidup dan bergerak sesuai naskah dengan gampang.\nSimpan video ini biar gak lupa!\nTool AI apa yang biasanya jadi andalan kamu buat bikin konten?\n#AITools #AnimasiPemula #KontenKreator #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.733333,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-01-s5-4e1d57",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Kecerdasan Buatan Mulai Diproses Langsung di Smartphone (AI Lokal vs Cloud)",
+          "judul": "AI Lokal vs Cloud di Smartphone",
           "hook": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet? Ini rahasia AI Lokal!",
           "topic": {
             "rank": 5,
@@ -15398,8 +15487,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-01T06:01:35+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-01T06:01:35+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-01/slot5/script.json",
+          "caption": "Kenapa HP baru sekarang makin pintar tanpa harus pakai internet?\nDulu AI pakai otak server luar negeri yang butuh internet, sekarang otaknya sudah ditanam langsung di dalam chip HP kamu. Makanya data pribadi lebih aman dan prosesnya jauh lebih cepat.\nSimpan video ini biar nggak ketinggalan info.\nMenurutmu, fitur AI apa yang paling sering kamu pakai di HP?\n#AILokal #TeknologiHP #KecerdasanBuatan #SmartphoneTech #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 24.466667,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-01T06:01:34+08:00",
@@ -15413,20 +15516,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-14",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Menambal Data Kesehatan Mental Pekerja",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-14",
-      "slot": 2,
-      "style": "kolase",
-      "judul": "Pembatasan Chip AI Amerika Ancam ASEAN, Bagaimana dengan RI? - Bloomberg Technoz",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
     {
       "date": "2026-11-14",
       "slot": 3,
@@ -15950,6 +16039,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Beda Neural Engine dan Grafis Game",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": 1,
+      "style": "kolase",
+      "judul": "Claude AI Gratis, Unlimited, & Fitur Tersembunyi",
+      "reason": "keragaman batch (dari penjelas, yakin 98)"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Grab dan OpenAI Latih 50 UMKM Kuliner Gunakan ChatGPT",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Formula AI",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "AI Gratis untuk Membuat Video Animasi & Durasi Panjang",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "AI Lokal vs Cloud di Smartphone",
       "reason": "topik info"
     }
   ]

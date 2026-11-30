@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana cara kerja formula AI yang sebenarnya?",
+      "isi": "Pemahaman tentang formula AI membantu kita melihat bagaimana teknologi ini memproses berbagai informasi secara sistematis setiap hari.",
+      "cta": "Simpan video ini untuk dipelajari nanti.",
+      "pertanyaan": "Apa hal paling menarik yang kamu ketahui tentang AI?",
+      "hashtag": [
+        "#FormulaAI",
+        "#KecerdasanBuatan",
+        "#TeknologiMasaDepan",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Sudah tahu rahasia di balik sistem formula AI?",
+      "isi": "Perkembangan formula AI terus mengubah cara kita berinteraksi dengan teknologi digital di era modern ini.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Menurutmu, seberapa besar dampak AI di masa depan?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#BelajarAI",
+        "#InovasiDigital",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Mengapa formula AI penting untuk dipahami sekarang?",
+      "isi": "Penerapan formula AI kini semakin dekat dengan berbagai aktivitas dan karya tulis yang kita buat sehari-hari.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Bagian mana dari AI yang paling membuatmu penasaran?",
+      "hashtag": [
+        "#DuniaAI",
+        "#KreatorAI",
+        "#Teknologi",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Rahasia Dibalik Formula AI",
+  "komentar_pin": "Tulis jawabanmu di komentar ya, dan jangan lupa simpan videonya!",
+  "llm_provider": "gemini"
+}

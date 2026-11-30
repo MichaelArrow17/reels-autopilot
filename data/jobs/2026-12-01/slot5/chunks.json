@@ -1,0 +1,394 @@
+[
+  {
+    "text": "Kenapa HP baru sekarang",
+    "start": 0.0,
+    "end": 1.4956757836990593,
+    "words": [
+      {
+        "word": "Kenapa",
+        "start": 0.244792,
+        "duration": 0.3992182288401255
+      },
+      {
+        "word": "HP",
+        "start": 0.6440102288401255,
+        "duration": 0.13307274294670834
+      },
+      {
+        "word": "baru",
+        "start": 0.7770829717868338,
+        "duration": 0.2661454858934168
+      },
+      {
+        "word": "sekarang",
+        "start": 1.0432284576802506,
+        "duration": 0.45244732601880866
+      }
+    ]
+  },
+  {
+    "text": "makin pintar tanpa harus",
+    "start": 1.4956757836990593,
+    "end": 2.693330470219436,
+    "words": [
+      {
+        "word": "makin",
+        "start": 1.4956757836990593,
+        "duration": 0.2927600344827588
+      },
+      {
+        "word": "pintar",
+        "start": 1.788435818181818,
+        "duration": 0.3193745830721002
+      },
+      {
+        "word": "tanpa",
+        "start": 2.1078104012539183,
+        "duration": 0.2927600344827588
+      },
+      {
+        "word": "harus",
+        "start": 2.400570435736677,
+        "duration": 0.2927600344827588
+      }
+    ]
+  },
+  {
+    "text": "pakai internet?",
+    "start": 2.693330470219436,
+    "end": 4.621579830721004,
+    "words": [
+      {
+        "word": "pakai",
+        "start": 2.693330470219436,
+        "duration": 0.2927600344827588
+      },
+      {
+        "word": "internet?",
+        "start": 2.9860905047021946,
+        "duration": 1.635489326018809
+      }
+    ]
+  },
+  {
+    "text": "Kuota habis tapi fitur",
+    "start": 4.621579830721004,
+    "end": 5.766005420062696,
+    "words": [
+      {
+        "word": "Kuota",
+        "start": 4.621579830721004,
+        "duration": 0.29276003448275834
+      },
+      {
+        "word": "habis",
+        "start": 4.914339865203762,
+        "duration": 0.29276003448275834
+      },
+      {
+        "word": "tapi",
+        "start": 5.20709989968652,
+        "duration": 0.2661454858934169
+      },
+      {
+        "word": "fitur",
+        "start": 5.473245385579937,
+        "duration": 0.29276003448275834
+      }
+    ]
+  },
+  {
+    "text": "canggih tetap jalan terus.",
+    "start": 5.766005420062696,
+    "end": 8.021357655172412,
+    "words": [
+      {
+        "word": "canggih",
+        "start": 5.766005420062696,
+        "duration": 0.3459891316614421
+      },
+      {
+        "word": "tetap",
+        "start": 6.111994551724138,
+        "duration": 0.29276003448275834
+      },
+      {
+        "word": "jalan",
+        "start": 6.404754586206896,
+        "duration": 0.29276003448275834
+      },
+      {
+        "word": "terus.",
+        "start": 6.697514620689654,
+        "duration": 1.323843034482758
+      }
+    ]
+  },
+  {
+    "text": "Bedanya, dulu AI pakai",
+    "start": 8.021357655172412,
+    "end": 9.581251695924763,
+    "words": [
+      {
+        "word": "Bedanya,",
+        "start": 8.021357655172412,
+        "duration": 0.42583277742946635
+      },
+      {
+        "word": "dulu",
+        "start": 8.447190432601879,
+        "duration": 0.708228485893418
+      },
+      {
+        "word": "AI",
+        "start": 9.155418918495297,
+        "duration": 0.1330727429467089
+      },
+      {
+        "word": "pakai",
+        "start": 9.288491661442006,
+        "duration": 0.29276003448275745
+      }
+    ]
+  },
+  {
+    "text": "otak server luar negeri",
+    "start": 9.581251695924763,
+    "end": 10.7522918338558,
+    "words": [
+      {
+        "word": "otak",
+        "start": 9.581251695924763,
+        "duration": 0.2661454858934178
+      },
+      {
+        "word": "server",
+        "start": 9.847397181818181,
+        "duration": 0.31937458307210065
+      },
+      {
+        "word": "luar",
+        "start": 10.166771764890282,
+        "duration": 0.18630184012539175
+      },
+      {
+        "word": "negeri",
+        "start": 10.353073605015673,
+        "duration": 0.3992182288401267
+      }
+    ]
+  },
+  {
+    "text": "yang butuh internet.",
+    "start": 10.7522918338558,
+    "end": 12.82021803448276,
+    "words": [
+      {
+        "word": "yang",
+        "start": 10.7522918338558,
+        "duration": 0.18630184012539175
+      },
+      {
+        "word": "butuh",
+        "start": 10.938593673981192,
+        "duration": 0.2927600344827592
+      },
+      {
+        "word": "internet.",
+        "start": 11.231353708463951,
+        "duration": 1.5888643260188093
+      }
+    ]
+  },
+  {
+    "text": "Sekarang, otaknya sudah ditanam",
+    "start": 12.82021803448276,
+    "end": 14.811028949843262,
+    "words": [
+      {
+        "word": "Sekarang,",
+        "start": 12.82021803448276,
+        "duration": 0.8463853260188099
+      },
+      {
+        "word": "otaknya",
+        "start": 13.66660336050157,
+        "duration": 0.42583277742946635
+      },
+      {
+        "word": "sudah",
+        "start": 14.092436137931037,
+        "duration": 0.2927600344827592
+      },
+      {
+        "word": "ditanam",
+        "start": 14.385196172413796,
+        "duration": 0.42583277742946635
+      }
+    ]
+  },
+  {
+    "text": "langsung di dalam chip",
+    "start": 14.811028949843262,
+    "end": 15.795767247648905,
+    "words": [
+      {
+        "word": "langsung",
+        "start": 14.811028949843262,
+        "duration": 0.3726036802507835
+      },
+      {
+        "word": "di",
+        "start": 15.183632630094046,
+        "duration": 0.1330727429467089
+      },
+      {
+        "word": "dalam",
+        "start": 15.316705373040755,
+        "duration": 0.2927600344827592
+      },
+      {
+        "word": "chip",
+        "start": 15.609465407523514,
+        "duration": 0.18630184012539175
+      }
+    ]
+  },
+  {
+    "text": "HP kamu.",
+    "start": 15.795767247648905,
+    "end": 17.24561047648903,
+    "words": [
+      {
+        "word": "HP",
+        "start": 15.795767247648905,
+        "duration": 0.1330727429467089
+      },
+      {
+        "word": "kamu.",
+        "start": 15.928839990595614,
+        "duration": 1.3167704858934162
+      }
+    ]
+  },
+  {
+    "text": "Makanya data pribadi lebih",
+    "start": 17.24561047648903,
+    "end": 18.65618155172414,
+    "words": [
+      {
+        "word": "Makanya",
+        "start": 17.24561047648903,
+        "duration": 0.42583277742946635
+      },
+      {
+        "word": "data",
+        "start": 17.671443253918497,
+        "duration": 0.2661454858934178
+      },
+      {
+        "word": "pribadi",
+        "start": 17.937588739811915,
+        "duration": 0.42583277742946635
+      },
+      {
+        "word": "lebih",
+        "start": 18.36342151724138,
+        "duration": 0.29276003448275745
+      }
+    ]
+  },
+  {
+    "text": "aman dan prosesnya jauh",
+    "start": 18.65618155172414,
+    "end": 19.74737804388715,
+    "words": [
+      {
+        "word": "aman",
+        "start": 18.65618155172414,
+        "duration": 0.2661454858934178
+      },
+      {
+        "word": "dan",
+        "start": 18.922327037617556,
+        "duration": 0.1596872915360521
+      },
+      {
+        "word": "prosesnya",
+        "start": 19.08201432915361,
+        "duration": 0.4790618746081492
+      },
+      {
+        "word": "jauh",
+        "start": 19.561076203761758,
+        "duration": 0.18630184012539175
+      }
+    ]
+  },
+  {
+    "text": "lebih cepat.",
+    "start": 19.74737804388715,
+    "end": 21.433107112852667,
+    "words": [
+      {
+        "word": "lebih",
+        "start": 19.74737804388715,
+        "duration": 0.292760034482761
+      },
+      {
+        "word": "cepat.",
+        "start": 20.04013807836991,
+        "duration": 1.392969034482757
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini biar",
+    "start": 21.433107112852667,
+    "end": 22.471074507836995,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 21.433107112852667,
+        "duration": 0.31937458307210065
+      },
+      {
+        "word": "video",
+        "start": 21.752481695924768,
+        "duration": 0.292760034482761
+      },
+      {
+        "word": "ini",
+        "start": 22.04524173040753,
+        "duration": 0.2395309373040746
+      },
+      {
+        "word": "biar",
+        "start": 22.284772667711604,
+        "duration": 0.18630184012539175
+      }
+    ]
+  },
+  {
+    "text": "nggak ketinggalan info.",
+    "start": 22.471074507836995,
+    "end": 23.562271,
+    "words": [
+      {
+        "word": "nggak",
+        "start": 22.471074507836995,
+        "duration": 0.2129163887147314
+      },
+      {
+        "word": "ketinggalan",
+        "start": 22.683990896551727,
+        "duration": 0.6121346175548581
+      },
+      {
+        "word": "info.",
+        "start": 23.296125514106585,
+        "duration": 0.26614548589341425
+      }
+    ]
+  }
+]
