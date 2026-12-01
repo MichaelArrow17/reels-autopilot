@@ -1,0 +1,200 @@
+{
+  "judul": "Claude AI Free vs Pro",
+  "hook": "Masih pakai Claude versi gratisan? Rugi dong!",
+  "angle": "Banyak kreator pemula Indonesia belum tahu kalau Claude AI punya kemampuan nulis yang jauh lebih natural dibanding ChatGPT.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Masih pakai Claude versi gratisan? Rugi dong! Padahal kemampuan nulisnya jauh lebih natural dibanding ChatGPT. Ini dia bedanya versi gratis sama pro. Versi gratis udah cukup banget buat bikin naskah harian. Tapi kalau kamu butuh akses tanpa batas pas jam sibuk, baru deh upgrade. Simpan video ini sebelum kamu salah pilih!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Masih pakai Claude versi gratisan? Rugi dong!",
+      "teks_layar": "Masih Pakai Claude Gratisan?",
+      "pose": "idle",
+      "keyword": "Rugi dong",
+      "latar": "studio polos",
+      "image_query": "stickman confused looking at phone"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Padahal kemampuan nulisnya jauh lebih natural dibanding ChatGPT.",
+      "teks_layar": "Lebih Natural dari ChatGPT",
+      "pose": "point",
+      "keyword": "natural",
+      "latar": "studio polos",
+      "image_query": "stickman pointing at comparison text"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Ini dia bedanya versi gratis sama pro.",
+      "teks_layar": "Gratis vs Pro",
+      "pose": "think",
+      "keyword": "bedanya",
+      "latar": "studio polos",
+      "image_query": "stickman thinking about options"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Versi gratis udah cukup banget buat bikin naskah harian. Tapi kalau kamu butuh akses tanpa batas pas jam sibuk, baru deh upgrade.",
+      "teks_layar": "Kapan Harus Upgrade?",
+      "pose": "typing",
+      "keyword": "tanpa batas",
+      "latar": "studio polos",
+      "image_query": "stickman typing fast on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum kamu salah pilih!",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio polos",
+      "image_query": "stickman cheering with save icon"
+    }
+  ],
+  "caption": "Pilih versi gratis atau pro? Cek dulu faktanya biar gak salah langkah!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ClaudeAI",
+    "#TipsAI",
+    "#PenulisAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur terbaru Claude AI versi gratis di tahun 2026."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Claude Gratis vs Pro!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Masih pakai Claude versi gratisan? Rugi dong!",
+        "layout": "kinetic_title",
+        "judul_layar": "Masih Pakai Claude Gratisan?",
+        "subjudul": "Masih pakai Claude versi gratisan? Rugi dong!",
+        "kata_kunci": [
+          {
+            "kata": "Rugi dong",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Padahal kemampuan nulisnya jauh lebih natural dibanding ChatGPT.",
+        "layout": "bullets",
+        "judul_layar": "Lebih Natural dari ChatGPT",
+        "subjudul": "Padahal kemampuan nulisnya jauh lebih natural dibanding ChatGPT.",
+        "kata_kunci": [
+          {
+            "kata": "natural",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Ini dia bedanya versi gratis sama pro.",
+        "layout": "bullets",
+        "judul_layar": "Gratis vs Pro",
+        "subjudul": "Ini dia bedanya versi gratis sama pro.",
+        "kata_kunci": [
+          {
+            "kata": "bedanya",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Versi gratis udah cukup banget buat bikin naskah harian. Tapi kalau kamu butuh akses tanpa batas pas jam sibuk, baru deh upgrade.",
+        "layout": "bullets",
+        "judul_layar": "Kapan Harus Upgrade?",
+        "subjudul": "Versi gratis udah cukup banget buat bikin naskah harian. Tapi kalau kamu butuh akses tanpa",
+        "kata_kunci": [
+          {
+            "kata": "tanpa batas",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum kamu salah pilih!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Simpan video ini sebelum kamu salah pilih!",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "judul": "Faceless Content Ideas 2026",
+  "hook": "Mau jadi kreator tanpa nunjukin muka?",
+  "angle": "Kreator faceless di Indonesia makin gampang cuan di 2026 berkat bantuan AI gratisan.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau jadi kreator tanpa nunjukin muka? Kamu cuma butuh trik ini biar tetap eksis. Ada 3 ide konten faceless paling laris manis ditonton orang Indonesia tahun ini. Mulai dari video fakta unik, kutipan motivasi estetis, sampai rangkuman berita teknologi. Pakai workflow kilat bikin video tanpa modal kamera mahal, cukup modal HP dan AI. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau jadi kreator tanpa nunjukin muka? Kamu cuma butuh trik ini biar tetap eksis.",
+      "teks_layar": "Tanpa Nunjukin Muka?",
+      "pose": "shrug",
+      "keyword": "tanpa nunjukin muka",
+      "latar": "polos",
+      "image_query": "stickman shrug confused"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Ada 3 ide konten faceless paling laris manis ditonton orang Indonesia tahun ini.",
+      "teks_layar": "3 Ide Konten Faceless",
+      "pose": "point",
+      "keyword": "3 ide",
+      "latar": "polos",
+      "image_query": "stickman pointing at number 3"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Mulai dari video fakta unik, kutipan motivasi estetis, sampai rangkuman berita teknologi.",
+      "teks_layar": "Fakta, Motivasi, Teknologi",
+      "pose": "think",
+      "keyword": "fakta unik",
+      "latar": "polos",
+      "image_query": "stickman thinking"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Pakai workflow kilat bikin video tanpa modal kamera mahal, cukup modal HP dan AI.",
+      "teks_layar": "Workflow Kilat AI",
+      "pose": "typing",
+      "keyword": "workflow kilat",
+      "latar": "polos",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "polos",
+      "image_query": "stickman cheering"
+    }
+  ],
+  "caption": "Mau bikin konten tapi males tampil di depan kamera? Tenang, tahun 2026 ini era-nya kreator faceless! Simpan video ini dan mulai bikin konten pertamamu pakai AI.",
+  "cta": "Follow buat part 2.",
+  "hashtag": [
+    "#KreatorAI",
+    "#FacelessContent",
+    "#TipsKonten",
+    "#AIIndonesia",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tren format faceless content yang disukai algoritma Reels."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Ide Konten Faceless 2026 Tanpa Muka!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau jadi kreator tanpa nunjukin muka? Kamu cuma butuh trik ini biar tetap eksis.",
+        "layout": "kinetic_title",
+        "judul_layar": "Tanpa Nunjukin Muka?",
+        "subjudul": "Mau jadi kreator tanpa nunjukin muka? Kamu cuma butuh trik ini biar tetap eksis.",
+        "kata_kunci": [
+          {
+            "kata": "tanpa nunjukin muka",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Ada 3 ide konten faceless paling laris manis ditonton orang Indonesia tahun ini.",
+        "layout": "bullets",
+        "judul_layar": "3 Ide Konten Faceless",
+        "subjudul": "Ada 3 ide konten faceless paling laris manis ditonton orang Indonesia tahun ini.",
+        "kata_kunci": [
+          {
+            "kata": "3 ide",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Mulai dari video fakta unik, kutipan motivasi estetis, sampai rangkuman berita teknologi.",
+        "layout": "bullets",
+        "judul_layar": "Fakta, Motivasi, Teknologi",
+        "subjudul": "Mulai dari video fakta unik, kutipan motivasi estetis, sampai rangkuman berita teknologi.",
+        "kata_kunci": [
+          {
+            "kata": "fakta unik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Pakai workflow kilat bikin video tanpa modal kamera mahal, cukup modal HP dan AI.",
+        "layout": "bullets",
+        "judul_layar": "Workflow Kilat AI",
+        "subjudul": "Pakai workflow kilat bikin video tanpa modal kamera mahal, cukup modal HP dan AI.",
+        "kata_kunci": [
+          {
+            "kata": "workflow kilat",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Follow buat part 2.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

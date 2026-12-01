@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Masih pakai Claude versi gratisan? Rugi dong!",
+      "isi": "Kemampuan nulisnya jauh lebih natural dibanding ChatGPT dan versi gratis sudah cukup buat bikin naskah harian.",
+      "cta": "Simpan video ini sebelum kamu salah pilih!",
+      "pertanyaan": "Kamu lebih sering pakai versi gratis atau pro?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#AIAssistant",
+        "#TipsAI",
+        "#MenulisAI",
+        "#AIWriter"
+      ]
+    },
+    {
+      "baris1": "Apa bedanya Claude AI versi gratis sama pro?",
+      "isi": "Versi gratis sudah cukup banget buat bikin naskah harian, tapi versi pro kasih akses tanpa batas pas jam sibuk.",
+      "cta": "Simpan video ini sebelum kamu salah pilih!",
+      "pertanyaan": "Menurutmu worth it gak upgrade ke versi pro?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#ArtificialIntelligence",
+        "#ToolsAI",
+        "#KreatorAI",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Kenapa Claude AI dibilang lebih natural dari ChatGPT?",
+      "isi": "Kemampuan nulisnya memang lebih natural dan versi gratisnya sudah cukup banget buat kebutuhan naskah harian.",
+      "cta": "Simpan video ini sebelum kamu salah pilih!",
+      "pertanyaan": "Udah coba bandingkan Claude sama ChatGPT belum?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#ChatGPT",
+        "#PenulisAI",
+        "#AIIndonesia",
+        "#TechTips"
+      ]
+    }
+  ],
+  "cover": "Beda Claude AI Gratis vs Pro",
+  "komentar_pin": "Lebih pilih versi gratis atau upgrade ke pro nih? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

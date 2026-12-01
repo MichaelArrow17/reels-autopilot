@@ -508,5 +508,35 @@
     "tanggal": "2026-12-01",
     "angle": "Menjelaskan perbedaan AI di HP (Lokal) vs AI Cloud dengan bahasa tongkrongan yang mudah dicerna orang awam.",
     "slot": 5
+  },
+  {
+    "judul": "AI Mau Dibatasi?",
+    "tanggal": "2026-12-02",
+    "angle": "OpenAI sadar ciptaannya bisa lepas kendali, jadi mereka ngemis aturan sebelum manusia disusul.",
+    "slot": 1
+  },
+  {
+    "judul": "Prompt ChatGPT untuk Skripsi dan Modul Ajar",
+    "tanggal": "2026-12-02",
+    "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+    "slot": 2
+  },
+  {
+    "judul": "Claude AI Free vs Pro",
+    "tanggal": "2026-12-02",
+    "angle": "Banyak kreator pemula Indonesia belum tahu kalau Claude AI punya kemampuan nulis yang jauh lebih natural dibanding ChatGPT.",
+    "slot": 3
+  },
+  {
+    "judul": "Faceless Content Ideas 2026",
+    "tanggal": "2026-12-02",
+    "angle": "Kreator faceless di Indonesia makin gampang cuan di 2026 berkat bantuan AI gratisan.",
+    "slot": 4
+  },
+  {
+    "judul": "Bikin Video AI dari Foto",
+    "tanggal": "2026-12-02",
+    "angle": "Bikin konten estetik tanpa skill editing dewa, cukup manfaatkan AI video generator dari foto biasa.",
+    "slot": 5
   }
 ]

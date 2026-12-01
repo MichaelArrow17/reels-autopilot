@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau jadi kreator tanpa nunjukin muka?",
+      "isi": "Ada 3 ide konten faceless terlaris di Indonesia: fakta unik, kutipan motivasi, dan rangkuman berita teknologi.",
+      "cta": "Simpan",
+      "pertanyaan": "Ide konten mana nih yang paling pengen kamu coba duluan?",
+      "hashtag": [
+        "#facelesscontent",
+        "#kreatorai",
+        "#tipscontentcreator",
+        "#aiindonesia"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya tetap eksis jadi kreator tanpa harus nunjukin muka?",
+      "isi": "Kamu bisa bikin video fakta unik, quotes estetis, sampai berita teknologi pakai workflow kilat bermodal HP dan AI.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, jenis konten apa yang paling gampang dibuat pakai AI?",
+      "hashtag": [
+        "#contentcreatorindonesia",
+        "#idekonten",
+        "#artificialintelligence",
+        "#ai"
+      ]
+    },
+    {
+      "baris1": "Cari ide konten faceless paling laris manis ditonton tahun ini?",
+      "isi": "Cukup manfaatkan workflow kilat tanpa modal kamera mahal, kuncinya ada di video fakta unik hingga rangkuman teknologi.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Udah pernah coba bikin video pakai AI sebelumnya?",
+      "hashtag": [
+        "#facelesscreator",
+        "#belajarai",
+        "#pemulakreator",
+        "#tebaksulap"
+      ]
+    }
+  ],
+  "cover": "Ide Konten Faceless Tanpa Muka",
+  "komentar_pin": "Tulis jawabanmu di komentar dan jangan lupa follow Po Chai buat tips kreator AI selanjutnya!",
+  "llm_provider": "gemini"
+}

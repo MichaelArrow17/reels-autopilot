@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah perkembangan AI mau dibatasi sekarang?",
+      "isi": "Ada berbagai diskusi hangat mengenai regulasi dan batasan untuk teknologi kecerdasan buatan.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, perlukah AI dibatasi?",
+      "hashtag": [
+        "#AIIndonesia",
+        "#TeknologiMasaDepan",
+        "#KecerdasanBuatan",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa isu pembatasan AI jadi perbincangan hangat?",
+      "isi": "Banyak pihak mulai menyoroti dampak dan arah perkembangan AI di masa depan.",
+      "cta": "Simpan",
+      "pertanyaan": "Apa dampak terbesar kalau AI dibatasi?",
+      "hashtag": [
+        "#RegulasiAI",
+        "#DuniaAI",
+        "#TeknologiAI",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Sampai mana batas wajar untuk perkembangan AI?",
+      "isi": "Topik ini memicu perdebatan tentang aturan main penggunaan teknologi AI.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Siapa yang paling diuntungkan jika AI dibatasi?",
+      "hashtag": [
+        "#EtikaAI",
+        "#PerkembanganAI",
+        "#MasaDepanAI",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "AI Mau Dibatasi?",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar ya!",
+  "llm_provider": "gemini"
+}

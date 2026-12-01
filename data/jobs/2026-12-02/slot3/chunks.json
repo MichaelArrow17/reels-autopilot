@@ -1,0 +1,355 @@
+[
+  {
+    "text": "Masih pakai Claude versi",
+    "start": 0.0,
+    "end": 1.5028413157894738,
+    "words": [
+      {
+        "word": "Masih",
+        "start": 0.235833,
+        "duration": 0.3097131438596492
+      },
+      {
+        "word": "pakai",
+        "start": 0.5455461438596492,
+        "duration": 0.3097131438596491
+      },
+      {
+        "word": "Claude",
+        "start": 0.8552592877192983,
+        "duration": 0.3378688842105263
+      },
+      {
+        "word": "versi",
+        "start": 1.1931281719298246,
+        "duration": 0.3097131438596492
+      }
+    ]
+  },
+  {
+    "text": "gratisan? Rugi dong!",
+    "start": 1.5028413157894738,
+    "end": 3.535615487719298,
+    "words": [
+      {
+        "word": "gratisan?",
+        "start": 1.5028413157894738,
+        "duration": 1.5541265859649123
+      },
+      {
+        "word": "Rugi",
+        "start": 3.056967901754386,
+        "duration": 0.28155740350877156
+      },
+      {
+        "word": "dong!",
+        "start": 3.3385253052631576,
+        "duration": 0.19709018245614018
+      }
+    ]
+  },
+  {
+    "text": "Padahal kemampuan nulisnya jauh",
+    "start": 3.535615487719298,
+    "end": 6.210190428070176,
+    "words": [
+      {
+        "word": "Padahal",
+        "start": 3.535615487719298,
+        "duration": 1.4920338456140358
+      },
+      {
+        "word": "kemampuan",
+        "start": 5.027649333333334,
+        "duration": 0.5068033263157892
+      },
+      {
+        "word": "nulisnya",
+        "start": 5.534452659649123,
+        "duration": 0.47864758596491264
+      },
+      {
+        "word": "jauh",
+        "start": 6.013100245614035,
+        "duration": 0.19709018245614018
+      }
+    ]
+  },
+  {
+    "text": "lebih natural dibanding ChatGPT.",
+    "start": 6.210190428070176,
+    "end": 7.7587561473684215,
+    "words": [
+      {
+        "word": "lebih",
+        "start": 6.210190428070176,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "natural",
+        "start": 6.5199035719298255,
+        "duration": 0.4504918456140352
+      },
+      {
+        "word": "dibanding",
+        "start": 6.970395417543861,
+        "duration": 0.5068033263157883
+      },
+      {
+        "word": "ChatGPT.",
+        "start": 7.477198743859649,
+        "duration": 0.28155740350877245
+      }
+    ]
+  },
+  {
+    "text": "Ini dia bedanya versi",
+    "start": 7.7587561473684215,
+    "end": 9.984276242105262,
+    "words": [
+      {
+        "word": "Ini",
+        "start": 7.7587561473684215,
+        "duration": 0.25340166315789503
+      },
+      {
+        "word": "dia",
+        "start": 8.012157810526316,
+        "duration": 0.16893444210526276
+      },
+      {
+        "word": "bedanya",
+        "start": 8.18109225263158,
+        "duration": 1.4934708456140342
+      },
+      {
+        "word": "versi",
+        "start": 9.674563098245613,
+        "duration": 0.3097131438596481
+      }
+    ]
+  },
+  {
+    "text": "gratis sama pro.",
+    "start": 9.984276242105262,
+    "end": 10.772636971929822,
+    "words": [
+      {
+        "word": "gratis",
+        "start": 9.984276242105262,
+        "duration": 0.3378688842105273
+      },
+      {
+        "word": "sama",
+        "start": 10.322145126315789,
+        "duration": 0.2815574035087707
+      },
+      {
+        "word": "pro.",
+        "start": 10.60370252982456,
+        "duration": 0.16893444210526276
+      }
+    ]
+  },
+  {
+    "text": "Versi gratis udah cukup",
+    "start": 10.772636971929822,
+    "end": 13.08392654736842,
+    "words": [
+      {
+        "word": "Versi",
+        "start": 10.772636971929822,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "gratis",
+        "start": 11.082350115789472,
+        "duration": 1.4103058842105263
+      },
+      {
+        "word": "udah",
+        "start": 12.492655999999998,
+        "duration": 0.28155740350877245
+      },
+      {
+        "word": "cukup",
+        "start": 12.77421340350877,
+        "duration": 0.3097131438596499
+      }
+    ]
+  },
+  {
+    "text": "banget buat bikin naskah",
+    "start": 13.08392654736842,
+    "end": 14.266467642105262,
+    "words": [
+      {
+        "word": "banget",
+        "start": 13.08392654736842,
+        "duration": 0.3378688842105255
+      },
+      {
+        "word": "buat",
+        "start": 13.421795431578946,
+        "duration": 0.19709018245614018
+      },
+      {
+        "word": "bikin",
+        "start": 13.618885614035086,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "naskah",
+        "start": 13.928598757894736,
+        "duration": 0.3378688842105255
+      }
+    ]
+  },
+  {
+    "text": "harian. Tapi kalau kamu",
+    "start": 14.266467642105262,
+    "end": 16.48810247719298,
+    "words": [
+      {
+        "word": "harian.",
+        "start": 14.266467642105262,
+        "duration": 0.3378688842105255
+      },
+      {
+        "word": "Tapi",
+        "start": 14.604336526315787,
+        "duration": 0.28155740350877245
+      },
+      {
+        "word": "kalau",
+        "start": 14.88589392982456,
+        "duration": 1.320651143859651
+      },
+      {
+        "word": "kamu",
+        "start": 16.20654507368421,
+        "duration": 0.2815574035087707
+      }
+    ]
+  },
+  {
+    "text": "butuh akses tanpa batas",
+    "start": 16.48810247719298,
+    "end": 17.72695505263158,
+    "words": [
+      {
+        "word": "butuh",
+        "start": 16.48810247719298,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "akses",
+        "start": 16.79781562105263,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "tanpa",
+        "start": 17.10752876491228,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "batas",
+        "start": 17.41724190877193,
+        "duration": 0.3097131438596499
+      }
+    ]
+  },
+  {
+    "text": "pas jam sibuk, baru",
+    "start": 17.72695505263158,
+    "end": 18.656094484210527,
+    "words": [
+      {
+        "word": "pas",
+        "start": 17.72695505263158,
+        "duration": 0.16893444210526098
+      },
+      {
+        "word": "jam",
+        "start": 17.895889494736842,
+        "duration": 0.16893444210526454
+      },
+      {
+        "word": "sibuk,",
+        "start": 18.064823936842107,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "baru",
+        "start": 18.374537080701757,
+        "duration": 0.2815574035087707
+      }
+    ]
+  },
+  {
+    "text": "deh upgrade.",
+    "start": 18.656094484210527,
+    "end": 19.759895771929827,
+    "words": [
+      {
+        "word": "deh",
+        "start": 18.656094484210527,
+        "duration": 0.6533094421052645
+      },
+      {
+        "word": "upgrade.",
+        "start": 19.30940392631579,
+        "duration": 0.4504918456140352
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini sebelum",
+    "start": 19.759895771929827,
+    "end": 22.254954308771932,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 19.759895771929827,
+        "duration": 1.481451884210525
+      },
+      {
+        "word": "video",
+        "start": 21.241347656140352,
+        "duration": 0.3097131438596499
+      },
+      {
+        "word": "ini",
+        "start": 21.551060800000002,
+        "duration": 0.25340166315789503
+      },
+      {
+        "word": "sebelum",
+        "start": 21.804462463157897,
+        "duration": 0.4504918456140352
+      }
+    ]
+  },
+  {
+    "text": "kamu salah pilih!",
+    "start": 22.254954308771932,
+    "end": 23.155938,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 22.254954308771932,
+        "duration": 0.28155740350877423
+      },
+      {
+        "word": "salah",
+        "start": 22.536511712280706,
+        "duration": 0.3097131438596463
+      },
+      {
+        "word": "pilih!",
+        "start": 22.846224856140353,
+        "duration": 0.3097131438596463
+      }
+    ]
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "text": "Cuma pakai satu foto,",
+    "start": 0.0,
+    "end": 1.7965487796296296,
+    "words": [
+      {
+        "word": "Cuma",
+        "start": 0.237979,
+        "duration": 0.27983409259259256
+      },
+      {
+        "word": "pakai",
+        "start": 0.5178130925925926,
+        "duration": 0.3078175018518521
+      },
+      {
+        "word": "satu",
+        "start": 0.8256305944444446,
+        "duration": 0.2798340925925926
+      },
+      {
+        "word": "foto,",
+        "start": 1.1054646870370373,
+        "duration": 0.6910840925925923
+      }
+    ]
+  },
+  {
+    "text": "langsung jadi video sinematik!",
+    "start": 1.7965487796296296,
+    "end": 4.542703698148149,
+    "words": [
+      {
+        "word": "langsung",
+        "start": 1.7965487796296296,
+        "duration": 0.3917677296296296
+      },
+      {
+        "word": "jadi",
+        "start": 2.188316509259259,
+        "duration": 0.27983409259259284
+      },
+      {
+        "word": "video",
+        "start": 2.468150601851852,
+        "duration": 0.3078175018518521
+      },
+      {
+        "word": "sinematik!",
+        "start": 2.775968103703704,
+        "duration": 1.7667355944444445
+      }
+    ]
+  },
+  {
+    "text": "Mau bikin konten estetik",
+    "start": 4.542703698148149,
+    "end": 5.801957114814815,
+    "words": [
+      {
+        "word": "Mau",
+        "start": 4.542703698148149,
+        "duration": 0.16790045555555544
+      },
+      {
+        "word": "bikin",
+        "start": 4.710604153703704,
+        "duration": 0.30781750185185164
+      },
+      {
+        "word": "konten",
+        "start": 5.018421655555556,
+        "duration": 0.33580091111111177
+      },
+      {
+        "word": "estetik",
+        "start": 5.354222566666667,
+        "duration": 0.44773454814814784
+      }
+    ]
+  },
+  {
+    "text": "tapi gak jago edit?",
+    "start": 5.801957114814815,
+    "end": 8.030796848148148,
+    "words": [
+      {
+        "word": "tapi",
+        "start": 5.801957114814815,
+        "duration": 0.2798340925925924
+      },
+      {
+        "word": "gak",
+        "start": 6.081791207407408,
+        "duration": 0.16790045555555544
+      },
+      {
+        "word": "jago",
+        "start": 6.249691662962963,
+        "duration": 0.2798340925925924
+      },
+      {
+        "word": "edit?",
+        "start": 6.5295257555555555,
+        "duration": 1.5012710925925923
+      }
+    ]
+  },
+  {
+    "text": "Gampang banget.",
+    "start": 8.030796848148148,
+    "end": 9.936611079629628,
+    "words": [
+      {
+        "word": "Gampang",
+        "start": 8.030796848148148,
+        "duration": 0.36378432037036923
+      },
+      {
+        "word": "banget.",
+        "start": 8.394581168518517,
+        "duration": 1.5420299111111113
+      }
+    ]
+  },
+  {
+    "text": "Kamu tinggal upload satu",
+    "start": 9.936611079629628,
+    "end": 11.195864496296295,
+    "words": [
+      {
+        "word": "Kamu",
+        "start": 9.936611079629628,
+        "duration": 0.2798340925925942
+      },
+      {
+        "word": "tinggal",
+        "start": 10.216445172222222,
+        "duration": 0.363784320370371
+      },
+      {
+        "word": "upload",
+        "start": 10.580229492592593,
+        "duration": 0.3358009111111109
+      },
+      {
+        "word": "satu",
+        "start": 10.916030403703704,
+        "duration": 0.2798340925925906
+      }
+    ]
+  },
+  {
+    "text": "foto biasa ke tool AI gratis.",
+    "start": 11.195864496296295,
+    "end": 12.595034959259259,
+    "words": [
+      {
+        "word": "foto",
+        "start": 11.195864496296295,
+        "duration": 0.2798340925925942
+      },
+      {
+        "word": "biasa",
+        "start": 11.47569858888889,
+        "duration": 0.30781750185185075
+      },
+      {
+        "word": "ke",
+        "start": 11.78351609074074,
+        "duration": 0.1399170462962971
+      },
+      {
+        "word": "tool",
+        "start": 11.923433137037037,
+        "duration": 0.1958838648148138
+      },
+      {
+        "word": "AI",
+        "start": 12.11931700185185,
+        "duration": 0.1399170462962971
+      },
+      {
+        "word": "gratis.",
+        "start": 12.259234048148148,
+        "duration": 0.3358009111111109
+      }
+    ]
+  },
+  {
+    "text": "Dalam hitungan detik, foto",
+    "start": 12.595034959259259,
+    "end": 15.546701012962963,
+    "words": [
+      {
+        "word": "Dalam",
+        "start": 12.595034959259259,
+        "duration": 1.332233501851853
+      },
+      {
+        "word": "hitungan",
+        "start": 13.927268461111112,
+        "duration": 0.47571795740740797
+      },
+      {
+        "word": "detik,",
+        "start": 14.40298641851852,
+        "duration": 0.8638805018518525
+      },
+      {
+        "word": "foto",
+        "start": 15.266866920370372,
+        "duration": 0.2798340925925906
+      }
+    ]
+  },
+  {
+    "text": "kamu langsung gerak jadi",
+    "start": 15.546701012962963,
+    "end": 16.80595442962963,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 15.546701012962963,
+        "duration": 0.2798340925925942
+      },
+      {
+        "word": "langsung",
+        "start": 15.826535105555557,
+        "duration": 0.3917677296296276
+      },
+      {
+        "word": "gerak",
+        "start": 16.218302835185185,
+        "duration": 0.30781750185185075
+      },
+      {
+        "word": "jadi",
+        "start": 16.526120337037035,
+        "duration": 0.2798340925925942
+      }
+    ]
+  },
+  {
+    "text": "video keren.",
+    "start": 16.80595442962963,
+    "end": 18.486235433333334,
+    "words": [
+      {
+        "word": "video",
+        "start": 16.80595442962963,
+        "duration": 0.30781750185185075
+      },
+      {
+        "word": "keren.",
+        "start": 17.11377193148148,
+        "duration": 1.372463501851854
+      }
+    ]
+  },
+  {
+    "text": "Followers bakal ngira kamu",
+    "start": 18.486235433333334,
+    "end": 19.885405896296298,
+    "words": [
+      {
+        "word": "Followers",
+        "start": 18.486235433333334,
+        "duration": 0.5037013666666681
+      },
+      {
+        "word": "bakal",
+        "start": 18.989936800000002,
+        "duration": 0.30781750185185075
+      },
+      {
+        "word": "ngira",
+        "start": 19.297754301851853,
+        "duration": 0.30781750185185075
+      },
+      {
+        "word": "kamu",
+        "start": 19.605571803703704,
+        "duration": 0.2798340925925942
+      }
+    ]
+  },
+  {
+    "text": "sewa videografer mahal.",
+    "start": 19.885405896296298,
+    "end": 22.211238903703702,
+    "words": [
+      {
+        "word": "sewa",
+        "start": 19.885405896296298,
+        "duration": 0.2798340925925942
+      },
+      {
+        "word": "videografer",
+        "start": 20.165239988888892,
+        "duration": 0.6436184129629616
+      },
+      {
+        "word": "mahal.",
+        "start": 20.808858401851854,
+        "duration": 1.402380501851848
+      }
+    ]
+  },
+  {
+    "text": "Follow buat part dua.",
+    "start": 22.211238903703702,
+    "end": 23.106708,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 22.211238903703702,
+        "duration": 0.33580091111111443
+      },
+      {
+        "word": "buat",
+        "start": 22.547039814814816,
+        "duration": 0.1958838648148138
+      },
+      {
+        "word": "part",
+        "start": 22.74292367962963,
+        "duration": 0.1958838648148138
+      },
+      {
+        "word": "dua.",
+        "start": 22.938807544444444,
+        "duration": 0.16790045555555722
+      }
+    ]
+  }
+]

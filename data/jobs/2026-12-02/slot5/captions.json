@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau bikin konten estetik tapi gak jago edit?",
+      "isi": "Cukup upload satu foto ke tool AI gratis dan foto langsung bergerak jadi video sinematik dalam hitungan detik tanpa perlu keahlian editing.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Tool AI apa saja yang biasa kamu pakai buat edit foto jadi video?",
+      "hashtag": [
+        "#VideoAI",
+        "#BikinVideoAI",
+        "#KreatorAI",
+        "#TipsKonten",
+        "#AIContent"
+      ]
+    },
+    {
+      "baris1": "Cuma pakai satu foto, langsung jadi video sinematik?",
+      "isi": "Hanya dengan mengunggah satu foto biasa ke tool AI gratis, hasilnya bisa langsung bergerak keren dan dikira hasil sewa videografer mahal.",
+      "cta": "Simpan video ini untuk dicoba nanti.",
+      "pertanyaan": "Udah pernah coba ubah foto jadi video pakai AI belum?",
+      "hashtag": [
+        "#EditVideoAI",
+        "#ToolsAI",
+        "#KontenEstetik",
+        "#TipsEditing",
+        "#AIAnimation"
+      ]
+    },
+    {
+      "baris1": "Bisa bikin video keren tanpa jago edit?",
+      "isi": "Prosesnya sangat mudah, tinggal upload satu foto ke tool AI gratis dan dalam hitungan detik foto berubah jadi video sinematik.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Menurutmu, seberapa terbantu kreator pemula dengan adanya tool AI ini?",
+      "hashtag": [
+        "#KreatorPemula",
+        "#AITools",
+        "#VideoSinematik",
+        "#BelajarAI",
+        "#ContentCreator"
+      ]
+    }
+  ],
+  "cover": "Bikin Video AI Dari Foto",
+  "komentar_pin": "Kira-kira fitur AI apa lagi yang mau dibahas di part dua? Tulis di sini ya!",
+  "llm_provider": "gemini"
+}

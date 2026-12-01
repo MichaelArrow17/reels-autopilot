@@ -1,0 +1,211 @@
+{
+  "judul": "Bikin Video AI dari Foto",
+  "hook": "Cuma pakai satu foto, langsung jadi video sinematik!",
+  "angle": "Bikin konten estetik tanpa skill editing dewa, cukup manfaatkan AI video generator dari foto biasa.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Cuma pakai satu foto, langsung jadi video sinematik! Mau bikin konten estetik tapi gak jago edit? Gampang banget. Kamu tinggal upload satu foto biasa ke tool AI gratis. Dalam hitungan detik, foto kamu langsung gerak jadi video keren. Followers bakal ngira kamu sewa videografer mahal. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Cuma pakai satu foto, langsung jadi video sinematik!",
+      "teks_layar": "1 Foto Jadi Video!",
+      "pose": "shrug",
+      "keyword": "foto",
+      "latar": "studio polos",
+      "image_query": "stickman surprised looking at a moving photo"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Mau bikin konten estetik tapi gak jago edit? Gampang banget.",
+      "teks_layar": "Gak Perlu Jago Edit!",
+      "pose": "think",
+      "keyword": "estetik",
+      "latar": "studio polos",
+      "image_query": "stickman thinking about video editing"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Kamu tinggal upload satu foto biasa ke tool AI gratis.",
+      "teks_layar": "Upload 1 Foto ke AI",
+      "pose": "typing",
+      "keyword": "AI",
+      "latar": "studio polos",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 4,
+      "nama": "hasil",
+      "narasi": "Dalam hitungan detik, foto kamu langsung gerak jadi video keren. Followers bakal ngira kamu sewa videografer mahal.",
+      "teks_layar": "Video Jadi Bergerak!",
+      "pose": "cheer",
+      "keyword": "video",
+      "latar": "studio polos",
+      "image_query": "stickman cheering with cinematic video result"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio polos",
+      "image_query": "stickman pointing to follow button"
+    }
+  ],
+  "caption": "Cuma modal satu foto doang, video sinematik langsung jadi! Gak perlu pusing belajar editing rumit. Coba sekarang dan buktikan sendiri hasilnya. Simpan video ini biar gak lupa!",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#AIVideo",
+    "#TipsKonten",
+    "#EditingAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tools AI gratis untuk animasi foto ke video."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "1 FOTO JADI VIDEO AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Cuma pakai satu foto, langsung jadi video sinematik!",
+        "layout": "kinetic_title",
+        "judul_layar": "1 FOTO JADI VIDEO",
+        "subjudul": "Tanpa skill editing!",
+        "kata_kunci": [
+          {
+            "kata": "foto",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Mau bikin konten estetik tapi gak jago edit? Gampang banget.",
+        "layout": "card",
+        "judul_layar": "Bikin Konten Estetik",
+        "subjudul": "Gak perlu ribet",
+        "kata_kunci": [
+          {
+            "kata": "estetik",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Kamu tinggal upload satu foto biasa ke tool AI gratis.",
+        "layout": "steps",
+        "judul_layar": "Cara Pakai AI",
+        "subjudul": "Upload dan jadi",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "upload"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Upload foto",
+          "Tunggu proses AI",
+          "Download video"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "hasil",
+        "narasi": "Dalam hitungan detik, foto kamu langsung gerak jadi video keren. Followers bakal ngira kamu sewa videografer mahal.",
+        "layout": "hero_number",
+        "judul_layar": "Hasil Sinematik",
+        "subjudul": "Mirip videografer profesional",
+        "kata_kunci": [
+          {
+            "kata": "video",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "video"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Mau Tips AI Lainnya?",
+        "subjudul": "Jangan lewatkan update berikutnya",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "heart"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

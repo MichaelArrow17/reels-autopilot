@@ -509,6 +509,36 @@
       "tanggal": "2026-12-01",
       "angle": "Menjelaskan perbedaan AI di HP (Lokal) vs AI Cloud dengan bahasa tongkrongan yang mudah dicerna orang awam.",
       "slot": 5
+    },
+    {
+      "judul": "AI Mau Dibatasi?",
+      "tanggal": "2026-12-02",
+      "angle": "OpenAI sadar ciptaannya bisa lepas kendali, jadi mereka ngemis aturan sebelum manusia disusul.",
+      "slot": 1
+    },
+    {
+      "judul": "Prompt ChatGPT untuk Skripsi dan Modul Ajar",
+      "tanggal": "2026-12-02",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 2
+    },
+    {
+      "judul": "Claude AI Free vs Pro",
+      "tanggal": "2026-12-02",
+      "angle": "Banyak kreator pemula Indonesia belum tahu kalau Claude AI punya kemampuan nulis yang jauh lebih natural dibanding ChatGPT.",
+      "slot": 3
+    },
+    {
+      "judul": "Faceless Content Ideas 2026",
+      "tanggal": "2026-12-02",
+      "angle": "Kreator faceless di Indonesia makin gampang cuan di 2026 berkat bantuan AI gratisan.",
+      "slot": 4
+    },
+    {
+      "judul": "Bikin Video AI dari Foto",
+      "tanggal": "2026-12-02",
+      "angle": "Bikin konten estetik tanpa skill editing dewa, cukup manfaatkan AI video generator dari foto biasa.",
+      "slot": 5
     }
   ],
   "days": {
@@ -15811,7 +15841,7 @@
           "id": "2026-12-02-s1-b85085",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "OpenAI Usulkan Pembatasan Kemampuan AI",
+          "judul": "AI Mau Dibatasi?",
           "hook": "Kok pembuat AI sendiri malah minta AI dibatasi?",
           "topic": {
             "rank": 1,
@@ -15842,8 +15872,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-02T06:01:43+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-02T06:01:43+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 62)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot1/script.json",
+          "caption": "Benarkah perkembangan AI mau dibatasi sekarang?\nAda berbagai diskusi hangat mengenai regulasi dan batasan untuk teknologi kecerdasan buatan.\nKomentar jawaban\nMenurutmu, perlukah AI dibatasi?\n#AIIndonesia #TeknologiMasaDepan #KecerdasanBuatan #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.2,
+            "peak": -1.3,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-02-s2-746f3a",
@@ -15880,8 +15925,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-02T06:01:43+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-02T06:01:43+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot2/script.json",
+          "caption": "Kenapa video profil orang terkenal bisa terdengar lancar tapi sumbernya kosong?\nBanyak video profil yang terdengar sangat meyakinkan padahal sumber informasinya kosong. Kita perlu lebih kritis sebelum menelan mentah-mentah informasi tersebut.\nSimpan video ini.\nPernahkah kamu hampir percaya informasi tanpa sumber?\n#literasidigital #cekfakta #aiwriter #factchecking",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-02-s3-fedb24",
@@ -15918,8 +15979,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-02T06:01:43+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-02T06:01:43+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot3/script.json",
+          "caption": "Masih pakai Claude versi gratisan? Rugi dong!\nKemampuan nulisnya jauh lebih natural dibanding ChatGPT dan versi gratis sudah cukup buat bikin naskah harian.\nSimpan video ini sebelum kamu salah pilih!\nKamu lebih sering pakai versi gratis atau pro?\n#ClaudeAI #AIAssistant #TipsAI #MenulisAI #AIWriter",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.133008,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-02-s4-b96689",
@@ -15956,8 +16031,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-02T06:01:43+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-02T06:01:43+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot4/script.json",
+          "caption": "Mau jadi kreator tanpa nunjukin muka?\nAda 3 ide konten faceless terlaris di Indonesia: fakta unik, kutipan motivasi, dan rangkuman berita teknologi.\nSimpan\nIde konten mana nih yang paling pengen kamu coba duluan?\n#facelesscontent #kreatorai #tipscontentcreator #aiindonesia",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 25.896,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-02-s5-b26995",
@@ -15994,8 +16083,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-02T06:01:43+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-02T06:01:43+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-02/slot5/script.json",
+          "caption": "Mau bikin konten estetik tapi gak jago edit?\nCukup upload satu foto ke tool AI gratis dan foto langsung bergerak jadi video sinematik dalam hitungan detik tanpa perlu keahlian editing.\nFollow untuk part berikutnya.\nTool AI apa saja yang biasa kamu pakai buat edit foto jadi video?\n#VideoAI #BikinVideoAI #KreatorAI #TipsKonten #AIContent",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.033008,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-02T06:01:42+08:00",
@@ -16009,41 +16112,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-14",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Teknologi Terintegrasi Ubah Cara Perusahaan Kelola SDM",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-14",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "Kenapa AI kadang ngarang fakta",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-11-14",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Kenapa hook dua detik menentukan Reels",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-15",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Cara Teknologi Digital Bantu Keberlanjutan CIO",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-15",
-      "slot": 2,
-      "style": "cerita",
-      "judul": "Kenapa Suara TTS Makin Natural",
-      "reason": "keragaman batch (dari penjelas, yakin 62)"
-    },
     {
       "date": "2026-11-15",
       "slot": 3,
@@ -16567,6 +16635,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "AI Lokal vs Cloud di Smartphone",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "AI Mau Dibatasi?",
+      "reason": "keragaman batch (dari penjelas, yakin 62)"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Prompt ChatGPT untuk Skripsi dan Modul Ajar",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Claude AI Free vs Pro",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Faceless Content Ideas 2026",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Bikin Video AI dari Foto",
       "reason": "topik info"
     }
   ]
