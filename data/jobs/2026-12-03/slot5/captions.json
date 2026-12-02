@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa profil orang terkenal bisa lancar padahal sumbernya kosong?",
+      "isi": "Banyak video profil terdengar lancar padahal sumbernya kosong. Tanpa sumber yang jelas, jangan langsung percaya pada skandal atau kabar duka.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Pernahkah kamu hampir percaya berita tanpa sumber?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AntiHoaks",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara menyikapi tanggal dan gelar dalam video profil?",
+      "isi": "Kalau ada tanggal, gelar, atau jumlah, tanyakan dulu dari mana angkanya. Tanpa tautan resmi, informasi tersebut patut diragukan.",
+      "cta": "Komentar jawaban.",
+      "pertanyaan": "Bagaimana caramu biasanya memverifikasi sebuah informasi?",
+      "hashtag": [
+        "#PikirKritis",
+        "#MediaLiteracy",
+        "#VerifikasiData",
+        "#DigitalSmart"
+      ]
+    },
+    {
+      "baris1": "Bolehkah menyebarkan kabar duka atau skandal tanpa sumber?",
+      "isi": "Skandal, mundur jabatan, atau kabar duka tidak boleh disebar tanpa sumber resmi. Selalu pastikan kebenarannya sebelum membagikan.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Siapa yang paling sering meneruskan informasi tanpa sumber ke grup keluarga?",
+      "hashtag": [
+        "#EdukasiDigital",
+        "#SaringSebelumSharing",
+        "#BijakMedsos",
+        "#InfoValid"
+      ]
+    }
+  ],
+  "cover": "Jangan percaya video tanpa sumber!",
+  "komentar_pin": "Yuk, mulai sekarang lebih kritis dan selalu cek sumber sebelum percaya informasi di media sosial!",
+  "llm_provider": "gemini"
+}

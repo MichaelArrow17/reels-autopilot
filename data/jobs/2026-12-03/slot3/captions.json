@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa hasil ChatGPT bikin kamu kena sidang ulang?",
+      "isi": "AI itu bukan joki skripsi, tapi asisten riset yang bisa jadi editor kritis untuk cari celah argumen bab kamu. Dengan minta evaluasi alih-alih minta nulis, tulisan tetap gaya kamu dan aman dari plagiasi.",
+      "cta": "Simpan video ini sebelum skripsianmu berantakan.",
+      "pertanyaan": "Apa prompt andalanmu selama ngerjain skripsi?",
+      "hashtag": [
+        "#TipsSkripsi",
+        "#MahasiswaAkhir",
+        "#ChatGPTIndonesia",
+        "#AIforWriting",
+        "#AcademicWriting"
+      ]
+    },
+    {
+      "baris1": "Salah pakai prompt ChatGPT bisa bikin skripsi berantakan?",
+      "isi": "Kalau kamu cuma copy-paste hasil AI mentah-mentah, siap-siap aja kena sidang ulang sama dosen. Ubah prompt kamu jadi minta evaluasi, bukan minta nulis.",
+      "cta": "Simpan video ini sebelum skripsianmu berantakan.",
+      "pertanyaan": "Udah pernah coba minta AI jadi editor kritis bab skripsi belum?",
+      "hashtag": [
+        "#BimbinganSkripsi",
+        "#InfoSkripsi",
+        "#SkripsiLancar",
+        "#AIAsisten",
+        "#StudentLife"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya pakai ChatGPT buat skripsi tapi tetap aman?",
+      "isi": "Suruh AI jadi editor kritis yang cari celah argumen bab kamu agar tulisan tetap gaya kamu dan aman dari plagiasi. AI harus diposisikan sebagai asisten riset, bukan joki.",
+      "cta": "Simpan video ini sebelum skripsianmu berantakan.",
+      "pertanyaan": "Bagian bab berapa nih yang paling bikin pusing?",
+      "hashtag": [
+        "#PejuangSkripsi",
+        "#TipsMahasiswa",
+        "#ChatGPTTips",
+        "#SkripsiMerdeka",
+        "#ResearchAssistant"
+      ]
+    }
+  ],
+  "cover": "Trik Prompt ChatGPT untuk Skripsi",
+  "komentar_pin": "Biar skripsi aman dan cepat kelar, simpan videonya sekarang ya!",
+  "llm_provider": "gemini"
+}

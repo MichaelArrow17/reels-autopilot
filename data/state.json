@@ -539,6 +539,36 @@
       "tanggal": "2026-12-02",
       "angle": "Bikin konten estetik tanpa skill editing dewa, cukup manfaatkan AI video generator dari foto biasa.",
       "slot": 5
+    },
+    {
+      "judul": "Claude AI vs ChatGPT",
+      "tanggal": "2026-12-03",
+      "angle": "Membandingkan kemampuan coding dan menulis Claude AI dengan ChatGPT khusus untuk kreator konten pemula di Indonesia.",
+      "slot": 1
+    },
+    {
+      "judul": "Bikin Video AI Tanpa Modal",
+      "tanggal": "2026-12-03",
+      "angle": "Panduan praktis untuk kreator faceless Indonesia yang ingin otomatisasi pembuatan video pendek pakai AI gratis.",
+      "slot": 2
+    },
+    {
+      "judul": "Prompt ChatGPT yang Benar untuk Skripsi",
+      "tanggal": "2026-12-03",
+      "angle": "Membongkar cara mahasiswa Indonesia salah menggunakan prompt AI untuk tugas akhir dan bagaimana cara benarnya.",
+      "slot": 3
+    },
+    {
+      "judul": "faceless content ideas for tiktok",
+      "tanggal": "2026-12-03",
+      "angle": "Menginspirasi kreator pemalu di Indonesia untuk membangun channel Reels/TikTok tanpa kamera.",
+      "slot": 4
+    },
+    {
+      "judul": "gemini google",
+      "tanggal": "2026-12-03",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 5
     }
   ],
   "days": {
@@ -16418,7 +16448,7 @@
           "id": "2026-12-03-s1-01b7af",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "claude ai",
+          "judul": "Claude AI vs ChatGPT",
           "hook": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
           "topic": {
             "rank": 1,
@@ -16450,14 +16480,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-03T01:27:12+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-03T01:27:12+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot1/script.json",
+          "caption": "Claude AI beneran lebih jago dari ChatGPT?\nTulisan ChatGPT mulai terasa mirip, sementara Claude punya gaya bahasa yang lebih natural untuk cerita panjang.\nClaude jago buat nulis artikel mendalam, tapi ChatGPT tetap juara buat cari ide kilat.\nFollow untuk tips kreator AI lainnya.\nKalian lebih sering pakai ChatGPT atau Claude AI buat nulis?\n#ClaudeAI #ChatGPT #KreatorAI #ContentWriter #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 37.366016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-03-s2-7a0982",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "bikin video ai",
+          "judul": "Bikin Video AI Tanpa Modal",
           "hook": "Cara bikin video AI tanpa modal dan tanpa pusing skill editing.",
           "topic": {
             "rank": 2,
@@ -16488,14 +16532,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-03T01:27:13+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-03T01:27:13+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot2/script.json",
+          "caption": "Kepala kamu pasti pusing kan kalau harus ngedit konten Reels berjam-jam?\nKamu cuma perlu gabungkan tools AI teks ke video yang praktis banget. Masukkan ide dan biarkan sistem bekerja otomatis untuk hemat waktu sampai delapan puluh persen.\nFollow untuk part berikutnya\nTools AI apa yang biasa kamu pakai buat bikin konten?\n#AITextToVideo #BikinVideoAI #TipsNgonten #KreatorAI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.232,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-03-s3-28c26f",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "prompt chatgpt untuk membuat skripsi",
+          "judul": "Prompt ChatGPT yang Benar untuk Skripsi",
           "hook": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
           "topic": {
             "rank": 3,
@@ -16526,8 +16584,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-03T01:27:13+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-03T01:27:13+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot3/script.json",
+          "caption": "Kenapa hasil ChatGPT bikin kamu kena sidang ulang?\nAI itu bukan joki skripsi, tapi asisten riset yang bisa jadi editor kritis untuk cari celah argumen bab kamu. Dengan minta evaluasi alih-alih minta nulis, tulisan tetap gaya kamu dan aman dari plagiasi.\nSimpan video ini sebelum skripsianmu berantakan.\nApa prompt andalanmu selama ngerjain skripsi?\n#TipsSkripsi #MahasiswaAkhir #ChatGPTIndonesia #AIforWriting #AcademicWriting",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 30.864,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-03-s4-59e998",
@@ -16564,8 +16636,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-03T01:27:13+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-03T01:27:13+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot4/script.json",
+          "caption": "Bingung mau bikin konten tapi gak PD tampil di kamera?\nAda banyak ide konten faceless yang bisa kamu coba untuk mulai membangun akun TikTok secara konsisten.\nSimpan video ini biar gak lupa!\nIde konten apa yang paling menarik buat kamu?\n#facelesscontent #kontentiktok #idekonten #contentcreator",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-03-s5-fce129",
@@ -16602,8 +16689,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-03T01:27:13+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-03T01:27:13+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-03/slot5/script.json",
+          "caption": "Kenapa profil orang terkenal bisa lancar padahal sumbernya kosong?\nBanyak video profil terdengar lancar padahal sumbernya kosong. Tanpa sumber yang jelas, jangan langsung percaya pada skandal atau kabar duka.\nSimpan video ini.\nPernahkah kamu hampir percaya berita tanpa sumber?\n#LiterasiDigital #CekFakta #AntiHoaks #FactCheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         }
       ],
       "scouted_at": "2026-12-03T01:27:12+08:00",
@@ -16617,41 +16720,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-15",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Cara Cek Fakta Hasil AI Sebelum Diposting",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-15",
-      "slot": 4,
-      "style": "kolase",
-      "judul": "Kenapa prompt pendek kadang lebih jitu",
-      "reason": "rotasi setelah 4× penjelas"
-    },
-    {
-      "date": "2026-11-15",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-16",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Satu Hektare Sawah Cukup Empat Jam di Blora",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-16",
-      "slot": 2,
-      "style": "kolase",
-      "judul": "Bagaimana Teknologi DeFi Mencatat Pendapatan Bersih Q3 Sebesar $22,3 Juta Meskipun Pendapatan Menurun? - KuCoin",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
     {
       "date": "2026-11-16",
       "slot": 3,
@@ -17176,6 +17244,41 @@
       "style": "penjelas",
       "judul": "Bikin Video AI dari Foto",
       "reason": "topik info"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "Claude AI vs ChatGPT",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Bikin Video AI Tanpa Modal",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Prompt ChatGPT yang Benar untuk Skripsi",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": 4,
+      "style": "cerita",
+      "judul": "faceless content ideas for tiktok",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": 5,
+      "style": "kolase",
+      "judul": "gemini google",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
     }
   ]
 }

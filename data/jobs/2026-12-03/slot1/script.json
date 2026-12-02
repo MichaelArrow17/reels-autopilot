@@ -1,0 +1,202 @@
+{
+  "judul": "Claude AI vs ChatGPT",
+  "hook": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
+  "angle": "Membandingkan kemampuan coding dan menulis Claude AI dengan ChatGPT khusus untuk kreator konten pemula di Indonesia.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran? Hasil tulisan ChatGPT mulai terasa mirip semua kan? Padahal ada Claude AI yang punya gaya bahasa jauh lebih natural. Bedanya, Claude jago banget buat nulis cerita panjang tanpa kaku. Sementara ChatGPT tetap juara buat cari ide cepat dan brainstorming. Jadi, kapan harus pakai yang mana? Kalau mau nulis skrip atau artikel mendalam, pakai Claude. Buat cari ide kilat, tetep pakai ChatGPT. Follow buat tips kreator AI lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
+      "teks_layar": "Claude AI vs ChatGPT?",
+      "pose": "think",
+      "keyword": "Claude AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Hasil tulisan ChatGPT mulai terasa mirip semua kan?",
+      "teks_layar": "Teks Terasa Sama",
+      "pose": "shrug",
+      "keyword": "mirip",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Padahal ada Claude AI yang punya gaya bahasa jauh lebih natural.",
+      "teks_layar": "Gaya Bahasa Natural",
+      "pose": "point",
+      "keyword": "natural",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan",
+      "narasi": "Bedanya, Claude jago buat nulis cerita panjang. Sementara ChatGPT juara buat ide cepat.",
+      "teks_layar": "Claude vs ChatGPT",
+      "pose": "typing",
+      "keyword": "cerita panjang",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Buat nulis artikel mendalam pakai Claude. Follow buat tips kreator AI lainnya.",
+      "teks_layar": "Follow untuk Tips AI",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating"
+    }
+  ],
+  "caption": "Pilih Claude AI atau ChatGPT? Ini perbandingannya buat kamu para kreator konten pemula. Simpan videonya kalau lupa!",
+  "cta": "Follow buat tips kreator AI lainnya.",
+  "hashtag": [
+    "#KreatorAI",
+    "#ClaudeAI",
+    "#ChatGPT",
+    "#TipsKonten",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur terbaru Claude AI versi gratis vs berbayar",
+    "Ketersediaan akses resmi di Indonesia"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Claude AI Jagoan Baru?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
+        "layout": "kinetic_title",
+        "judul_layar": "Claude AI vs ChatGPT?",
+        "subjudul": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
+        "kata_kunci": [
+          {
+            "kata": "Claude AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Hasil tulisan ChatGPT mulai terasa mirip semua kan?",
+        "layout": "bullets",
+        "judul_layar": "Teks Terasa Sama",
+        "subjudul": "Hasil tulisan ChatGPT mulai terasa mirip semua kan?",
+        "kata_kunci": [
+          {
+            "kata": "mirip",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Padahal ada Claude AI yang punya gaya bahasa jauh lebih natural.",
+        "layout": "bullets",
+        "judul_layar": "Gaya Bahasa Natural",
+        "subjudul": "Padahal ada Claude AI yang punya gaya bahasa jauh lebih natural.",
+        "kata_kunci": [
+          {
+            "kata": "natural",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan",
+        "narasi": "Bedanya, Claude jago buat nulis cerita panjang. Sementara ChatGPT juara buat ide cepat.",
+        "layout": "bullets",
+        "judul_layar": "Claude vs ChatGPT",
+        "subjudul": "Bedanya, Claude jago buat nulis cerita panjang. Sementara ChatGPT juara buat ide cepat.",
+        "kata_kunci": [
+          {
+            "kata": "cerita panjang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Buat nulis artikel mendalam pakai Claude. Follow buat tips kreator AI lainnya.",
+        "layout": "cta",
+        "judul_layar": "Follow untuk Tips AI",
+        "subjudul": "Buat nulis artikel mendalam pakai Claude. Follow buat tips kreator AI lainnya.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

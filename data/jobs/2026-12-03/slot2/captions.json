@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kepala kamu pasti pusing kan kalau harus ngedit konten Reels berjam-jam?",
+      "isi": "Kamu cuma perlu gabungkan tools AI teks ke video yang praktis banget. Masukkan ide dan biarkan sistem bekerja otomatis untuk hemat waktu sampai delapan puluh persen.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Tools AI apa yang biasa kamu pakai buat bikin konten?",
+      "hashtag": [
+        "#AITextToVideo",
+        "#BikinVideoAI",
+        "#TipsNgonten",
+        "#KreatorAI"
+      ]
+    },
+    {
+      "baris1": "Pernah pusing karena harus ngedit konten Reels berjam-jam?",
+      "isi": "Bikin video AI bisa dilakukan tanpa modal dan tanpa pusing skill editing. Cukup masukkan ide, biarkan sistem bekerja otomatis dan hemat waktu hingga delapan puluh persen.",
+      "cta": "Simpan",
+      "pertanyaan": "Berapa lama biasanya waktu yang kamu habiskan untuk edit satu video?",
+      "hashtag": [
+        "#VideoAI",
+        "#EditVideoMudah",
+        "#TipsEditing",
+        "#ContentCreatorIndonesia"
+      ]
+    },
+    {
+      "baris1": "Mau bikin video AI tanpa modal dan tanpa pusing skill editing?",
+      "isi": "Cukup masukkan ide ke tools AI teks ke video yang praktis banget. Sistem akan bekerja secara otomatis untuk menghemat waktu kamu sampai delapan puluh persen.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Udah pernah coba bikin video pakai AI belum?",
+      "hashtag": [
+        "#AlatAI",
+        "#BelajarAI",
+        "#KontenOtomatis",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "Bikin Video AI Tanpa Modal",
+  "komentar_pin": "Tulis di komentar, apa kendala tersulit kamu saat ngedit video selama ini?",
+  "llm_provider": "gemini"
+}

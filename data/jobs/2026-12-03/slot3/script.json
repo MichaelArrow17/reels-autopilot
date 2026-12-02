@@ -1,0 +1,201 @@
+{
+  "judul": "Prompt ChatGPT yang Benar untuk Skripsi",
+  "hook": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
+  "angle": "Membongkar cara mahasiswa Indonesia salah menggunakan prompt AI untuk tugas akhir dan bagaimana cara benarnya.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini! Kalau kamu cuma copy-paste hasil AI mentah-mentah, siap-siap aja kena sidang ulang sama dosen. AI itu bukan joki skripsi, tapi asisten riset. Ubah prompt kamu jadi minta evaluasi, bukan minta nulis. Suruh dia jadi editor kritis yang cari celah argumen bab kamu. Dengan begitu, tulisan tetap gaya kamu dan aman dari plagiasi. Simpan video ini sebelum skripsianmu berantakan.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
+      "teks_layar": "JANGAN PAKAI CHATGPT!",
+      "pose": "shrug",
+      "keyword": "ChatGPT",
+      "latar": "kamar kos",
+      "image_query": "stickman confused with laptop"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kalau kamu cuma copy-paste hasil AI mentah-mentah, siap-siap aja kena sidang ulang sama dosen.",
+      "teks_layar": "Copy-Paste = Bahaya",
+      "pose": "typing",
+      "keyword": "copy-paste",
+      "latar": "kampus",
+      "image_query": "stickman typing fast laptop"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "AI itu bukan joki skripsi, tapi asisten riset. Ubah prompt kamu jadi minta evaluasi, bukan minta nulis.",
+      "teks_layar": "Asisten Riset, Bukan Joki",
+      "pose": "point",
+      "keyword": "asisten riset",
+      "latar": "meja belajar",
+      "image_query": "stickman pointing at whiteboard"
+    },
+    {
+      "id": 4,
+      "nama": "detail",
+      "narasi": "Suruh dia jadi editor kritis yang cari celah argumen bab kamu. Dengan begitu, tulisan tetap gaya kamu dan aman dari plagiasi.",
+      "teks_layar": "Editor Kritis",
+      "pose": "think",
+      "keyword": "editor kritis",
+      "latar": "perpustakaan",
+      "image_query": "stickman thinking with question marks"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum skripsianmu berantakan.",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "kamar kos",
+      "image_query": "stickman smiling holding bookmark"
+    }
+  ],
+  "caption": "Jangan asal pakai AI buat skripsi ya! Ikuti cara benernya biar gak ketahuan dosen.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#TipsSkripsi",
+    "#ChatGPT",
+    "#Mahasiswa",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Etika penggunaan AI akademik yang wajar"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Trik Prompt ChatGPT untuk Skripsi",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
+        "layout": "kinetic_title",
+        "judul_layar": "JANGAN PAKAI CHATGPT!",
+        "subjudul": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kalau kamu cuma copy-paste hasil AI mentah-mentah, siap-siap aja kena sidang ulang sama dosen.",
+        "layout": "bullets",
+        "judul_layar": "Copy-Paste = Bahaya",
+        "subjudul": "Kalau kamu cuma copy-paste hasil AI mentah-mentah, siap-siap aja kena sidang ulang sama do",
+        "kata_kunci": [
+          {
+            "kata": "copy-paste",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "AI itu bukan joki skripsi, tapi asisten riset. Ubah prompt kamu jadi minta evaluasi, bukan minta nulis.",
+        "layout": "bullets",
+        "judul_layar": "Asisten Riset, Bukan Joki",
+        "subjudul": "AI itu bukan joki skripsi, tapi asisten riset. Ubah prompt kamu jadi minta evaluasi, bukan",
+        "kata_kunci": [
+          {
+            "kata": "asisten riset",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "detail",
+        "narasi": "Suruh dia jadi editor kritis yang cari celah argumen bab kamu. Dengan begitu, tulisan tetap gaya kamu dan aman dari plagiasi.",
+        "layout": "bullets",
+        "judul_layar": "Editor Kritis",
+        "subjudul": "Suruh dia jadi editor kritis yang cari celah argumen bab kamu. Dengan begitu, tulisan teta",
+        "kata_kunci": [
+          {
+            "kata": "editor kritis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum skripsianmu berantakan.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Simpan video ini sebelum skripsianmu berantakan.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

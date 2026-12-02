@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Claude AI beneran lebih jago dari ChatGPT?",
+      "isi": "Tulisan ChatGPT mulai terasa mirip, sementara Claude punya gaya bahasa yang lebih natural untuk cerita panjang.\nClaude jago buat nulis artikel mendalam, tapi ChatGPT tetap juara buat cari ide kilat.",
+      "cta": "Follow untuk tips kreator AI lainnya.",
+      "pertanyaan": "Kalian lebih sering pakai ChatGPT atau Claude AI buat nulis?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#ChatGPT",
+        "#KreatorAI",
+        "#ContentWriter",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa hasil tulisan ChatGPT terasa mirip semua?",
+      "isi": "Claude AI punya gaya bahasa jauh lebih natural dan jago nulis cerita panjang tanpa kaku.\nBedanya, Claude pas buat skrip mendalam, sedangkan ChatGPT andalan buat brainstorming ide cepat.",
+      "cta": "Follow untuk tips kreator AI lainnya.",
+      "pertanyaan": "Apa kalian sudah coba pakai Claude AI untuk bikin konten?",
+      "hashtag": [
+        "#ClaudeAIvsChatGPT",
+        "#TipsKreator",
+        "#PenulisAI",
+        "#AIWriting",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kapan waktu yang tepat pakai Claude AI atau ChatGPT?",
+      "isi": "Claude AI punya keunggulan di gaya bahasa natural untuk nulis cerita panjang tanpa kaku.\nDi sisi lain, ChatGPT tetap jadi juara kalau kalian butuh cari ide cepat dan brainstorming.",
+      "cta": "Follow untuk tips kreator AI lainnya.",
+      "pertanyaan": "Menurut kalian, mana AI yang hasilnya lebih natural untuk dibaca?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#ChatGPTIndonesia",
+        "#TipsMenulis",
+        "#ContentCreator",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Claude AI vs ChatGPT",
+  "komentar_pin": "Tulis di komentar, kalian tim Claude AI atau tim ChatGPT?",
+  "llm_provider": "gemini"
+}

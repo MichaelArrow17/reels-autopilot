@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Bingung mau bikin konten tapi gak PD tampil di kamera?",
+      "isi": "Ada banyak ide konten faceless yang bisa kamu coba untuk mulai membangun akun TikTok secara konsisten.",
+      "cta": "Simpan video ini biar gak lupa!",
+      "pertanyaan": "Ide konten apa yang paling menarik buat kamu?",
+      "hashtag": [
+        "#facelesscontent",
+        "#kontentiktok",
+        "#idekonten",
+        "#contentcreator"
+      ]
+    },
+    {
+      "baris1": "Mau mulai TikTokan tanpa harus tunjukin muka?",
+      "isi": "Kamu bisa memanfaatkan berbagai konsep video menarik tanpa perlu tersorot kamera secara langsung.",
+      "cta": "Komentar jawaban kamu di bawah.",
+      "pertanyaan": "Apa kendala terbesar kamu saat bikin konten?",
+      "hashtag": [
+        "#facelessvideo",
+        "#tipscontentcreator",
+        "#pemulatiftok",
+        "#growth"
+      ]
+    },
+    {
+      "baris1": "Gimana cara bikin konten TikTok tanpa harus tampil?",
+      "isi": "Eksplorasi berbagai ide konten faceless untuk menemukan format yang paling pas buat niche kamu.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Udah pernah coba bikin konten faceless belum?",
+      "hashtag": [
+        "#facelesscreator",
+        "#belajartiktok",
+        "#strategikonten",
+        "#tips"
+      ]
+    }
+  ],
+  "cover": "Ide Konten Faceless TikTok",
+  "komentar_pin": "Tulis di komentar, ide konten mana yang mau kamu coba duluan!",
+  "llm_provider": "gemini"
+}

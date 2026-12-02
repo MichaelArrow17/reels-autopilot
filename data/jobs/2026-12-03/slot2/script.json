@@ -1,0 +1,208 @@
+{
+  "judul": "Bikin Video AI Tanpa Modal",
+  "hook": "Bikin video AI tanpa modal dan tanpa pusing skill editing.",
+  "angle": "Panduan praktis untuk kreator faceless Indonesia yang ingin otomatisasi pembuatan video pendek pakai AI gratis.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bikin video AI tanpa modal dan tanpa pusing skill editing. Kepala kamu pasti pusing kan kalau harus ngedit konten Reels berjam-jam? Tenang, kamu cuma perlu gabungkan tools AI teks ke video yang praktis banget. Cukup masukkan ide, biarkan sistem yang bekerja secara otomatis. Hasilnya, video kamu siap upload dan bisa menghemat waktu sampai delapan puluh persen! Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bikin video AI tanpa modal dan tanpa pusing skill editing.",
+      "teks_layar": "Bikin Video AI Tanpa Modal!",
+      "pose": "idle",
+      "keyword": "video AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused facing screen"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kepala kamu pasti pusing kan kalau harus ngedit konten Reels berjam-jam?",
+      "teks_layar": "Ngedit Berjam-jam?",
+      "pose": "shrug",
+      "keyword": "berjam-jam",
+      "latar": "studio minimalis",
+      "image_query": "stickman stressed looking at laptop"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Tenang, kamu cuma perlu gabungkan tools AI teks ke video yang praktis banget.",
+      "teks_layar": "Pakai AI Teks ke Video",
+      "pose": "point",
+      "keyword": "tools AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at glowing screen"
+    },
+    {
+      "id": 4,
+      "nama": "proses",
+      "narasi": "Cukup masukkan ide, biarkan sistem yang bekerja secara otomatis.",
+      "teks_layar": "Otomatis Selesai",
+      "pose": "typing",
+      "keyword": "otomatis",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing fast"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Hasilnya, video kamu siap upload dan bisa menghemat waktu sampai delapan puluh persen! Follow buat part dua.",
+      "teks_layar": "Hemat 80% Waktu",
+      "pose": "cheer",
+      "keyword": "delapan puluh persen",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating success"
+    }
+  ],
+  "caption": "Mau bikin video otomatis tanpa pusing? Gini caranya! Simpan video ini dan coba sendiri.",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#VideoAI",
+    "#TipsReels",
+    "#KontenKreator"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tools AI generator video gratis yang populer dan stabil digunakan"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Video AI Tanpa Modal!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bikin video AI tanpa modal dan tanpa pusing skill editing.",
+        "layout": "kinetic_title",
+        "judul_layar": "Bikin Video AI",
+        "subjudul": "Tanpa Modal & Pusing",
+        "kata_kunci": [
+          {
+            "kata": "Tanpa Modal",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "sparkles"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kepala kamu pasti pusing kan kalau harus ngedit konten Reels berjam-jam?",
+        "layout": "icons",
+        "judul_layar": "Masalah Ngonten",
+        "subjudul": "Habiskan Waktu",
+        "kata_kunci": [
+          {
+            "kata": "berjam-jam",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "clock"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Tenang, kamu cuma perlu gabungkan tools AI teks ke video yang praktis banget.",
+        "layout": "steps",
+        "judul_layar": "Solusi Praktis",
+        "subjudul": "Gunakan AI",
+        "kata_kunci": [
+          {
+            "kata": "tools AI",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Masukkan ide",
+          "Proses otomatis"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "proses",
+        "narasi": "Cukup masukkan ide, biarkan sistem yang bekerja secara otomatis.",
+        "layout": "hero_number",
+        "judul_layar": "Hemat Waktu",
+        "subjudul": "Hasil Maksimal",
+        "kata_kunci": [
+          {
+            "kata": "delapan puluh persen",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "trending-up"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Hasilnya, video kamu siap upload dan bisa menghemat waktu sampai delapan puluh persen! Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Hemat 80% Waktu",
+        "subjudul": "Hasilnya, video kamu siap upload dan bisa menghemat waktu sampai delapan puluh persen! Fol",
+        "kata_kunci": [
+          {
+            "kata": "delapan puluh persen",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}
