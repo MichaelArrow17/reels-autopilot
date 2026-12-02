@@ -16103,6 +16103,511 @@
       ],
       "scouted_at": "2026-12-02T06:01:42+08:00",
       "notified": false
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "claude ai",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 92.5,
+          "hook": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
+          "angle": "Membandingkan kemampuan coding dan menulis Claude AI dengan ChatGPT khusus untuk kreator konten pemula di Indonesia.",
+          "beats": [
+            "Stickman kebingungan karena hasil teks ChatGPT mulai terasa mirip semua.",
+            "Mengenalkan Claude AI dan fitur uniknya yang jarang dibahas orang.",
+            "Kesimpulan: Kapan harus pakai ChatGPT dan kapan harus beralih ke Claude."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fitur terbaru Claude AI versi gratis vs berbayar",
+            "Ketersediaan akses resmi di Indonesia"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "bikin video ai",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 92.5,
+          "hook": "Cara bikin video AI tanpa modal dan tanpa pusing skill editing.",
+          "angle": "Panduan praktis untuk kreator faceless Indonesia yang ingin otomatisasi pembuatan video pendek pakai AI gratis.",
+          "beats": [
+            "Stickman stres karena bikin konten Reels butuh waktu berjam-jam.",
+            "Menunjukkan alur kerja cepat menggabungkan tools AI teks ke video.",
+            "Hasil akhir video siap upload yang menghemat waktu 80%."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Tools AI generator video gratis yang populer dan stabil digunakan"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "prompt chatgpt untuk membuat skripsi",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 89.0,
+          "hook": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
+          "angle": "Membongkar cara mahasiswa Indonesia salah menggunakan prompt AI untuk tugas akhir dan bagaimana cara benarnya.",
+          "beats": [
+            "Stickman mahasiswa copy-paste hasil ChatGPT mentah-mentah lalu ketahuan dosen.",
+            "Memberikan rumus prompt spesifik agar AI bertindak sebagai editor kritis, bukan pembuat teks.",
+            "Tips aman menggunakan AI agar terhindar dari plagiasi."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Etika penggunaan AI akademik yang wajar"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "faceless content ideas for tiktok",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 10,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 89.0,
+          "hook": "Ide konten faceless paling gampang viral tanpa harus tunjuk muka.",
+          "angle": "Menginspirasi kreator pemalu di Indonesia untuk membangun channel Reels/TikTok tanpa kamera.",
+          "beats": [
+            "Stickman malu-malu mau bikin konten karena gak PD depan kamera.",
+            "Membeberkan 3 format konten faceless paling diminati audiens Indonesia.",
+            "Cara mulai hari ini cuma pakai HP dan bantuan AI."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Tren format video pendek faceless di Reels dan TikTok saat ini"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "gemini google",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 84.5,
+          "hook": "Fitur tersembunyi Google Gemini yang jarang dipakai orang awam.",
+          "angle": "Memaksimalkan integrasi Google Gemini dengan ekosistem Google untuk produktivitas harian.",
+          "beats": [
+            "Stickman cuma pakai Google Gemini buat tanya jawab biasa.",
+            "Mendemonstrasikan fitur integrasi langsung ke Google Docs atau Sheets.",
+            "Efisiensi kerja naik drastis dengan trik sederhana ini."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Update fitur terbaru Google Gemini Workspace"
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis dari google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas 2026",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa Iklan Muncul Usai Dibicarakan? Ini Penjelasan Bos Instagram",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "leverkusen vs rb leipzig",
+          "alasan": "Topik olahraga/sepak bola di luar niche AI, teknologi, dan kreator."
+        },
+        {
+          "judul": "sinetron terikat janji",
+          "alasan": "Topik hiburan/gosip/sinetron tidak sesuai dengan niche edukasi AI dan kreator."
+        },
+        {
+          "judul": "Anak Muda Indonesia Ciptakan Face ID untuk Penyu Bisakah Teknologi Serupa Mengenali Simbol Mahjong PGSOFT",
+          "alasan": "Mengandung unsur promosi judi online (PGSOFT/Mahjong) yang melanggar aturan safety."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-03-s1-01b7af",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "claude ai",
+          "hook": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
+          "topic": {
+            "rank": 1,
+            "judul": "claude ai",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 92.5,
+            "hook": "Banyak yang bilang Claude AI lebih jago dari ChatGPT. Beneran?",
+            "angle": "Membandingkan kemampuan coding dan menulis Claude AI dengan ChatGPT khusus untuk kreator konten pemula di Indonesia.",
+            "beats": [
+              "Stickman kebingungan karena hasil teks ChatGPT mulai terasa mirip semua.",
+              "Mengenalkan Claude AI dan fitur uniknya yang jarang dibahas orang.",
+              "Kesimpulan: Kapan harus pakai ChatGPT dan kapan harus beralih ke Claude."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fitur terbaru Claude AI versi gratis vs berbayar",
+              "Ketersediaan akses resmi di Indonesia"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-03T01:27:12+08:00"
+        },
+        {
+          "id": "2026-12-03-s2-7a0982",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "bikin video ai",
+          "hook": "Cara bikin video AI tanpa modal dan tanpa pusing skill editing.",
+          "topic": {
+            "rank": 2,
+            "judul": "bikin video ai",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 92.5,
+            "hook": "Cara bikin video AI tanpa modal dan tanpa pusing skill editing.",
+            "angle": "Panduan praktis untuk kreator faceless Indonesia yang ingin otomatisasi pembuatan video pendek pakai AI gratis.",
+            "beats": [
+              "Stickman stres karena bikin konten Reels butuh waktu berjam-jam.",
+              "Menunjukkan alur kerja cepat menggabungkan tools AI teks ke video.",
+              "Hasil akhir video siap upload yang menghemat waktu 80%."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Tools AI generator video gratis yang populer dan stabil digunakan"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-03T01:27:13+08:00"
+        },
+        {
+          "id": "2026-12-03-s3-28c26f",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "prompt chatgpt untuk membuat skripsi",
+          "hook": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
+          "topic": {
+            "rank": 3,
+            "judul": "prompt chatgpt untuk membuat skripsi",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 89.0,
+            "hook": "Jangan pakai ChatGPT buat skripsi sebelum tahu trik prompt ini!",
+            "angle": "Membongkar cara mahasiswa Indonesia salah menggunakan prompt AI untuk tugas akhir dan bagaimana cara benarnya.",
+            "beats": [
+              "Stickman mahasiswa copy-paste hasil ChatGPT mentah-mentah lalu ketahuan dosen.",
+              "Memberikan rumus prompt spesifik agar AI bertindak sebagai editor kritis, bukan pembuat teks.",
+              "Tips aman menggunakan AI agar terhindar dari plagiasi."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Etika penggunaan AI akademik yang wajar"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-03T01:27:13+08:00"
+        },
+        {
+          "id": "2026-12-03-s4-59e998",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "faceless content ideas for tiktok",
+          "hook": "Ide konten faceless paling gampang viral tanpa harus tunjuk muka.",
+          "topic": {
+            "rank": 4,
+            "judul": "faceless content ideas for tiktok",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 10,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 89.0,
+            "hook": "Ide konten faceless paling gampang viral tanpa harus tunjuk muka.",
+            "angle": "Menginspirasi kreator pemalu di Indonesia untuk membangun channel Reels/TikTok tanpa kamera.",
+            "beats": [
+              "Stickman malu-malu mau bikin konten karena gak PD depan kamera.",
+              "Membeberkan 3 format konten faceless paling diminati audiens Indonesia.",
+              "Cara mulai hari ini cuma pakai HP dan bantuan AI."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Tren format video pendek faceless di Reels dan TikTok saat ini"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-03T01:27:13+08:00"
+        },
+        {
+          "id": "2026-12-03-s5-fce129",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "gemini google",
+          "hook": "Fitur tersembunyi Google Gemini yang jarang dipakai orang awam.",
+          "topic": {
+            "rank": 5,
+            "judul": "gemini google",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 84.5,
+            "hook": "Fitur tersembunyi Google Gemini yang jarang dipakai orang awam.",
+            "angle": "Memaksimalkan integrasi Google Gemini dengan ekosistem Google untuk produktivitas harian.",
+            "beats": [
+              "Stickman cuma pakai Google Gemini buat tanya jawab biasa.",
+              "Mendemonstrasikan fitur integrasi langsung ke Google Docs atau Sheets.",
+              "Efisiensi kerja naik drastis dengan trik sederhana ini."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Update fitur terbaru Google Gemini Workspace"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-03T01:27:13+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-03T01:27:12+08:00",
+      "notified": false
     }
   },
   "telegram": {
