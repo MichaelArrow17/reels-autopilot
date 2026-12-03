@@ -1,0 +1,221 @@
+{
+  "judul": "Google Gemini 4 Buka Fitur Suara Aksen Indonesia",
+  "hook": "Pernah kebayang AI Google ngomong pakai logat Indonesia yang medok atau santai?",
+  "angle": "Fitur baru Gemini 4 bikin AI terasa makin dekat sama keseharian warga +62.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah kebayang AI Google ngomong pakai logat Indonesia yang medok atau santai? Google baru aja rilis Gemini 4 dengan fitur Live Translate. Sekarang kamu bisa ngobrol langsung secara real-time, dan AI-nya bakal jawab pakai bahasa gaul sampai aksen lokal Indonesia yang alami banget. Gak ada lagi suara kaku kayak robot jadul. Ini kesempatan emas buat kreator lokal bikin konten yang makin terasa dekat sama penonton. Coba bayangin potensi kontenmu nanti. Follow Po Chai buat info AI paling keren selanjutnya!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah kebayang AI Google ngomong pakai logat Indonesia yang medok atau santai?",
+      "teks_layar": "AI BISA NGOMONG LOGAT INDONESIA?",
+      "pose": "think",
+      "keyword": "AI Google",
+      "latar": "Kamar santai modern",
+      "image_query": "stickman thinking about indonesian ai voice"
+    },
+    {
+      "id": 2,
+      "nama": "rilis_fitur",
+      "narasi": "Google baru aja rilis Gemini 4 dengan fitur Live Translate.",
+      "teks_layar": "Gemini 4 Live Translate",
+      "pose": "point",
+      "keyword": "Gemini 4",
+      "latar": "Studio teknologi futuristic",
+      "image_query": "google gemini update announcement"
+    },
+    {
+      "id": 3,
+      "nama": "detail_kemampuan",
+      "narasi": "Sekarang kamu bisa ngobrol langsung secara real-time, dan AI-nya bakal jawab pakai bahasa gaul sampai aksen lokal Indonesia yang alami banget.",
+      "teks_layar": "Ngobrol Real-Time & Aksen Lokal",
+      "pose": "typing",
+      "keyword": "Aksen Lokal",
+      "latar": "Tampilan antarmuka HP",
+      "image_query": "stickman talking with smart voice ai"
+    },
+    {
+      "id": 4,
+      "nama": "peluang_kreator",
+      "narasi": "Gak ada lagi suara kaku kayak robot jadul. Ini kesempatan emas buat kreator lokal bikin konten yang makin terasa dekat sama penonton.",
+      "teks_layar": "Suara Alami Buat Kreator",
+      "pose": "cheer",
+      "keyword": "Kreator Lokal",
+      "latar": "Ruang kerja kreator konten",
+      "image_query": "happy creator recording with natural ai voice"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Coba bayangin potensi kontenmu nanti. Follow Po Chai buat info AI paling keren selanjutnya!",
+      "teks_layar": "Follow Po Chai",
+      "pose": "point",
+      "keyword": "Follow Po Chai",
+      "latar": "Latar belakang aksen neon",
+      "image_query": "stickman pointing to follow button"
+    }
+  ],
+  "caption": "AI Google makin lokal! 🇮🇩 Gemini 4 rilis fitur Live Translate yang bisa ngomong pakai aksen & gaya bahasa Indonesia. Cocok banget buat kamu yang mau bikin konten lebih hidup! Gimana pendapatmu? #KreatorAI #Gemini4 #AITeknologi #PoChai",
+  "cta": "Follow Po Chai buat info AI paling keren selanjutnya!",
+  "hashtag": [
+    "#KreatorAI",
+    "#Gemini4",
+    "#AITeknologi",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Nama resmi fitur rilis Google Gemini terbaru.",
+    "Ketersediaan aksen bahasa Indonesia secara luas."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI GOOGLE BISA BAHASA GAUL INDONESIA?!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah kebayang AI Google ngomong pakai logat Indonesia yang medok atau santai?",
+        "layout": "kinetic_title",
+        "judul_layar": "AI GOOGLE BISA LOGAT INDONESIA?",
+        "subjudul": "Fitur Baru Bikin Syok",
+        "kata_kunci": [
+          {
+            "kata": "LOGAT INDONESIA",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "rilis_fitur",
+        "narasi": "Google baru aja rilis Gemini 4 dengan fitur Live Translate.",
+        "layout": "hero_number",
+        "judul_layar": "GEMINI 4 LIVE TRANSLATE",
+        "subjudul": "Update Terbaru Google AI",
+        "kata_kunci": [
+          {
+            "kata": "Gemini 4",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": {
+          "dari": 0.0,
+          "ke": 4.0,
+          "label": "Gemini Version",
+          "awalan": ""
+        },
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "detail_kemampuan",
+        "narasi": "Sekarang kamu bisa ngobrol langsung secara real-time, dan AI-nya bakal jawab pakai bahasa gaul sampai aksen lokal Indonesia yang alami banget.",
+        "layout": "bullets",
+        "judul_layar": "FITUR UTAMA",
+        "subjudul": "Ngobrol Real-Time",
+        "kata_kunci": [
+          {
+            "kata": "Aksen Lokal",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Respon Real-Time",
+          "Bahasa Gaul & Santai",
+          "Logat Lokal Natural"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "peluang_kreator",
+        "narasi": "Gak ada lagi suara kaku kayak robot jadul. Ini kesempatan emas buat kreator lokal bikin konten yang makin terasa dekat sama penonton.",
+        "layout": "comparison",
+        "judul_layar": "PERBEDAAN SUARA AI",
+        "subjudul": "Dulu vs Sekarang",
+        "kata_kunci": [
+          {
+            "kata": "Suara Alami",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Coba bayangin potensi kontenmu nanti. Follow Po Chai buat info AI paling keren selanjutnya!",
+        "layout": "cta",
+        "judul_layar": "FOLLOW PO CHAI",
+        "subjudul": "Update AI Paling Keren",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "bell"
+        ]
+      }
+    ]
+  }
+}

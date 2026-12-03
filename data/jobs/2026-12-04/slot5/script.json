@@ -1,0 +1,200 @@
+{
+  "judul": "AI Buka Peluang Kerja Baru",
+  "hook": "Tenang! AI ternyata nggak cuma bikin orang kehilangan pekerjaan.",
+  "angle": "Mematahkan ketakutan pekerja Indonesia bahwa AI bakal merampas semua lapangan kerja.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Tenang! AI ternyata nggak cuma bikin orang kehilangan pekerjaan. Kementerian Ketenagakerjaan bilang, teknologi ini justru buka peluang kerja baru di sektor industri. Kamu cuma perlu adaptasi dan pelajari skill digital yang tepat sekarang. Jangan buru-buru panik, yuk mulai upgrade keahlian kamu. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Tenang! AI ternyata nggak cuma bikin orang kehilangan pekerjaan.",
+      "teks_layar": "Tenang! AI Nggak Bikin Hilang Pekerjaan",
+      "pose": "shrug",
+      "keyword": "AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman shrug confused ai"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Kementerian Ketenagakerjaan bilang, teknologi ini justru buka peluang kerja baru di sektor industri.",
+      "teks_layar": "Peluang Kerja Baru di Industri",
+      "pose": "point",
+      "keyword": "peluang kerja",
+      "latar": "studio minimalis",
+      "image_query": "stickman point screen industry"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Kamu cuma perlu adaptasi dan pelajari skill digital yang tepat sekarang.",
+      "teks_layar": "Pelajari Skill Digital",
+      "pose": "think",
+      "keyword": "skill digital",
+      "latar": "studio minimalis",
+      "image_query": "stickman think laptop"
+    },
+    {
+      "id": 4,
+      "nama": "ajakan",
+      "narasi": "Jangan buru-buru panik, yuk mulai upgrade keahlian kamu.",
+      "teks_layar": "Upgrade Keahlian Kamu",
+      "pose": "typing",
+      "keyword": "upgrade",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing fast"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheer follow"
+    }
+  ],
+  "caption": "Tenang, AI nggak cuma bikin khawatir kok! Ada banyak peluang kerja baru yang siap kamu ambil kalau mau belajar skill baru. Gimana menurut kamu?",
+  "cta": "Follow buat part 2.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PeluangKerja",
+    "#Kemenaker",
+    "#SkillDigital"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan resmi Kementerian Ketenagakerjaan."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI BUKA PELUANG KERJA BARU",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Tenang! AI ternyata nggak cuma bikin orang kehilangan pekerjaan.",
+        "layout": "kinetic_title",
+        "judul_layar": "Tenang! AI Nggak Bikin Hilang Pekerjaan",
+        "subjudul": "Tenang! AI ternyata nggak cuma bikin orang kehilangan pekerjaan.",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Kementerian Ketenagakerjaan bilang, teknologi ini justru buka peluang kerja baru di sektor industri.",
+        "layout": "bullets",
+        "judul_layar": "Peluang Kerja Baru di Industri",
+        "subjudul": "Kementerian Ketenagakerjaan bilang, teknologi ini justru buka peluang kerja baru di sektor",
+        "kata_kunci": [
+          {
+            "kata": "peluang kerja",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Kamu cuma perlu adaptasi dan pelajari skill digital yang tepat sekarang.",
+        "layout": "bullets",
+        "judul_layar": "Pelajari Skill Digital",
+        "subjudul": "Kamu cuma perlu adaptasi dan pelajari skill digital yang tepat sekarang.",
+        "kata_kunci": [
+          {
+            "kata": "skill digital",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "ajakan",
+        "narasi": "Jangan buru-buru panik, yuk mulai upgrade keahlian kamu.",
+        "layout": "bullets",
+        "judul_layar": "Upgrade Keahlian Kamu",
+        "subjudul": "Jangan buru-buru panik, yuk mulai upgrade keahlian kamu.",
+        "kata_kunci": [
+          {
+            "kata": "upgrade",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Follow buat part 2.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

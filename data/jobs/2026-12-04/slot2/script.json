@@ -1,0 +1,202 @@
+{
+  "judul": "Sebar Foto Buaya Palsu Buatan AI, Pria Dipenjara di Singapura",
+  "hook": "Nih akibatnya kalau iseng sebar foto hoax buatan AI!",
+  "angle": "Peringatan keras bagi kreator konten agar tidak sembarangan menyebar gambar AI tanpa konteks.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Nih akibatnya kalau iseng sebar foto hoax buatan AI! Seorang pria di Singapura harus mendekam di penjara gara-gara menyebar gambar buaya palsu. Hukum negara tetangga makin ketat menghadapi disinformasi visual yang meresahkan. Ini jadi pelajaran penting buat kamu sebagai kreator konten. Selalu jaga etika dan transparan dengan karya digitalmu. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Nih akibatnya kalau iseng sebar foto hoax buatan AI!",
+      "teks_layar": "FOTO HOAX AI!",
+      "pose": "idle",
+      "keyword": "hoax AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman shocked looking at phone screen"
+    },
+    {
+      "id": 2,
+      "nama": "kronologi",
+      "narasi": "Seorang pria di Singapura harus mendekam di penjara gara-gara menyebar gambar buaya palsu.",
+      "teks_layar": "Masuk Penjara Gara-Gara Buaya",
+      "pose": "point",
+      "keyword": "Singapura",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at a fake crocodile image"
+    },
+    {
+      "id": 3,
+      "nama": "reaksi_hukum",
+      "narasi": "Hukum negara tetangga makin ketat menghadapi disinformasi visual yang meresahkan.",
+      "teks_layar": "Hukum Makin Ketat",
+      "pose": "think",
+      "keyword": "disinformasi",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking with a law scale icon"
+    },
+    {
+      "id": 4,
+      "nama": "pelajaran",
+      "narasi": "Ini jadi pelajaran penting buat kamu sebagai kreator konten. Selalu jaga etika dan transparan dengan karya digitalmu.",
+      "teks_layar": "Jaga Etika Kreator",
+      "pose": "idle",
+      "keyword": "etika",
+      "latar": "studio minimalis",
+      "image_query": "stickman holding a shield of transparency"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part 2.",
+      "teks_layar": "Follow buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering with a follow button"
+    }
+  ],
+  "caption": "Jangan sembarangan sebar foto buatan AI kalau tidak mau urusan sama hukum! Simpan video ini dan bagikan ke temanmu.",
+  "cta": "Follow buat part 2.",
+  "hashtag": [
+    "#KreatorAI",
+    "#KecerdasanBuatan",
+    "#EtikaKonten",
+    "#Singapura",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Detail hukuman dan kasus hukum di Singapura.",
+    "Konteks gambar buaya yang disebarkan."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Sebar Foto Buaya AI, Masuk Penjara!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Nih akibatnya kalau iseng sebar foto hoax buatan AI!",
+        "layout": "kinetic_title",
+        "judul_layar": "FOTO HOAX AI!",
+        "subjudul": "Nih akibatnya kalau iseng sebar foto hoax buatan AI!",
+        "kata_kunci": [
+          {
+            "kata": "hoax AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "kronologi",
+        "narasi": "Seorang pria di Singapura harus mendekam di penjara gara-gara menyebar gambar buaya palsu.",
+        "layout": "bullets",
+        "judul_layar": "Masuk Penjara Gara-Gara Buaya",
+        "subjudul": "Seorang pria di Singapura harus mendekam di penjara gara-gara menyebar gambar buaya palsu.",
+        "kata_kunci": [
+          {
+            "kata": "Singapura",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "reaksi_hukum",
+        "narasi": "Hukum negara tetangga makin ketat menghadapi disinformasi visual yang meresahkan.",
+        "layout": "bullets",
+        "judul_layar": "Hukum Makin Ketat",
+        "subjudul": "Hukum negara tetangga makin ketat menghadapi disinformasi visual yang meresahkan.",
+        "kata_kunci": [
+          {
+            "kata": "disinformasi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "pelajaran",
+        "narasi": "Ini jadi pelajaran penting buat kamu sebagai kreator konten. Selalu jaga etika dan transparan dengan karya digitalmu.",
+        "layout": "bullets",
+        "judul_layar": "Jaga Etika Kreator",
+        "subjudul": "Ini jadi pelajaran penting buat kamu sebagai kreator konten. Selalu jaga etika dan transpa",
+        "kata_kunci": [
+          {
+            "kata": "etika",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow buat Part 2",
+        "subjudul": "Follow buat part 2.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

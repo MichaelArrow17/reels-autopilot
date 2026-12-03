@@ -1,0 +1,20 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah AI mengubah cara kita mencari produk dan informasi?",
+      "isi": "Banyak video profil orang terkenal terdengar sangat lancar padahal sumbernya kosong. Selalu cek tanggal, gelar, atau jumlah yang disebutkan sebelum percaya.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Informasi apa yang paling sering bikin kamu ragu akhir-akhir ini?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AntiHoaks",
+        "#AIIndonesia",
+        "#FactCheck"
+      ]
+    }
+  ],
+  "cover": "Awas Hoaks Profil Tokoh Terkenal!",
+  "komentar_pin": "Tulis di komentar kalau ada informasi yang mau kamu bantu cek kebenarannya!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah AI justru buka peluang kerja baru?",
+      "isi": "Kementerian Ketenagakerjaan menyatakan teknologi AI membuka peluang kerja baru di sektor industri, asalkan kita bisa beradaptasi dan mempelajari skill digital yang tepat.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Skill digital apa yang sedang kamu pelajari sekarang?",
+      "hashtag": [
+        "#PeluangKerjaAI",
+        "#SkillDigital",
+        "#Kemenaker",
+        "#KarierMasaDepan",
+        "#FutureOfWork"
+      ]
+    },
+    {
+      "baris1": "Apakah AI benar-benar mematikan semua pekerjaan?",
+      "isi": "Menurut Kementerian Ketenagakerjaan, AI tidak hanya menghilangkan pekerjaan, tapi justru menciptakan peluang baru di sektor industri bagi yang cepat beradaptasi.",
+      "cta": "Simpan video ini agar tidak lupa.",
+      "pertanyaan": "Menurutmu, industri apa yang paling cepat beradaptasi dengan AI?",
+      "hashtag": [
+        "#AIIndonesia",
+        "#DuniaKerja",
+        "#TipsKarier",
+        "#TeknologiDanKarier",
+        "#CareerGrowth"
+      ]
+    },
+    {
+      "baris1": "Bagaimana AI bisa menciptakan lapangan kerja baru?",
+      "isi": "Kementerian Ketenagakerjaan mencatat teknologi ini membuka peluang kerja baru di sektor industri, kuncinya adalah segera meng-upgrade keahlian dan skill digital.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Sudah mulai upgrade skill digital apa minggu ini?",
+      "hashtag": [
+        "#KementerianKetenagakerjaan",
+        "#UpgradeSkill",
+        "#AIJobMarket",
+        "#PengembanganDiri",
+        "#InovasiDigital"
+      ]
+    }
+  ],
+  "cover": "AI Ternyata Buka Peluang Kerja Baru!",
+  "komentar_pin": "Yuk share di komentar, skill digital apa yang paling penting dipelajari di era AI ini? Jangan lupa follow ya!",
+  "llm_provider": "gemini"
+}

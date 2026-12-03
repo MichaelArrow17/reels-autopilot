@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Sebar foto buaya palsu buatan AI, pria dipenjara di Singapura.",
+      "isi": "Seorang pria harus mendekam di penjara gara-gara menyebar gambar buaya palsu buatan AI di Singapura. Hukum negara tetangga makin ketat menghadapi disinformasi visual.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, seberapa ketat hukum AI di Indonesia seharusnya diterapkan?",
+      "hashtag": [
+        "#KreatorAI",
+        "#EtikaDigital",
+        "#DisinformasiVisual",
+        "#AIEthics"
+      ]
+    },
+    {
+      "baris1": "Kenapa sebar foto buaya palsu bisa bikin dipenjara?",
+      "isi": "Seorang pria di Singapura dipenjara akibat iseng menyebar gambar buaya palsu buatan AI. Ini menunjukkan hukum negara tetangga makin ketat menghadapi disinformasi visual.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Pernahkah kamu tertipu dengan gambar buaya atau objek lain buatan AI?",
+      "hashtag": [
+        "#BuayaAI",
+        "#HukumAI",
+        "#KreatorKonten",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Hati-hati bikin konten AI, salah-salah bisa dipenjara!",
+      "isi": "Pria di Singapura dipenjara karena menyebar gambar buaya palsu buatan AI. Hukum di sana makin ketat menghadapi disinformasi visual yang meresahkan.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Apa batasan aman dalam membuat karya digital dengan AI menurutmu?",
+      "hashtag": [
+        "#AIHoax",
+        "#KaryaDigital",
+        "#TeknologiAI",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Sebar Foto AI Dipenjara!",
+  "komentar_pin": "Pelajaran penting buat kita semua sebagai kreator agar lebih bijak dan transparan dengan karya digital. Tulis pendapatmu di bawah ya!",
+  "llm_provider": "gemini"
+}

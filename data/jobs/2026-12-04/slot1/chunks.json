@@ -1,0 +1,544 @@
+[
+  {
+    "text": "Pernah kebayang AI Google",
+    "start": 0.0,
+    "end": 1.45691288453159,
+    "words": [
+      {
+        "word": "Pernah",
+        "start": 0.233021,
+        "duration": 0.31927614379084956
+      },
+      {
+        "word": "kebayang",
+        "start": 0.5522971437908496,
+        "duration": 0.4523078703703701
+      },
+      {
+        "word": "AI",
+        "start": 1.0046050141612197,
+        "duration": 0.13303172657952067
+      },
+      {
+        "word": "Google",
+        "start": 1.1376367407407404,
+        "duration": 0.31927614379084956
+      }
+    ]
+  },
+  {
+    "text": "ngomong pakai logat Indonesia",
+    "start": 1.45691288453159,
+    "end": 2.9468682222222213,
+    "words": [
+      {
+        "word": "ngomong",
+        "start": 1.45691288453159,
+        "duration": 0.3458824891067538
+      },
+      {
+        "word": "pakai",
+        "start": 1.8027953736383437,
+        "duration": 0.29266979847494556
+      },
+      {
+        "word": "logat",
+        "start": 2.0954651721132893,
+        "duration": 0.29266979847494534
+      },
+      {
+        "word": "Indonesia",
+        "start": 2.3881349705882347,
+        "duration": 0.5587332516339867
+      }
+    ]
+  },
+  {
+    "text": "yang medok atau santai?",
+    "start": 2.9468682222222213,
+    "end": 5.068247034858387,
+    "words": [
+      {
+        "word": "yang",
+        "start": 2.9468682222222213,
+        "duration": 0.1862444172113289
+      },
+      {
+        "word": "medok",
+        "start": 3.1331126394335502,
+        "duration": 0.29266979847494534
+      },
+      {
+        "word": "atau",
+        "start": 3.4257824379084956,
+        "duration": 0.26606345315904134
+      },
+      {
+        "word": "santai?",
+        "start": 3.691845891067537,
+        "duration": 1.3764011437908499
+      }
+    ]
+  },
+  {
+    "text": "Google baru aja rilis",
+    "start": 5.068247034858387,
+    "end": 6.18571353812636,
+    "words": [
+      {
+        "word": "Google",
+        "start": 5.068247034858387,
+        "duration": 0.3192761437908498
+      },
+      {
+        "word": "baru",
+        "start": 5.387523178649237,
+        "duration": 0.2660634531590409
+      },
+      {
+        "word": "aja",
+        "start": 5.6535866318082775,
+        "duration": 0.2394571078431369
+      },
+      {
+        "word": "rilis",
+        "start": 5.893043739651414,
+        "duration": 0.2926697984749458
+      }
+    ]
+  },
+  {
+    "text": "Gemini 4 dengan fitur",
+    "start": 6.18571353812636,
+    "end": 7.303180041394334,
+    "words": [
+      {
+        "word": "Gemini",
+        "start": 6.18571353812636,
+        "duration": 0.3990951797385618
+      },
+      {
+        "word": "4",
+        "start": 6.584808717864922,
+        "duration": 0.10642538126361689
+      },
+      {
+        "word": "dengan",
+        "start": 6.691234099128539,
+        "duration": 0.3192761437908498
+      },
+      {
+        "word": "fitur",
+        "start": 7.010510242919389,
+        "duration": 0.2926697984749458
+      }
+    ]
+  },
+  {
+    "text": "Live Translate.",
+    "start": 7.303180041394334,
+    "end": 8.04815771023965,
+    "words": [
+      {
+        "word": "Live",
+        "start": 7.303180041394334,
+        "duration": 0.2660634531590418
+      },
+      {
+        "word": "Translate.",
+        "start": 7.569243494553376,
+        "duration": 0.4789142156862738
+      }
+    ]
+  },
+  {
+    "text": "Sekarang kamu bisa ngobrol",
+    "start": 8.04815771023965,
+    "end": 10.383328976034857,
+    "words": [
+      {
+        "word": "Sekarang",
+        "start": 8.04815771023965,
+        "duration": 1.4571618703703706
+      },
+      {
+        "word": "kamu",
+        "start": 9.50531958061002,
+        "duration": 0.2660634531590418
+      },
+      {
+        "word": "bisa",
+        "start": 9.771383033769062,
+        "duration": 0.2660634531590418
+      },
+      {
+        "word": "ngobrol",
+        "start": 10.037446486928104,
+        "duration": 0.3458824891067529
+      }
+    ]
+  },
+  {
+    "text": "langsung secara real-time, dan",
+    "start": 10.383328976034857,
+    "end": 12.173921932461871,
+    "words": [
+      {
+        "word": "langsung",
+        "start": 10.383328976034857,
+        "duration": 0.3724888344226578
+      },
+      {
+        "word": "secara",
+        "start": 10.755817810457515,
+        "duration": 0.3990951797385627
+      },
+      {
+        "word": "real-time,",
+        "start": 11.154912990196078,
+        "duration": 0.8593708703703697
+      },
+      {
+        "word": "dan",
+        "start": 12.014283860566447,
+        "duration": 0.159638071895424
+      }
+    ]
+  },
+  {
+    "text": "AI-nya bakal jawab pakai",
+    "start": 12.173921932461871,
+    "end": 13.34460112636165,
+    "words": [
+      {
+        "word": "AI-nya",
+        "start": 12.173921932461871,
+        "duration": 0.2926697984749449
+      },
+      {
+        "word": "bakal",
+        "start": 12.466591730936816,
+        "duration": 0.2926697984749449
+      },
+      {
+        "word": "jawab",
+        "start": 12.759261529411761,
+        "duration": 0.2926697984749449
+      },
+      {
+        "word": "pakai",
+        "start": 13.051931327886706,
+        "duration": 0.2926697984749449
+      }
+    ]
+  },
+  {
+    "text": "bahasa gaul sampai aksen",
+    "start": 13.34460112636165,
+    "end": 14.541886665577337,
+    "words": [
+      {
+        "word": "bahasa",
+        "start": 13.34460112636165,
+        "duration": 0.3990951797385627
+      },
+      {
+        "word": "gaul",
+        "start": 13.743696306100214,
+        "duration": 0.1862444172113289
+      },
+      {
+        "word": "sampai",
+        "start": 13.929940723311542,
+        "duration": 0.3192761437908498
+      },
+      {
+        "word": "aksen",
+        "start": 14.249216867102392,
+        "duration": 0.2926697984749449
+      }
+    ]
+  },
+  {
+    "text": "lokal Indonesia yang alami",
+    "start": 14.541886665577337,
+    "end": 15.952022967320257,
+    "words": [
+      {
+        "word": "lokal",
+        "start": 14.541886665577337,
+        "duration": 0.2926697984749467
+      },
+      {
+        "word": "Indonesia",
+        "start": 14.834556464052284,
+        "duration": 0.5587332516339849
+      },
+      {
+        "word": "yang",
+        "start": 15.393289715686269,
+        "duration": 0.18624441721133067
+      },
+      {
+        "word": "alami",
+        "start": 15.5795341328976,
+        "duration": 0.3724888344226578
+      }
+    ]
+  },
+  {
+    "text": "banget. Gak ada lagi",
+    "start": 15.952022967320257,
+    "end": 18.04595774400871,
+    "words": [
+      {
+        "word": "banget.",
+        "start": 15.952022967320257,
+        "duration": 1.4287761437908486
+      },
+      {
+        "word": "Gak",
+        "start": 17.380799111111106,
+        "duration": 0.15963807189542578
+      },
+      {
+        "word": "ada",
+        "start": 17.54043718300653,
+        "duration": 0.2394571078431369
+      },
+      {
+        "word": "lagi",
+        "start": 17.77989429084967,
+        "duration": 0.2660634531590418
+      }
+    ]
+  },
+  {
+    "text": "suara kaku kayak robot",
+    "start": 18.04595774400871,
+    "end": 19.190030592592585,
+    "words": [
+      {
+        "word": "suara",
+        "start": 18.04595774400871,
+        "duration": 0.2926697984749431
+      },
+      {
+        "word": "kaku",
+        "start": 18.338627542483653,
+        "duration": 0.2660634531590418
+      },
+      {
+        "word": "kayak",
+        "start": 18.604690995642695,
+        "duration": 0.2926697984749431
+      },
+      {
+        "word": "robot",
+        "start": 18.89736079411764,
+        "duration": 0.2926697984749467
+      }
+    ]
+  },
+  {
+    "text": "jadul. Ini kesempatan emas",
+    "start": 19.190030592592585,
+    "end": 21.625664549019596,
+    "words": [
+      {
+        "word": "jadul.",
+        "start": 19.190030592592585,
+        "duration": 1.3447737984749466
+      },
+      {
+        "word": "Ini",
+        "start": 20.53480439106753,
+        "duration": 0.2394571078431369
+      },
+      {
+        "word": "kesempatan",
+        "start": 20.77426149891067,
+        "duration": 0.5853395969498862
+      },
+      {
+        "word": "emas",
+        "start": 21.359601095860555,
+        "duration": 0.2660634531590418
+      }
+    ]
+  },
+  {
+    "text": "buat kreator lokal bikin",
+    "start": 21.625664549019596,
+    "end": 22.743131052287573,
+    "words": [
+      {
+        "word": "buat",
+        "start": 21.625664549019596,
+        "duration": 0.18624441721133422
+      },
+      {
+        "word": "kreator",
+        "start": 21.81190896623093,
+        "duration": 0.34588248910674935
+      },
+      {
+        "word": "lokal",
+        "start": 22.15779145533768,
+        "duration": 0.2926697984749467
+      },
+      {
+        "word": "bikin",
+        "start": 22.450461253812627,
+        "duration": 0.2926697984749467
+      }
+    ]
+  },
+  {
+    "text": "konten yang makin terasa",
+    "start": 22.743131052287573,
+    "end": 23.940416591503265,
+    "words": [
+      {
+        "word": "konten",
+        "start": 22.743131052287573,
+        "duration": 0.31927614379085156
+      },
+      {
+        "word": "yang",
+        "start": 23.062407196078425,
+        "duration": 0.18624441721132712
+      },
+      {
+        "word": "makin",
+        "start": 23.248651613289752,
+        "duration": 0.2926697984749467
+      },
+      {
+        "word": "terasa",
+        "start": 23.5413214117647,
+        "duration": 0.39909517973856623
+      }
+    ]
+  },
+  {
+    "text": "dekat sama penonton.",
+    "start": 23.940416591503265,
+    "end": 26.001644713507623,
+    "words": [
+      {
+        "word": "dekat",
+        "start": 23.940416591503265,
+        "duration": 0.2926697984749467
+      },
+      {
+        "word": "sama",
+        "start": 24.23308638997821,
+        "duration": 0.2660634531590418
+      },
+      {
+        "word": "penonton.",
+        "start": 24.499149843137253,
+        "duration": 1.50249487037037
+      }
+    ]
+  },
+  {
+    "text": "Coba bayangin potensi kontenmu",
+    "start": 26.001644713507623,
+    "end": 27.598025432461867,
+    "words": [
+      {
+        "word": "Coba",
+        "start": 26.001644713507623,
+        "duration": 0.2660634531590418
+      },
+      {
+        "word": "bayangin",
+        "start": 26.267708166666665,
+        "duration": 0.4523078703703689
+      },
+      {
+        "word": "potensi",
+        "start": 26.720016037037034,
+        "duration": 0.425701525054464
+      },
+      {
+        "word": "kontenmu",
+        "start": 27.145717562091498,
+        "duration": 0.4523078703703689
+      }
+    ]
+  },
+  {
+    "text": "nanti. Follow Po Chai",
+    "start": 27.598025432461867,
+    "end": 29.613851518518516,
+    "words": [
+      {
+        "word": "nanti.",
+        "start": 27.598025432461867,
+        "duration": 1.3772737984749526
+      },
+      {
+        "word": "Follow",
+        "start": 28.97529923093682,
+        "duration": 0.31927614379084446
+      },
+      {
+        "word": "Po",
+        "start": 29.294575374727664,
+        "duration": 0.13303172657952445
+      },
+      {
+        "word": "Chai",
+        "start": 29.42760710130719,
+        "duration": 0.18624441721132712
+      }
+    ]
+  },
+  {
+    "text": "buat info AI paling",
+    "start": 29.613851518518516,
+    "end": 30.51846725925926,
+    "words": [
+      {
+        "word": "buat",
+        "start": 29.613851518518516,
+        "duration": 0.18624441721133422
+      },
+      {
+        "word": "info",
+        "start": 29.80009593572985,
+        "duration": 0.2660634531590418
+      },
+      {
+        "word": "AI",
+        "start": 30.06615938888889,
+        "duration": 0.13303172657951734
+      },
+      {
+        "word": "paling",
+        "start": 30.19919111546841,
+        "duration": 0.31927614379085156
+      }
+    ]
+  },
+  {
+    "text": "keren selanjutnya!",
+    "start": 30.51846725925926,
+    "end": 31.423083,
+    "words": [
+      {
+        "word": "keren",
+        "start": 30.51846725925926,
+        "duration": 0.2926697984749467
+      },
+      {
+        "word": "selanjutnya!",
+        "start": 30.811137057734207,
+        "duration": 0.6119459422657911
+      }
+    ]
+  }
+]

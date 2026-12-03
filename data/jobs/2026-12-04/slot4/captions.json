@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Sudah tahu belum tentang fitur baru ini?",
+      "isi": "Eksplorasi kemampuan sistem terbaru yang dirancang untuk mendukung kreativitas dan produktivitas harianmu.",
+      "cta": "Simpan video ini supaya tidak lupa.",
+      "pertanyaan": "Apa fitur yang paling kamu tunggu kehadirannya?",
+      "hashtag": [
+        "#FiturBaru",
+        "#TeknologiTerbaru",
+        "#Produktivitas",
+        "#AIIndonesia",
+        "#TechUpdate"
+      ]
+    },
+    {
+      "baris1": "Penasaran dengan pembaruan sistem yang satu ini?",
+      "isi": "Pembaruan ini hadir untuk memberikan pengalaman baru yang lebih efisien dalam proses pembuatan konten.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Sudah coba fitur ini atau belum?",
+      "hashtag": [
+        "#UpdateFitur",
+        "#KreatorKonten",
+        "#TipsTeknologi",
+        "#Inovasi",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Ada apa dengan pembaruan fitur terbaru?",
+      "isi": "Melihat lebih dekat fungsi dan pembaruan sistem yang siap membantu aktivitas menulis dan berkecimpung di dunia digital.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Bagaimana pendapatmu tentang pembaruan ini?",
+      "hashtag": [
+        "#FiturTeknologi",
+        "#DuniaDigital",
+        "#KreatorAI",
+        "#PenulisIndonesia",
+        "#TechNews"
+      ]
+    }
+  ],
+  "cover": "Fitur Baru Wajib Tahu!",
+  "komentar_pin": "Kamu tim yang sudah coba atau baru tahu hari ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}
