@@ -1,0 +1,202 @@
+{
+  "judul": "ChatGPT Bisa Kerja Sendiri!",
+  "hook": "ChatGPT versi baru sekarang bisa kerja sendiri tanpa disuruh mulu!",
+  "angle": "Fitur baru OpenAI bikin asisten AI makin otonom, tapi apakah pekerja kantoran bakal ketar-ketir?",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "ChatGPT versi baru sekarang bisa kerja sendiri tanpa disuruh mulu! Namanya fitur Dots, bikin AI bisa jalanin tugas secara mandiri dari awal sampai selesai. Kalau AI makin otonom gini, posisi kita sebagai pekerja aman nggak ya? Tenang, AI bukan mau menggantikan kamu. Tapi ingat, pekerja yang pakai AI bakal menggantikan yang nggak pakai. Simpan video ini biar nggak ketinggalan!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "ChatGPT versi baru sekarang bisa kerja sendiri tanpa disuruh mulu!",
+      "teks_layar": "ChatGPT Bisa Kerja Sendiri!",
+      "pose": "idle",
+      "keyword": "kerja sendiri",
+      "latar": "kantor",
+      "image_query": "chatgpt working alone"
+    },
+    {
+      "id": 2,
+      "nama": "konflik_1",
+      "narasi": "Namanya fitur Dots, bikin AI bisa jalanin tugas secara mandiri dari awal sampai selesai.",
+      "teks_layar": "Fitur Dots OpenAI",
+      "pose": "point",
+      "keyword": "Dots",
+      "latar": "kantor",
+      "image_query": "ai autonomous task"
+    },
+    {
+      "id": 3,
+      "nama": "konflik_2",
+      "narasi": "Kalau AI makin otonom gini, posisi kita sebagai pekerja aman nggak ya?",
+      "teks_layar": "Pekerja Ketar-Ketir?",
+      "pose": "think",
+      "keyword": "pekerja",
+      "latar": "kantor",
+      "image_query": "worried worker"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Tenang, AI bukan mau menggantikan kamu. Tapi ingat, pekerja yang pakai AI bakal menggantikan yang nggak pakai.",
+      "teks_layar": "Pakai AI atau Digantikan",
+      "pose": "shrug",
+      "keyword": "menggantikan",
+      "latar": "kantor",
+      "image_query": "ai evolution"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar nggak ketinggalan!",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan video",
+      "latar": "kantor",
+      "image_query": "save video icon"
+    }
+  ],
+  "caption": "ChatGPT sekarang punya fitur Dots yang bisa kerjain tugas secara mandiri. Pekerja kantoran harus siap-siap adaptasi biar nggak ketinggalan!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#OpenAI",
+    "#Teknologi",
+    "#Pekerja"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Detail fitur Dots pada ChatGPT Plus",
+    "Klaim kemampuan otonom OpenAI"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "ChatGPT Bisa Kerja Sendiri!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "ChatGPT versi baru sekarang bisa kerja sendiri tanpa disuruh mulu!",
+        "layout": "kinetic_title",
+        "judul_layar": "ChatGPT Bisa Kerja Sendiri!",
+        "subjudul": "ChatGPT versi baru sekarang bisa kerja sendiri tanpa disuruh mulu!",
+        "kata_kunci": [
+          {
+            "kata": "kerja sendiri",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik_1",
+        "narasi": "Namanya fitur Dots, bikin AI bisa jalanin tugas secara mandiri dari awal sampai selesai.",
+        "layout": "bullets",
+        "judul_layar": "Fitur Dots OpenAI",
+        "subjudul": "Namanya fitur Dots, bikin AI bisa jalanin tugas secara mandiri dari awal sampai selesai.",
+        "kata_kunci": [
+          {
+            "kata": "Dots",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "konflik_2",
+        "narasi": "Kalau AI makin otonom gini, posisi kita sebagai pekerja aman nggak ya?",
+        "layout": "bullets",
+        "judul_layar": "Pekerja Ketar-Ketir?",
+        "subjudul": "Kalau AI makin otonom gini, posisi kita sebagai pekerja aman nggak ya?",
+        "kata_kunci": [
+          {
+            "kata": "pekerja",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Tenang, AI bukan mau menggantikan kamu. Tapi ingat, pekerja yang pakai AI bakal menggantikan yang nggak pakai.",
+        "layout": "bullets",
+        "judul_layar": "Pakai AI atau Digantikan",
+        "subjudul": "Tenang, AI bukan mau menggantikan kamu. Tapi ingat, pekerja yang pakai AI bakal menggantik",
+        "kata_kunci": [
+          {
+            "kata": "menggantikan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar nggak ketinggalan!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini biar nggak ketinggalan!",
+        "kata_kunci": [
+          {
+            "kata": "Simpan video",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

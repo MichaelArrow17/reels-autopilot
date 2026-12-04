@@ -1,0 +1,201 @@
+{
+  "judul": "Pencipta ChatGPT Ketakutan Masa Depan Manusia, Kondisinya Sudah Parah",
+  "hook": "Bos OpenAI sendiri justru panik sama ciptaannya. Kok bisa?",
+  "angle": "Peringatan langsung dari pembuat AI tentang seberapa cepat teknologi ini mendahului kendali manusia.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bos OpenAI sendiri justru panik sama ciptaannya. Kok bisa? Kamu mungkin asyik pakai AI buat kerjaan sehari-hari. Tapi di balik layar, penciptanya malah ketakutan setengah mati. Perkembangannya udah kelewat batas dan mulai mendahului kendali manusia. Antara takjub sama kecanggihannya, kamu harus tahu batas aman sebelum semuanya kebablasan. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bos OpenAI sendiri justru panik sama ciptaannya. Kok bisa?",
+      "teks_layar": "Bos OpenAI Panik?",
+      "pose": "shrug",
+      "keyword": "panik",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused tech"
+    },
+    {
+      "id": 2,
+      "nama": "konflik_1",
+      "narasi": "Kamu mungkin asyik pakai AI buat kerjaan sehari-hari.",
+      "teks_layar": "Asyik Pakai AI",
+      "pose": "typing",
+      "keyword": "kerjaan",
+      "latar": "studio minimalis",
+      "image_query": "stickman working laptop"
+    },
+    {
+      "id": 3,
+      "nama": "konflik_2",
+      "narasi": "Tapi di balik layar, penciptanya malah ketakutan setengah mati.",
+      "teks_layar": "Pencipta Ketakutan",
+      "pose": "think",
+      "keyword": "ketakutan",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking worried"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Perkembangannya udah kelewat batas dan mulai mendahului kendali manusia.",
+      "teks_layar": "Kelewat Batas",
+      "pose": "point",
+      "keyword": "kendali",
+      "latar": "studio minimalis",
+      "image_query": "stickman warning screen"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Antara takjub sama kecanggihannya, kamu harus tahu batas aman sebelum semuanya kebablasan. Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman smiling follow"
+    }
+  ],
+  "caption": "Bos OpenAI aja ngeri, gimana kita? Simak pembahasannya biar nggak kebablasan pakai AI. Follow akun Po Chai buat update seputar AI lainnya!",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#OpenAI",
+    "#Teknologi",
+    "#MasaDepan"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan resmi petinggi OpenAI terkait kekhawatiran masa depan AI"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Pencipta ChatGPT Panik!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bos OpenAI sendiri justru panik sama ciptaannya. Kok bisa?",
+        "layout": "kinetic_title",
+        "judul_layar": "Bos OpenAI Panik?",
+        "subjudul": "Bos OpenAI sendiri justru panik sama ciptaannya. Kok bisa?",
+        "kata_kunci": [
+          {
+            "kata": "panik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik_1",
+        "narasi": "Kamu mungkin asyik pakai AI buat kerjaan sehari-hari.",
+        "layout": "bullets",
+        "judul_layar": "Asyik Pakai AI",
+        "subjudul": "Kamu mungkin asyik pakai AI buat kerjaan sehari-hari.",
+        "kata_kunci": [
+          {
+            "kata": "kerjaan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "konflik_2",
+        "narasi": "Tapi di balik layar, penciptanya malah ketakutan setengah mati.",
+        "layout": "bullets",
+        "judul_layar": "Pencipta Ketakutan",
+        "subjudul": "Tapi di balik layar, penciptanya malah ketakutan setengah mati.",
+        "kata_kunci": [
+          {
+            "kata": "ketakutan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Perkembangannya udah kelewat batas dan mulai mendahului kendali manusia.",
+        "layout": "bullets",
+        "judul_layar": "Kelewat Batas",
+        "subjudul": "Perkembangannya udah kelewat batas dan mulai mendahului kendali manusia.",
+        "kata_kunci": [
+          {
+            "kata": "kendali",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Antara takjub sama kecanggihannya, kamu harus tahu batas aman sebelum semuanya kebablasan. Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Antara takjub sama kecanggihannya, kamu harus tahu batas aman sebelum semuanya kebablasan.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kok bisa pencipta ChatGPT malah ketakutan sama ciptaannya sendiri?",
+      "isi": "Di balik keseruan kita pakai AI untuk kerjaan, perkembangannya ternyata sudah kelewat batas dan mulai mendahului kendali manusia.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, apakah AI bakal beneran lepas kendali suatu hari nanti?",
+      "hashtag": [
+        "#AITech",
+        "#OpenAI",
+        "#MasaDepanAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa bos OpenAI justru panik padahal AI sangat diandalkan?",
+      "isi": "Perkembangan teknologi kecerdasan buatan saat ini sudah melampaui batas dan mulai mendahului kontrol dari manusia.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Seberapa sering kamu pakai AI dalam aktivitas sehari-hari?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiAI",
+        "#ChatGPT",
+        "#FutureTech"
+      ]
+    },
+    {
+      "baris1": "Benarkah pencipta ChatGPT ketakutan setengah mati dengan kondisinya?",
+      "isi": "Di saat banyak orang asyik memakainya, kondisi di balik layar justru menunjukkan AI sudah mulai tidak terkendali.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Kira-kira apa batasan aman yang harus dibuat untuk AI?",
+      "hashtag": [
+        "#DuniaAI",
+        "#TeknologiMasaDepan",
+        "#OpenAIIndonesia",
+        "#TechNews"
+      ]
+    }
+  ],
+  "cover": "Pencipta ChatGPT Ketakutan Setengah Mati",
+  "komentar_pin": "Kira-kira sampai titik mana AI masih aman untuk kita gunakan? Tulis pendapatmu di bawah ya!",
+  "llm_provider": "gemini"
+}

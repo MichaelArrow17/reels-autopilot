@@ -599,6 +599,36 @@
       "tanggal": "2026-12-04",
       "angle": "Mematahkan ketakutan pekerja Indonesia bahwa AI bakal merampas semua lapangan kerja.",
       "slot": 5
+    },
+    {
+      "judul": "ChatGPT Bisa Kerja Sendiri!",
+      "tanggal": "2026-12-05",
+      "angle": "Fitur baru OpenAI bikin asisten AI makin otonom, tapi apakah pekerja kantoran bakal ketar-ketir?",
+      "slot": 1
+    },
+    {
+      "judul": "Pencipta ChatGPT Ketakutan Masa Depan Manusia, Kondisinya Sudah Parah",
+      "tanggal": "2026-12-05",
+      "angle": "Peringatan langsung dari pembuat AI tentang seberapa cepat teknologi ini mendahului kendali manusia.",
+      "slot": 2
+    },
+    {
+      "judul": "AI Ubah Dunia Kerja, Profesi Apa yang Paling Terdampak?",
+      "tanggal": "2026-12-05",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 3
+    },
+    {
+      "judul": "claude ai",
+      "tanggal": "2026-12-05",
+      "angle": "Membongkar keunggulan Claude AI dibanding ChatGPT yang sering dicari kreator Indonesia.",
+      "slot": 4
+    },
+    {
+      "judul": "Bikin Video AI Gratis",
+      "tanggal": "2026-12-05",
+      "angle": "Solusi praktis buat kreator faceless Indonesia yang mau bikin video sinematik pakai AI gratis.",
+      "slot": 5
     }
   ],
   "days": {
@@ -17722,7 +17752,7 @@
           "id": "2026-12-05-s1-f2bcce",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "OpenAI Hadirkan Dots untuk Pengguna ChatGPT Plus, Bisa Kerjakan Tugas Secara Mandiri",
+          "judul": "ChatGPT Bisa Kerja Sendiri!",
           "hook": "ChatGPT versi baru sekarang bisa kerja sendiri tanpa disuruh mulu!",
           "topic": {
             "rank": 1,
@@ -17754,8 +17784,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-05T06:01:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-05T06:01:22+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot1/script.json",
+          "caption": "Kalau AI makin otonom gini, posisi kita sebagai pekerja aman nggak ya?\nChatGPT versi baru sekarang punya fitur Dots yang bikin AI bisa jalanin tugas secara mandiri dari awal sampai selesai tanpa disuruh mulu.\nSimpan video ini biar nggak ketinggalan!\nMenurutmu, pekerjaan apa yang paling cepat tergeser sama AI mandiri?\n#ChatGPT #KecerdasanBuatan #MasaDepanKerja #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 26.4,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-05-s2-184da6",
@@ -17792,8 +17836,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-05T06:01:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-05T06:01:22+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot2/script.json",
+          "caption": "Kok bisa pencipta ChatGPT malah ketakutan sama ciptaannya sendiri?\nDi balik keseruan kita pakai AI untuk kerjaan, perkembangannya ternyata sudah kelewat batas dan mulai mendahului kendali manusia.\nFollow untuk part berikutnya.\nMenurutmu, apakah AI bakal beneran lepas kendali suatu hari nanti?\n#AITech #OpenAI #MasaDepanAI #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.466016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-05-s3-f38005",
@@ -17830,8 +17888,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-05T06:01:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-05T06:01:22+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot3/script.json",
+          "caption": "AI Ubah Dunia Kerja, Profesi Apa yang Paling Terdampak?\nBanyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Selalu cek tanggal, gelar, dan jumlah dari tautan resmi sebelum percaya.\nSimpan video ini.\nInformasi apa yang baru saja kamu cek kebenarannya hari ini?\n#LiterasiDigital #CekFakta #KecerdasanBuatan #DuniaKerja #FactCheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-05-s4-22e859",
@@ -17868,14 +17942,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-05T06:01:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-05T06:01:22+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot4/script.json",
+          "caption": "Kenapa Claude AI mendadak jadi perbincangan hangat?\nPerkembangan teknologi AI terus membawa perubahan besar dalam dunia penulisan dan kreativitas digital saat ini.\nKomentar jawaban\nBagaimana pengalamanmu menggunakan teknologi AI sejauh ini?\n#ClaudeAI #KreatorAI #PenulisIndonesia #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-05-s5-600e4f",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "bikin video ai",
+          "judul": "Bikin Video AI Gratis",
           "hook": "Cara gampang bikin video AI sendiri tanpa modal dan nggak ribet!",
           "topic": {
             "rank": 5,
@@ -17906,8 +17995,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-05T06:01:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-05T06:01:22+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-05/slot5/script.json",
+          "caption": "Mau bikin video cinematic tapi nggak jago ngedit dan nggak ada budget?\nCukup pakai tool AI gratisan untuk buat video berkualitas profesional dalam hitungan detik. Cukup ketik ide cerita dan biarkan AI yang mengurus sisanya tanpa ribet.\nFollow untuk part berikutnya.\nTool AI apa yang biasanya kamu pakai buat bikin konten?\n#bikinvideoai #aigratis #videocinematic #kontenreator #aiwriter",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.792,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-05T06:01:21+08:00",
@@ -17921,41 +18024,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-17",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Kenapa label konten AI itu penting",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-17",
-      "slot": 4,
-      "style": "kolase",
-      "judul": "chatgpt",
-      "reason": "rotasi setelah 4× penjelas"
-    },
-    {
-      "date": "2026-11-17",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "chatgpt ai agent",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-18",
-      "slot": 1,
-      "style": "kolase",
-      "judul": "Mengapa AI Tak Akan Pernah Bisa Berpikir Layaknya Manusia? - Mashable Indonesia",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
-    {
-      "date": "2026-11-18",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Kacamata AI Mulai Dilarang di Sekolah hingga Bioskop, Kenapa?",
-      "reason": "topik info"
-    },
     {
       "date": "2026-11-18",
       "slot": 3,
@@ -18479,6 +18547,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "AI Buka Peluang Kerja Baru",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "ChatGPT Bisa Kerja Sendiri!",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Pencipta ChatGPT Ketakutan Masa Depan Manusia, Kondisinya Sudah Parah",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": 3,
+      "style": "kolase",
+      "judul": "AI Ubah Dunia Kerja, Profesi Apa yang Paling Terdampak?",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": 4,
+      "style": "cerita",
+      "judul": "claude ai",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Bikin Video AI Gratis",
       "reason": "topik info"
     }
   ]

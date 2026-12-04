@@ -1,0 +1,416 @@
+[
+  {
+    "text": "ChatGPT versi baru sekarang",
+    "start": 0.0,
+    "end": 1.5286871192930787,
+    "words": [
+      {
+        "word": "ChatGPT",
+        "start": 0.237958,
+        "duration": 0.2689018998527247
+      },
+      {
+        "word": "versi",
+        "start": 0.5068598998527247,
+        "duration": 0.2957920898379972
+      },
+      {
+        "word": "baru",
+        "start": 0.8026519896907219,
+        "duration": 0.2689018998527247
+      },
+      {
+        "word": "sekarang",
+        "start": 1.0715538895434467,
+        "duration": 0.457133229749632
+      }
+    ]
+  },
+  {
+    "text": "bisa kerja sendiri tanpa",
+    "start": 1.5286871192930787,
+    "end": 2.8194162385861565,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 1.5286871192930787,
+        "duration": 0.2689018998527244
+      },
+      {
+        "word": "kerja",
+        "start": 1.797589019145803,
+        "duration": 0.2957920898379971
+      },
+      {
+        "word": "sendiri",
+        "start": 2.0933811089838,
+        "duration": 0.4302430397643593
+      },
+      {
+        "word": "tanpa",
+        "start": 2.5236241487481594,
+        "duration": 0.2957920898379971
+      }
+    ]
+  },
+  {
+    "text": "disuruh mulu!",
+    "start": 2.8194162385861565,
+    "end": 3.518561178203241,
+    "words": [
+      {
+        "word": "disuruh",
+        "start": 2.8194162385861565,
+        "duration": 0.43024303976435974
+      },
+      {
+        "word": "mulu!",
+        "start": 3.2496592783505163,
+        "duration": 0.26890189985272483
+      }
+    ]
+  },
+  {
+    "text": "Namanya fitur Dots, bikin",
+    "start": 3.518561178203241,
+    "end": 5.777390727540501,
+    "words": [
+      {
+        "word": "Namanya",
+        "start": 3.518561178203241,
+        "duration": 1.4790140397643596
+      },
+      {
+        "word": "fitur",
+        "start": 4.997575217967601,
+        "duration": 0.2957920898379971
+      },
+      {
+        "word": "Dots,",
+        "start": 5.293367307805598,
+        "duration": 0.18823132989690627
+      },
+      {
+        "word": "bikin",
+        "start": 5.481598637702504,
+        "duration": 0.2957920898379971
+      }
+    ]
+  },
+  {
+    "text": "AI bisa jalanin tugas",
+    "start": 5.777390727540501,
+    "end": 7.258465706921946,
+    "words": [
+      {
+        "word": "AI",
+        "start": 5.777390727540501,
+        "duration": 0.4861379499263627
+      },
+      {
+        "word": "bisa",
+        "start": 6.263528677466864,
+        "duration": 0.2689018998527253
+      },
+      {
+        "word": "jalanin",
+        "start": 6.532430577319589,
+        "duration": 0.43024303976435974
+      },
+      {
+        "word": "tugas",
+        "start": 6.962673617083949,
+        "duration": 0.2957920898379971
+      }
+    ]
+  },
+  {
+    "text": "secara mandiri dari awal",
+    "start": 7.258465706921946,
+    "end": 8.62986539617084,
+    "words": [
+      {
+        "word": "secara",
+        "start": 7.258465706921946,
+        "duration": 0.40335284977908614
+      },
+      {
+        "word": "mandiri",
+        "start": 7.661818556701032,
+        "duration": 0.43024303976435974
+      },
+      {
+        "word": "dari",
+        "start": 8.092061596465392,
+        "duration": 0.2689018998527253
+      },
+      {
+        "word": "awal",
+        "start": 8.360963496318117,
+        "duration": 0.2689018998527235
+      }
+    ]
+  },
+  {
+    "text": "sampai selesai.",
+    "start": 8.62986539617084,
+    "end": 9.382790715758471,
+    "words": [
+      {
+        "word": "sampai",
+        "start": 8.62986539617084,
+        "duration": 0.3226822798232707
+      },
+      {
+        "word": "selesai.",
+        "start": 8.952547675994111,
+        "duration": 0.43024303976435974
+      }
+    ]
+  },
+  {
+    "text": "Kalau AI makin otonom",
+    "start": 9.382790715758471,
+    "end": 11.551865695139917,
+    "words": [
+      {
+        "word": "Kalau",
+        "start": 9.382790715758471,
+        "duration": 1.335479089837996
+      },
+      {
+        "word": "AI",
+        "start": 10.718269805596467,
+        "duration": 0.13445094992636442
+      },
+      {
+        "word": "makin",
+        "start": 10.852720755522832,
+        "duration": 0.2957920898379953
+      },
+      {
+        "word": "otonom",
+        "start": 11.148512845360827,
+        "duration": 0.4033528497790897
+      }
+    ]
+  },
+  {
+    "text": "gini, posisi kita sebagai",
+    "start": 11.551865695139917,
+    "end": 13.399119384388811,
+    "words": [
+      {
+        "word": "gini,",
+        "start": 11.551865695139917,
+        "duration": 0.2689018998527253
+      },
+      {
+        "word": "posisi",
+        "start": 11.820767594992642,
+        "duration": 0.8792068497790844
+      },
+      {
+        "word": "kita",
+        "start": 12.699974444771726,
+        "duration": 0.2689018998527253
+      },
+      {
+        "word": "sebagai",
+        "start": 12.968876344624451,
+        "duration": 0.43024303976435974
+      }
+    ]
+  },
+  {
+    "text": "pekerja aman nggak ya?",
+    "start": 13.399119384388811,
+    "end": 14.447836793814439,
+    "words": [
+      {
+        "word": "pekerja",
+        "start": 13.399119384388811,
+        "duration": 0.43024303976435974
+      },
+      {
+        "word": "aman",
+        "start": 13.829362424153171,
+        "duration": 0.2689018998527253
+      },
+      {
+        "word": "nggak",
+        "start": 14.098264324005896,
+        "duration": 0.21512151988218164
+      },
+      {
+        "word": "ya?",
+        "start": 14.313385843888078,
+        "duration": 0.13445094992636086
+      }
+    ]
+  },
+  {
+    "text": "Tenang, AI bukan mau",
+    "start": 14.447836793814439,
+    "end": 16.8454572533137,
+    "words": [
+      {
+        "word": "Tenang,",
+        "start": 14.447836793814439,
+        "duration": 1.4043492798232684
+      },
+      {
+        "word": "AI",
+        "start": 15.852186073637707,
+        "duration": 0.5361379499263634
+      },
+      {
+        "word": "bukan",
+        "start": 16.38832402356407,
+        "duration": 0.2957920898379953
+      },
+      {
+        "word": "mau",
+        "start": 16.684116113402066,
+        "duration": 0.16134113991163446
+      }
+    ]
+  },
+  {
+    "text": "menggantikan kamu.",
+    "start": 16.8454572533137,
+    "end": 17.759723712812967,
+    "words": [
+      {
+        "word": "menggantikan",
+        "start": 16.8454572533137,
+        "duration": 0.6453645596465414
+      },
+      {
+        "word": "kamu.",
+        "start": 17.49082181296024,
+        "duration": 0.2689018998527253
+      }
+    ]
+  },
+  {
+    "text": "Tapi ingat, pekerja yang",
+    "start": 17.759723712812967,
+    "end": 20.47039207216495,
+    "words": [
+      {
+        "word": "Tapi",
+        "start": 17.759723712812967,
+        "duration": 1.313859899852723
+      },
+      {
+        "word": "ingat,",
+        "start": 19.07358361266569,
+        "duration": 0.2957920898379953
+      },
+      {
+        "word": "pekerja",
+        "start": 19.369375702503685,
+        "duration": 0.9127850397643584
+      },
+      {
+        "word": "yang",
+        "start": 20.282160742268044,
+        "duration": 0.18823132989690805
+      }
+    ]
+  },
+  {
+    "text": "pakai AI bakal menggantikan",
+    "start": 20.47039207216495,
+    "end": 21.841791761413848,
+    "words": [
+      {
+        "word": "pakai",
+        "start": 20.47039207216495,
+        "duration": 0.2957920898379989
+      },
+      {
+        "word": "AI",
+        "start": 20.76618416200295,
+        "duration": 0.13445094992636086
+      },
+      {
+        "word": "bakal",
+        "start": 20.90063511192931,
+        "duration": 0.2957920898379989
+      },
+      {
+        "word": "menggantikan",
+        "start": 21.19642720176731,
+        "duration": 0.6453645596465378
+      }
+    ]
+  },
+  {
+    "text": "yang nggak pakai.",
+    "start": 21.841791761413848,
+    "end": 23.580103701030932,
+    "words": [
+      {
+        "word": "yang",
+        "start": 21.841791761413848,
+        "duration": 0.18823132989690805
+      },
+      {
+        "word": "nggak",
+        "start": 22.030023091310756,
+        "duration": 0.2151215198821781
+      },
+      {
+        "word": "pakai.",
+        "start": 22.245144611192934,
+        "duration": 1.334959089837998
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini biar",
+    "start": 23.580103701030932,
+    "end": 24.62882111045656,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 23.580103701030932,
+        "duration": 0.3226822798232689
+      },
+      {
+        "word": "video",
+        "start": 23.9027859808542,
+        "duration": 0.2957920898379989
+      },
+      {
+        "word": "ini",
+        "start": 24.1985780706922,
+        "duration": 0.24201170986745169
+      },
+      {
+        "word": "biar",
+        "start": 24.44058978055965,
+        "duration": 0.18823132989690805
+      }
+    ]
+  },
+  {
+    "text": "nggak ketinggalan!",
+    "start": 24.62882111045656,
+    "end": 25.462417,
+    "words": [
+      {
+        "word": "nggak",
+        "start": 24.62882111045656,
+        "duration": 0.2151215198821781
+      },
+      {
+        "word": "ketinggalan!",
+        "start": 24.843942630338738,
+        "duration": 0.6184743696612607
+      }
+    ]
+  }
+]

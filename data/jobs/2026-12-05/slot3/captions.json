@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "AI Ubah Dunia Kerja, Profesi Apa yang Paling Terdampak?",
+      "isi": "Banyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Selalu cek tanggal, gelar, dan jumlah dari tautan resmi sebelum percaya.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Informasi apa yang baru saja kamu cek kebenarannya hari ini?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#KecerdasanBuatan",
+        "#DuniaKerja",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Benarkah video profil AI bisa dibuat tanpa sumber asli?",
+      "isi": "Tanpa tautan resmi atau sumber yang jelas, jangan langsung percaya informasi skandal, mundur jabatan, atau kabar duka yang beredar.",
+      "cta": "Komentar jawaban.",
+      "pertanyaan": "Pernahkah kamu hampir percaya berita palsu buatan AI?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#AntiHoaks",
+        "#KecerdasanBuatan",
+        "#EdukasiAI",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara mengenali informasi AI yang tidak berdasar?",
+      "isi": "Sumber yang kosong pada video profil terkenal adalah tanda untuk mempertanyakan setiap tanggal, gelar, dan jumlah yang disebutkan.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Mana yang lebih sering kamu temui: berita tanpa sumber atau data fiktif?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#PendidikanAI",
+        "#Teknologi",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Awas Hoaks Profil AI",
+  "komentar_pin": "Tulis di komentar informasi apa yang mau kamu cek kebenarannya!",
+  "llm_provider": "gemini"
+}

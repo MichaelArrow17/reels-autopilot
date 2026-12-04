@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kalau AI makin otonom gini, posisi kita sebagai pekerja aman nggak ya?",
+      "isi": "ChatGPT versi baru sekarang punya fitur Dots yang bikin AI bisa jalanin tugas secara mandiri dari awal sampai selesai tanpa disuruh mulu.",
+      "cta": "Simpan video ini biar nggak ketinggalan!",
+      "pertanyaan": "Menurutmu, pekerjaan apa yang paling cepat tergeser sama AI mandiri?",
+      "hashtag": [
+        "#ChatGPT",
+        "#KecerdasanBuatan",
+        "#MasaDepanKerja",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Beneran bisa kerja sendiri tanpa disuruh mulu?",
+      "isi": "Lewat fitur Dots, ChatGPT sekarang bisa menyelesaikan tugas secara mandiri dari awal sampai tuntas tanpa perlu diarahin terus.",
+      "cta": "Simpan video ini biar nggak ketinggalan!",
+      "pertanyaan": "Udah siap belum buat kolaborasi bareng AI yang makin otonom?",
+      "hashtag": [
+        "#AIIndonesia",
+        "#TeknologiTerbaru",
+        "#Productivity",
+        "#KreatorAI"
+      ]
+    },
+    {
+      "baris1": "Gimana kalau ChatGPT bisa jalanin tugas secara mandiri?",
+      "isi": "Fitur Dots di versi terbaru bikin AI sanggup bekerja sendiri dari awal hingga selesai tanpa harus dikasih instruksi terus-menerus.",
+      "cta": "Simpan video ini biar nggak ketinggalan!",
+      "pertanyaan": "Kira-kira fitur baru ini bakal ngebantu atau malah bikin saingan kerja makin ketat?",
+      "hashtag": [
+        "#ChatGPTDots",
+        "#DuniaKerja",
+        "#TipsAI",
+        "#FutureOfWork"
+      ]
+    }
+  ],
+  "cover": "ChatGPT Bisa Kerja Sendiri!",
+  "komentar_pin": "Pekerja yang pakai AI bakal menggantikan yang nggak pakai. Kalau kamu, udah mulai pakai AI belum di pekerjaan sehari-hari?",
+  "llm_provider": "gemini"
+}

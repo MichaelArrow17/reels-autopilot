@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau bikin video cinematic tapi nggak jago ngedit dan nggak ada budget?",
+      "isi": "Cukup pakai tool AI gratisan untuk buat video berkualitas profesional dalam hitungan detik. Cukup ketik ide cerita dan biarkan AI yang mengurus sisanya tanpa ribet.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Tool AI apa yang biasanya kamu pakai buat bikin konten?",
+      "hashtag": [
+        "#bikinvideoai",
+        "#aigratis",
+        "#videocinematic",
+        "#kontenreator",
+        "#aiwriter"
+      ]
+    },
+    {
+      "baris1": "Beneran bisa bikin video cinematic tanpa sewa studio mahal?",
+      "isi": "Cukup pakai tool AI gratisan dan ketik ide cerita, hasil videonya langsung kelihatan profesional. Semua orang bisa bikin video keren dalam hitungan detik tanpa ribet.",
+      "cta": "Simpan video ini supaya nggak lupa caranya.",
+      "pertanyaan": "Apa ide cerita pertama yang mau kamu buat jadi video?",
+      "hashtag": [
+        "#videoai",
+        "#tutorialai",
+        "#editvideomudah",
+        "#kontenpemula",
+        "#aitools"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya bikin video keren dalam hitungan detik tanpa jago ngedit?",
+      "isi": "Kamu tinggal ketik ide cerita di tool AI gratisan dan biarkan AI yang urus sisanya. Hasilnya bisa langsung setara dengan video profesional buatan studio mahal.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Bagian mana dari pembuatan video yang paling bikin kamu malas?",
+      "hashtag": [
+        "#buatvideo",
+        "#aigenerator",
+        "#tipskonten",
+        "#videokece",
+        "#contentcreator"
+      ]
+    }
+  ],
+  "cover": "Bikin Video AI Tanpa Ribet",
+  "komentar_pin": "Mau tahu tool AI gratis apa saja yang bisa dipakai? Cek video ini sampai habis dan follow akun Po Chai ya!",
+  "llm_provider": "gemini"
+}

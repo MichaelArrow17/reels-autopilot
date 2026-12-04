@@ -1,0 +1,201 @@
+{
+  "judul": "Bikin Video AI Gratis",
+  "hook": "Bikin video cinematic sekarang nggak perlu jago ngedit atau sewa studio mahal.",
+  "angle": "Solusi praktis buat kreator faceless Indonesia yang mau bikin video sinematik pakai AI gratis.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bikin video cinematic sekarang nggak perlu jago ngedit atau sewa studio mahal. Cukup pakai tool AI gratisan, hasilnya udah kayak video profesional. Kamu tinggal ketik ide cerita, biar AI yang urus sisanya. Nggak pakai ribet, semua bisa bikin video keren dalam hitungan detik. Mulai bikin konten pertamamu hari ini pakai trik simpel ini. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bikin video cinematic sekarang nggak perlu jago ngedit atau sewa studio mahal.",
+      "teks_layar": "Bikin Video AI Tanpa Modal!",
+      "pose": "shrug",
+      "keyword": "sinematik",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused editing software"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Cukup pakai tool AI gratisan, hasilnya udah kayak video profesional.",
+      "teks_layar": "Tool AI Gratisan",
+      "pose": "point",
+      "keyword": "gratisan",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at AI logo"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Kamu tinggal ketik ide cerita, biar AI yang urus sisanya.",
+      "teks_layar": "Ketik Ide, AI Bekerja",
+      "pose": "typing",
+      "keyword": "ide cerita",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Nggak pakai ribet, semua bisa bikin video keren dalam hitungan detik.",
+      "teks_layar": "Video Keren Cepat",
+      "pose": "cheer",
+      "keyword": "hitungan detik",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Mulai bikin konten pertamamu hari ini pakai trik simpel ini. Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at follow button"
+    }
+  ],
+  "caption": "Mau bikin video AI sinematik tanpa modal? Gampang banget! Simpan video ini dan mulai bikin kontenmu.",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#VideoAI",
+    "#TipsKonten",
+    "#AIGratis",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tools pembuat video AI gratis yang populer saat ini"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Video AI Gratis Tanpa Ribet!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bikin video cinematic sekarang nggak perlu jago ngedit atau sewa studio mahal.",
+        "layout": "kinetic_title",
+        "judul_layar": "Bikin Video AI Tanpa Modal!",
+        "subjudul": "Bikin video cinematic sekarang nggak perlu jago ngedit atau sewa studio mahal.",
+        "kata_kunci": [
+          {
+            "kata": "sinematik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Cukup pakai tool AI gratisan, hasilnya udah kayak video profesional.",
+        "layout": "bullets",
+        "judul_layar": "Tool AI Gratisan",
+        "subjudul": "Cukup pakai tool AI gratisan, hasilnya udah kayak video profesional.",
+        "kata_kunci": [
+          {
+            "kata": "gratisan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Kamu tinggal ketik ide cerita, biar AI yang urus sisanya.",
+        "layout": "bullets",
+        "judul_layar": "Ketik Ide, AI Bekerja",
+        "subjudul": "Kamu tinggal ketik ide cerita, biar AI yang urus sisanya.",
+        "kata_kunci": [
+          {
+            "kata": "ide cerita",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Nggak pakai ribet, semua bisa bikin video keren dalam hitungan detik.",
+        "layout": "bullets",
+        "judul_layar": "Video Keren Cepat",
+        "subjudul": "Nggak pakai ribet, semua bisa bikin video keren dalam hitungan detik.",
+        "kata_kunci": [
+          {
+            "kata": "hitungan detik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Mulai bikin konten pertamamu hari ini pakai trik simpel ini. Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Mulai bikin konten pertamamu hari ini pakai trik simpel ini. Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa Claude AI mendadak jadi perbincangan hangat?",
+      "isi": "Perkembangan teknologi AI terus membawa perubahan besar dalam dunia penulisan dan kreativitas digital saat ini.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Bagaimana pengalamanmu menggunakan teknologi AI sejauh ini?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#KreatorAI",
+        "#PenulisIndonesia",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Masa Depan Claude AI",
+  "komentar_pin": "Bagikan pendapatmu tentang perkembangan AI di kolom komentar ya!",
+  "llm_provider": "gemini"
+}
