@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Beneran, ChatGPT sekarang resmi lebih ramai dari Instagram?",
+      "isi": "Riset trafik nunjukin kunjungan situs ChatGPT udah nyalip raksasa medsos. Internet sekarang jadi tempat utama buat konsultasi.",
+      "cta": "Follow buat tahu info seru lainnya.",
+      "pertanyaan": "Kamu tim sosialisasi atau tim nanya AI?",
+      "hashtag": [
+        "#ChatGPT",
+        "#Instagram",
+        "#TrenTeknologi",
+        "#KecerdasanBuatan",
+        "#AITrends"
+      ]
+    },
+    {
+      "baris1": "Kunjungan situs ChatGPT udah nyalip raksasa medsos?",
+      "isi": "Kebiasaan nyari hiburan di feeds pelan-pelan mulai geser. Internet sekarang jadi tempat utama buat konsultasi.",
+      "cta": "Komentar jawaban kamu di bawah.",
+      "pertanyaan": "Lebih sering buka medsos atau nanya AI?",
+      "hashtag": [
+        "#ChatGPTvsInstagram",
+        "#TeknologiTerbaru",
+        "#PerubahanDigital",
+        "#OpenAI",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Internet sekarang jadi tempat utama buat konsultasi?",
+      "isi": "Riset trafik nunjukin kunjungan situs ChatGPT udah nyalip raksasa medsos yang biasa dipakai buat nyari hiburan.",
+      "cta": "Simpan video ini buat dibaca nanti.",
+      "pertanyaan": "Kira-kira apa penyebab utama orang beralih ke AI?",
+      "hashtag": [
+        "#FaktaUnik",
+        "#PerilakuDigital",
+        "#DuniaMaya",
+        "#TeknologiAI",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "ChatGPT Salip Instagram!",
+  "komentar_pin": "Kamu tim sosialisasi lewat feeds atau tim nanya AI? Jawab di sini ya!",
+  "llm_provider": "gemini"
+}

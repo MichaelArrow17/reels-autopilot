@@ -1,0 +1,42 @@
+[
+  {
+    "query": "teacher desk paperwork vintage archive",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_1_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_1_cut.png"
+  },
+  {
+    "query": "Indonesian research laboratory archive",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_2.jpg",
+    "license": "Public domain",
+    "author": "U.S. Army Research Laboratory",
+    "source_url": "File:Vanderbilt University professors visit Army Research Laboratory (25820666677).jpg",
+    "attribution": "U.S. Army Research Laboratory / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_2_cut.png"
+  },
+  {
+    "query": "rural school indonesia old photo",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_3.jpg",
+    "license": "Public domain",
+    "author": "Queensland State Archives from Runcorn, Queensland, Australia",
+    "source_url": "File:BRISBANE-New Farm from Galloways Hill 1909 A554 (44789053364).jpg",
+    "attribution": "Queensland State Archives from Runcorn, Queensland, Australia / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_3_cut.png"
+  },
+  {
+    "query": "vintage typewriter paper texture",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_4_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/cutout_4_cut.png"
+  }
+]

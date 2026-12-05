@@ -1,0 +1,202 @@
+{
+  "judul": "Meta Batasi Jangkauan Konten AI Tanpa Label di Instagram",
+  "hook": "Awas! Postingan AI tanpa label ini bakal tenggelam di IG.",
+  "angle": "Algoritma Instagram makin ketat ke konten AI, jangan sampai views kamu anjlok karena malas centang label.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Awas! Postingan AI tanpa label ini bakal tenggelam di IG. Kamu upload karya keren buatan AI tanpa tanda apa-apa. Tiba-tiba jangkauan turun drastis karena Meta mendeteksi konten tanpa label. Padahal gampang banget tinggal aktifkan label AI di pengaturan postingan. Jangan sampai akun kamu kena batasi algoritma ya. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Awas! Postingan AI tanpa label ini bakal tenggelam di IG.",
+      "teks_layar": "POSTINGAN AI TENGGELAM DI IG?",
+      "pose": "idle",
+      "keyword": "tenggelam",
+      "latar": "studio",
+      "image_query": "stickman looking worried at smartphone"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Kamu upload karya keren buatan AI tanpa tanda apa-apa.",
+      "teks_layar": "UPLOAD TANPA LABEL",
+      "pose": "typing",
+      "keyword": "tanpa tanda",
+      "latar": "studio",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Tiba-tiba jangkauan turun drastis karena Meta mendeteksi konten tanpa label.",
+      "teks_layar": "JANGKAUAN TURUN",
+      "pose": "shrug",
+      "keyword": "turun drastis",
+      "latar": "studio",
+      "image_query": "stickman shrugging with downward chart"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Padahal gampang banget tinggal aktifkan label AI di pengaturan postingan.",
+      "teks_layar": "AKTIFKAN LABEL AI",
+      "pose": "point",
+      "keyword": "pengaturan",
+      "latar": "studio",
+      "image_query": "stickman pointing at settings menu"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Jangan sampai akun kamu kena batasi algoritma ya. Follow buat part dua.",
+      "teks_layar": "FOLLOW BUAT PART 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio",
+      "image_query": "stickman celebrating"
+    }
+  ],
+  "caption": "Jangan sepelekan label AI di Instagram kalau tidak mau jangkauan akun kamu anjlok! Simpan dan bagikan video ini ke teman kreator lainnya.",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#InstagramTips",
+    "#AlgoritmaIG",
+    "#KontenAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Bagaimana cara Meta mendeteksi konten AI yang tidak diberi label?",
+    "Apakah sanksinya hanya penurunan jangkauan?"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Awas! Postingan AI Tanpa Label Tenggelam di IG",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Awas! Postingan AI tanpa label ini bakal tenggelam di IG.",
+        "layout": "kinetic_title",
+        "judul_layar": "POSTINGAN AI TENGGELAM DI IG?",
+        "subjudul": "Awas! Postingan AI tanpa label ini bakal tenggelam di IG.",
+        "kata_kunci": [
+          {
+            "kata": "tenggelam",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Kamu upload karya keren buatan AI tanpa tanda apa-apa.",
+        "layout": "bullets",
+        "judul_layar": "UPLOAD TANPA LABEL",
+        "subjudul": "Kamu upload karya keren buatan AI tanpa tanda apa-apa.",
+        "kata_kunci": [
+          {
+            "kata": "tanpa tanda",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Tiba-tiba jangkauan turun drastis karena Meta mendeteksi konten tanpa label.",
+        "layout": "bullets",
+        "judul_layar": "JANGKAUAN TURUN",
+        "subjudul": "Tiba-tiba jangkauan turun drastis karena Meta mendeteksi konten tanpa label.",
+        "kata_kunci": [
+          {
+            "kata": "turun drastis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Padahal gampang banget tinggal aktifkan label AI di pengaturan postingan.",
+        "layout": "bullets",
+        "judul_layar": "AKTIFKAN LABEL AI",
+        "subjudul": "Padahal gampang banget tinggal aktifkan label AI di pengaturan postingan.",
+        "kata_kunci": [
+          {
+            "kata": "pengaturan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Jangan sampai akun kamu kena batasi algoritma ya. Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "FOLLOW BUAT PART 2",
+        "subjudul": "Jangan sampai akun kamu kena batasi algoritma ya. Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

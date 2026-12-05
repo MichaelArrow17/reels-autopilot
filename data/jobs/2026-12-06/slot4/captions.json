@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana inovasi BRIN bisa membantu beban kerja guru di sekolah?",
+      "isi": "BRIN mengembangkan asisten berbasis AI untuk meringankan tugas administratif guru. Sisi lain dari teknologi ini bisa kamu temukan dalam video.",
+      "cta": "Tulis jawabanmu di kolom komentar.",
+      "pertanyaan": "Menurutmu, apakah AI bisa sepenuhnya menggantikan peran administratif guru?",
+      "hashtag": [
+        "#InovasiBRIN",
+        "#AsistenGuruAI",
+        "#PendidikanIndonesia",
+        "#AIforEducation"
+      ]
+    },
+    {
+      "baris1": "Apa sebenarnya fungsi asisten guru AI buatan BRIN?",
+      "isi": "Teknologi ini hadir untuk mengatasi beban kerja yang sering dikeluhkan para pengajar. Penjelasan lengkapnya ada di video.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Bagaimana tanggapanmu soal penggunaan AI di dunia pendidikan kita?",
+      "hashtag": [
+        "#TeknologiPendidikan",
+        "#GuruIndonesia",
+        "#BRIN",
+        "#EdTech"
+      ]
+    },
+    {
+      "baris1": "Benarkah beban guru bisa berkurang dengan bantuan AI dari BRIN?",
+      "isi": "Inovasi terbaru ini diciptakan khusus untuk menjawab tantangan beban kerja tenaga pendidik. Simak detailnya di video.",
+      "cta": "Simpan video ini untuk nanti.",
+      "pertanyaan": "Apa tantangan terbesar guru saat ini menurut pandanganmu?",
+      "hashtag": [
+        "#InovasiAnakBangsa",
+        "#AIIndonesia",
+        "#Pendidik",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Asisten Guru AI Buatan BRIN",
+  "komentar_pin": "Gimana menurutmu soal inovasi AI dari BRIN ini? Tulis pendapatmu di bawah ya!",
+  "llm_provider": "gemini"
+}

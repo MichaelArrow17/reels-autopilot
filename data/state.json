@@ -629,6 +629,36 @@
       "tanggal": "2026-12-05",
       "angle": "Solusi praktis buat kreator faceless Indonesia yang mau bikin video sinematik pakai AI gratis.",
       "slot": 5
+    },
+    {
+      "judul": "Royalti YouTube AI",
+      "tanggal": "2026-12-06",
+      "angle": "Kreator musik AI harus tahu aturan baru YouTube ini sebelum bikin lagu pakai Suno atau Udio.",
+      "slot": 1
+    },
+    {
+      "judul": "Meta Batasi Jangkauan Konten AI Tanpa Label di Instagram",
+      "tanggal": "2026-12-06",
+      "angle": "Algoritma Instagram makin ketat ke konten AI, jangan sampai views kamu anjlok karena malas centang label.",
+      "slot": 2
+    },
+    {
+      "judul": "ChatGPT Salip Instagram",
+      "tanggal": "2026-12-06",
+      "angle": "Orang-orang sekarang lebih pilih nanya AI daripada buka medsos buat scrooler.",
+      "slot": 3
+    },
+    {
+      "judul": "Asisten Guru AI Buatan BRIN",
+      "tanggal": "2026-12-06",
+      "angle": "Inovasi asisten kecerdasan buatan dari lembaga riset untuk mendukung tugas pendidik.",
+      "slot": 4
+    },
+    {
+      "judul": "Bill Gates Warning Soal Serangan Siber AI",
+      "tanggal": "2026-12-06",
+      "angle": "Kejahatan siber makin canggih di era AI, kita harus lebih mawas diri dengan data pribadi.",
+      "slot": 5
     }
   ],
   "days": {
@@ -18349,7 +18379,7 @@
           "id": "2026-12-06-s1-a19fe3",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "YouTube Hentikan Pembayaran Royalti Langganan Untuk Musik Buatan AI",
+          "judul": "Royalti YouTube AI",
           "hook": "Musisi AI gigit jari! YouTube resmi stop bayar royalti langganan?",
           "topic": {
             "rank": 1,
@@ -18381,8 +18411,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-06T06:01:46+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-06T06:01:46+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 74)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot1/script.json",
+          "caption": "Bagaimana cara kerja royalti YouTube untuk konten AI?\nSistem royalti YouTube untuk konten AI masih menjadi topik hangat bagi para kreator digital saat ini.\nKomentar jawaban\nMenurutmu, apakah konten AI layak mendapatkan royalti yang sama?\n#RoyaltiYouTube #KontenAI #KreatorDigital #AIContent",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-06-s2-d2fe41",
@@ -18420,14 +18465,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-06T06:01:46+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-06T06:01:46+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot2/script.json",
+          "caption": "Kok jangkauan postingan AI di Instagram bisa turun drastis?\nMeta mendeteksi dan menenggelamkan konten AI tanpa label. Padahal gampang banget tinggal aktifkan label AI di pengaturan.\nFollow untuk part berikutnya.\nPernah ngalaman postinganmu sepi tiba-tiba juga?\n#KreatorAI #AlgoritmaInstagram #TipsInstagram #AIIndonesia #contentcreator",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.8,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-06-s3-0e0d66",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "ChatGPT Salip Instagram dalam Daftar Situs Teramai Dunia",
+          "judul": "ChatGPT Salip Instagram",
           "hook": "Gila! ChatGPT sekarang resmi lebih ramai dari Instagram.",
           "topic": {
             "rank": 3,
@@ -18459,14 +18518,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-06T06:01:46+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-06T06:01:46+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot3/script.json",
+          "caption": "Beneran, ChatGPT sekarang resmi lebih ramai dari Instagram?\nRiset trafik nunjukin kunjungan situs ChatGPT udah nyalip raksasa medsos. Internet sekarang jadi tempat utama buat konsultasi.\nFollow buat tahu info seru lainnya.\nKamu tim sosialisasi atau tim nanya AI?\n#ChatGPT #Instagram #TrenTeknologi #KecerdasanBuatan #AITrends",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 28.8,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-06-s4-f37103",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "Asisten Guru AI Buatan BRIN untuk Bantu Pendidik",
+          "judul": "Asisten Guru AI Buatan BRIN",
           "hook": "Guru-guru wajib tahu! BRIN bikin asisten AI khusus pendidik Indonesia.",
           "topic": {
             "rank": 4,
@@ -18498,14 +18571,36 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-06T06:01:46+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-06T06:01:46+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 4× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot4/script.json",
+          "caption": "Bagaimana inovasi BRIN bisa membantu beban kerja guru di sekolah?\nBRIN mengembangkan asisten berbasis AI untuk meringankan tugas administratif guru. Sisi lain dari teknologi ini bisa kamu temukan dalam video.\nTulis jawabanmu di kolom komentar.\nMenurutmu, apakah AI bisa sepenuhnya menggantikan peran administratif guru?\n#InovasiBRIN #AsistenGuruAI #PendidikanIndonesia #AIforEducation\n\nFoto: U.S. Army Research Laboratory / Wikimedia Commons (Public domain) · Queensland State Archives from Runcorn, Queensland, Australia / Wikimedia Commons (Public domain)",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 3.96,
+            "errors": []
+          },
+          "credits": "Foto: U.S. Army Research Laboratory / Wikimedia Commons (Public domain) · Queensland State Archives from Runcorn, Queensland, Australia / Wikimedia Commons (Public domain)",
+          "klaim": [
+            {
+              "teks": "Badan Riset dan Inovasi Nasional mengembangkan asisten berbasis kecerdasan buatan untuk membantu pendidik",
+              "sumber_url": "https://www.brin.go.id",
+              "sumber_nama": "BRIN"
+            }
+          ]
         },
         {
           "id": "2026-12-06-s5-5be5d0",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Bill Gates Bicara Potensi Serangan Siber Makin Masif Berbasis AI",
+          "judul": "Bill Gates Warning Soal Serangan Siber AI",
           "hook": "Bill Gates kasih warning keras: AI bisa jadi senjata hacker paling berbahaya!",
           "topic": {
             "rank": 5,
@@ -18537,8 +18632,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-06T06:01:46+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-06T06:01:46+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-06/slot5/script.json",
+          "caption": "Pernah klik link sembarangan tanpa curiga di HP?\nBill Gates memberikan peringatan keras bahwa AI kini bisa membuat serangan siber jauh lebih masif dan otomatis. Hacker bahkan dapat menjebol akun dalam hitungan detik tanpa ketahuan.\nSimpan video ini supaya data pribadimu tetap aman.\nPernah hampir tertipu link palsu juga?\n#KeamananSiber #BillGates #EdukasiAI #TipsDigital #CyberSecurity",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 25.32,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-06T06:01:46+08:00",
@@ -18552,41 +18661,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-18",
-      "slot": 3,
-      "style": "cerita",
-      "judul": "Apa itu TTS dan kenapa suaranya makin natural",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-11-18",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "chatgpt plus free",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-18",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "chatgpt plus gratis",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-19",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Ini Cara Teknologi Jaga Operasional Masjid Nabawi 24 Jam",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-20",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Kenali Deepfake: Cara Mudah Deteksi Video Palsu AI",
-      "reason": "topik info"
-    },
     {
       "date": "2026-11-20",
       "slot": 2,
@@ -19110,6 +19184,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Bikin Video AI Gratis",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "Royalti YouTube AI",
+      "reason": "keragaman batch (dari penjelas, yakin 74)"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Meta Batasi Jangkauan Konten AI Tanpa Label di Instagram",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "ChatGPT Salip Instagram",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": 4,
+      "style": "kolase",
+      "judul": "Asisten Guru AI Buatan BRIN",
+      "reason": "rotasi setelah 4× penjelas"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Bill Gates Warning Soal Serangan Siber AI",
       "reason": "topik info"
     }
   ]

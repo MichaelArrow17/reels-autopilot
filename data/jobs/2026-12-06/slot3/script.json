@@ -1,0 +1,227 @@
+{
+  "judul": "ChatGPT Salip Instagram",
+  "hook": "Gila! ChatGPT sekarang resmi lebih ramai dari Instagram.",
+  "angle": "Orang-orang sekarang lebih pilih nanya AI daripada buka medsos buat scrooler.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Gila! ChatGPT sekarang resmi lebih ramai dari Instagram. Kamu mungkin sering buka feeds buat nyari hiburan. Tapi kebiasaan itu pelan-pelan mulai geser. Riset trafik nunjukin kunjungan situs ChatGPT udah nyalip raksasa medsos. Bukan cuma buat ngerjain tugas, internet sekarang jadi tempat utama buat konsultasi. Kamu tim sosialisasi atau tim nanya AI? Follow buat tahu info seru lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Gila! ChatGPT sekarang resmi lebih ramai dari Instagram.",
+      "teks_layar": "ChatGPT SALIP INSTAGRAM!",
+      "pose": "shrug",
+      "keyword": "ChatGPT",
+      "latar": "studio minimalis",
+      "image_query": "stickman shocked looking at smartphone"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Kamu mungkin sering buka feeds buat nyari hiburan.",
+      "teks_layar": "Buka Feeds Terus",
+      "pose": "walk",
+      "keyword": "feeds",
+      "latar": "studio minimalis",
+      "image_query": "stickman scrolling phone bored"
+    },
+    {
+      "id": 3,
+      "nama": "perubahan",
+      "narasi": "Tapi kebiasaan itu pelan-pelan mulai geser. Riset trafik nunjukin kunjungan situs ChatGPT udah nyalip raksasa medsos.",
+      "teks_layar": "Trafik ChatGPT Nyalip",
+      "pose": "point",
+      "keyword": "nyalip",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at big growth chart"
+    },
+    {
+      "id": 4,
+      "nama": "analisis",
+      "narasi": "Bukan cuma buat ngerjain tugas, internet sekarang jadi tempat utama buat konsultasi.",
+      "teks_layar": "Tempat Konsultasi",
+      "pose": "think",
+      "keyword": "konsultasi",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking with glowing lightbulb"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Kamu tim sosialisasi atau tim nanya AI? Follow buat tahu info seru lainnya.",
+      "teks_layar": "Follow Buat Info Lainnya",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman smiling waving"
+    }
+  ],
+  "caption": "Internet beneran berubah drastis! Kamu udah jarang buka medsos juga belum?",
+  "cta": "Follow buat tahu info seru lainnya.",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#Instagram",
+    "#Teknologi",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Data platform analitik apa yang merilis riset trafik ChatGPT vs Instagram?",
+    "Berapa angka perbandingan pengguna aktif bulanan mereka?"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "ChatGPT SALIP INSTAGRAM?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Gila! ChatGPT sekarang resmi lebih ramai dari Instagram.",
+        "layout": "kinetic_title",
+        "judul_layar": "ChatGPT SALIP INSTAGRAM!",
+        "subjudul": "Pergeseran trafik internet dunia",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "emas"
+          },
+          {
+            "kata": "Instagram",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "trending_up"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Kamu mungkin sering buka feeds buat nyari hiburan.",
+        "layout": "card",
+        "judul_layar": "Kebiasaan Baru",
+        "subjudul": "Dari hiburan ke solusi",
+        "kata_kunci": [
+          {
+            "kata": "feeds",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "smartphone"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "perubahan",
+        "narasi": "Tapi kebiasaan itu pelan-pelan mulai geser. Riset trafik nunjukin kunjungan situs ChatGPT udah nyalip raksasa medsos.",
+        "layout": "comparison",
+        "judul_layar": "Riset Trafik",
+        "subjudul": "Kunjungan situs",
+        "kata_kunci": [
+          {
+            "kata": "nyalip",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bar_chart"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "analisis",
+        "narasi": "Bukan cuma buat ngerjain tugas, internet sekarang jadi tempat utama buat konsultasi.",
+        "layout": "bullets",
+        "judul_layar": "Fungsi Internet",
+        "subjudul": "Bukan cuma tugas",
+        "kata_kunci": [
+          {
+            "kata": "konsultasi",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bulb"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Kamu tim sosialisasi atau tim nanya AI? Follow buat tahu info seru lainnya.",
+        "layout": "cta",
+        "judul_layar": "Kamu Tim Mana?",
+        "subjudul": "Sosialisasi vs AI",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "heart"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

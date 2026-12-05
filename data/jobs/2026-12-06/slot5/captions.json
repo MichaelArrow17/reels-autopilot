@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah klik link sembarangan tanpa curiga di HP?",
+      "isi": "Bill Gates memberikan peringatan keras bahwa AI kini bisa membuat serangan siber jauh lebih masif dan otomatis. Hacker bahkan dapat menjebol akun dalam hitungan detik tanpa ketahuan.",
+      "cta": "Simpan video ini supaya data pribadimu tetap aman.",
+      "pertanyaan": "Pernah hampir tertipu link palsu juga?",
+      "hashtag": [
+        "#KeamananSiber",
+        "#BillGates",
+        "#EdukasiAI",
+        "#TipsDigital",
+        "#CyberSecurity"
+      ]
+    },
+    {
+      "baris1": "Pernah klik link sembarangan tanpa curiga di HP?",
+      "isi": "Teknologi AI membuat serangan siber semakin canggih dan otomatis menurut peringatan terbaru dari Bill Gates. Akun bisa dibobol hacker dalam hitungan detik tanpa terdeteksi.",
+      "cta": "Simpan video ini supaya data pribadimu tetap aman.",
+      "pertanyaan": "Seberapa sering kamu cek keamanan akunmu?",
+      "hashtag": [
+        "#KeamananSiber",
+        "#WaspadaAI",
+        "#TipsHP",
+        "#AntiHacker",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Pernah klik link sembarangan tanpa curiga di HP?",
+      "isi": "Bill Gates memperingatkan bahwa AI dapat dimanfaatkan hacker untuk melakukan serangan siber secara masif. Akun digitalmu bisa dijebol dalam hitungan detik saja.",
+      "cta": "Simpan video ini supaya data pribadimu tetap aman.",
+      "pertanyaan": "Sudah aktifkan autentikasi ganda di HP-mu?",
+      "hashtag": [
+        "#KeamananSiber",
+        "#BillGatesWarning",
+        "#LindungiData",
+        "#BahayaAI",
+        "#Privacy"
+      ]
+    }
+  ],
+  "cover": "Bahaya AI Jebol Akunmu",
+  "komentar_pin": "Jangan lupa pasang autentikasi ganda dan selalu hati-hati saat klik link di internet ya! Bagikan juga pendapatmu di komentar.",
+  "llm_provider": "gemini"
+}

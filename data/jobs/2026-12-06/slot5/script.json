@@ -1,0 +1,201 @@
+{
+  "judul": "Bill Gates Warning Soal Serangan Siber AI",
+  "hook": "Pernah klik link sembarangan tanpa curiga di HP?",
+  "angle": "Kejahatan siber makin canggih di era AI, kita harus lebih mawas diri dengan data pribadi.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah klik link sembarangan tanpa curiga di HP? Bill Gates baru saja kasih warning keras. AI ternyata bisa bikin serangan siber jadi jauh lebih masif dan otomatis. Hacker bisa jebol akunmu dalam hitungan detik tanpa ketahuan. Makanya, mulai sekarang pasang autentikasi ganda dan janji lebih hati-hati online. Simpan video ini supaya data pribadimu tetap aman.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah klik link sembarangan tanpa curiga di HP?",
+      "teks_layar": "Asal klik link di HP?",
+      "pose": "idle",
+      "keyword": "link",
+      "latar": "kuning muda",
+      "image_query": "stickman looking at smartphone bewildered"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Bill Gates baru saja kasih warning keras.",
+      "teks_layar": "Warning keras Bill Gates!",
+      "pose": "point",
+      "keyword": "Bill Gates",
+      "latar": "putih",
+      "image_query": "stickman pointing at warning sign"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "AI ternyata bisa bikin serangan siber jadi jauh lebih masif dan otomatis.",
+      "teks_layar": "Serangan AI makin masif",
+      "pose": "typing",
+      "keyword": "AI",
+      "latar": "abu-abu terang",
+      "image_query": "stickman typing fast on computer"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Hacker bisa jebol akunmu dalam hitungan detik tanpa ketahuan.",
+      "teks_layar": "Akun jebol dalam detik!",
+      "pose": "shrug",
+      "keyword": "hacker",
+      "latar": "merah muda tipis",
+      "image_query": "stickman shrugging with breached shield"
+    },
+    {
+      "id": 5,
+      "nama": "solusi_cta",
+      "narasi": "Makanya, mulai sekarang pasang autentikasi ganda dan janji lebih hati-hati online. Simpan video ini supaya data pribadimu tetap aman.",
+      "teks_layar": "Simpan video ini!",
+      "pose": "cheer",
+      "keyword": "autentikasi ganda",
+      "latar": "hijau muda",
+      "image_query": "stickman cheerful with secure lock"
+    }
+  ],
+  "caption": "Hati-hati, AI bikin serangan siber makin gila! Yuk lebih peduli sama keamanan data kamu.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#KeamananSiber",
+    "#BillGates",
+    "#EdukasiAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Kapan dan di mana Bill Gates mengeluarkan pernyataan terbaru soal ancaman siber AI?",
+    "Apa contoh spesifik ancaman yang disebutkan?"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Awas! Serangan Siber AI Makin Bahaya",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah klik link sembarangan tanpa curiga di HP?",
+        "layout": "kinetic_title",
+        "judul_layar": "Asal klik link di HP?",
+        "subjudul": "Pernah klik link sembarangan tanpa curiga di HP?",
+        "kata_kunci": [
+          {
+            "kata": "link",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Bill Gates baru saja kasih warning keras.",
+        "layout": "bullets",
+        "judul_layar": "Warning keras Bill Gates!",
+        "subjudul": "Bill Gates baru saja kasih warning keras.",
+        "kata_kunci": [
+          {
+            "kata": "Bill Gates",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "AI ternyata bisa bikin serangan siber jadi jauh lebih masif dan otomatis.",
+        "layout": "bullets",
+        "judul_layar": "Serangan AI makin masif",
+        "subjudul": "AI ternyata bisa bikin serangan siber jadi jauh lebih masif dan otomatis.",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Hacker bisa jebol akunmu dalam hitungan detik tanpa ketahuan.",
+        "layout": "bullets",
+        "judul_layar": "Akun jebol dalam detik!",
+        "subjudul": "Hacker bisa jebol akunmu dalam hitungan detik tanpa ketahuan.",
+        "kata_kunci": [
+          {
+            "kata": "hacker",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "solusi_cta",
+        "narasi": "Makanya, mulai sekarang pasang autentikasi ganda dan janji lebih hati-hati online. Simpan video ini supaya data pribadimu tetap aman.",
+        "layout": "cta",
+        "judul_layar": "Simpan video ini!",
+        "subjudul": "Makanya, mulai sekarang pasang autentikasi ganda dan janji lebih hati-hati online. Simpan ",
+        "kata_kunci": [
+          {
+            "kata": "autentikasi ganda",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "judul": "Asisten Guru AI Buatan BRIN",
+  "hook": "Beban administrasi kerap menyita waktu guru di luar jam pelajaran.",
+  "angle": "Inovasi asisten kecerdasan buatan dari lembaga riset untuk mendukung tugas pendidik.",
+  "subjek": "Asisten Guru AI BRIN",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "BEBAN GURU INOVASI BRIN SISI LAIN TULIS DI KOMENTAR",
+  "caption": "Teknologi kecerdasan buatan kini mulai merambah dunia pendidikan formal di Indonesia. Bagaimana pandanganmu mengenai efektivitasnya? Tulis jawabanmu di komentar.",
+  "cta": "Tulis jawabanmu di komentar.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#PendidikanIndonesia",
+    "#BRIN"
+  ],
+  "klaim": [
+    {
+      "teks": "Badan Riset dan Inovasi Nasional mengembangkan asisten berbasis kecerdasan buatan untuk membantu pendidik",
+      "sumber_url": "https://www.brin.go.id",
+      "sumber_nama": "BRIN"
+    }
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Badan Riset dan Inovasi Nasional mengembangkan asisten berbasis kecerdasan buatan untuk membantu pendidik"
+  ],
+  "cover_text": "Asisten AI untuk Guru",
+  "image_query": "vintage education scrapbook collage",
+  "is_ai_generated": true,
+  "bab": [
+    {
+      "nama": "hook",
+      "label": "BEBAN GURU",
+      "gambar_query": "teacher desk paperwork vintage archive",
+      "kata_kunci": [
+        "administrasi",
+        "guru"
+      ],
+      "latar": [
+        46,
+        28,
+        24
+      ]
+    },
+    {
+      "nama": "timeline",
+      "label": "INOVASI BRIN",
+      "gambar_query": "Indonesian research laboratory archive",
+      "kata_kunci": [
+        "BRIN",
+        "kecerdasan buatan"
+      ],
+      "latar": [
+        22,
+        36,
+        38
+      ]
+    },
+    {
+      "nama": "twist",
+      "label": "SISI LAIN",
+      "gambar_query": "rural school indonesia old photo",
+      "kata_kunci": [
+        "infrastruktur",
+        "pelosok"
+      ],
+      "latar": [
+        28,
+        26,
+        46
+      ]
+    },
+    {
+      "nama": "tanya",
+      "label": "TULIS DI KOMENTAR",
+      "gambar_query": "vintage typewriter paper texture",
+      "kata_kunci": [
+        "komentar"
+      ],
+      "latar": [
+        40,
+        32,
+        22
+      ]
+    }
+  ],
+  "style": "kolase",
+  "struktur": [
+    "hook",
+    "timeline",
+    "twist",
+    "tanya"
+  ],
+  "llm_provider": "gemini",
+  "storyboard_fallback": false
+}

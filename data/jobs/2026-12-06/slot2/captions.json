@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kok jangkauan postingan AI di Instagram bisa turun drastis?",
+      "isi": "Meta mendeteksi dan menenggelamkan konten AI tanpa label. Padahal gampang banget tinggal aktifkan label AI di pengaturan.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Pernah ngalaman postinganmu sepi tiba-tiba juga?",
+      "hashtag": [
+        "#KreatorAI",
+        "#AlgoritmaInstagram",
+        "#TipsInstagram",
+        "#AIIndonesia",
+        "#contentcreator"
+      ]
+    },
+    {
+      "baris1": "Kenapa postingan karya AI kamu tiba-tiba tenggelam di IG?",
+      "isi": "Meta mulai membatasi jangkauan konten buatan AI yang tidak diberi tanda apa-apa. Cukup aktifkan label AI di pengaturan postinganmu.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Udah tahu cara aktifkan label AI di IG belum?",
+      "hashtag": [
+        "#KreatorAI",
+        "#TipsIG",
+        "#MetaAI",
+        "#BelajarAI",
+        "#AIcreators"
+      ]
+    },
+    {
+      "baris1": "Benarkah konten AI tanpa label bakal tenggelam di Instagram?",
+      "isi": "Jangkauan bisa turun drastis karena Meta mendeteksi konten tanpa label. Solusinya tinggal aktifkan label AI di pengaturan saat posting.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu aturan baru Meta ini ngebantu atau malah bikin repot?",
+      "hashtag": [
+        "#KreatorAI",
+        "#InstagramUpdate",
+        "#TipsKreator",
+        "#TeknologiAI",
+        "#digitalcreator"
+      ]
+    }
+  ],
+  "cover": "Postingan AI Kamu Tenggelam di IG?",
+  "komentar_pin": "Udah pada coba aktifin label AI pas posting belum? Cerita di bawah ya!",
+  "llm_provider": "gemini"
+}
