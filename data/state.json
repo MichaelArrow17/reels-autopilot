@@ -659,6 +659,30 @@
       "tanggal": "2026-12-06",
       "angle": "Kejahatan siber makin canggih di era AI, kita harus lebih mawas diri dengan data pribadi.",
       "slot": 5
+    },
+    {
+      "judul": "Awas! Konten AI Kena Shadowban Meta",
+      "tanggal": "2026-12-07",
+      "angle": "Kreator faceless Indonesia harus tahu aturan baru Meta soal label AI agar reels tidak kena shadowban.",
+      "slot": 1
+    },
+    {
+      "judul": "Gemini 4 Live Resmi Diperkenalkan, Bawa Suara Natural dengan Aksen Indonesia",
+      "tanggal": "2026-12-07",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 2
+    },
+    {
+      "judul": "Film AI Tayang di Bioskop",
+      "tanggal": "2026-12-07",
+      "angle": "Pintu Hollywood terbuka buat kreator indie karena film layar lebar pertama hasil karya AI akhirnya tayang.",
+      "slot": 3
+    },
+    {
+      "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning 1 Menit",
+      "tanggal": "2026-12-07",
+      "angle": "Solusi kilat buat guru di Indonesia yang sering pusing bikin administrasi dan modul ajar kurikulum baru.",
+      "slot": 4
     }
   ],
   "days": {
@@ -19016,7 +19040,7 @@
           "id": "2026-12-07-s1-a30dcc",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Meta Perketat Aturan Konten AI di Instagram dan Facebook, Kreator Tanpa Label Terancam Kehilangan Jangkauan",
+          "judul": "Awas! Konten AI Kena Shadowban Meta",
           "hook": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam!",
           "topic": {
             "rank": 1,
@@ -19048,8 +19072,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-07T06:01:28+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-07T06:01:28+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot1/script.json",
+          "caption": "Kenapa video AI kamu tiba-tiba sepi penonton?\nMeta kini menerapkan aturan wajib untuk memberi label pada semua video buatan kecerdasan buatan. Mengabaikannya berarti jangkauan akunmu akan disunat habis-habisan.\nSimpan video ini supaya tidak lupa.\nApakah kamu sudah mulai rutin pakai label AI di setiap postingan?\n#KontenAI #ShadowbanMeta #TipsKreator #AlgoritmaInstagram #AIContent",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-07-s2-c1695d",
@@ -19086,14 +19124,30 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-07T06:01:28+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-07T06:01:28+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 74)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot2/script.json",
+          "caption": "Kenapa video profil orang terkenal lancar padahal sumbernya kosong?\nBanyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong. Kalau ada tanggal, gelar, atau jumlah, tanya dulu dari mana angkanya.\nSimpan video ini\nApa informasi palsu yang paling sering kamu temui di media sosial?\n#literasidigital #ceksuara #aiindonesia #faktasebar #factcheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-07-s3-215d85",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Film pertama Hollywood buatan AI resmi tayang di bioskop",
+          "judul": "Film AI Tayang di Bioskop",
           "hook": "Nggak punya kru dan modal besar? Film buatan AI resmi tayang di bioskop!",
           "topic": {
             "rank": 3,
@@ -19125,14 +19179,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-07T06:01:28+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-07T06:01:28+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot3/script.json",
+          "caption": "Benarkah film AI bakal segera tayang di bioskop?\nPerkembangan teknologi kecerdasan buatan kini merambah industri perfilman dunia. Hal ini membuka peluang baru sekaligus perdebatan di kalangan sineas.\nKomentar jawaban\nMenurutmu, apakah film buatan AI bisa menggantikan aktor manusia di bioskop?\n#FilmAI #KecerdasanBuatan #SinemaIndonesia #AITechnology",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.3,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-07-s4-4928e7",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning 1 Menit",
           "hook": "Bapak ibu guru, bikin modul ajar sekarang cukup 1 menit pakai ChatGPT!",
           "topic": {
             "rank": 4,
@@ -19163,14 +19232,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-07T06:01:28+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-07T06:01:28+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot4/script.json",
+          "caption": "Bikin modul ajar sekarang cukup satu menit pakai ChatGPT!\nBanyak yang sudah dengar soal Prompt ChatGPT Bikin Modul Ajar Deep Learning 1 Menit, tapi jarang dijelaskan pelan biar bisa langsung dicoba. Ambil satu langkah kecil hari ini, lalu lihat sendiri hasilnya.\nFollow buat tips Kreator AI selanjutnya.\nBagian mana yang mau kamu coba dulu?\n#KreatorAI #ModulAjar #ChatGPTGuru #KurikulumBaru #PoChai",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 22.992,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-07-s5-c15e6d",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Asisten Guru AI Buatan BRIN, Ini Fitur dan Cara Menggunakannya",
+          "judul": "Asisten Guru AI Buatan BRIN",
           "hook": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
           "topic": {
             "rank": 5,
@@ -19201,8 +19284,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-07T06:01:28+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-07T06:01:28+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-07/slot5/script.json",
+          "caption": "Penasaran nggak sama asisten guru AI buatan lokal dari BRIN?\nBRIN baru merilis asisten guru berbasis kecerdasan buatan dengan fitur yang dirancang pas banget sama kurikulum lokal kita. Guru-guru di Indonesia bisa manfaatkan alat canggih ini secara gratis.\nFollow buat part dua.\nMenurutmu, seberapa besar AI ini bakal bantu tugas guru di kelas?\n#BRIN #AsistenGuruAI #PendidikanIndonesia #KurikulumMerdeka #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.4,
+            "duration": 23.133008,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-07T06:01:27+08:00",
@@ -19216,41 +19313,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-20",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Adaptasi AI dalam Birokrasi",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-20",
-      "slot": 3,
-      "style": "kolase",
-      "judul": "chatgpt codex",
-      "reason": "rotasi setelah 5× penjelas"
-    },
-    {
-      "date": "2026-11-20",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "ChatGPT?",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
-    {
-      "date": "2026-11-20",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "AI Gratis",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-21",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Google Bisa Bikin Game Lewat Teks",
-      "reason": "topik info"
-    },
     {
       "date": "2026-11-22",
       "slot": 1,
@@ -19774,6 +19836,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Bill Gates Warning Soal Serangan Siber AI",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "Awas! Konten AI Kena Shadowban Meta",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Gemini 4 Live Resmi Diperkenalkan, Bawa Suara Natural dengan Aksen Indonesia",
+      "reason": "keragaman batch (dari penjelas, yakin 74)"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Film AI Tayang di Bioskop",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning 1 Menit",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Asisten Guru AI Buatan BRIN",
       "reason": "topik info"
     }
   ]

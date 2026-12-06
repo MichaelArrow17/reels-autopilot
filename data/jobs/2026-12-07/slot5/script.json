@@ -1,0 +1,207 @@
+{
+  "judul": "Asisten Guru AI Buatan BRIN",
+  "hook": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
+  "angle": "BRIN bikin asisten AI lokal, benarkah bisa jadi solusi cerdas dunia pendidikan tanah air?",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan! Kamu penasaran nggak sama buatan anak bangsa ini? BRIN baru saja merilis asisten guru berbasis kecerdasan buatan. Fiturnya dirancang pas banget sama kurikulum lokal kita. Guru-guru di Indonesia sekarang bisa manfaatkan alat canggih ini secara gratis. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
+      "teks_layar": "AI LOKAL BRIN!",
+      "pose": "shrug",
+      "keyword": "AI buatan lokal",
+      "latar": "studio terang",
+      "image_query": "stickman confused looking at screen"
+    },
+    {
+      "id": 2,
+      "nama": "konflik_1",
+      "narasi": "Kamu penasaran nggak sama buatan anak bangsa ini?",
+      "teks_layar": "Karya Anak Bangsa",
+      "pose": "think",
+      "keyword": "anak bangsa",
+      "latar": "studio terang",
+      "image_query": "stickman thinking"
+    },
+    {
+      "id": 3,
+      "nama": "konflik_2",
+      "narasi": "BRIN baru saja merilis asisten guru berbasis kecerdasan buatan.",
+      "teks_layar": "Asisten Guru BRIN",
+      "pose": "point",
+      "keyword": "BRIN",
+      "latar": "studio terang",
+      "image_query": "stickman pointing at a glowing ai logo"
+    },
+    {
+      "id": 4,
+      "nama": "payoff_1",
+      "narasi": "Fiturnya dirancang pas banget sama kurikulum lokal kita.",
+      "teks_layar": "Sesuai Kurikulum",
+      "pose": "typing",
+      "keyword": "kurikulum lokal",
+      "latar": "studio terang",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Guru-guru di Indonesia sekarang bisa manfaatkan alat canggih ini secara gratis. Follow buat part dua.",
+      "teks_layar": "Gratis & Canggih",
+      "pose": "cheer",
+      "keyword": "gratis",
+      "latar": "studio terang",
+      "image_query": "stickman cheering happy"
+    }
+  ],
+  "caption": "Indonesia resmi punya asisten guru AI buatan BRIN! Cocok banget buat bantu kurikulum lokal. Gimana menurut kamu?",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#BRIN",
+    "#AIEdukasi",
+    "#KurikulumMerdeka",
+    "#TeknologiLokal"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Rilis resmi asisten guru AI oleh BRIN beserta fitur utamanya"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Guru Buatan BRIN!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
+        "layout": "kinetic_title",
+        "judul_layar": "AI LOKAL BRIN",
+        "subjudul": "Solusi Pendidikan",
+        "kata_kunci": [
+          {
+            "kata": "AI buatan lokal",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "sparkles"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik_1",
+        "narasi": "Kamu penasaran nggak sama buatan anak bangsa ini?",
+        "layout": "card",
+        "judul_layar": "Karya Anak Bangsa",
+        "subjudul": "Teknologi Cerdas",
+        "kata_kunci": [
+          {
+            "kata": "anak bangsa",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "flag"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "konflik_2",
+        "narasi": "BRIN baru saja merilis asisten guru berbasis kecerdasan buatan.",
+        "layout": "bullets",
+        "judul_layar": "Fitur BRIN",
+        "subjudul": "Asisten Guru",
+        "kata_kunci": [
+          {
+            "kata": "BRIN",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "book"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff_1",
+        "narasi": "Fiturnya dirancang pas banget sama kurikulum lokal kita.",
+        "layout": "steps",
+        "judul_layar": "Kurikulum",
+        "subjudul": "Sesuai Kebutuhan",
+        "kata_kunci": [
+          {
+            "kata": "kurikulum lokal",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Guru-guru di Indonesia sekarang bisa manfaatkan alat canggih ini secara gratis. Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Gratis & Canggih",
+        "subjudul": "Coba Sekarang",
+        "kata_kunci": [
+          {
+            "kata": "gratis",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

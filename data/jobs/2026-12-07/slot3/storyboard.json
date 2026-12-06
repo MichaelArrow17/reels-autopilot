@@ -1,0 +1,182 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 24.0,
+  "label_kiri": "RAGU",
+  "label_kanan": "KREATOR AI",
+  "judul": "Film AI Tayang di Bioskop",
+  "hook": "Nggak punya modal besar? Film buatan AI resmi tayang!",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "ragu"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "kreator"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.55,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Mana bisa bikin film?",
+      "gelembung_b": "Nonton bioskop yuk!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.7,
+        "y": 0.55,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "ladder",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Modalnya kan mahal...",
+      "gelembung_b": "Pakai AI aja bro!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "whoosh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "stand",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.7,
+        "y": 0.45,
+        "hadap": ""
+      },
+      "properti": [],
+      "gelembung_a": "Beneran tayang?",
+      "gelembung_b": "Resmi di bioskop!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "pop"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "walk",
+        "x": 0.35,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.3,
+        "hadap": ""
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Wah hebat banget",
+      "gelembung_b": "Karya dari rumah!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "ding"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 8.0,
+      "aksi_a": {
+        "nama": "celebrate",
+        "x": 0.4,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.65,
+        "y": 0.3,
+        "hadap": "kiri"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Aku juga mau coba!",
+      "gelembung_b": "Pintu sukses terbuka!",
+      "efek": [
+        "sparks",
+        "glow"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "Film AI Resmi Tayang!"
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "puncak",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Peluang emas buat kreator bikin karya dari rumah."
+}

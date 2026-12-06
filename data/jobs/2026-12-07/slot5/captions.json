@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Penasaran nggak sama asisten guru AI buatan lokal dari BRIN?",
+      "isi": "BRIN baru merilis asisten guru berbasis kecerdasan buatan dengan fitur yang dirancang pas banget sama kurikulum lokal kita. Guru-guru di Indonesia bisa manfaatkan alat canggih ini secara gratis.",
+      "cta": "Follow buat part dua.",
+      "pertanyaan": "Menurutmu, seberapa besar AI ini bakal bantu tugas guru di kelas?",
+      "hashtag": [
+        "#BRIN",
+        "#AsistenGuruAI",
+        "#PendidikanIndonesia",
+        "#KurikulumMerdeka",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
+      "isi": "BRIN baru saja merilis asisten guru berbasis kecerdasan buatan yang fiturnya dirancang pas banget sama kurikulum lokal kita. Guru-guru di Indonesia sekarang bisa manfaatkan alat canggih ini secara gratis.",
+      "cta": "Follow buat part dua.",
+      "pertanyaan": "Apa hal pertama yang harus dicoba guru pakai AI ini?",
+      "hashtag": [
+        "#AIIndonesia",
+        "#InovasiPendidikan",
+        "#GuruIndonesia",
+        "#TeknologiPendidikan",
+        "#EdTech"
+      ]
+    },
+    {
+      "baris1": "Kamu penasaran nggak sama buatan anak bangsa untuk pendidikan ini?",
+      "isi": "BRIN baru saja merilis asisten guru berbasis kecerdasan buatan dengan fitur yang dirancang pas banget sama kurikulum lokal. Alat canggih ini bisa dimanfaatkan guru-guru di Indonesia secara gratis.",
+      "cta": "Follow buat part dua.",
+      "pertanyaan": "Siapa nih yang udah nggak sabar lihat guru-guru pakai asisten AI ini?",
+      "hashtag": [
+        "#AnakBangsa",
+        "#TeknologiLokal",
+        "#PendidikanMaju",
+        "#KecerdasanBuatan",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "Asisten Guru AI Buatan BRIN",
+  "komentar_pin": "Mau tahu lebih banyak soal perkembangan AI buatan lokal? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa video AI kamu tiba-tiba sepi penonton?",
+      "isi": "Meta kini menerapkan aturan wajib untuk memberi label pada semua video buatan kecerdasan buatan. Mengabaikannya berarti jangkauan akunmu akan disunat habis-habisan.",
+      "cta": "Simpan video ini supaya tidak lupa.",
+      "pertanyaan": "Apakah kamu sudah mulai rutin pakai label AI di setiap postingan?",
+      "hashtag": [
+        "#KontenAI",
+        "#ShadowbanMeta",
+        "#TipsKreator",
+        "#AlgoritmaInstagram",
+        "#AIContent"
+      ]
+    },
+    {
+      "baris1": "Udah estetik tapi kok jangkauan akun disunat?",
+      "isi": "Penyebabnya adalah aturan baru dari Meta yang mewajibkan penambahan tanda AI pada video buatan kecerdasan buatan agar tidak tenggelam.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Pernahkah kamu mengalami penurunan penonton secara drastis belakangan ini?",
+      "hashtag": [
+        "#RegulasiMeta",
+        "#KreatorAI",
+        "#TipsInstagram",
+        "#AIEducation",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Neakt upload konten AI tanpa label?",
+      "isi": "Meta resmi merilis aturan wajib bagi kreator untuk selalu mengaktifkan tanda AI di pengaturan sebelum mempublikasikan video.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Bagaimana pendapatmu tentang kebijakan baru dari Meta ini?",
+      "hashtag": [
+        "#AturanMeta",
+        "#TeknologiAI",
+        "#BelajarAI",
+        "#TipsSosmed",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Awas Konten AI Kena Shadowban!",
+  "komentar_pin": "Gimana, video AI kamu selama ini aman atau malah sepi penonton? Coba cerita di bawah ya!",
+  "llm_provider": "gemini"
+}

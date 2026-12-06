@@ -1,0 +1,226 @@
+{
+  "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning 1 Menit",
+  "hook": "Bikin modul ajar sekarang cukup satu menit pakai ChatGPT!",
+  "angle": "Solusi kilat buat guru di Indonesia yang sering pusing bikin administrasi dan modul ajar kurikulum baru.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bikin modul ajar sekarang cukup satu menit pakai ChatGPT! Capek kan semalaman lembur cuma buat nulis setumpuk administrasi? Coba pakai prompt rahasia ini buat bikin modul ajar deep learning otomatis. Hasilnya langsung jadi dan siap pakai. Waktu luang nambah, kerjaan beres tanpa stres. Follow buat tips Kreator AI selanjutnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bikin modul ajar sekarang cukup satu menit pakai ChatGPT!",
+      "teks_layar": "Modul Ajar 1 Menit!",
+      "pose": "point",
+      "keyword": "1 menit",
+      "latar": "kelas",
+      "image_query": "teacher desk confused"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Capek kan semalaman lembur cuma buat nulis setumpuk administrasi?",
+      "teks_layar": "Lembur Terus?",
+      "pose": "think",
+      "keyword": "lembur",
+      "latar": "malam",
+      "image_query": "tired stickman working late"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Coba pakai prompt rahasia ini buat bikin modul ajar deep learning otomatis.",
+      "teks_layar": "Prompt ChatGPT",
+      "pose": "typing",
+      "keyword": "deep learning",
+      "latar": "laptop",
+      "image_query": "typing on laptop stickman"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Hasilnya langsung jadi dan siap pakai. Waktu luang nambah, kerjaan beres tanpa stres.",
+      "teks_layar": "Kerjaan Beres!",
+      "pose": "cheer",
+      "keyword": "tanpa stres",
+      "latar": "santai",
+      "image_query": "happy stickman"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat tips Kreator AI selanjutnya.",
+      "teks_layar": "Follow Po Chai",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "profil",
+      "image_query": "follow button stickman"
+    }
+  ],
+  "caption": "Bapak ibu guru, nggak perlu pusing lagi mikirin administrasi. Pakai prompt ChatGPT ini buat bikin modul ajar deep learning dalam waktu singkat!",
+  "cta": "Follow buat tips Kreator AI selanjutnya.",
+  "hashtag": [
+    "#KreatorAI",
+    "#ModulAjar",
+    "#ChatGPTGuru",
+    "#KurikulumBaru",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Efektivitas prompt ChatGPT untuk pembuatan perangkat ajar kurikulum di Indonesia"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Modul Ajar 1 Menit!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bikin modul ajar sekarang cukup satu menit pakai ChatGPT!",
+        "layout": "kinetic_title",
+        "judul_layar": "Modul Ajar 1 Menit",
+        "subjudul": "Solusi Cepat Guru",
+        "kata_kunci": [
+          {
+            "kata": "1 menit",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Capek kan semalaman lembur cuma buat nulis setumpuk administrasi?",
+        "layout": "icons",
+        "judul_layar": "Capek Lembur?",
+        "subjudul": "Stop nulis manual",
+        "kata_kunci": [
+          {
+            "kata": "lembur",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "clock"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Coba pakai prompt rahasia ini buat bikin modul ajar deep learning otomatis.",
+        "layout": "steps",
+        "judul_layar": "Prompt ChatGPT",
+        "subjudul": "Deep learning otomatis",
+        "kata_kunci": [
+          {
+            "kata": "deep learning",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bot"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Ketik topik",
+          "Generate modul",
+          "Siap pakai"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Hasilnya langsung jadi dan siap pakai. Waktu luang nambah, kerjaan beres tanpa stres.",
+        "layout": "comparison",
+        "judul_layar": "Hasil Instan",
+        "subjudul": "Bebas stres",
+        "kata_kunci": [
+          {
+            "kata": "tanpa stres",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "smile"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat tips Kreator AI selanjutnya.",
+        "layout": "cta",
+        "judul_layar": "Follow Po Chai",
+        "subjudul": "Tips AI tiap hari",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "user-plus"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

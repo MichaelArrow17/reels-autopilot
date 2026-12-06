@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah film AI bakal segera tayang di bioskop?",
+      "isi": "Perkembangan teknologi kecerdasan buatan kini merambah industri perfilman dunia. Hal ini membuka peluang baru sekaligus perdebatan di kalangan sineas.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apakah film buatan AI bisa menggantikan aktor manusia di bioskop?",
+      "hashtag": [
+        "#FilmAI",
+        "#KecerdasanBuatan",
+        "#SinemaIndonesia",
+        "#AITechnology"
+      ]
+    }
+  ],
+  "cover": "Film AI Segera Tayang?",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar ya!",
+  "llm_provider": "gemini"
+}

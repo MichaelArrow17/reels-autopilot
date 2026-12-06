@@ -1,0 +1,223 @@
+{
+  "judul": "Awas! Konten AI Kena Shadowban Meta",
+  "hook": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam!",
+  "angle": "Kreator faceless Indonesia harus tahu aturan baru Meta soal label AI agar reels tidak kena shadowban.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam! Padahal videonya estetik, tapi kok tiba-tiba sepi penonton? Tenang, Meta baru saja merilis aturan wajib untuk semua video buatan kecerdasan buatan. Kalau kamu nekat tidak pakai label, siap-siap jangkauan akunmu disunat habis-habisan. Makanya, mulai sekarang selalu aktifkan tanda AI di pengaturan sebelum posting ya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam!",
+      "teks_layar": "AKUN KAMU TENGGELAM?",
+      "pose": "shrug",
+      "keyword": "tenggelam",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at empty screen"
+    },
+    {
+      "id": 2,
+      "nama": "konflik_1",
+      "narasi": "Padahal videonya estetik, tapi kok tiba-tiba sepi penonton?",
+      "teks_layar": "SEPI PENONTON?",
+      "pose": "think",
+      "keyword": "sepi",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking with zero views sign"
+    },
+    {
+      "id": 3,
+      "nama": "konflik_2",
+      "narasi": "Tenang, Meta baru saja merilis aturan wajib untuk semua video buatan kecerdasan buatan.",
+      "teks_layar": "ATURAN BARU META",
+      "pose": "point",
+      "keyword": "aturan baru",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at meta announcement"
+    },
+    {
+      "id": 4,
+      "nama": "konflik_3",
+      "narasi": "Kalau kamu nekat tidak pakai label, siap-siap jangkauan akunmu disunat habis-habisan.",
+      "teks_layar": "JANGKAUAN DISUNAT",
+      "pose": "typing",
+      "keyword": "disunat",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing warning sign"
+    },
+    {
+      "id": 5,
+      "nama": "payoff",
+      "narasi": "Makanya, mulai sekarang selalu aktifkan tanda AI di pengaturan sebelum posting ya.",
+      "teks_layar": "AKTIFKAN LABEL AI",
+      "pose": "cheer",
+      "keyword": "label AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering happy secure account"
+    }
+  ],
+  "caption": "Jangan sepelekan aturan baru Meta buat kreator AI! Kalau gak mau jangkauan video kamu disunat, pastikan selalu pasang label AI sebelum upload ya. Bagikan info ini ke teman sesama kreator! #PoChai #KreatorAI",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#TipsInstagram",
+    "#Shadowban",
+    "#AITools"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Kebijakan terbaru Meta terkait penandaan konten AI untuk kreator",
+    "Dampak langsung terhadap jangkauan atau sanksi bagi yang melanggar"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AWAS! KONTEN AI KENA SHADOWBAN",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam!",
+        "layout": "kinetic_title",
+        "judul_layar": "AKUN KAMU TENGGELAM?",
+        "subjudul": "Bahaya konten AI tanpa label",
+        "kata_kunci": [
+          {
+            "kata": "tenggelam",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik_1",
+        "narasi": "Padahal videonya estetik, tapi kok tiba-tiba sepi penonton?",
+        "layout": "card",
+        "judul_layar": "SEPI PENONTON?",
+        "subjudul": "Padahal video sudah estetik",
+        "kata_kunci": [
+          {
+            "kata": "sepi",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "trending_down"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "konflik_2",
+        "narasi": "Tenang, Meta baru saja merilis aturan wajib untuk semua video buatan kecerdasan buatan.",
+        "layout": "comparison",
+        "judul_layar": "ATURAN BARU META",
+        "subjudul": "Wajib beri label kecerdasan buatan",
+        "kata_kunci": [
+          {
+            "kata": "aturan baru",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "konflik_3",
+        "narasi": "Kalau kamu nekat tidak pakai label, siap-siap jangkauan akunmu disunat habis-habisan.",
+        "layout": "steps",
+        "judul_layar": "JANGKAUAN DISUNAT",
+        "subjudul": "Akun bisa terkena pembatasan",
+        "kata_kunci": [
+          {
+            "kata": "disunat",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "scissors"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "payoff",
+        "narasi": "Makanya, mulai sekarang selalu aktifkan tanda AI di pengaturan sebelum posting ya.",
+        "layout": "cta",
+        "judul_layar": "AKTIFKAN LABEL AI",
+        "subjudul": "Amankan akun dari shadowban",
+        "kata_kunci": [
+          {
+            "kata": "label AI",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}
