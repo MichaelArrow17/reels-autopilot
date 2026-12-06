@@ -18652,6 +18652,561 @@
       ],
       "scouted_at": "2026-12-06T06:01:46+08:00",
       "notified": false
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Meta Perketat Aturan Konten AI di Instagram dan Facebook, Kreator Tanpa Label Terancam Kehilangan Jangkauan",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 91,
+          "hook": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam!",
+          "angle": "Kreator faceless Indonesia harus tahu aturan baru Meta soal label AI agar reels tidak kena shadowban.",
+          "beats": [
+            "Awal: Stickman bingung videonya tiba-tiba sepi penonton padahal estetik.",
+            "Konflik: Muncul pengumuman Meta, video buatan AI wajib dilabeli kalau tidak mau jangkauannya disunat.",
+            "Payoff: Tips cepat pasang label AI di IG/FB supaya konten tetap aman dan FYP."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kebijakan terbaru Meta terkait penandaan konten AI untuk kreator",
+            "Dampak langsung terhadap jangkauan atau sanksi bagi yang melanggar"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Gemini 4 Live Resmi Diperkenalkan, Bawa Suara Natural dengan Aksen Indonesia",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 36,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 86,
+          "hook": "Suara AI sekarang udah medok logat Indonesia, merinding mirip banget aslinya!",
+          "angle": "AI kini makin lokal, asisten suara dengan logat Indonesia bikin interaksi serasa ngobrol sama tetangga.",
+          "beats": [
+            "Awal: Stickman kaget dengar suara robot ngomong bahasa Indonesia fasih banget.",
+            "Konflik: Fitur baru Gemini 4 Live rilis dengan dukungan logat lokal yang natural tanpa kaku.",
+            "Payoff: Cara coba fitur suara AI lokal ini langsung dari HP kamu."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Peluncuran resmi Gemini 4 Live dan fitur dukungan bahasa/aksen Indonesia"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Film pertama Hollywood buatan AI resmi tayang di bioskop",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 87,
+          "hook": "Nggak punya kru dan modal besar? Film buatan AI resmi tayang di bioskop!",
+          "angle": "Pintu Hollywood terbuka buat kreator indie karena film layar lebar pertama hasil karya AI akhirnya tayang.",
+          "beats": [
+            "Awal: Stickman nonton bioskop sambil takjub film keren ini dibuat sepenuhnya pakai AI.",
+            "Konflik: Perdebatan apakah seniman manusia bakal tersingkir atau justru terbantu.",
+            "Payoff: Peluang emas buat kreator faceless bikin karya sinematik sendiri dari rumah."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Berita penayangan film fitur buatan AI pertama di bioskop Hollywood"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 85,
+          "hook": "Bapak ibu guru, bikin modul ajar sekarang cukup 1 menit pakai ChatGPT!",
+          "angle": "Solusi kilat buat guru di Indonesia yang sering pusing bikin administrasi dan modul ajar kurikulum baru.",
+          "beats": [
+            "Awal: Stickman guru lembur semalaman nulis setumpuk modul ajar.",
+            "Konflik: Kasih contekan prompt ChatGPT khusus buat bikin modul ajar deep learning otomatis.",
+            "Payoff: Waktu senggang nambah, kerjaan beres tanpa stres."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Efektivitas prompt ChatGPT untuk pembuatan perangkat ajar kurikulum di Indonesia"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Asisten Guru AI Buatan BRIN, Ini Fitur dan Cara Menggunakannya",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 82,
+          "hook": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
+          "angle": "BRIN bikin asisten AI lokal, benarkah bisa jadi solusi cerdas dunia pendidikan tanah air?",
+          "beats": [
+            "Awal: Stickman penasaran sama teknologi AI buatan anak bangsa sendiri.",
+            "Konflik: Bedah fitur asisten guru buatan BRIN yang disesuaikan dengan kurikulum lokal.",
+            "Payoff: Cara guru-guru di Indonesia manfaatkan alat gratis ini."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Rilis resmi asisten guru AI oleh BRIN beserta fitur utamanya"
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis dari google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas 2026",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Meta Batasi Jangkauan Konten AI Tanpa Label di Instagram - cwibc.co.id",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Prabowo: Sekarang Teknologi Bisa Diperalat, Hoaks Dipakai sebagai Alat Politik - Kompas.com",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Prabowo Soroti Hoaks, Korupsi, dan Pentingnya Penegakan Hukum - patrolihukumindonesia.com",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Imbas Rusuh Papua-Kendari, Menkomdigi Minta Warga Tak Sebar Hoaks",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "teddy indra wijaya",
+          "alasan": "Masuk ranah politik identitas/pejabat negara, tidak sesuai dengan niche AI/kreator."
+        },
+        {
+          "judul": "dwi sasongko",
+          "alasan": "Topik berita tokoh militer/politik, melanggar filter safety niche Po Chai."
+        },
+        {
+          "judul": "Kepala MI6 Peringatkan Risiko AI, dari Senjata Kimia hingga Serangan Siber",
+          "alasan": "Berpotensi melanggar ketentuan keamanan dan menimbulkan keresahan/klaim ketakutan berlebihan."
+        },
+        {
+          "judul": "claude ai trading",
+          "alasan": "Melanggar gerbang safety terkait janji atau rekomendasi finansial/keuangan."
+        },
+        {
+          "judul": "rockets vs suns",
+          "alasan": "Topik olahraga/skor pertandingan, sama sekali tidak relevan dengan niche AI dan kreator."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-07-s1-a30dcc",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Meta Perketat Aturan Konten AI di Instagram dan Facebook, Kreator Tanpa Label Terancam Kehilangan Jangkauan",
+          "hook": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam!",
+          "topic": {
+            "rank": 1,
+            "judul": "Meta Perketat Aturan Konten AI di Instagram dan Facebook, Kreator Tanpa Label Terancam Kehilangan Jangkauan",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 91,
+            "hook": "Bikin konten AI tapi gak pakai label? Siap-siap akun kamu tenggelam!",
+            "angle": "Kreator faceless Indonesia harus tahu aturan baru Meta soal label AI agar reels tidak kena shadowban.",
+            "beats": [
+              "Awal: Stickman bingung videonya tiba-tiba sepi penonton padahal estetik.",
+              "Konflik: Muncul pengumuman Meta, video buatan AI wajib dilabeli kalau tidak mau jangkauannya disunat.",
+              "Payoff: Tips cepat pasang label AI di IG/FB supaya konten tetap aman dan FYP."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kebijakan terbaru Meta terkait penandaan konten AI untuk kreator",
+              "Dampak langsung terhadap jangkauan atau sanksi bagi yang melanggar"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-07T06:01:28+08:00"
+        },
+        {
+          "id": "2026-12-07-s2-c1695d",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Gemini 4 Live Resmi Diperkenalkan, Bawa Suara Natural dengan Aksen Indonesia",
+          "hook": "Suara AI sekarang udah medok logat Indonesia, merinding mirip banget aslinya!",
+          "topic": {
+            "rank": 2,
+            "judul": "Gemini 4 Live Resmi Diperkenalkan, Bawa Suara Natural dengan Aksen Indonesia",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 36,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 86,
+            "hook": "Suara AI sekarang udah medok logat Indonesia, merinding mirip banget aslinya!",
+            "angle": "AI kini makin lokal, asisten suara dengan logat Indonesia bikin interaksi serasa ngobrol sama tetangga.",
+            "beats": [
+              "Awal: Stickman kaget dengar suara robot ngomong bahasa Indonesia fasih banget.",
+              "Konflik: Fitur baru Gemini 4 Live rilis dengan dukungan logat lokal yang natural tanpa kaku.",
+              "Payoff: Cara coba fitur suara AI lokal ini langsung dari HP kamu."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Peluncuran resmi Gemini 4 Live dan fitur dukungan bahasa/aksen Indonesia"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-07T06:01:28+08:00"
+        },
+        {
+          "id": "2026-12-07-s3-215d85",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Film pertama Hollywood buatan AI resmi tayang di bioskop",
+          "hook": "Nggak punya kru dan modal besar? Film buatan AI resmi tayang di bioskop!",
+          "topic": {
+            "rank": 3,
+            "judul": "Film pertama Hollywood buatan AI resmi tayang di bioskop",
+            "sumber": [
+              "google_news_ai",
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 87,
+            "hook": "Nggak punya kru dan modal besar? Film buatan AI resmi tayang di bioskop!",
+            "angle": "Pintu Hollywood terbuka buat kreator indie karena film layar lebar pertama hasil karya AI akhirnya tayang.",
+            "beats": [
+              "Awal: Stickman nonton bioskop sambil takjub film keren ini dibuat sepenuhnya pakai AI.",
+              "Konflik: Perdebatan apakah seniman manusia bakal tersingkir atau justru terbantu.",
+              "Payoff: Peluang emas buat kreator faceless bikin karya sinematik sendiri dari rumah."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Berita penayangan film fitur buatan AI pertama di bioskop Hollywood"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-07T06:01:28+08:00"
+        },
+        {
+          "id": "2026-12-07-s4-4928e7",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "hook": "Bapak ibu guru, bikin modul ajar sekarang cukup 1 menit pakai ChatGPT!",
+          "topic": {
+            "rank": 4,
+            "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 85,
+            "hook": "Bapak ibu guru, bikin modul ajar sekarang cukup 1 menit pakai ChatGPT!",
+            "angle": "Solusi kilat buat guru di Indonesia yang sering pusing bikin administrasi dan modul ajar kurikulum baru.",
+            "beats": [
+              "Awal: Stickman guru lembur semalaman nulis setumpuk modul ajar.",
+              "Konflik: Kasih contekan prompt ChatGPT khusus buat bikin modul ajar deep learning otomatis.",
+              "Payoff: Waktu senggang nambah, kerjaan beres tanpa stres."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Efektivitas prompt ChatGPT untuk pembuatan perangkat ajar kurikulum di Indonesia"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-07T06:01:28+08:00"
+        },
+        {
+          "id": "2026-12-07-s5-c15e6d",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Asisten Guru AI Buatan BRIN, Ini Fitur dan Cara Menggunakannya",
+          "hook": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
+          "topic": {
+            "rank": 5,
+            "judul": "Asisten Guru AI Buatan BRIN, Ini Fitur dan Cara Menggunakannya",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 82,
+            "hook": "Indonesia resmi punya AI buatan lokal khusus buat bantu pendidikan!",
+            "angle": "BRIN bikin asisten AI lokal, benarkah bisa jadi solusi cerdas dunia pendidikan tanah air?",
+            "beats": [
+              "Awal: Stickman penasaran sama teknologi AI buatan anak bangsa sendiri.",
+              "Konflik: Bedah fitur asisten guru buatan BRIN yang disesuaikan dengan kurikulum lokal.",
+              "Payoff: Cara guru-guru di Indonesia manfaatkan alat gratis ini."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Rilis resmi asisten guru AI oleh BRIN beserta fitur utamanya"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-07T06:01:28+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-07T06:01:27+08:00",
+      "notified": false
     }
   },
   "telegram": {
