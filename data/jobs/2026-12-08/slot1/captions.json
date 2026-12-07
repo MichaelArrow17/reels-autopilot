@@ -1,0 +1,20 @@
+{
+  "varian": [
+    {
+      "baris1": "Siapa sebenarnya pendiri di balik kembalinya sosok misterius ini?",
+      "isi": "Kisah kembalinya sang pendiri membawa babak baru yang penuh teka-teki. Perjalanan panjang dan keputusan besar mengubah arah sejarah yang ada.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apa alasan utama sang pendiri akhirnya kembali?",
+      "hashtag": [
+        "#PendiriKembali",
+        "#KisahNyata",
+        "#SejarahDunia",
+        "#AIStory",
+        "#Biography"
+      ]
+    }
+  ],
+  "cover": "Pendiri Misterius Kembali",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar ya!",
+  "llm_provider": "gemini"
+}

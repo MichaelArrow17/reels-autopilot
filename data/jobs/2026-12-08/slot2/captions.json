@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Bikin konten pakai AI bakal wajib pasang label khusus?",
+      "isi": "Aturan global kini mulai menuntut adanya watermark dan label wajib untuk semua karya yang dibuat menggunakan AI.",
+      "cta": "Simpan video ini biar gak ketinggalan.",
+      "pertanyaan": "Menurutmu, aturan baru label AI ini bikin kreator makin ribet atau justru makin aman?",
+      "hashtag": [
+        "#AturanAI",
+        "#KreatorAI",
+        "#EtikaAI",
+        "#KreatorKonten",
+        "#AIEthics"
+      ]
+    },
+    {
+      "baris1": "Aturan global mulai nuntut watermark dan label wajib buat karya AI!",
+      "isi": "Perubahan aturan ini menuntut setiap karya AI untuk transparan melalui penggunaan watermark dan label khusus.",
+      "cta": "Simpan video ini biar gak ketinggalan.",
+      "pertanyaan": "Siapkah kamu beradaptasi dengan aturan label AI terbaru ini?",
+      "hashtag": [
+        "#RegulasiAI",
+        "#AIUpdate",
+        "#KontenKreator",
+        "#TeknologiAI",
+        "#FutureOfWork"
+      ]
+    },
+    {
+      "baris1": "Karya AI bakal wajib pasang label dan watermark khusus?",
+      "isi": "Dunia kreator kedatangan aturan baru dari tingkat global yang mewajibkan pelabelan pada setiap konten AI.",
+      "cta": "Simpan video ini biar gak ketinggalan.",
+      "pertanyaan": "Bagaimana caramu beradaptasi dengan aturan baru label AI ini ke depannya?",
+      "hashtag": [
+        "#HukumAI",
+        "#InovasiAI",
+        "#PenulisAI",
+        "#KreatorDigital",
+        "#DigitalCreator"
+      ]
+    }
+  ],
+  "cover": "Aturan Baru Label AI",
+  "komentar_pin": "Tulis pendapatmu di bawah: aturan baru ini bikin makin ribet atau makin aman?",
+  "llm_provider": "gemini"
+}

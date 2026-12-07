@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa harga HP dan PC baru mendadak naik drastis?",
+      "isi": "Tren kecerdasan buatan bikin permintaan chip melonjak gila-gilaan dan stok komponen fisik menipis di pasaran karena disedot server AI raksasa.",
+      "cta": "Simpan video ini sebelum kamu beli gadget baru.",
+      "pertanyaan": "Gadget apa yang paling ingin kamu beli tahun ini tapi harganya jadi bikin ragu?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#HargaGadget",
+        "#ChipKomputer",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Gara-gara AI, harga gadget naik drastis tahun ini?",
+      "isi": "Permintaan chip melonjak drastis yang membuat pabrik kewalahan, sehingga stok komponen fisik menipis karena kebutuhan server AI yang masif.",
+      "cta": "Simpan video ini sebelum kamu beli gadget baru.",
+      "pertanyaan": "Menurutmu, apakah kenaikan harga gadget ini bakal berlangsung lama?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#GadgetBaru",
+        "#IndustriTeknologi",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa stok komponen fisik gadget menipis di pasaran?",
+      "isi": "Lonjakan tren kecerdasan buatan membuat permintaan chip naik gila-gilaan dan server AI raksasa membutuhkan pasokan komponen yang sangat masif.",
+      "cta": "Simpan video ini sebelum kamu beli gadget baru.",
+      "pertanyaan": "Pernah kaget pas lihat harga gadget incaranmu naik belakangan ini?",
+      "hashtag": [
+        "#BeritaTeknologi",
+        "#ChipAI",
+        "#PasarGadget",
+        "#GadgetUpdate"
+      ]
+    }
+  ],
+  "cover": "Gara-gara AI, Harga Gadget Naik?",
+  "komentar_pin": "Gimana menurutmu soal kenaikan harga gadget tahun ini? Coba tulis pendapatmu di komentar ya!",
+  "llm_provider": "gemini"
+}

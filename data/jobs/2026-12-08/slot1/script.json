@@ -1,0 +1,236 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "SANTAI",
+    "label_kanan": "TURUN GUNUNG",
+    "judul": "Pendiri Kembali",
+    "hook": "Pendiri asli Google turun gunung! Ada apa dengan Gemini?",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "menyerah"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berjuang"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.6,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Wah, berita apa nih?",
+        "gelembung_b": "Boss lama balik lagi!",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "click"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "look",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "walk",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Udah pensiun kok balik?",
+        "gelembung_b": "Demi AI terbaru!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "whoosh"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 8.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.35,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.65,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Berat ya?",
+        "gelembung_b": "Fokus koding lagi!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "typing"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 12.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "struggle",
+          "x": 0.35,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "ladder",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Bisa sukses?",
+        "gelembung_b": "Gemini melesat!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "power"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 16.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "fall",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Wah hebat!",
+        "gelembung_b": "AI makin canggih!",
+        "efek": [
+          "break"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "Turun Gunung Demi AI!"
+      },
+      {
+        "t": 20.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "stand",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "wave",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Belajar dari bos!",
+        "gelembung_b": "Gas terus!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "bell"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 16.0,
+      "jenis": "break_chain",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "Tantangan besar butuh komitmen nyata."
+  },
+  "judul": "Pendiri Kembali",
+  "hook": "Pendiri asli Google turun gunung! Ada apa dengan Gemini?",
+  "angle": "Kenapa sang pendiri Google yang sempat pensiun tiba-tiba balik coding buat ngurusin AI?",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Pendiri asli Google turun gunung! Ada apa dengan Gemini?\n\nTantangan besar butuh komitmen nyata.\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Status keterlibatan Sergey Brin saat ini di pengembangan Gemini.",
+    "Konteks kembalinya Brin ke Google HQ."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "TURUN GUNUNG",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "Tantangan besar butuh komitmen nyata."
+}

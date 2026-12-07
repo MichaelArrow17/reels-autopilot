@@ -1,0 +1,201 @@
+{
+  "judul": "AI sebagai Teman Curhat: Peluang dan Tantangan",
+  "hook": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis!",
+  "angle": "Kenapa makin banyak anak muda Indonesia yang lebih nyaman curhat ke bot AI daripada ke teman?",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis! Makin banyak anak muda Indonesia yang lebih nyaman curhat ke bot AI daripada ke teman. Padahal tengah malam kamu bisa curhat panjang lebar dan langsung dibalas instan. Sisi positifnya, AI gak bakal nge-judge dan selalu sedia dua jam sehari. Tapi bahaya tersembunyinya, kamu mulai kehilangan empati ke manusia asli. Simpan video ini sebelum kamu makin ketergantungan!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis!",
+      "teks_layar": "CURHAT KE AI?",
+      "pose": "idle",
+      "keyword": "ChatGPT",
+      "latar": "kamar gelap",
+      "image_query": "stickman late night phone chatting"
+    },
+    {
+      "id": 2,
+      "nama": "fenomena",
+      "narasi": "Makin banyak anak muda Indonesia yang lebih nyaman curhat ke bot AI daripada ke teman.",
+      "teks_layar": "NYAMAN KE BOT",
+      "pose": "walk",
+      "keyword": "anak muda",
+      "latar": "kamar minimalis",
+      "image_query": "stickman typing on smartphone"
+    },
+    {
+      "id": 3,
+      "nama": "positif",
+      "narasi": "Padahal tengah malam kamu bisa curhat panjang lebar dan langsung dibalas instan. Sisi positifnya, AI gak bakal nge-judge dan selalu sedia dua jam sehari.",
+      "teks_layar": "GAK NGE-JUDGE",
+      "pose": "cheer",
+      "keyword": "positif",
+      "latar": "ruang santai",
+      "image_query": "stickman happy texting"
+    },
+    {
+      "id": 4,
+      "nama": "bahaya",
+      "narasi": "Tapi bahaya tersembunyinya, kamu mulai kehilangan empati ke manusia asli.",
+      "teks_layar": "BAHAYA HILANG EMPATI",
+      "pose": "think",
+      "keyword": "empati",
+      "latar": "ruang suram",
+      "image_query": "stickman thinking alone"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum kamu makin ketergantungan!",
+      "teks_layar": "SIMPAN VIDEO INI",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "terang",
+      "image_query": "stickman pointing to screen"
+    }
+  ],
+  "caption": "Pernah merasa lebih dekat sama AI dibanding teman sendiri? Kenali sisi positif dan bahaya tersembunyinya di sini.",
+  "cta": "Simpan video ini sebelum kamu makin ketergantungan!",
+  "hashtag": [
+    "#KreatorAI",
+    "#KecerdasanBuatan",
+    "#KesehatanMental",
+    "#CurhatAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fenomena penggunaan AI sebagai companion atau teman curhat.",
+    "Diskusi psikologis terkait hubungan manusia dan AI."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "BAHAYA CURHAT KE AI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis!",
+        "layout": "kinetic_title",
+        "judul_layar": "CURHAT KE AI?",
+        "subjudul": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis!",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "fenomena",
+        "narasi": "Makin banyak anak muda Indonesia yang lebih nyaman curhat ke bot AI daripada ke teman.",
+        "layout": "bullets",
+        "judul_layar": "NYAMAN KE BOT",
+        "subjudul": "Makin banyak anak muda Indonesia yang lebih nyaman curhat ke bot AI daripada ke teman.",
+        "kata_kunci": [
+          {
+            "kata": "anak muda",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "positif",
+        "narasi": "Padahal tengah malam kamu bisa curhat panjang lebar dan langsung dibalas instan. Sisi positifnya, AI gak bakal nge-judge dan selalu sedia dua jam sehari.",
+        "layout": "bullets",
+        "judul_layar": "GAK NGE-JUDGE",
+        "subjudul": "Padahal tengah malam kamu bisa curhat panjang lebar dan langsung dibalas instan. Sisi posi",
+        "kata_kunci": [
+          {
+            "kata": "positif",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "bahaya",
+        "narasi": "Tapi bahaya tersembunyinya, kamu mulai kehilangan empati ke manusia asli.",
+        "layout": "bullets",
+        "judul_layar": "BAHAYA HILANG EMPATI",
+        "subjudul": "Tapi bahaya tersembunyinya, kamu mulai kehilangan empati ke manusia asli.",
+        "kata_kunci": [
+          {
+            "kata": "empati",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum kamu makin ketergantungan!",
+        "layout": "cta",
+        "judul_layar": "SIMPAN VIDEO INI",
+        "subjudul": "Simpan video ini sebelum kamu makin ketergantungan!",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

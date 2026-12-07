@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis!",
+      "isi": "Makin banyak anak muda Indonesia lebih nyaman curhat ke bot AI karena dibalas instan dan gak bakal nge-judge.\nTapi bahaya tersembunyinya, kamu bisa mulai kehilangan empati ke manusia asli.",
+      "cta": "Simpan video ini sebelum kamu makin ketergantungan!",
+      "pertanyaan": "Kamu tim curhat ke AI atau tetap ke teman manusia?",
+      "hashtag": [
+        "#PoChaiAI",
+        "#KesehatanMental",
+        "#KecerdasanBuatan",
+        "#AIIndonesia",
+        "#mentalhealth"
+      ]
+    },
+    {
+      "baris1": "Kenapa anak muda sekarang lebih nyaman curhat ke bot AI?",
+      "isi": "AI selalu sedia 24 jam dengan balasan instan tanpa ada rasa menghakimi sama sekali.\nNamun di balik itu, ada risiko tersembunyi yaitu kehilangan empati terhadap manusia asli.",
+      "cta": "Simpan video ini sebelum kamu makin ketergantungan!",
+      "pertanyaan": "Menurutmu apa kelemahan terbesar curhat ke AI?",
+      "hashtag": [
+        "#PoChaiMenulis",
+        "#CurhatAI",
+        "#ChatGPTIndonesia",
+        "#PsikologiModern",
+        "#psychology"
+      ]
+    },
+    {
+      "baris1": "Apa benar curhat ke AI bisa sebabkan kecanduan psikologis?",
+      "isi": "Kenyamanan ngobrol tengah malam dengan balasan instan membuat banyak anak muda beralih dari teman asli.\nSisi positifnya AI tidak nge-judge, tapi bahayanya bisa merusak kemampuan empati.",
+      "cta": "Simpan video ini sebelum kamu makin ketergantungan!",
+      "pertanyaan": "Pernah merasa lebih nyaman ngobrol sama AI dibanding orang?",
+      "hashtag": [
+        "#PoChaiStory",
+        "#DampakAI",
+        "#TeknologiDanManusia",
+        "#KesehatanEmosional",
+        "#AIethics"
+      ]
+    }
+  ],
+  "cover": "Bahaya Curhat ke AI",
+  "komentar_pin": "Gimana menurutmu, AI bisa gantiin peran teman curhat? Tulis pendapatmu di bawah ya!",
+  "llm_provider": "gemini"
+}

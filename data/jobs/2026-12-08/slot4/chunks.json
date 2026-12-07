@@ -1,0 +1,353 @@
+[
+  {
+    "text": "Mau beli HP atau",
+    "start": 0.0,
+    "end": 1.1031613681672021,
+    "words": [
+      {
+        "word": "Mau",
+        "start": 0.241708,
+        "duration": 0.16673290996784565
+      },
+      {
+        "word": "beli",
+        "start": 0.40844090996784566,
+        "duration": 0.27788818327974263
+      },
+      {
+        "word": "HP",
+        "start": 0.6863290932475883,
+        "duration": 0.13894409163987131
+      },
+      {
+        "word": "atau",
+        "start": 0.8252731848874596,
+        "duration": 0.2778881832797425
+      }
+    ]
+  },
+  {
+    "text": "PC baru tapi kaget",
+    "start": 1.1031613681672021,
+    "end": 2.103558827974276,
+    "words": [
+      {
+        "word": "PC",
+        "start": 1.1031613681672021,
+        "duration": 0.13894409163987143
+      },
+      {
+        "word": "baru",
+        "start": 1.2421054598070735,
+        "duration": 0.27788818327974263
+      },
+      {
+        "word": "tapi",
+        "start": 1.5199936430868162,
+        "duration": 0.27788818327974263
+      },
+      {
+        "word": "kaget",
+        "start": 1.7978818263665588,
+        "duration": 0.30567700160771705
+      }
+    ]
+  },
+  {
+    "text": "pas lihat harganya naik?",
+    "start": 2.103558827974276,
+    "end": 4.4049213794212205,
+    "words": [
+      {
+        "word": "pas",
+        "start": 2.103558827974276,
+        "duration": 0.16673290996784562
+      },
+      {
+        "word": "lihat",
+        "start": 2.2702917379421215,
+        "duration": 0.3056770016077168
+      },
+      {
+        "word": "harganya",
+        "start": 2.5759687395498383,
+        "duration": 0.47240991157556245
+      },
+      {
+        "word": "naik?",
+        "start": 3.0483786511254007,
+        "duration": 1.3565427282958198
+      }
+    ]
+  },
+  {
+    "text": "Gara-gara tren kecerdasan buatan,",
+    "start": 4.4049213794212205,
+    "end": 6.100039297427651,
+    "words": [
+      {
+        "word": "Gara-gara",
+        "start": 4.4049213794212205,
+        "duration": 0.5557763665594857
+      },
+      {
+        "word": "tren",
+        "start": 4.960697745980706,
+        "duration": 0.19452172829582004
+      },
+      {
+        "word": "kecerdasan",
+        "start": 5.155219474276526,
+        "duration": 0.6113540032154337
+      },
+      {
+        "word": "buatan,",
+        "start": 5.76657347749196,
+        "duration": 0.33346581993569124
+      }
+    ]
+  },
+  {
+    "text": "permintaan chip melonjak gila-gilaan.",
+    "start": 6.100039297427651,
+    "end": 8.343687488745978,
+    "words": [
+      {
+        "word": "permintaan",
+        "start": 6.100039297427651,
+        "duration": 0.9653625482315107
+      },
+      {
+        "word": "chip",
+        "start": 7.065401845659162,
+        "duration": 0.19452172829582004
+      },
+      {
+        "word": "melonjak",
+        "start": 7.259923573954982,
+        "duration": 0.47240991157556245
+      },
+      {
+        "word": "gila-gilaan.",
+        "start": 7.732333485530544,
+        "duration": 0.6113540032154337
+      }
+    ]
+  },
+  {
+    "text": "Pabrik kewalahan, alhasil stok",
+    "start": 8.343687488745978,
+    "end": 11.352466315112538,
+    "words": [
+      {
+        "word": "Pabrik",
+        "start": 8.343687488745978,
+        "duration": 1.347507819935693
+      },
+      {
+        "word": "kewalahan,",
+        "start": 9.691195308681671,
+        "duration": 0.5835651848874601
+      },
+      {
+        "word": "alhasil",
+        "start": 10.274760493569131,
+        "duration": 0.8831840932475892
+      },
+      {
+        "word": "stok",
+        "start": 11.15794458681672,
+        "duration": 0.19452172829581826
+      }
+    ]
+  },
+  {
+    "text": "komponen fisik menipis di",
+    "start": 11.352466315112538,
+    "end": 12.714118413183279,
+    "words": [
+      {
+        "word": "komponen",
+        "start": 11.352466315112538,
+        "duration": 0.47240991157556245
+      },
+      {
+        "word": "fisik",
+        "start": 11.824876226688101,
+        "duration": 0.3056770016077177
+      },
+      {
+        "word": "menipis",
+        "start": 12.130553228295819,
+        "duration": 0.4446210932475889
+      },
+      {
+        "word": "di",
+        "start": 12.575174321543408,
+        "duration": 0.1389440916398712
+      }
+    ]
+  },
+  {
+    "text": "pasaran. Server AI raksasa",
+    "start": 12.714118413183279,
+    "end": 15.12435451125402,
+    "words": [
+      {
+        "word": "pasaran.",
+        "start": 12.714118413183279,
+        "duration": 0.4446210932475889
+      },
+      {
+        "word": "Server",
+        "start": 13.158739506430868,
+        "duration": 1.382049819935693
+      },
+      {
+        "word": "AI",
+        "start": 14.54078932636656,
+        "duration": 0.1389440916398712
+      },
+      {
+        "word": "raksasa",
+        "start": 14.679733418006432,
+        "duration": 0.4446210932475889
+      }
+    ]
+  },
+  {
+    "text": "butuh pasokan masif banget.",
+    "start": 15.12435451125402,
+    "end": 16.513795427652738,
+    "words": [
+      {
+        "word": "butuh",
+        "start": 15.12435451125402,
+        "duration": 0.3056770016077177
+      },
+      {
+        "word": "pasokan",
+        "start": 15.430031512861738,
+        "duration": 0.4446210932475889
+      },
+      {
+        "word": "masif",
+        "start": 15.874652606109327,
+        "duration": 0.3056770016077177
+      },
+      {
+        "word": "banget.",
+        "start": 16.180329607717045,
+        "duration": 0.333465819935693
+      }
+    ]
+  },
+  {
+    "text": "Dampaknya langsung kerasa ke",
+    "start": 16.513795427652738,
+    "end": 19.109480980707396,
+    "words": [
+      {
+        "word": "Dampaknya",
+        "start": 16.513795427652738,
+        "duration": 1.6508657299035328
+      },
+      {
+        "word": "langsung",
+        "start": 18.16466115755627,
+        "duration": 0.3890434565916401
+      },
+      {
+        "word": "kerasa",
+        "start": 18.55370461414791,
+        "duration": 0.4168322749196136
+      },
+      {
+        "word": "ke",
+        "start": 18.970536889067525,
+        "duration": 0.1389440916398712
+      }
+    ]
+  },
+  {
+    "text": "dompet kita tahun ini.",
+    "start": 19.109480980707396,
+    "end": 20.276611350482316,
+    "words": [
+      {
+        "word": "dompet",
+        "start": 19.109480980707396,
+        "duration": 0.33346581993568947
+      },
+      {
+        "word": "kita",
+        "start": 19.442946800643085,
+        "duration": 0.2778881832797424
+      },
+      {
+        "word": "tahun",
+        "start": 19.720834983922828,
+        "duration": 0.3056770016077195
+      },
+      {
+        "word": "ini.",
+        "start": 20.026511985530547,
+        "duration": 0.2500993649517689
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini sebelum",
+    "start": 20.276611350482316,
+    "end": 22.664640630225087,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 20.276611350482316,
+        "duration": 1.3876318199356952
+      },
+      {
+        "word": "video",
+        "start": 21.66424317041801,
+        "duration": 0.30567700160771594
+      },
+      {
+        "word": "ini",
+        "start": 21.969920172025727,
+        "duration": 0.2500993649517689
+      },
+      {
+        "word": "sebelum",
+        "start": 22.220019536977496,
+        "duration": 0.4446210932475907
+      }
+    ]
+  },
+  {
+    "text": "kamu beli gadget baru.",
+    "start": 22.664640630225087,
+    "end": 23.831771,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 22.664640630225087,
+        "duration": 0.2778881832797424
+      },
+      {
+        "word": "beli",
+        "start": 22.94252881350483,
+        "duration": 0.2778881832797424
+      },
+      {
+        "word": "gadget",
+        "start": 23.22041699678457,
+        "duration": 0.33346581993568947
+      },
+      {
+        "word": "baru.",
+        "start": 23.55388281672026,
+        "duration": 0.27788818327973885
+      }
+    ]
+  }
+]

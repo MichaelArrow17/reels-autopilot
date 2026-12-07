@@ -1,0 +1,202 @@
+{
+  "judul": "Gara-gara AI, Harga Gadget Naik Drastis?",
+  "hook": "Mau beli HP atau PC baru tapi kaget pas lihat harganya naik?",
+  "angle": "Dibalik canggihnya chatbot AI, ada krisis komponen fisik yang gak banyak orang tahu.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau beli HP atau PC baru tapi kaget pas lihat harganya naik? Gara-gara tren kecerdasan buatan, permintaan chip melonjak gila-gilaan. Pabrik kewalahan, alhasil stok komponen fisik menipis di pasaran. Server AI raksasa butuh pasokan masif banget. Dampaknya langsung kerasa ke dompet kita tahun ini. Simpan video ini sebelum kamu beli gadget baru.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau beli HP atau PC baru tapi kaget pas lihat harganya naik?",
+      "teks_layar": "Harga Gadget Naik?",
+      "pose": "shrug",
+      "keyword": "naik",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at high price tag"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan_1",
+      "narasi": "Gara-gara tren kecerdasan buatan, permintaan chip melonjak gila-gilaan.",
+      "teks_layar": "Demand AI Meroket",
+      "pose": "point",
+      "keyword": "AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at glowing microchip"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan_2",
+      "narasi": "Pabrik kewalahan, alhasil stok komponen fisik menipis di pasaran.",
+      "teks_layar": "Stok Menipis",
+      "pose": "think",
+      "keyword": "stok",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking in front of empty shelves"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan_3",
+      "narasi": "Server AI raksasa butuh pasokan masif banget. Dampaknya langsung kerasa ke dompet kita tahun ini.",
+      "teks_layar": "Imbas ke Dompet",
+      "pose": "typing",
+      "keyword": "dompet",
+      "latar": "studio minimalis",
+      "image_query": "stickman sad looking at empty wallet"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum kamu beli gadget baru.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman holding smartphone smiling"
+    }
+  ],
+  "caption": "Pantesan harga hardware akhir-akhir ini makin gak ngotak. Ternyata ini alasannya! Share ke teman kamu yang mau ganti gadget.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#Teknologi",
+    "#Gadget",
+    "#AI",
+    "#Tips"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Berita terkait kenaikan harga komponen chip memori akibat demand AI.",
+    "Pengaruhnya terhadap pasar hardware global."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "KENAPA HARGA GADGET NAIK TERUS?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau beli HP atau PC baru tapi kaget pas lihat harganya naik?",
+        "layout": "kinetic_title",
+        "judul_layar": "Harga Gadget Naik?",
+        "subjudul": "Mau beli HP atau PC baru tapi kaget pas lihat harganya naik?",
+        "kata_kunci": [
+          {
+            "kata": "naik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan_1",
+        "narasi": "Gara-gara tren kecerdasan buatan, permintaan chip melonjak gila-gilaan.",
+        "layout": "bullets",
+        "judul_layar": "Demand AI Meroket",
+        "subjudul": "Gara-gara tren kecerdasan buatan, permintaan chip melonjak gila-gilaan.",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan_2",
+        "narasi": "Pabrik kewalahan, alhasil stok komponen fisik menipis di pasaran.",
+        "layout": "bullets",
+        "judul_layar": "Stok Menipis",
+        "subjudul": "Pabrik kewalahan, alhasil stok komponen fisik menipis di pasaran.",
+        "kata_kunci": [
+          {
+            "kata": "stok",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan_3",
+        "narasi": "Server AI raksasa butuh pasokan masif banget. Dampaknya langsung kerasa ke dompet kita tahun ini.",
+        "layout": "bullets",
+        "judul_layar": "Imbas ke Dompet",
+        "subjudul": "Server AI raksasa butuh pasokan masif banget. Dampaknya langsung kerasa ke dompet kita tah",
+        "kata_kunci": [
+          {
+            "kata": "dompet",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum kamu beli gadget baru.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini sebelum kamu beli gadget baru.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

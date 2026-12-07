@@ -683,6 +683,36 @@
       "tanggal": "2026-12-07",
       "angle": "Solusi kilat buat guru di Indonesia yang sering pusing bikin administrasi dan modul ajar kurikulum baru.",
       "slot": 4
+    },
+    {
+      "judul": "Pendiri Kembali",
+      "tanggal": "2026-12-08",
+      "angle": "Kenapa sang pendiri Google yang sempat pensiun tiba-tiba balik coding buat ngurusin AI?",
+      "slot": 1
+    },
+    {
+      "judul": "Aturan Baru Label AI Buat Kreator",
+      "tanggal": "2026-12-08",
+      "angle": "Aturan baru bikin kreator faceless harus putar otak biar konten AI gak disangka hoaks.",
+      "slot": 2
+    },
+    {
+      "judul": "GM Sean Winshand Cuhendi Hadirkan CoachSean.AI, Terobosan Latihan Catur Berbasis Kecerdasan Buatan",
+      "tanggal": "2026-12-08",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 3
+    },
+    {
+      "judul": "Gara-gara AI, Harga Gadget Naik Drastis?",
+      "tanggal": "2026-12-08",
+      "angle": "Dibalik canggihnya chatbot AI, ada krisis komponen fisik yang gak banyak orang tahu.",
+      "slot": 4
+    },
+    {
+      "judul": "AI sebagai Teman Curhat: Peluang dan Tantangan",
+      "tanggal": "2026-12-08",
+      "angle": "Kenapa makin banyak anak muda Indonesia yang lebih nyaman curhat ke bot AI daripada ke teman?",
+      "slot": 5
     }
   ],
   "days": {
@@ -19648,7 +19678,7 @@
           "id": "2026-12-08-s1-88c212",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Sergey Brin Kembali Aktif di Google, Dorong Strategi AI dan Pengembangan Gemini",
+          "judul": "Pendiri Kembali",
           "hook": "Pendiri asli Google turun gunung! Ada apa dengan Gemini?",
           "topic": {
             "rank": 1,
@@ -19680,14 +19710,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-08T06:03:56+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-08T06:03:56+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 80)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot1/script.json",
+          "caption": "Siapa sebenarnya pendiri di balik kembalinya sosok misterius ini?\nKisah kembalinya sang pendiri membawa babak baru yang penuh teka-teki. Perjalanan panjang dan keputusan besar mengubah arah sejarah yang ada.\nKomentar jawaban\nMenurutmu, apa alasan utama sang pendiri akhirnya kembali?\n#PendiriKembali #KisahNyata #SejarahDunia #AIStory #Biography",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.3,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-08-s2-7589be",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Gambar, video, dan audio yang dibuat oleh AI harus diberi tanda air dan label",
+          "judul": "Aturan Baru Label AI Buat Kreator",
           "hook": "Awas! Bikin konten pakai AI bakal wajib pasang label khusus?",
           "topic": {
             "rank": 2,
@@ -19719,8 +19764,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-08T06:03:56+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-08T06:03:56+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot2/script.json",
+          "caption": "Bikin konten pakai AI bakal wajib pasang label khusus?\nAturan global kini mulai menuntut adanya watermark dan label wajib untuk semua karya yang dibuat menggunakan AI.\nSimpan video ini biar gak ketinggalan.\nMenurutmu, aturan baru label AI ini bikin kreator makin ribet atau justru makin aman?\n#AturanAI #KreatorAI #EtikaAI #KreatorKonten #AIEthics",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 19.666016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-08-s3-00fa11",
@@ -19758,14 +19817,30 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-08T06:03:56+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-08T06:03:56+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 4× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot3/script.json",
+          "caption": "Kenapa banyak profil terkenal terdengar lancar tapi sumbernya kosong?\nBanyak informasi beredar yang menyebutkan tanggal, gelar, atau jumlah tertentu tanpa adanya tautan resmi sebagai rujukan yang jelas. Jangan langsung percaya sebelum memastikannya.\nSimpan video ini\nInformasi apa yang paling sering bikin kamu ragu akhir-akhir ini?\n#LiterasiDigital #CekFakta #AntiHoaks #AIWriter #FactChecking",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-08-s4-79f27e",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "Permintaan akan kecerdasan buatan mendorong kenaikan harga komponen chip",
+          "judul": "Gara-gara AI, Harga Gadget Naik Drastis?",
           "hook": "Gara-gara AI, harga gadget bakal ikutan naik drastis?",
           "topic": {
             "rank": 4,
@@ -19797,14 +19872,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-08T06:03:56+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-08T06:03:56+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot4/script.json",
+          "caption": "Kenapa harga HP dan PC baru mendadak naik drastis?\nTren kecerdasan buatan bikin permintaan chip melonjak gila-gilaan dan stok komponen fisik menipis di pasaran karena disedot server AI raksasa.\nSimpan video ini sebelum kamu beli gadget baru.\nGadget apa yang paling ingin kamu beli tahun ini tapi harganya jadi bikin ragu?\n#TeknologiAI #HargaGadget #ChipKomputer #TechTrends",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 24.766016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-08-s5-3ae5a9",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "AI sebagai Teman Curhat: Peluang dan Tantangan Penggunaan Kecerdasan Buatan",
+          "judul": "AI sebagai Teman Curhat: Peluang dan Tantangan",
           "hook": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis!",
           "topic": {
             "rank": 5,
@@ -19836,8 +19925,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-08T06:03:56+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-08T06:03:56+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-08/slot5/script.json",
+          "caption": "Sering curhat ke ChatGPT? Hati-hati kecanduan psikologis!\nMakin banyak anak muda Indonesia lebih nyaman curhat ke bot AI karena dibalas instan dan gak bakal nge-judge.\nTapi bahaya tersembunyinya, kamu bisa mulai kehilangan empati ke manusia asli.\nSimpan video ini sebelum kamu makin ketergantungan!\nKamu tim curhat ke AI atau tetap ke teman manusia?\n#PoChaiAI #KesehatanMental #KecerdasanBuatan #AIIndonesia #mentalhealth",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 29.533008,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-08T06:03:56+08:00",
@@ -19851,41 +19954,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-22",
-      "slot": 1,
-      "style": "kolase",
-      "judul": "Kecemasan di Balik Kecerdasan Buatan",
-      "reason": "keragaman batch (dari penjelas, yakin 92)"
-    },
-    {
-      "date": "2026-11-22",
-      "slot": 2,
-      "style": "cerita",
-      "judul": "Beda Layar Beda Warna",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
-    {
-      "date": "2026-11-22",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "AI Perkuat Hilir Migas Nasional",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-22",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "Pendidik PAUD Wajib Melek AI",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-22",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Peluang Investasi Semikonduktor dan AI",
-      "reason": "topik info"
-    },
     {
       "date": "2026-11-23",
       "slot": 1,
@@ -20409,6 +20477,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Asisten Guru AI Buatan BRIN",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "Pendiri Kembali",
+      "reason": "keragaman batch (dari penjelas, yakin 80)"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Aturan Baru Label AI Buat Kreator",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": 3,
+      "style": "kolase",
+      "judul": "GM Sean Winshand Cuhendi Hadirkan CoachSean.AI, Terobosan Latihan Catur Berbasis Kecerdasan Buatan",
+      "reason": "rotasi setelah 4× penjelas"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Gara-gara AI, Harga Gadget Naik Drastis?",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "AI sebagai Teman Curhat: Peluang dan Tantangan",
       "reason": "topik info"
     }
   ]

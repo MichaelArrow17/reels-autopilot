@@ -1,0 +1,227 @@
+{
+  "judul": "Aturan Baru Label AI Buat Kreator",
+  "hook": "Awas! Bikin konten pakai AI bakal wajib pasang label khusus?",
+  "angle": "Aturan baru bikin kreator faceless harus putar otak biar konten AI gak disangka hoaks.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bikin konten pakai AI bakal wajib pasang label khusus? Aturan global mulai nuntut watermark dan label wajib buat semua karya AI. Efeknya buat kita para kreator: bakal makin ribet atau malah makin aman? Jawabannya ada di caramu adaptasi. Simpan video ini biar gak ketinggalan.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bikin konten pakai AI bakal wajib pasang label khusus?",
+      "teks_layar": "WAJIB LABEL AI?",
+      "pose": "shrug",
+      "keyword": "label khusus",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused with ai text"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Aturan global mulai nuntut watermark dan label wajib buat semua karya AI.",
+      "teks_layar": "WATERMARK & LABEL",
+      "pose": "point",
+      "keyword": "watermark",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at a screen with warning"
+    },
+    {
+      "id": 3,
+      "nama": "dampak",
+      "narasi": "Efeknya buat kita para kreator: bakal makin ribet atau malah makin aman?",
+      "teks_layar": "RIBET ATAU AMAN?",
+      "pose": "think",
+      "keyword": "kreator",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking hard"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Jawabannya ada di caramu adaptasi.",
+      "teks_layar": "ADAPTASI",
+      "pose": "typing",
+      "keyword": "adaptasi",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar gak ketinggalan.",
+      "teks_layar": "SIMPAN VIDEO INI",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman smiling holding save icon"
+    }
+  ],
+  "caption": "Bikin konten pakai AI sekarang harus lebih hati-hati. Aturan baru soal label dan watermark makin ketat. Menurut kamu, ini bikin aman atau malah ribet? Tulis di komentar ya!",
+  "cta": "Simpan video ini biar gak ketinggalan.",
+  "hashtag": [
+    "#KreatorAI",
+    "#RegulasiAI",
+    "#TipsKreator",
+    "#KontenAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Regulasi spesifik tentang watermarking konten AI di beberapa negara.",
+    "Penerapan label AI pada platform media sosial."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "ATURAN BARU KONTEN AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bikin konten pakai AI bakal wajib pasang label khusus?",
+        "layout": "kinetic_title",
+        "judul_layar": "WAJIB LABEL AI?",
+        "subjudul": "Aturan baru kreator",
+        "kata_kunci": [
+          {
+            "kata": "label",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Aturan global mulai nuntut watermark dan label wajib buat semua karya AI.",
+        "layout": "icons",
+        "judul_layar": "WATERMARK & LABEL",
+        "subjudul": "Aturan global",
+        "kata_kunci": [
+          {
+            "kata": "watermark",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "dampak",
+        "narasi": "Efeknya buat kita para kreator: bakal makin ribet atau malah makin aman?",
+        "layout": "comparison",
+        "judul_layar": "DAMPAK",
+        "subjudul": "Pilihan kreator",
+        "kata_kunci": [
+          {
+            "kata": "aman",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Jawabannya ada di caramu adaptasi.",
+        "layout": "steps",
+        "judul_layar": "SOLUSI",
+        "subjudul": "Cara hadapi",
+        "kata_kunci": [
+          {
+            "kata": "adaptasi",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "gear"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Pahami aturan",
+          "Gunakan label",
+          "Terus berkarya"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar gak ketinggalan.",
+        "layout": "cta",
+        "judul_layar": "SIMPAN VIDEO",
+        "subjudul": "Biar gak ketinggalan",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}
