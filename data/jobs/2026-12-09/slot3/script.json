@@ -1,0 +1,201 @@
+{
+  "judul": "AI Deteksi Dokumen Palsu dan Cegah Mesin Rusak",
+  "hook": "Pernah mikir nggak, gimana caranya AI bisa tahu dokumen itu palsu?",
+  "angle": "Sudut kreator Indonesia: AI Bisa Deteksi Dokumen Palsu dan Cegah Mesin Rusak, Begini Cara Kerjanya",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah mikir nggak, gimana caranya AI bisa tahu dokumen itu palsu? Padahal kelihatannya mirip banget sama aslinya. Rahasianya ada di cara AI membaca pola kecil yang nggak kelihatan sama mata kita. Bukan cuma itu, AI juga dipakai buat memprediksi kapan mesin pabrik bakal rusak sebelum kejadian. Jadi, perawatan mesin bisa lebih cepat dan nggak pakai ribet. Simpan video ini buat kamu pelajari nanti.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah mikir nggak, gimana caranya AI bisa tahu dokumen itu palsu?",
+      "teks_layar": "Dokumen Palsu?",
+      "pose": "think",
+      "keyword": "dokumen palsu",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking about fake documents"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Padahal kelihatannya mirip banget sama aslinya.",
+      "teks_layar": "Mirip Asli",
+      "pose": "shrug",
+      "keyword": "mirip",
+      "latar": "studio minimalis",
+      "image_query": "stickman shrugging looking at papers"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan_1",
+      "narasi": "Rahasianya ada di cara AI membaca pola kecil yang nggak kelihatan sama mata kita.",
+      "teks_layar": "Baca Pola Kecil",
+      "pose": "point",
+      "keyword": "pola kecil",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at a digital pattern"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan_2",
+      "narasi": "Bukan cuma itu, AI juga dipakai buat memprediksi kapan mesin pabrik bakal rusak sebelum kejadian.",
+      "teks_layar": "Cegah Mesin Rusak",
+      "pose": "typing",
+      "keyword": "mesin rusak",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing predicting machine failure"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Jadi, perawatan mesin bisa lebih cepat dan nggak pakai ribet. Simpan video ini buat kamu pelajari nanti.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "simpan video",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering with save icon"
+    }
+  ],
+  "caption": "Pernah mikir nggak, gimana caranya AI bisa tahu dokumen itu palsu dan cegah mesin rusak? Simpan video ini biar nggak lupa!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#KecerdasanBuatan",
+    "#Teknologi",
+    "#EdukasiAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pastikan tidak menyebutkan angka baru yang tidak ada di input."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Deteksi Dokumen Palsu & Mesin Rusak",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah mikir nggak, gimana caranya AI bisa tahu dokumen itu palsu?",
+        "layout": "kinetic_title",
+        "judul_layar": "Dokumen Palsu?",
+        "subjudul": "Pernah mikir nggak, gimana caranya AI bisa tahu dokumen itu palsu?",
+        "kata_kunci": [
+          {
+            "kata": "dokumen palsu",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Padahal kelihatannya mirip banget sama aslinya.",
+        "layout": "bullets",
+        "judul_layar": "Mirip Asli",
+        "subjudul": "Padahal kelihatannya mirip banget sama aslinya.",
+        "kata_kunci": [
+          {
+            "kata": "mirip",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan_1",
+        "narasi": "Rahasianya ada di cara AI membaca pola kecil yang nggak kelihatan sama mata kita.",
+        "layout": "bullets",
+        "judul_layar": "Baca Pola Kecil",
+        "subjudul": "Rahasianya ada di cara AI membaca pola kecil yang nggak kelihatan sama mata kita.",
+        "kata_kunci": [
+          {
+            "kata": "pola kecil",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan_2",
+        "narasi": "Bukan cuma itu, AI juga dipakai buat memprediksi kapan mesin pabrik bakal rusak sebelum kejadian.",
+        "layout": "bullets",
+        "judul_layar": "Cegah Mesin Rusak",
+        "subjudul": "Bukan cuma itu, AI juga dipakai buat memprediksi kapan mesin pabrik bakal rusak sebelum ke",
+        "kata_kunci": [
+          {
+            "kata": "mesin rusak",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Jadi, perawatan mesin bisa lebih cepat dan nggak pakai ribet. Simpan video ini buat kamu pelajari nanti.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Jadi, perawatan mesin bisa lebih cepat dan nggak pakai ribet. Simpan video ini buat kamu p",
+        "kata_kunci": [
+          {
+            "kata": "simpan video",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

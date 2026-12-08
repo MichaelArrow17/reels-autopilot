@@ -1,0 +1,443 @@
+[
+  {
+    "text": "Pernah mikir nggak, gimana",
+    "start": 0.0,
+    "end": 1.8820603964817322,
+    "words": [
+      {
+        "word": "Pernah",
+        "start": 0.244083,
+        "duration": 0.3100866251691475
+      },
+      {
+        "word": "mikir",
+        "start": 0.5541696251691475,
+        "duration": 0.2842460730717187
+      },
+      {
+        "word": "nggak,",
+        "start": 0.8384156982408661,
+        "duration": 0.6560364167794317
+      },
+      {
+        "word": "gimana",
+        "start": 1.4944521150202978,
+        "duration": 0.38760828146143433
+      }
+    ]
+  },
+  {
+    "text": "caranya AI bisa tahu",
+    "start": 1.8820603964817322,
+    "end": 2.9415230324763195,
+    "words": [
+      {
+        "word": "caranya",
+        "start": 1.8820603964817322,
+        "duration": 0.4134488335588633
+      },
+      {
+        "word": "AI",
+        "start": 2.2955092300405955,
+        "duration": 0.12920276048714507
+      },
+      {
+        "word": "bisa",
+        "start": 2.4247119905277406,
+        "duration": 0.2584055209742897
+      },
+      {
+        "word": "tahu",
+        "start": 2.6831175115020303,
+        "duration": 0.25840552097428926
+      }
+    ]
+  },
+  {
+    "text": "dokumen itu palsu?",
+    "start": 2.9415230324763195,
+    "end": 4.955574907983762,
+    "words": [
+      {
+        "word": "dokumen",
+        "start": 2.9415230324763195,
+        "duration": 0.4134488335588635
+      },
+      {
+        "word": "itu",
+        "start": 3.354971866035183,
+        "duration": 0.2325649688768605
+      },
+      {
+        "word": "palsu?",
+        "start": 3.5875368349120436,
+        "duration": 1.3680380730717188
+      }
+    ]
+  },
+  {
+    "text": "Padahal kelihatannya mirip banget",
+    "start": 4.955574907983762,
+    "end": 6.661051346414074,
+    "words": [
+      {
+        "word": "Padahal",
+        "start": 4.955574907983762,
+        "duration": 0.4134488335588635
+      },
+      {
+        "word": "kelihatannya",
+        "start": 5.369023741542626,
+        "duration": 0.6976949066305815
+      },
+      {
+        "word": "mirip",
+        "start": 6.066718648173207,
+        "duration": 0.2842460730717189
+      },
+      {
+        "word": "banget",
+        "start": 6.350964721244926,
+        "duration": 0.31008662516914764
+      }
+    ]
+  },
+  {
+    "text": "sama aslinya.",
+    "start": 6.661051346414074,
+    "end": 8.386113700947226,
+    "words": [
+      {
+        "word": "sama",
+        "start": 6.661051346414074,
+        "duration": 0.25840552097428926
+      },
+      {
+        "word": "aslinya.",
+        "start": 6.919456867388363,
+        "duration": 1.4666568335588623
+      }
+    ]
+  },
+  {
+    "text": "Rahasianya ada di cara",
+    "start": 8.386113700947226,
+    "end": 9.574779097428957,
+    "words": [
+      {
+        "word": "Rahasianya",
+        "start": 8.386113700947226,
+        "duration": 0.568492146143436
+      },
+      {
+        "word": "ada",
+        "start": 8.954605847090662,
+        "duration": 0.2325649688768614
+      },
+      {
+        "word": "di",
+        "start": 9.187170815967523,
+        "duration": 0.12920276048714463
+      },
+      {
+        "word": "cara",
+        "start": 9.316373576454668,
+        "duration": 0.25840552097428926
+      }
+    ]
+  },
+  {
+    "text": "AI membaca pola kecil",
+    "start": 9.574779097428957,
+    "end": 10.660082285520973,
+    "words": [
+      {
+        "word": "AI",
+        "start": 9.574779097428957,
+        "duration": 0.12920276048714463
+      },
+      {
+        "word": "membaca",
+        "start": 9.703981857916101,
+        "duration": 0.4134488335588635
+      },
+      {
+        "word": "pola",
+        "start": 10.117430691474965,
+        "duration": 0.25840552097428926
+      },
+      {
+        "word": "kecil",
+        "start": 10.375836212449254,
+        "duration": 0.2842460730717189
+      }
+    ]
+  },
+  {
+    "text": "yang nggak kelihatan sama",
+    "start": 10.660082285520973,
+    "end": 11.848747682002706,
+    "words": [
+      {
+        "word": "yang",
+        "start": 10.660082285520973,
+        "duration": 0.1808838646820039
+      },
+      {
+        "word": "nggak",
+        "start": 10.840966150202977,
+        "duration": 0.20672441677943
+      },
+      {
+        "word": "kelihatan",
+        "start": 11.047690566982407,
+        "duration": 0.5426515940460099
+      },
+      {
+        "word": "sama",
+        "start": 11.590342161028417,
+        "duration": 0.25840552097428926
+      }
+    ]
+  },
+  {
+    "text": "mata kita.",
+    "start": 11.848747682002706,
+    "end": 13.370663723951285,
+    "words": [
+      {
+        "word": "mata",
+        "start": 11.848747682002706,
+        "duration": 1.2635105209742896
+      },
+      {
+        "word": "kita.",
+        "start": 13.112258202976996,
+        "duration": 0.25840552097428926
+      }
+    ]
+  },
+  {
+    "text": "Bukan cuma itu, AI",
+    "start": 13.370663723951285,
+    "end": 14.764958047361297,
+    "words": [
+      {
+        "word": "Bukan",
+        "start": 13.370663723951285,
+        "duration": 0.2842460730717171
+      },
+      {
+        "word": "cuma",
+        "start": 13.654909797023002,
+        "duration": 0.25840552097428926
+      },
+      {
+        "word": "itu,",
+        "start": 13.913315317997291,
+        "duration": 0.7224399688768628
+      },
+      {
+        "word": "AI",
+        "start": 14.635755286874154,
+        "duration": 0.12920276048714285
+      }
+    ]
+  },
+  {
+    "text": "juga dipakai buat memprediksi",
+    "start": 14.764958047361297,
+    "end": 16.212028964817318,
+    "words": [
+      {
+        "word": "juga",
+        "start": 14.764958047361297,
+        "duration": 0.25840552097428926
+      },
+      {
+        "word": "dipakai",
+        "start": 15.023363568335586,
+        "duration": 0.4134488335588635
+      },
+      {
+        "word": "buat",
+        "start": 15.43681240189445,
+        "duration": 0.18088386468200213
+      },
+      {
+        "word": "memprediksi",
+        "start": 15.617696266576452,
+        "duration": 0.5943326982408657
+      }
+    ]
+  },
+  {
+    "text": "kapan mesin pabrik bakal",
+    "start": 16.212028964817318,
+    "end": 17.37485380920162,
+    "words": [
+      {
+        "word": "kapan",
+        "start": 16.212028964817318,
+        "duration": 0.2842460730717207
+      },
+      {
+        "word": "mesin",
+        "start": 16.49627503788904,
+        "duration": 0.2842460730717171
+      },
+      {
+        "word": "pabrik",
+        "start": 16.780521110960755,
+        "duration": 0.31008662516914853
+      },
+      {
+        "word": "bakal",
+        "start": 17.090607736129904,
+        "duration": 0.2842460730717171
+      }
+    ]
+  },
+  {
+    "text": "rusak sebelum kejadian.",
+    "start": 17.37485380920162,
+    "end": 19.538525101488496,
+    "words": [
+      {
+        "word": "rusak",
+        "start": 17.37485380920162,
+        "duration": 0.2842460730717207
+      },
+      {
+        "word": "sebelum",
+        "start": 17.659099882273342,
+        "duration": 0.4134488335588635
+      },
+      {
+        "word": "kejadian.",
+        "start": 18.072548715832205,
+        "duration": 1.4659763856562904
+      }
+    ]
+  },
+  {
+    "text": "Jadi, perawatan mesin bisa",
+    "start": 19.538525101488496,
+    "end": 21.3183168105548,
+    "words": [
+      {
+        "word": "Jadi,",
+        "start": 19.538525101488496,
+        "duration": 0.25840552097428926
+      },
+      {
+        "word": "perawatan",
+        "start": 19.796930622462785,
+        "duration": 0.9787345940460099
+      },
+      {
+        "word": "mesin",
+        "start": 20.775665216508795,
+        "duration": 0.2842460730717171
+      },
+      {
+        "word": "bisa",
+        "start": 21.059911289580512,
+        "duration": 0.25840552097428926
+      }
+    ]
+  },
+  {
+    "text": "lebih cepat dan nggak",
+    "start": 21.3183168105548,
+    "end": 22.248576686062243,
+    "words": [
+      {
+        "word": "lebih",
+        "start": 21.3183168105548,
+        "duration": 0.2842460730717207
+      },
+      {
+        "word": "cepat",
+        "start": 21.602562883626522,
+        "duration": 0.2842460730717171
+      },
+      {
+        "word": "dan",
+        "start": 21.88680895669824,
+        "duration": 0.15504331258457427
+      },
+      {
+        "word": "nggak",
+        "start": 22.041852269282813,
+        "duration": 0.20672441677943
+      }
+    ]
+  },
+  {
+    "text": "pakai ribet.",
+    "start": 22.248576686062243,
+    "end": 23.907422832205683,
+    "words": [
+      {
+        "word": "pakai",
+        "start": 22.248576686062243,
+        "duration": 0.2842460730717171
+      },
+      {
+        "word": "ribet.",
+        "start": 22.53282275913396,
+        "duration": 1.374600073071722
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini buat",
+    "start": 23.907422832205683,
+    "end": 24.91520436400541,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 23.907422832205683,
+        "duration": 0.31008662516914853
+      },
+      {
+        "word": "video",
+        "start": 24.21750945737483,
+        "duration": 0.2842460730717171
+      },
+      {
+        "word": "ini",
+        "start": 24.501755530446548,
+        "duration": 0.2325649688768614
+      },
+      {
+        "word": "buat",
+        "start": 24.73432049932341,
+        "duration": 0.18088386468200213
+      }
+    ]
+  },
+  {
+    "text": "kamu pelajari nanti.",
+    "start": 24.91520436400541,
+    "end": 25.974666999999997,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 24.91520436400541,
+        "duration": 0.25840552097428926
+      },
+      {
+        "word": "pelajari",
+        "start": 25.1736098849797,
+        "duration": 0.5168110419485785
+      },
+      {
+        "word": "nanti.",
+        "start": 25.69042092692828,
+        "duration": 0.2842460730717171
+      }
+    ]
+  }
+]

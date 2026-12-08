@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah bayangkan data belasan tahun dirangkum seketika?",
+      "isi": "Korea Selatan memanfaatkan AI untuk mengolah arsip selama tujuh belas tahun demi keselamatan kereta. Teknologi ini difokuskan untuk membaca pola bahaya yang sering terlewat oleh pengamatan manusia.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Menurutmu, apakah teknologi AI ini juga efektif diterapkan pada sistem transportasi di Indonesia?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiAI",
+        "#KeselamatanKereta",
+        "#ArsipDigital",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Bagaimana data tujuh belas tahun bisa diolah dalam sekejap?",
+      "isi": "Pemerintah Korea Selatan menggunakan AI untuk menganalisis arsip belasan tahun sebagai langkah pencegahan dini tanpa harus menunggu terjadinya musibah pada jalur kereta.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Hal apa lagi yang sebaiknya dianalisis menggunakan AI di sektor transportasi publik?",
+      "hashtag": [
+        "#InovasiTeknologi",
+        "#KoreaSelatan",
+        "#SistemTransportasi",
+        "#OtomasiData",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Bisakah AI mendeteksi bahaya di jalur kereta sebelum terjadi?",
+      "isi": "Arsip arsip selama tujuh belas tahun di Korea Selatan diolah oleh AI bukan untuk menggantikan manusia, melainkan untuk membaca pola bahaya yang luput dari pandangan mata kita.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Setujukah kamu jika pemeliharaan infrastruktur mulai mengandalkan analisis AI?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#InfrastrukturPublik",
+        "#AnalisisData",
+        "#TeknologiMasaDepan",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "AI Olah Arsip Kereta Korsel",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar dan simpan videonya untuk ditonton ulang!",
+  "llm_provider": "gemini"
+}

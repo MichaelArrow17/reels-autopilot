@@ -1,0 +1,208 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 24.0,
+  "label_kiri": "SEMBUNYI",
+  "label_kanan": "TRANSPARAN",
+  "judul": "Keterbukaan Membawa Kejelasan",
+  "hook": "Anggota DPR AS Minta Elon Musk Buka Perjanjian Rahasia Pusat Data?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.25,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.6,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Tutup rapat saja...",
+      "gelembung_b": "Harus berani terbuka!",
+      "efek": [],
+      "sfx": [
+        "whoosh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.25,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "struggle",
+        "x": 0.62,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Terlalu berisiko.",
+      "gelembung_b": "Kebenaran harus dibuka!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "grunt"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.2,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.65,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Aku menyerah.",
+      "gelembung_b": "Sedikit lagi dorong!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "hit"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.2,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Dindingnya retak?",
+      "gelembung_b": "Buka semuanya!",
+      "efek": [
+        "break",
+        "sparks"
+      ],
+      "sfx": [
+        "shatter"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "RAHASIA TERBUKA!"
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.2,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.75,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Ternyata lebih tenang...",
+      "gelembung_b": "Kepercayaan pun datang!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "stand",
+        "x": 0.25,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "wave",
+        "x": 0.75,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Aku paham sekarang.",
+      "gelembung_b": "Mari melangkah jujur!",
+      "efek": [],
+      "sfx": [],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 12.0,
+    "jenis": "break_chain",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Keberanian untuk terbuka menciptakan kepercayaan sejati."
+}

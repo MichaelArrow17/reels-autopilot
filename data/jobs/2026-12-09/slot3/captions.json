@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Gimana caranya AI bisa tahu dokumen itu palsu?",
+      "isi": "AI membaca pola kecil yang tidak kelihatan oleh mata kita pada dokumen yang mirip aslinya. Teknologi ini juga dipakai memprediksi kerusakan mesin pabrik sebelum kejadian.",
+      "cta": "Simpan video ini buat kamu pelajari nanti.",
+      "pertanyaan": "Menurutmu, teknologi apa lagi yang sebentar lagi bakal digantikan AI?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiAI",
+        "#InovasiPabrik",
+        "#AIFuture"
+      ]
+    },
+    {
+      "baris1": "Pernah mikir nggak, gimana caranya AI bisa tahu dokumen itu palsu?",
+      "isi": "Rahasia deteksi dokumen palsu ada di cara AI membaca pola kecil yang tidak kelihatan sama mata kita. AI juga dipakai buat memprediksi kapan mesin pabrik bakal rusak sebelum kejadian.",
+      "cta": "Simpan video ini buat kamu pelajari nanti.",
+      "pertanyaan": "Pernahkah kamu tertipu dokumen palsu yang mirip aslinya?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#MachineLearning",
+        "#OtomasiPabrik",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya AI bisa tahu dokumen itu palsu padahal mirip aslinya?",
+      "isi": "Jawabannya ada di cara AI membaca pola kecil yang tidak kelihatan sama mata kita. Selain itu, AI juga dipakai untuk memprediksi kapan mesin pabrik bakal rusak sebelum kejadian.",
+      "cta": "Simpan video ini buat kamu pelajari nanti.",
+      "pertanyaan": "Kira-kira bidang apa yang paling terbantu dengan teknologi deteksi pola ini?",
+      "hashtag": [
+        "#TeknologiMasaKini",
+        "#AIIndonesia",
+        "#PerawatanMesin",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Cara AI Deteksi Dokumen Palsu",
+  "komentar_pin": "Simpan videonya supaya nggak lupa sama fakta menarik seputar AI ini!",
+  "llm_provider": "gemini"
+}

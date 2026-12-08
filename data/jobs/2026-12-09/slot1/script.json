@@ -1,0 +1,204 @@
+{
+  "judul": "AI Mengolah Arsip 17 Tahun Korea Selatan",
+  "hook": "Pernah bayangkan data belasan tahun dirangkum seketika?",
+  "angle": "Sudut kreator Indonesia: AI Mengolah Arsip 17 Tahun, Cara Korea Selatan Menjaga Keselamatan Kereta",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah bayangkan data belasan tahun dirangkum seketika? Korea Selatan pakai AI buat olah arsip tujuh belas tahun demi keselamatan kereta. Bukan buat gantiin manusia. Tapi buat baca pola bahaya yang sering kelewat mata kita. Hasilnya? Pencegahan dini tanpa tunggu musibah datang. Mau tahu cara kerjanya? Simpan video ini.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah bayangkan data belasan tahun dirangkum seketika?",
+      "teks_layar": "Data Belasan Tahun?",
+      "pose": "shrug",
+      "keyword": "data",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused with papers"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Korea Selatan pakai AI buat olah arsip tujuh belas tahun demi keselamatan kereta.",
+      "teks_layar": "Arsip 17 Tahun",
+      "pose": "typing",
+      "keyword": "tujuh belas tahun",
+      "latar": "studio minimalis",
+      "image_query": "stickman working on computer"
+    },
+    {
+      "id": 3,
+      "nama": "analisis",
+      "narasi": "Bukan buat gantiin manusia. Tapi buat baca pola bahaya yang sering kelewat mata kita.",
+      "teks_layar": "Baca Pola Bahaya",
+      "pose": "think",
+      "keyword": "pola",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking with magnifying glass"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Hasilnya? Pencegahan dini tanpa tunggu musibah datang.",
+      "teks_layar": "Pencegahan Dini",
+      "pose": "cheer",
+      "keyword": "pencegahan",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating success"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Mau tahu cara kerjanya? Simpan video ini.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "point",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at screen"
+    }
+  ],
+  "caption": "Korea Selatan manfaatkan AI untuk olah arsip 17 tahun demi keselamatan kereta. Simpan video ini buat belajar cara kerja AI di dunia nyata!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#TeknologiAI",
+    "#KoreaSelatan",
+    "#EdukasiAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Arsip 17 tahun untuk keselamatan kereta di Korea Selatan."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Olah Arsip 17 Tahun!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah bayangkan data belasan tahun dirangkum seketika?",
+        "layout": "kinetic_title",
+        "judul_layar": "Arsip 17 Tahun",
+        "subjudul": "Keselamatan Kereta Korsel",
+        "kata_kunci": [
+          {
+            "kata": "tujuh belas",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "folder",
+          "train"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Korea Selatan pakai AI buat olah arsip tujuh belas tahun demi keselamatan kereta.",
+        "layout": "bullets",
+        "judul_layar": "Arsip 17 Tahun",
+        "subjudul": "Korea Selatan pakai AI buat olah arsip tujuh belas tahun demi keselamatan kereta.",
+        "kata_kunci": [
+          {
+            "kata": "tujuh belas tahun",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "analisis",
+        "narasi": "Bukan buat gantiin manusia. Tapi buat baca pola bahaya yang sering kelewat mata kita.",
+        "layout": "bullets",
+        "judul_layar": "Baca Pola Bahaya",
+        "subjudul": "Bukan buat gantiin manusia. Tapi buat baca pola bahaya yang sering kelewat mata kita.",
+        "kata_kunci": [
+          {
+            "kata": "pola",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Hasilnya? Pencegahan dini tanpa tunggu musibah datang.",
+        "layout": "bullets",
+        "judul_layar": "Pencegahan Dini",
+        "subjudul": "Hasilnya? Pencegahan dini tanpa tunggu musibah datang.",
+        "kata_kunci": [
+          {
+            "kata": "pencegahan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Mau tahu cara kerjanya? Simpan video ini.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Mau tahu cara kerjanya? Simpan video ini.",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

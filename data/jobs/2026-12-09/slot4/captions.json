@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa keterbukaan selalu membawa kejelasan dalam hidup?",
+      "isi": "Keterbukaan membantu kita melihat masalah dari sudut pandang yang lebih terang.\nTanpa kejujuran, prasangka hanya akan terus menumpuk dan membingungkan.",
+      "cta": "Simpan video ini jika kamu butuh mengingatkan diri untuk selalu terbuka.",
+      "pertanyaan": "Kapan terakhir kali kamu merasa lega setelah jujur pada seseorang?",
+      "hashtag": [
+        "#PoChai",
+        "#PenulisKreatif",
+        "#CatatanDiri",
+        "#MindsetPositif",
+        "#Clarity"
+      ]
+    },
+    {
+      "baris1": "Masih sering memendam masalah tanpa berani bicara jujur?",
+      "isi": "Berani terbuka adalah langkah awal menemukan jalan keluar.\nKejujuran menghilangkan keraguan dan menghadirkan kepastian yang kita butuhkan.",
+      "cta": "Komentar jawabanmu di bawah untuk saling berbagi sudut pandang!",
+      "pertanyaan": "Apa hal tersulit yang membuatmu ragu untuk bersikap terbuka?",
+      "hashtag": [
+        "#Keterbukaan",
+        "#KataPenulis",
+        "#RefleksiDiri",
+        "#KreatorAI",
+        "#PersonalGrowth"
+      ]
+    },
+    {
+      "baris1": "Mengapa kejujuran justru memudahkan langkah kita ke depan?",
+      "isi": "Ketika kita berani terbuka, kebingungan pelan-pelan menghilang.\nKejelasan hanya bisa hadir saat kita berhenti menyembunyikan kebenaran.",
+      "cta": "Follow akun ini untuk lanjut ke part berikutnya!",
+      "pertanyaan": "Menurutmu, apakah terbuka selalu menghasilkan keputusan terbaik?",
+      "hashtag": [
+        "#PoChaiWriter",
+        "#MotivasiDiri",
+        "#Kebenaran",
+        "#PengembanganDiri",
+        "#SelfReflection"
+      ]
+    }
+  ],
+  "cover": "Jujur Bikin Hidup Lebih Tenang",
+  "komentar_pin": "Pernah merasa lega setelah jujur mengungkapkan perasaanmu? Ceritakan di sini ya! 👇",
+  "llm_provider": "gemini"
+}

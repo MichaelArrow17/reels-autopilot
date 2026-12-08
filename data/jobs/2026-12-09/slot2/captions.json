@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa pendiri Google tiba-tiba turun gunung demi AI?",
+      "isi": "Sergey Brin kembali bukan untuk nostalgia mesin pencari, melainkan karena ada pertaruhan besar di Gemini untuk mengejar ketertinggalan. Cara Gemini mengintegrasikan semua layanan menjadi kunci utamanya.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Menurutmu, apakah langkah Sergey Brin ini bakal berhasil selamatkan posisi Google di era AI?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#SergeyBrin",
+        "#KecerdasanBuatan",
+        "#AIUpdate",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa pendiri Google tiba-tiba turun gunung demi AI?",
+      "isi": "Bukan sekadar nostalgia, kembalinya bos lama Google didasari oleh pertaruhan besar pada Gemini demi mengejar ketertinggalan teknologi.",
+      "cta": "follow buat part dua",
+      "pertanyaan": "Apa hal paling menarik dari integrasi layanan Google saat ini menurutmu?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#SergeyBrin",
+        "#TeknologiAI",
+        "#UpdateGoogle",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Kenapa pendiri Google tiba-tiba turun gunung demi AI?",
+      "isi": "Fokus utamanya bukan pada mesin pencari, tapi bagaimana Gemini melakukan integrasi ke seluruh layanan Google sebagai bentuk pengejaran ketertinggalan.",
+      "cta": "komentar jawaban",
+      "pertanyaan": "Kira-kira, seberapa besar pengaruh kepulangan pendiri Google terhadap masa depan Gemini?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#SergeyBrin",
+        "#BeritaTeknologi",
+        "#AIIndonesia",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Kenapa Pendiri Google Kembali ke AI?",
+  "komentar_pin": "Gimana menurut kalian, apakah Gemini bakal jadi senjata pamungkas Google? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

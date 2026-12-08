@@ -1,0 +1,226 @@
+{
+  "judul": "Sergey Brin Kembali ke Google, Mengapa Memilih Gemini?",
+  "hook": "Kenapa pendiri Google tiba-tiba turun gunung demi AI?",
+  "angle": "Sudut kreator Indonesia: Sergey Brin Kembali ke Google, Mengapa Memilih Gemini?",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kenapa pendiri Google tiba-tiba turun gunung demi AI? Bukan buat urus mesin pencari, tapi karena pertaruhan besar di Gemini. Banyak yang keliru mikir bos lama cuma nostalgia. Padahal mereka sedang kejar ketertinggalan. Coba perhatikan cara Gemini integrasikan semua layanan. Simpan video ini dan follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kenapa pendiri Google tiba-tiba turun gunung demi AI?",
+      "teks_layar": "PENDIRI GOOGLE KEMBALI?",
+      "pose": "idle",
+      "keyword": "turun gunung",
+      "latar": "kantor minimalis",
+      "image_query": "stickman confused looking at screen"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Bukan buat urus mesin pencari, tapi karena pertaruhan besar di Gemini.",
+      "teks_layar": "FOKUS KE GEMINI",
+      "pose": "point",
+      "keyword": "Gemini",
+      "latar": "kantor minimalis",
+      "image_query": "stickman pointing at a glowing ai logo"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Banyak yang keliru mikir bos lama cuma nostalgia.",
+      "teks_layar": "BUKAN NOSTALGIA",
+      "pose": "shrug",
+      "keyword": "nostalgia",
+      "latar": "kantor minimalis",
+      "image_query": "stickman shrugging with question marks"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Padahal mereka sedang kejar ketertinggalan. Coba perhatikan cara Gemini integrasikan semua layanan.",
+      "teks_layar": "KEJAR KETINGGALAN",
+      "pose": "typing",
+      "keyword": "integrasikan",
+      "latar": "kantor minimalis",
+      "image_query": "stickman typing fast on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini dan follow buat part dua.",
+      "teks_layar": "SIMPAN & FOLLOW",
+      "pose": "cheer",
+      "keyword": "follow",
+      "latar": "kantor minimalis",
+      "image_query": "stickman cheering with save icon"
+    }
+  ],
+  "caption": "Kenapa Sergey Brin balik lagi ke Google? Jawabannya ada di pertaruhan besar bernama Gemini. Simpan video ini dan follow buat part dua.",
+  "cta": "Simpan video ini dan follow buat part dua",
+  "hashtag": [
+    "#KreatorAI",
+    "#Google",
+    "#Gemini",
+    "#Teknologi",
+    "#SergeyBrin"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Jangan mengarang angka; cek klaim sebelum naskah final."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "SERGEY BRIN KEMBALI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kenapa pendiri Google tiba-tiba turun gunung demi AI?",
+        "layout": "kinetic_title",
+        "judul_layar": "PENDIRI GOOGLE KEMBALI?",
+        "subjudul": "Mengapa memilih Gemini?",
+        "kata_kunci": [
+          {
+            "kata": "turun gunung",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "search"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Bukan buat urus mesin pencari, tapi karena pertaruhan besar di Gemini.",
+        "layout": "hero_number",
+        "judul_layar": "FOKUS KE GEMINI",
+        "subjudul": "Pertaruhan besar AI",
+        "kata_kunci": [
+          {
+            "kata": "Gemini",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Banyak yang keliru mikir bos lama cuma nostalgia.",
+        "layout": "comparison",
+        "judul_layar": "BEDA TUJUAN",
+        "subjudul": "Bukan sekadar nostalgia",
+        "kata_kunci": [
+          {
+            "kata": "nostalgia",
+            "warna": "abu"
+          }
+        ],
+        "ikon": [
+          "refresh"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Padahal mereka sedang kejar ketertinggalan. Coba perhatikan cara Gemini integrasikan semua layanan.",
+        "layout": "steps",
+        "judul_layar": "INTEGRASI TOTAL",
+        "subjudul": "Kejar ketertinggalan",
+        "kata_kunci": [
+          {
+            "kata": "integrasikan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Analisis",
+          "Integrasi",
+          "Dominasi"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini dan follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "SIMPAN & FOLLOW",
+        "subjudul": "Nantikan part dua",
+        "kata_kunci": [
+          {
+            "kata": "follow",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      }
+    ]
+  }
+}
