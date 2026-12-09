@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah pusing tumpukan kertas administrasi bikin lembur tiap malam?",
+      "isi": "Cukup masukkan prompt khusus ke ChatGPT untuk merancang modul ajar secara otomatis. Dalam sekejap, modul jadi lengkap dan siap pakai tanpa perlu pusing lagi.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Bapak Ibu guru, biasanya butuh waktu berapa lama buat bikin satu modul ajar?",
+      "hashtag": [
+        "#ModulAjar",
+        "#ChatGPTGuru",
+        "#KurikulumMerdeka",
+        "#TeacherHacks"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara bikin modul ajar pakai ChatGPT dalam 1 menit?",
+      "isi": "Hanya dengan memasukkan prompt khusus, modul ajar bisa dirancang secara otomatis dan selesai dalam sekejap. Ini bikin waktu kerja lebih efisien dan bisa pulang tepat waktu.",
+      "cta": "Simpan video ini agar tidak lupa caranya.",
+      "pertanyaan": "Bagian mana dari administrasi mengajar yang paling bikin Bapak Ibu kewalahan?",
+      "hashtag": [
+        "#AdminGuru",
+        "#MediaPembelajaran",
+        "#AIForTeachers",
+        "#EdTech"
+      ]
+    },
+    {
+      "baris1": "Mau tahu cara merancang modul ajar secara otomatis pakai ChatGPT?",
+      "isi": "Cukup pakai satu prompt khusus, modul ajar yang lengkap bisa langsung jadi dalam waktu 1 menit. Cara ini bikin tugas administrasi selesai cepat dan siap dipakai mengajar.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Sudah pernah coba pakai AI untuk membantu tugas mengajar belum?",
+      "hashtag": [
+        "#GuruKreatif",
+        "#ChatGPTIndonesia",
+        "#PendidikanIndonesia",
+        "#TeacherLife"
+      ]
+    }
+  ],
+  "cover": "Prompt ChatGPT Bikin Modul Ajar 1 Menit",
+  "komentar_pin": "Tulis di komentar: apa kendala terbesar Bapak Ibu saat menyusun modul ajar selama ini?",
+  "llm_provider": "gemini"
+}

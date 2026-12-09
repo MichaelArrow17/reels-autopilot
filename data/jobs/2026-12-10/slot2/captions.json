@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa hasil teks AI kamu masih kelihatan kaku dan robotik banget?",
+      "isi": "Claude AI punya karakter bahasa yang jauh lebih natural dan rapi tanpa kesan dibuat-buat, bikin kerjaan cepat beres.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apa kendala terbesar kamu saat pakai AI untuk kerjaan?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#TipsProductivity",
+        "#ArtificialIntelligence",
+        "#KecerdasanBuatan",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Bosan dengan hasil teks AI yang kaku dan kelihatan robotik?",
+      "isi": "Gunakan Claude AI untuk mendapatkan karakter bahasa yang jauh lebih natural dan rapi tanpa perlu edit ulang terlalu lama.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Sudah pernah coba bandingkan hasil AI yang satu ini belum?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#ToolsKerja",
+        "#TipsAI",
+        "#Produktivitas",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara bikin hasil teks AI jadi tidak kaku dan robotik?",
+      "isi": "Beralihlah pakai Claude AI agar kerjaan langsung beres berkat karakter bahasanya yang jauh lebih natural dan rapi.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apa tools AI yang paling sering kamu pakai untuk kerja?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#ContentWriter",
+        "#TipsKerja",
+        "#ArtificialIntelligence",
+        "#WorkSmart"
+      ]
+    }
+  ],
+  "cover": "Trik Claude AI Kerja Cepat",
+  "komentar_pin": "Simpan video ini biar nggak lupa praktekin triknya ya!",
+  "llm_provider": "gemini"
+}

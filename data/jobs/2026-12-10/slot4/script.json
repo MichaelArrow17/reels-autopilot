@@ -1,0 +1,222 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "DIAM",
+    "label_kanan": "BERADAPTASI",
+    "judul": "AI vs Manusia",
+    "hook": "Tahun depan AI lebih pintar dari kita?",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "menyerah"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berjuang"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "look",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Waduh, AI makin pintar!",
+        "gelembung_b": "Harus belajar nih.",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "click"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Pasrah aja deh...",
+        "gelembung_b": "Terus maju dan belajar!",
+        "efek": [],
+        "sfx": [],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 8.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.7,
+          "y": 0.5,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "",
+        "gelembung_b": "AI adalah alat kita.",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "ding"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 12.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "climb",
+          "x": 0.7,
+          "y": 0.4,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "ladder",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Aku tertinggal...",
+        "gelembung_b": "Makin produktif!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "whoosh"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 16.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.4,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Menyesal...",
+        "gelembung_b": "Sukses berkat AI!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "Adaptasi adalah kunci!"
+      },
+      {
+        "t": 20.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "wave",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "",
+        "gelembung_b": "Yuk mulai sekarang!",
+        "efek": [],
+        "sfx": [],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 16.0,
+      "jenis": "puncak",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "Jangan diam, manfaatkan AI!"
+  },
+  "judul": "AI vs Manusia",
+  "hook": "Tahun depan AI lebih pintar dari kita?",
+  "angle": "Menyikapi klaim petinggi Microsoft tentang perkembangan AI yang makin gila dan dampaknya buat profesi kita.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Masih bingung soal AI vs Manusia? Ini cara praktis yang bisa kamu coba.\n\nJangan diam, manfaatkan AI!\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan resmi dari eksekutif Microsoft AI terkait tenggat waktu kemampuan AI."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "BERADAPTASI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "Jangan diam, manfaatkan AI!"
+}

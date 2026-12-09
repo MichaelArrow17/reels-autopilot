@@ -742,5 +742,35 @@
     "tanggal": "2026-12-09",
     "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
     "slot": 5
+  },
+  {
+    "judul": "Teman di Balik Layar: Mengapa Kita Merasa Nyaman Bercerita kepada AI?",
+    "tanggal": "2026-12-10",
+    "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+    "slot": 1
+  },
+  {
+    "judul": "Trik Claude AI untuk Kerja Cepat",
+    "tanggal": "2026-12-10",
+    "angle": "Memberikan trik praktis bagi pekerja kantoran/kreator di Indonesia untuk beralih atau memadukan Claude AI agar hasil kerjaan lebih natural.",
+    "slot": 2
+  },
+  {
+    "judul": "Prompt ChatGPT Bikin Modul Ajar 1 Menit",
+    "tanggal": "2026-12-10",
+    "angle": "Membantu para guru di Indonesia yang sering kewalahan bikin administrasi mengajar lewat trik prompt AI yang tepat.",
+    "slot": 3
+  },
+  {
+    "judul": "AI vs Manusia",
+    "tanggal": "2026-12-10",
+    "angle": "Menyikapi klaim petinggi Microsoft tentang perkembangan AI yang makin gila dan dampaknya buat profesi kita.",
+    "slot": 4
+  },
+  {
+    "judul": "Bikin Video AI Durasi Panjang",
+    "tanggal": "2026-12-10",
+    "angle": "Menjawab rasa penasaran kreator faceless pemula yang kesusahan bikin video AI sinematik berdurasi panjang.",
+    "slot": 5
   }
 ]

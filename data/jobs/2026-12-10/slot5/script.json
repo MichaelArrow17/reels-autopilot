@@ -1,0 +1,201 @@
+{
+  "judul": "Bikin Video AI Durasi Panjang",
+  "hook": "Capek bikin video AI yang cuma berhenti di empat detik?",
+  "angle": "Menjawab rasa penasaran kreator faceless pemula yang kesusahan bikin video AI sinematik berdurasi panjang.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Capek bikin video AI yang cuma berhenti di empat detik? Tenang, kamu bisa sambungin scenenya pakai teknik konsistensi karakter biar hasilnya mulus. Kuncinya ada di pembuatan prompt kunci dan transisi antar frame yang pas. Coba trik ini sekarang dan buat video panjang pertamamu. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Capek bikin video AI yang cuma berhenti di empat detik?",
+      "teks_layar": "Video AI 4 Detik Saja?",
+      "pose": "shrug",
+      "keyword": "empat detik",
+      "latar": "studio minimalis",
+      "image_query": "stickman frustrated looking at short video clip"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Tenang, kamu bisa sambungin scenenya pakai teknik konsistensi karakter biar hasilnya mulus.",
+      "teks_layar": "Konsistensi Karakter",
+      "pose": "think",
+      "keyword": "konsistensi karakter",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking about video workflow"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Kuncinya ada di pembuatan prompt kunci dan transisi antar frame yang pas.",
+      "teks_layar": "Prompt & Transisi",
+      "pose": "typing",
+      "keyword": "prompt",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on computer"
+    },
+    {
+      "id": 4,
+      "nama": "hasil",
+      "narasi": "Coba trik ini sekarang dan buat video panjang pertamamu.",
+      "teks_layar": "Video Panjang Mulus",
+      "pose": "cheer",
+      "keyword": "video panjang",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering with long video result"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at follow button"
+    }
+  ],
+  "caption": "Mau bikin video AI durasi panjang tapi bingung caranya? Simpan trik ini dan mulai bikin videomu sekarang!",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#VideoAI",
+    "#TipsAI",
+    "#ContentCreator",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Workflow umum pembuatan video AI durasi panjang untuk kreator konten."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Video AI Durasi Panjang",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Capek bikin video AI yang cuma berhenti di empat detik?",
+        "layout": "kinetic_title",
+        "judul_layar": "Video AI 4 Detik Saja?",
+        "subjudul": "Capek bikin video AI yang cuma berhenti di empat detik?",
+        "kata_kunci": [
+          {
+            "kata": "empat detik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Tenang, kamu bisa sambungin scenenya pakai teknik konsistensi karakter biar hasilnya mulus.",
+        "layout": "bullets",
+        "judul_layar": "Konsistensi Karakter",
+        "subjudul": "Tenang, kamu bisa sambungin scenenya pakai teknik konsistensi karakter biar hasilnya mulus",
+        "kata_kunci": [
+          {
+            "kata": "konsistensi karakter",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Kuncinya ada di pembuatan prompt kunci dan transisi antar frame yang pas.",
+        "layout": "bullets",
+        "judul_layar": "Prompt & Transisi",
+        "subjudul": "Kuncinya ada di pembuatan prompt kunci dan transisi antar frame yang pas.",
+        "kata_kunci": [
+          {
+            "kata": "prompt",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "hasil",
+        "narasi": "Coba trik ini sekarang dan buat video panjang pertamamu.",
+        "layout": "bullets",
+        "judul_layar": "Video Panjang Mulus",
+        "subjudul": "Coba trik ini sekarang dan buat video panjang pertamamu.",
+        "kata_kunci": [
+          {
+            "kata": "video panjang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa bisa merasa nyaman bercerita kepada AI?",
+      "isi": "Banyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Tanpa tautan resmi atau kejelasan angka, jangan langsung percaya informasi tersebut.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Pernahkah kamu hampir percaya informasi tanpa sumber yang jelas?",
+      "hashtag": [
+        "#literasidigital",
+        "#KecerdasanBuatan",
+        "#FaktaUnik",
+        "#AI",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Mengapa kita merasa nyaman bercerita kepada AI?",
+      "isi": "Sumber yang kosong sering dibungkus dengan narasi yang terdengar sangat lancar. Pastikan selalu mengecek tanggal, gelar, atau jumlah sebelum mempercayainya.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Bagaimana biasanya kamu memverifikasi informasi di internet?",
+      "hashtag": [
+        "#BeritaPalsu",
+        "#PikiranKritis",
+        "#TeknologiAI",
+        "#Edukasi",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apa alasan kita nyaman bercerita kepada AI?",
+      "isi": "Skandal, kabar duka, atau kabar mundur jabatan sebaiknya tidak langsung disebar tanpa sumber. Selalu cek kebenarannya terlebih dahulu.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Informasi apa yang paling sering kamu ragukan kebenarannya?",
+      "hashtag": [
+        "#SaringSebelumSharing",
+        "#OpiniPublik",
+        "#KreatorAI",
+        "#LiterasiMedia",
+        "#DigitalLiteracy"
+      ]
+    }
+  ],
+  "cover": "Kenapa Nyaman Curhat ke AI?",
+  "komentar_pin": "Tulis di komentar kalau ada informasi yang mau kamu cek kebenarannya bersama Po Chai!",
+  "llm_provider": "gemini"
+}

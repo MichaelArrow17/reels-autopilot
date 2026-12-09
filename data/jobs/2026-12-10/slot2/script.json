@@ -1,0 +1,200 @@
+{
+  "judul": "Trik Claude AI untuk Kerja Cepat",
+  "hook": "Stop pakai ChatGPT doang, cobain trik Claude AI ini buat kerjaan cepat selesai!",
+  "angle": "Memberikan trik praktis bagi pekerja kantoran/kreator di Indonesia untuk beralih atau memadukan Claude AI agar hasil kerjaan lebih natural.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Hasil teks AI kamu masih kelihatan kaku dan robotik banget? Coba beralih pakai Claude AI sekarang juga. Karakter bahasanya jauh lebih natural dan rapi tanpa kesan dibuat-buat. Kerjaan kamu langsung beres tanpa perlu edit ulang terlalu lama. Simpan video ini.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Hasil teks AI kamu masih kelihatan kaku dan robotik banget?",
+      "teks_layar": "Teks AI Kaku?",
+      "pose": "shrug",
+      "keyword": "kaku",
+      "latar": "studio minimalis",
+      "image_query": "confused stickman looking at screen"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Coba beralih pakai Claude AI sekarang juga.",
+      "teks_layar": "Pakai Claude AI",
+      "pose": "point",
+      "keyword": "Claude AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at bright screen"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Karakter bahasanya jauh lebih natural dan rapi tanpa kesan dibuat-buat.",
+      "teks_layar": "Natural & Rapi",
+      "pose": "typing",
+      "keyword": "natural",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing fast"
+    },
+    {
+      "id": 4,
+      "nama": "hasil",
+      "narasi": "Kerjaan kamu langsung beres tanpa perlu edit ulang terlalu lama.",
+      "teks_layar": "Kerjaan Beres",
+      "pose": "cheer",
+      "keyword": "beres",
+      "latar": "studio minimalis",
+      "image_query": "happy stickman celebrating"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing down"
+    }
+  ],
+  "caption": "Mau kerjaan cepat selesai tanpa edit lama? Coba trik Claude AI ini sekarang juga!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ClaudeAI",
+    "#TipsKerja",
+    "#Productivity"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur utama dan keunggulan Claude AI dibanding LLM lain dalam hal penulisan."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Trik Claude AI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Hasil teks AI kamu masih kelihatan kaku dan robotik banget?",
+        "layout": "kinetic_title",
+        "judul_layar": "Teks AI Kaku?",
+        "subjudul": "Hasil teks AI kamu masih kelihatan kaku dan robotik banget?",
+        "kata_kunci": [
+          {
+            "kata": "kaku",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Coba beralih pakai Claude AI sekarang juga.",
+        "layout": "bullets",
+        "judul_layar": "Pakai Claude AI",
+        "subjudul": "Coba beralih pakai Claude AI sekarang juga.",
+        "kata_kunci": [
+          {
+            "kata": "Claude AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Karakter bahasanya jauh lebih natural dan rapi tanpa kesan dibuat-buat.",
+        "layout": "bullets",
+        "judul_layar": "Natural & Rapi",
+        "subjudul": "Karakter bahasanya jauh lebih natural dan rapi tanpa kesan dibuat-buat.",
+        "kata_kunci": [
+          {
+            "kata": "natural",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "hasil",
+        "narasi": "Kerjaan kamu langsung beres tanpa perlu edit ulang terlalu lama.",
+        "layout": "bullets",
+        "judul_layar": "Kerjaan Beres",
+        "subjudul": "Kerjaan kamu langsung beres tanpa perlu edit ulang terlalu lama.",
+        "kata_kunci": [
+          {
+            "kata": "beres",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

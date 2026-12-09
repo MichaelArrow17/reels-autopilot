@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana nasib manusia saat AI mengambil alih?",
+      "isi": "Evolusi teknologi bergerak sangat cepat dan mengubah cara kita bekerja sehari-hari. Mari kita bedah perbandingannya secara objektif.",
+      "cta": "Simpan",
+      "pertanyaan": "Menurutmu, pekerjaan apa yang paling cepat digantikan AI?",
+      "hashtag": [
+        "#AIVsManusia",
+        "#KecerdasanBuatan",
+        "#MasaDepanTeknologi",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apakah manusia benar-benar bisa dikalahkan AI?",
+      "isi": "Kemampuan mesin terus berkembang dalam berbagai aspek kehidupan modern. Kita perlu memahami batasan serta peluang dari fenomena ini.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Siapa yang lebih unggul dalam hal kreativitas menurutmu?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#DuniaKerja",
+        "#InovasiMasaDepan",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Siapa yang lebih unggul di masa depan?",
+      "isi": "Persaingan antara kemampuan manusia dan sistem otomatisasi semakin menarik dibahas. Mari lihat sudut pandang yang berbeda dari topik ini.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Bagaimana caramu mempersiapkan diri menghadapi era AI?",
+      "hashtag": [
+        "#AIIndonesia",
+        "#TransformasiDigital",
+        "#OpiniTeknologi",
+        "#FutureOfWork"
+      ]
+    }
+  ],
+  "cover": "AI vs Manusia, Siapa Menang?",
+  "komentar_pin": "Tulis pendapatmu di bawah dan jangan lupa follow akun ini untuk diskusi menarik lainnya seputar AI dan kepenulisan!",
+  "llm_provider": "gemini"
+}

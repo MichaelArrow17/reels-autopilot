@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Capek bikin video AI yang cuma berhenti di empat detik?",
+      "isi": "Kamu bisa sambungin scenenya pakai teknik konsistensi karakter biar hasilnya mulus. Kuncinya ada di pembuatan prompt kunci dan transisi antar frame yang pas.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Apa kendala tersulitmu saat mencoba membuat video AI selama ini?",
+      "hashtag": [
+        "#VideoAI",
+        "#KonsistensiKarakter",
+        "#AIAnimation",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa video AI buatanmu selalu berhenti di empat detik?",
+      "isi": "Ternyata scenenya bisa disambung pakai teknik konsistensi karakter supaya hasilnya mulus. Kuncinya terletak pada pembuatan prompt kunci dan transisi antar frame yang pas.",
+      "cta": "Simpan",
+      "pertanyaan": "Sudah pernah coba teknik transisi frame untuk video AI?",
+      "hashtag": [
+        "#BikinVideoAI",
+        "#PromptAI",
+        "#TeknologiAI",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Masih bingung cara bikin video AI durasi panjang?",
+      "isi": "Gunakan teknik konsistensi karakter untuk menyambung scene agar hasilnya mulus. Kuncinya ada di pembuatan prompt kunci serta transisi antar frame yang pas.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Bagian mana dari pembuatan video AI yang paling bikin penasaran?",
+      "hashtag": [
+        "#TutorialAI",
+        "#VideoGenerator",
+        "#AIArt",
+        "#AITips"
+      ]
+    }
+  ],
+  "cover": "Solusi Video AI Durasi Panjang",
+  "komentar_pin": "Tulis di komentar, apa topik AI selanjutnya yang mau dibahas?",
+  "llm_provider": "gemini"
+}

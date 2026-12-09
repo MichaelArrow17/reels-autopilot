@@ -1,0 +1,200 @@
+{
+  "judul": "Prompt ChatGPT Bikin Modul Ajar 1 Menit",
+  "hook": "Bapak Ibu guru, begini cara bikin modul ajar pakai ChatGPT dalam 1 menit!",
+  "angle": "Membantu para guru di Indonesia yang sering kewalahan bikin administrasi mengajar lewat trik prompt AI yang tepat.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bapak Ibu guru, begini cara bikin modul ajar pakai ChatGPT dalam 1 menit! Kamu pasti pusing kan tumpukan kertas administrasi bikin lembur tiap malam? Tenang, cukup masukkan prompt khusus ini ke ChatGPT untuk merancang modul ajar secara otomatis. Dalam sekejap, modul jadi lengkap dan siap pakai, bikin kamu bisa santai pulang tepat waktu. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bapak Ibu guru, begini cara bikin modul ajar pakai ChatGPT dalam 1 menit!",
+      "teks_layar": "Modul Ajar 1 Menit!",
+      "pose": "point",
+      "keyword": "1 menit",
+      "latar": "Ruang guru",
+      "image_query": "teacher desk paperwork"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu pasti pusing kan tumpukan kertas administrasi bikin lembur tiap malam?",
+      "teks_layar": "Pusing Tumpukan Kertas?",
+      "pose": "shrug",
+      "keyword": "lembur",
+      "latar": "Meja kerja berantakan",
+      "image_query": "stressed stickman paper"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Tenang, cukup masukkan prompt khusus ini ke ChatGPT untuk merancang modul ajar secara otomatis.",
+      "teks_layar": "Prompt Otomatis",
+      "pose": "typing",
+      "keyword": "ChatGPT",
+      "latar": "Layar komputer",
+      "image_query": "typing on laptop"
+    },
+    {
+      "id": 4,
+      "nama": "hasil",
+      "narasi": "Dalam sekejap, modul jadi lengkap dan siap pakai, bikin kamu bisa santai pulang tepat waktu.",
+      "teks_layar": "Siap Pakai & Pulang Cepat",
+      "pose": "cheer",
+      "keyword": "tepat waktu",
+      "latar": "Pulang kerja",
+      "image_query": "happy teacher"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "Polos",
+      "image_query": "follow button icon"
+    }
+  ],
+  "caption": "Bapak Ibu guru masih sering lembur bikin administrasi? Coba trik prompt ChatGPT ini biar modul ajar selesai dalam 1 menit! Simpan video ini dan follow buat tips AI lainnya.",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#ModulAjar",
+    "#ChatGPTGuru",
+    "#KurikulumMerdeka"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Efektivitas prompt ChatGPT untuk kebutuhan kurikulum atau administrasi pengajaran."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Modul Ajar 1 Menit!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bapak Ibu guru, begini cara bikin modul ajar pakai ChatGPT dalam 1 menit!",
+        "layout": "kinetic_title",
+        "judul_layar": "Modul Ajar 1 Menit!",
+        "subjudul": "Bapak Ibu guru, begini cara bikin modul ajar pakai ChatGPT dalam 1 menit!",
+        "kata_kunci": [
+          {
+            "kata": "1 menit",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu pasti pusing kan tumpukan kertas administrasi bikin lembur tiap malam?",
+        "layout": "bullets",
+        "judul_layar": "Pusing Tumpukan Kertas?",
+        "subjudul": "Kamu pasti pusing kan tumpukan kertas administrasi bikin lembur tiap malam?",
+        "kata_kunci": [
+          {
+            "kata": "lembur",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Tenang, cukup masukkan prompt khusus ini ke ChatGPT untuk merancang modul ajar secara otomatis.",
+        "layout": "bullets",
+        "judul_layar": "Prompt Otomatis",
+        "subjudul": "Tenang, cukup masukkan prompt khusus ini ke ChatGPT untuk merancang modul ajar secara otom",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "hasil",
+        "narasi": "Dalam sekejap, modul jadi lengkap dan siap pakai, bikin kamu bisa santai pulang tepat waktu.",
+        "layout": "bullets",
+        "judul_layar": "Siap Pakai & Pulang Cepat",
+        "subjudul": "Dalam sekejap, modul jadi lengkap dan siap pakai, bikin kamu bisa santai pulang tepat wakt",
+        "kata_kunci": [
+          {
+            "kata": "tepat waktu",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Follow buat part 2.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}
