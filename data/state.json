@@ -21380,6 +21380,555 @@
       ],
       "scouted_at": "2026-12-10T06:01:42+08:00",
       "notified": false
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Studi OpenAI: Satu Prompt ChatGPT Setara Nonton TV 2 Menit",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9.5,
+            "niche_fit": 9.0,
+            "trend_velocity": 8.5,
+            "evergreen_vs_viral": 7.0,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 87.25,
+          "hook": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+          "angle": "Bongkar fakta mengejutkan di balik kebiasaan kita pakai ChatGPT yang ternyata boros energi tanpa kita sadari.",
+          "beats": [
+            "Stickman asyik ngetik prompt panjang tiap hari buat ngerjain tugas.",
+            "Muncul data riset OpenAI: ternyata satu kali enter prompt itu setara nonton TV dua menit!",
+            "Refleksi buat kreator dan pekerja kantoran: bijak-bijaklah pakai AI biar gak bikin 'bumi panas'."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Apakah benar studi terbaru OpenAI menyebutkan konsumsi energi 1 prompt setara nonton TV 2 menit?"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Google Perkenalkan Gemini Minis, Agen AI yang Bisa Kerjakan Tugas Otomatis untuk Individu dan Tim",
+          "sumber": [
+            "google_news_ai",
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9.0,
+            "niche_fit": 10.0,
+            "trend_velocity": 8.0,
+            "evergreen_vs_viral": 8.5,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 89.25,
+          "hook": "Kerjaan numpuk? Fitur AI baru ini bakal ngerjain semuanya otomatis!",
+          "angle": "Memperkenalkan Gemini Minis sebagai asisten digital sat-set buat anak kantoran dan kreator Indonesia.",
+          "beats": [
+            "Stickman stres karena tugas kantor dan ngonten datang barengan.",
+            "Kenalin Gemini Minis: agen AI baru yang dirancang khusus buat otomatisasi tugas repetitif individu maupun tim.",
+            "Cara pakai buat hemat waktu seharian penuh jadi cuma beberapa klik."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fitur spesifik dan cara kerja Gemini Minis yang dirilis Google."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Pengguna Aktif Mingguan ChatGPT di Indonesia Melonjak Lebih dari 50% pada 2026",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 72,
+          "skor": {
+            "curiosity_gap": 8.5,
+            "niche_fit": 9.5,
+            "trend_velocity": 8.5,
+            "evergreen_vs_viral": 7.0,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 85.25,
+          "hook": "Separuh Indonesia udah kecanduan AI, kamu tim yang mana?",
+          "angle": "Melihat fenomena lonjakan pengguna ChatGPT di Indonesia yang tembus 50% dan dampaknya ke produktivitas kita.",
+          "beats": [
+            "Ilustrasi stickman di Indonesia mendadak pakai AI buat apa aja, dari masak sampai bikin skripsi.",
+            "Data resmi lonjakan pengguna aktif mingguan ChatGPT di Indonesia tahun ini.",
+            "Peringatan: jangan sampai kamu ketinggalan atau malah jadi 'penonton' doang di era AI."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Angka persentase kenaikan pengguna ChatGPT di Indonesia tahun 2026."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Apple Kembangkan Agen AI Mandiri, Siap Saingi Muse Milik Meta dan Dots dari OpenAI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 8.5,
+            "niche_fit": 9.0,
+            "trend_velocity": 8.0,
+            "evergreen_vs_viral": 7.5,
+            "bisa_stickman": 8.5,
+            "safety": 10.0
+          },
+          "skor_total": 83.75,
+          "hook": "Perang AI makin gila! Apple siapuncurkan agen AI mandiri penantang OpenAI.",
+          "angle": "Pertarungan raksasa teknologi Apple, Meta, dan OpenAI dalam merebutkan dominasi agen AI pribadi.",
+          "beats": [
+            "Perang dingin antara Apple, Meta, dan OpenAI bikin ekosistem AI makin panas.",
+            "Bocoran fitur agen AI mandiri buatan Apple yang siap saingi kompetitornya.",
+            "Apa untungnya buat pengguna HP di Indonesia? Kita tunggu atau skip?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Nama proyek agen AI Apple, Muse dari Meta, dan Dots dari OpenAI."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "AI Hilangkan 159.000 Pekerjaan Pemula, AS Rugi US$11 Miliar",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9.0,
+            "niche_fit": 8.5,
+            "trend_velocity": 7.5,
+            "evergreen_vs_viral": 9.0,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 86.5,
+          "hook": "Hati-hati! Pekerjaan entry-level paling gampang digerus sama AI.",
+          "angle": "Pelajaran pahit dari luar negeri tentang bagaimana AI menggeser posisi pekerja pemula dan cara kita bertahan.",
+          "beats": [
+            "Stickman fresh graduate semangat cari kerja tapi mentok.",
+            "Fakta data: 159.000 posisi pemula lenyap digantikan AI di AS dengan kerugian miliaran dolar.",
+            "Solusi buat pekerja lokal: upgrade skill biar gak gampang digantikan bot."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Validitas laporan riset hilangnya 159.000 pekerjaan pemula dan nilai kerugiannya."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis dari google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas 2026",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Komdigi Ingatkan Hoaks Bisa Mengancam Keselamatan Pengguna Medsos",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Imbas Rusuh Papua-Kendari, Menkomdigi Minta Warga Tak Sebar Hoaks",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Cara Buat YouTube Recap 2026, Cek Tontonan dan Channel Favorit Setahun",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Keluarga Tuding ChatGPT Berperan dalam Kematian Dua Remaja",
+          "alasan": "Melanggar gerbang safety: membahas tragedi/isu sensitif terkait kematian dan bunuh diri."
+        },
+        {
+          "judul": "Serangan Siber Berbasis AI Hantam Bank dan Supermarket Terbesar Australia",
+          "alasan": "Topik kejahatan siber/kriminalitas berat yang kurang pas untuk format edukasi santai creator faceless Po Chai."
+        },
+        {
+          "judul": "subuh hari ini",
+          "alasan": "Tidak relevan dengan niche AI, teknologi, kreator, atau produktivitas."
+        },
+        {
+          "judul": "olympique de marseille vs celta",
+          "alasan": "Topik olahraga sepak bola di luar niche utama kreator."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-11-s1-48ae9f",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Studi OpenAI: Satu Prompt ChatGPT Setara Nonton TV 2 Menit",
+          "hook": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+          "topic": {
+            "rank": 1,
+            "judul": "Studi OpenAI: Satu Prompt ChatGPT Setara Nonton TV 2 Menit",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9.5,
+              "niche_fit": 9.0,
+              "trend_velocity": 8.5,
+              "evergreen_vs_viral": 7.0,
+              "bisa_stickman": 9.0,
+              "safety": 10.0
+            },
+            "skor_total": 87.25,
+            "hook": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+            "angle": "Bongkar fakta mengejutkan di balik kebiasaan kita pakai ChatGPT yang ternyata boros energi tanpa kita sadari.",
+            "beats": [
+              "Stickman asyik ngetik prompt panjang tiap hari buat ngerjain tugas.",
+              "Muncul data riset OpenAI: ternyata satu kali enter prompt itu setara nonton TV dua menit!",
+              "Refleksi buat kreator dan pekerja kantoran: bijak-bijaklah pakai AI biar gak bikin 'bumi panas'."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Apakah benar studi terbaru OpenAI menyebutkan konsumsi energi 1 prompt setara nonton TV 2 menit?"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-11T06:01:15+08:00"
+        },
+        {
+          "id": "2026-12-11-s2-ba54bd",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Google Perkenalkan Gemini Minis, Agen AI yang Bisa Kerjakan Tugas Otomatis untuk Individu dan Tim",
+          "hook": "Kerjaan numpuk? Fitur AI baru ini bakal ngerjain semuanya otomatis!",
+          "topic": {
+            "rank": 2,
+            "judul": "Google Perkenalkan Gemini Minis, Agen AI yang Bisa Kerjakan Tugas Otomatis untuk Individu dan Tim",
+            "sumber": [
+              "google_news_ai",
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9.0,
+              "niche_fit": 10.0,
+              "trend_velocity": 8.0,
+              "evergreen_vs_viral": 8.5,
+              "bisa_stickman": 9.0,
+              "safety": 10.0
+            },
+            "skor_total": 89.25,
+            "hook": "Kerjaan numpuk? Fitur AI baru ini bakal ngerjain semuanya otomatis!",
+            "angle": "Memperkenalkan Gemini Minis sebagai asisten digital sat-set buat anak kantoran dan kreator Indonesia.",
+            "beats": [
+              "Stickman stres karena tugas kantor dan ngonten datang barengan.",
+              "Kenalin Gemini Minis: agen AI baru yang dirancang khusus buat otomatisasi tugas repetitif individu maupun tim.",
+              "Cara pakai buat hemat waktu seharian penuh jadi cuma beberapa klik."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fitur spesifik dan cara kerja Gemini Minis yang dirilis Google."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-11T06:01:15+08:00"
+        },
+        {
+          "id": "2026-12-11-s3-c598a8",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Pengguna Aktif Mingguan ChatGPT di Indonesia Melonjak Lebih dari 50% pada 2026",
+          "hook": "Separuh Indonesia udah kecanduan AI, kamu tim yang mana?",
+          "topic": {
+            "rank": 3,
+            "judul": "Pengguna Aktif Mingguan ChatGPT di Indonesia Melonjak Lebih dari 50% pada 2026",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 72,
+            "skor": {
+              "curiosity_gap": 8.5,
+              "niche_fit": 9.5,
+              "trend_velocity": 8.5,
+              "evergreen_vs_viral": 7.0,
+              "bisa_stickman": 9.0,
+              "safety": 10.0
+            },
+            "skor_total": 85.25,
+            "hook": "Separuh Indonesia udah kecanduan AI, kamu tim yang mana?",
+            "angle": "Melihat fenomena lonjakan pengguna ChatGPT di Indonesia yang tembus 50% dan dampaknya ke produktivitas kita.",
+            "beats": [
+              "Ilustrasi stickman di Indonesia mendadak pakai AI buat apa aja, dari masak sampai bikin skripsi.",
+              "Data resmi lonjakan pengguna aktif mingguan ChatGPT di Indonesia tahun ini.",
+              "Peringatan: jangan sampai kamu ketinggalan atau malah jadi 'penonton' doang di era AI."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Angka persentase kenaikan pengguna ChatGPT di Indonesia tahun 2026."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-11T06:01:15+08:00"
+        },
+        {
+          "id": "2026-12-11-s4-497512",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Apple Kembangkan Agen AI Mandiri, Siap Saingi Muse Milik Meta dan Dots dari OpenAI",
+          "hook": "Perang AI makin gila! Apple siapuncurkan agen AI mandiri penantang OpenAI.",
+          "topic": {
+            "rank": 4,
+            "judul": "Apple Kembangkan Agen AI Mandiri, Siap Saingi Muse Milik Meta dan Dots dari OpenAI",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 8.5,
+              "niche_fit": 9.0,
+              "trend_velocity": 8.0,
+              "evergreen_vs_viral": 7.5,
+              "bisa_stickman": 8.5,
+              "safety": 10.0
+            },
+            "skor_total": 83.75,
+            "hook": "Perang AI makin gila! Apple siapuncurkan agen AI mandiri penantang OpenAI.",
+            "angle": "Pertarungan raksasa teknologi Apple, Meta, dan OpenAI dalam merebutkan dominasi agen AI pribadi.",
+            "beats": [
+              "Perang dingin antara Apple, Meta, dan OpenAI bikin ekosistem AI makin panas.",
+              "Bocoran fitur agen AI mandiri buatan Apple yang siap saingi kompetitornya.",
+              "Apa untungnya buat pengguna HP di Indonesia? Kita tunggu atau skip?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Nama proyek agen AI Apple, Muse dari Meta, dan Dots dari OpenAI."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-11T06:01:15+08:00"
+        },
+        {
+          "id": "2026-12-11-s5-c146c3",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "AI Hilangkan 159.000 Pekerjaan Pemula, AS Rugi US$11 Miliar",
+          "hook": "Hati-hati! Pekerjaan entry-level paling gampang digerus sama AI.",
+          "topic": {
+            "rank": 5,
+            "judul": "AI Hilangkan 159.000 Pekerjaan Pemula, AS Rugi US$11 Miliar",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9.0,
+              "niche_fit": 8.5,
+              "trend_velocity": 7.5,
+              "evergreen_vs_viral": 9.0,
+              "bisa_stickman": 9.0,
+              "safety": 10.0
+            },
+            "skor_total": 86.5,
+            "hook": "Hati-hati! Pekerjaan entry-level paling gampang digerus sama AI.",
+            "angle": "Pelajaran pahit dari luar negeri tentang bagaimana AI menggeser posisi pekerja pemula dan cara kita bertahan.",
+            "beats": [
+              "Stickman fresh graduate semangat cari kerja tapi mentok.",
+              "Fakta data: 159.000 posisi pemula lenyap digantikan AI di AS dengan kerugian miliaran dolar.",
+              "Solusi buat pekerja lokal: upgrade skill biar gak gampang digantikan bot."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Validitas laporan riset hilangnya 159.000 pekerjaan pemula dan nilai kerugiannya."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-11T06:01:15+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-11T06:01:14+08:00",
+      "notified": false
     }
   },
   "telegram": {
