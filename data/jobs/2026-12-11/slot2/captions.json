@@ -1,0 +1,20 @@
+{
+  "varian": [
+    {
+      "baris1": "Kerjaan kantor dan tugas ngonten datang barengan bikin stres?",
+      "isi": "Gemini Minis adalah agen AI baru dari Google yang dirancang khusus untuk otomatisasi tugas repetitif kamu. Cukup atur sekali saja agar semua urusan individu atau tim bisa beres secara otomatis.",
+      "cta": "Simpan video ini!",
+      "pertanyaan": "Tugas repetitif mana yang paling ingin kamu automated duluan?",
+      "hashtag": [
+        "#GeminiMinis",
+        "#AIOtomatisasi",
+        "#ProduktivitasKerja",
+        "#GoogleAI",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "Automatisasi tugas kantor dengan Gemini Minis",
+  "komentar_pin": "Tulis di komentar, apa tugas kantor paling membosankan yang pengen kamu serahin ke AI?",
+  "llm_provider": "gemini"
+}

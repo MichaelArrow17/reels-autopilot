@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah AI benar-benar menggerus pekerjaan pemula saat ini?",
+      "isi": "Perkembangan AI membuat lanskap pekerjaan entry-level mengalami pergeseran yang signifikan.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Bagaimana persiapanmu menghadapi perubahan karier ini?",
+      "hashtag": [
+        "#KarierAI",
+        "#MasaDepanKerja",
+        "#PekerjaPemula",
+        "#ArtificialIntelligence",
+        "#FutureOfWork"
+      ]
+    },
+    {
+      "baris1": "Bagaimana nasib pekerja pemula di tengah gempuran AI?",
+      "isi": "Teknologi kecerdasan buatan kini mengambil alih berbagai tugas dasar yang biasa dikerjakan pemula.",
+      "cta": "Simpan",
+      "pertanyaan": "Apakah kamu sudah mulai mempelajari skill baru tahun ini?",
+      "hashtag": [
+        "#DuniaKerja",
+        "#AIIndonesia",
+        "#PengembanganDiri",
+        "#TeknologiTerbaru",
+        "#CareerAdvice"
+      ]
+    },
+    {
+      "baris1": "Apa dampak nyata AI bagi pencari kerja pemula?",
+      "isi": "Persaingan di dunia kerja semakin ketat seiring otomatisasi tugas-tugas administratif dan repetitif.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Menurutmu, bidang apa yang paling aman dari otomatisasi AI?",
+      "hashtag": [
+        "#TipsKarier",
+        "#SkillBaru",
+        "#AIUpdate",
+        "#PencariKerja",
+        "#JobMarket"
+      ]
+    }
+  ],
+  "cover": "AI Gerus Pekerjaan Pemula?",
+  "komentar_pin": "Tulis pendapatmu di bawah ya! Jangan lupa share ke teman yang lagi merintis karier.",
+  "llm_provider": "gemini"
+}

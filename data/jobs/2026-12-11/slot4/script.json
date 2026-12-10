@@ -1,0 +1,225 @@
+{
+  "judul": "Apple Masuk Perang Agen AI Mandiri",
+  "hook": "Perang AI makin gila! Apple siapuncurkan agen AI mandiri penantang OpenAI.",
+  "angle": "Pertarungan raksasa teknologi Apple, Meta, dan OpenAI dalam merebutkan dominasi agen AI pribadi.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Perang AI makin gila! Apple siapuncurkan agen AI mandiri penantang OpenAI. Persaingan ini bukan cuma soal fitur, tapi siapa yang paling tahu kebiasaanmu sehari-hari. Meta punya Muse, OpenAI punya Dots, dan sekarang Apple ikut turun tangan. Bayangkan HP kamu bisa jalan sendiri urus semua tugas tanpa kamu suruh satu-satu. Menurut kamu, fitur ini bakal beneran berguna atau malah bikin ribet? Follow buat tahu perkembangan AI selanjutnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Perang AI makin gila! Apple siapuncurkan agen AI mandiri penantang OpenAI.",
+      "teks_layar": "PERANG AI GILA!",
+      "pose": "shrug",
+      "keyword": "Perang AI",
+      "latar": "studio minimalis",
+      "image_query": "apple ai war meta openai"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Persaingan ini bukan cuma soal fitur, tapi siapa yang paling tahu kebiasaanmu sehari-hari.",
+      "teks_layar": "Tahu Kebiasaanmu",
+      "pose": "think",
+      "keyword": "kebiasaanmu",
+      "latar": "studio minimalis",
+      "image_query": "ai learning user habits"
+    },
+    {
+      "id": 3,
+      "nama": "pemain",
+      "narasi": "Meta punya Muse, OpenAI punya Dots, dan sekarang Apple ikut turun tangan.",
+      "teks_layar": "Apple vs Meta vs OpenAI",
+      "pose": "point",
+      "keyword": "Apple",
+      "latar": "studio minimalis",
+      "image_query": "apple meta openai rivalry"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Bayangkan HP kamu bisa jalan sendiri urus semua tugas tanpa kamu suruh satu-satu.",
+      "teks_layar": "HP Jalan Sendiri",
+      "pose": "typing",
+      "keyword": "tugas",
+      "latar": "studio minimalis",
+      "image_query": "autonomous ai agent phone"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Menurut kamu, fitur ini bakal beneran berguna atau malah bikin ribet? Follow buat tahu perkembangan AI selanjutnya.",
+      "teks_layar": "Berguna atau Ribet?",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "follow for more ai updates"
+    }
+  ],
+  "caption": "Perang AI makin panas! Apple ikut bikin agen AI mandiri buat nyaingin Meta dan OpenAI. HP kamu bakal makin pinter atau malah ribet? Tulis pendapatmu di komentar ya!",
+  "cta": "Follow buat tahu perkembangan AI selanjutnya.",
+  "hashtag": [
+    "#KreatorAI",
+    "#AppleAI",
+    "#OpenAI",
+    "#MetaAI",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Nama proyek agen AI Apple, Muse dari Meta, dan Dots dari OpenAI."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Apple Masuk Perang AI Mandiri!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Perang AI makin gila! Apple siapuncurkan agen AI mandiri penantang OpenAI.",
+        "layout": "kinetic_title",
+        "judul_layar": "PERANG AI",
+        "subjudul": "Apple vs Meta vs OpenAI",
+        "kata_kunci": [
+          {
+            "kata": "Perang AI",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "zap"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Persaingan ini bukan cuma soal fitur, tapi siapa yang paling tahu kebiasaanmu sehari-hari.",
+        "layout": "card",
+        "judul_layar": "AGEN MANDIRI",
+        "subjudul": "Paham kebiasaan kamu",
+        "kata_kunci": [
+          {
+            "kata": "kebiasaanmu",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "brain"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "pemain",
+        "narasi": "Meta punya Muse, OpenAI punya Dots, dan sekarang Apple ikut turun tangan.",
+        "layout": "comparison",
+        "judul_layar": "PESAING",
+        "subjudul": "Tiga raksasa teknologi",
+        "kata_kunci": [
+          {
+            "kata": "Apple",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Bayangkan HP kamu bisa jalan sendiri urus semua tugas tanpa kamu suruh satu-satu.",
+        "layout": "steps",
+        "judul_layar": "OTOMATIS",
+        "subjudul": "Tugas selesai sendiri",
+        "kata_kunci": [
+          {
+            "kata": "tugas",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Perintah suara",
+          "Eksekusi mandiri"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Menurut kamu, fitur ini bakal beneran berguna atau malah bikin ribet? Follow buat tahu perkembangan AI selanjutnya.",
+        "layout": "cta",
+        "judul_layar": "IKUTI",
+        "subjudul": "Update AI terbaru",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bell"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "judul": "Gemini Minis: Agen AI Otomatis",
+  "hook": "Kerjaan numpuk? Fitur AI baru ini bakal ngerjain semuanya otomatis!",
+  "angle": "Memperkenalkan Gemini Minis sebagai asisten digital sat-set buat anak kantoran dan kreator Indonesia.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kerjaan kantor dan tugas ngonten datang barengan bikin stres? Kenalin Gemini Minis, agen AI baru dari Google buat otomatisasi tugas repetitif kamu. Cukup atur sekali, dan semua urusan individu atau tim beres otomatis. Mau hemat waktu seharian penuh? Pakai ini biar kerjaan tinggal beberapa klik saja. Simpan video ini!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kerjaan kantor dan tugas ngonten datang barengan bikin stres?",
+      "teks_layar": "Kerjaan Numpuk?",
+      "pose": "idle",
+      "keyword": "stres",
+      "latar": "kantor",
+      "image_query": "stickman stressed at desk"
+    },
+    {
+      "id": 2,
+      "nama": "pengenalan",
+      "narasi": "Kenalin Gemini Minis, agen AI baru dari Google buat otomatisasi tugas repetitif kamu.",
+      "teks_layar": "Gemini Minis",
+      "pose": "point",
+      "keyword": "Gemini Minis",
+      "latar": "studio",
+      "image_query": "stickman pointing at ai logo"
+    },
+    {
+      "id": 3,
+      "nama": "fungsi",
+      "narasi": "Cukup atur sekali, dan semua urusan individu atau tim beres otomatis.",
+      "teks_layar": "Otomatis Tim",
+      "pose": "typing",
+      "keyword": "otomatis",
+      "latar": "meja kerja",
+      "image_query": "stickman typing fast"
+    },
+    {
+      "id": 4,
+      "nama": "manfaat",
+      "narasi": "Mau hemat waktu seharian penuh? Pakai ini biar kerjaan tinggal beberapa klik saja.",
+      "teks_layar": "Hemat Waktu",
+      "pose": "cheer",
+      "keyword": "hemat waktu",
+      "latar": "kantor",
+      "image_query": "stickman celebrating"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini!",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "polos",
+      "image_query": "stickman pointing down"
+    }
+  ],
+  "caption": "Kerjaan numpuk dan bikin pusing? Coba kenalin Gemini Minis, agen AI baru buat bantu kerjaan kamu jadi sat-set. Simpan video ini buat dicoba nanti!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#GeminiMinis",
+    "#Produktivitas",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur spesifik dan cara kerja Gemini Minis yang dirilis Google."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Baru, Kerja Otomatis!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kerjaan kantor dan tugas ngonten datang barengan bikin stres?",
+        "layout": "kinetic_title",
+        "judul_layar": "Kerjaan Numpuk?",
+        "subjudul": "Kerjaan kantor dan tugas ngonten datang barengan bikin stres?",
+        "kata_kunci": [
+          {
+            "kata": "stres",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "pengenalan",
+        "narasi": "Kenalin Gemini Minis, agen AI baru dari Google buat otomatisasi tugas repetitif kamu.",
+        "layout": "bullets",
+        "judul_layar": "Gemini Minis",
+        "subjudul": "Kenalin Gemini Minis, agen AI baru dari Google buat otomatisasi tugas repetitif kamu.",
+        "kata_kunci": [
+          {
+            "kata": "Gemini Minis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "fungsi",
+        "narasi": "Cukup atur sekali, dan semua urusan individu atau tim beres otomatis.",
+        "layout": "bullets",
+        "judul_layar": "Otomatis Tim",
+        "subjudul": "Cukup atur sekali, dan semua urusan individu atau tim beres otomatis.",
+        "kata_kunci": [
+          {
+            "kata": "otomatis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "manfaat",
+        "narasi": "Mau hemat waktu seharian penuh? Pakai ini biar kerjaan tinggal beberapa klik saja.",
+        "layout": "bullets",
+        "judul_layar": "Hemat Waktu",
+        "subjudul": "Mau hemat waktu seharian penuh? Pakai ini biar kerjaan tinggal beberapa klik saja.",
+        "kata_kunci": [
+          {
+            "kata": "hemat waktu",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini!",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

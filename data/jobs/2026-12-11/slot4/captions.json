@@ -1,0 +1,20 @@
+{
+  "varian": [
+    {
+      "baris1": "Apple masuk perang agen AI mandiri, apa dampaknya?",
+      "isi": "Meta punya Muse dan OpenAI punya Dots, kini Apple ikut meluncurkan agen AI mandiri. Persaingan ini berfokus pada siapa yang paling tahu kebiasaanmu sehari-hari.",
+      "cta": "Follow untuk tahu perkembangan AI selanjutnya.",
+      "pertanyaan": "Menurut kamu, fitur ini bakal beneran berguna atau malah bikin ribet?",
+      "hashtag": [
+        "#AgenAI",
+        "#AppleAI",
+        "#KecerdasanBuatan",
+        "#TeknologiTerbaru",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "Apple Masuk Perang AI",
+  "komentar_pin": "Tulis pendapatmu di bawah: fitur AI mandiri ini bakal berguna atau bikin ribet?",
+  "llm_provider": "gemini"
+}

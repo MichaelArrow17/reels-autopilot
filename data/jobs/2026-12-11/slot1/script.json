@@ -1,0 +1,200 @@
+{
+  "judul": "Satu Prompt ChatGPT Setara Nonton TV 2 Menit",
+  "hook": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+  "angle": "Bongkar fakta mengejutkan di balik kebiasaan kita pakai ChatGPT yang ternyata boros energi tanpa kita sadari.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu? Kamu mungkin asyik ngetik prompt panjang tiap hari buat ngerjain tugas. Padahal data riset OpenAI bilang, satu kali enter prompt itu setara nonton TV dua menit! Makanya buat kamu para kreator dan pekerja, yuk lebih bijak pakai AI biar nggak boros energi. Simpan video ini.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+      "teks_layar": "Listrik AI Sekencang Apa?",
+      "pose": "shrug",
+      "keyword": "listrik",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused with electricity"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Kamu mungkin asyik ngetik prompt panjang tiap hari buat ngerjain tugas.",
+      "teks_layar": "Ngetik Prompt Tiap Hari",
+      "pose": "typing",
+      "keyword": "prompt",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 3,
+      "nama": "inti",
+      "narasi": "Padahal data riset OpenAI bilang, satu kali enter prompt itu setara nonton TV dua menit!",
+      "teks_layar": "1 Prompt = Nonton TV 2 Menit",
+      "pose": "point",
+      "keyword": "dua menit",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at tv icon"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Makanya buat kamu para kreator dan pekerja, yuk lebih bijak pakai AI biar nggak boros energi.",
+      "teks_layar": "Bijak Pakai AI",
+      "pose": "think",
+      "keyword": "bijak",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering"
+    }
+  ],
+  "caption": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu? Simpan video ini biar kamu makin bijak pakai AI.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#EdukasiAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Apakah benar studi terbaru OpenAI menyebutkan konsumsi energi 1 prompt setara nonton TV 2 menit?"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "1 Prompt AI = Nonton TV 2 Menit?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+        "layout": "kinetic_title",
+        "judul_layar": "Listrik AI Sekencang Apa?",
+        "subjudul": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+        "kata_kunci": [
+          {
+            "kata": "listrik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Kamu mungkin asyik ngetik prompt panjang tiap hari buat ngerjain tugas.",
+        "layout": "bullets",
+        "judul_layar": "Ngetik Prompt Tiap Hari",
+        "subjudul": "Kamu mungkin asyik ngetik prompt panjang tiap hari buat ngerjain tugas.",
+        "kata_kunci": [
+          {
+            "kata": "prompt",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "inti",
+        "narasi": "Padahal data riset OpenAI bilang, satu kali enter prompt itu setara nonton TV dua menit!",
+        "layout": "bullets",
+        "judul_layar": "1 Prompt = Nonton TV 2 Menit",
+        "subjudul": "Padahal data riset OpenAI bilang, satu kali enter prompt itu setara nonton TV dua menit!",
+        "kata_kunci": [
+          {
+            "kata": "dua menit",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Makanya buat kamu para kreator dan pekerja, yuk lebih bijak pakai AI biar nggak boros energi.",
+        "layout": "bullets",
+        "judul_layar": "Bijak Pakai AI",
+        "subjudul": "Makanya buat kamu para kreator dan pekerja, yuk lebih bijak pakai AI biar nggak boros ener",
+        "kata_kunci": [
+          {
+            "kata": "bijak",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini.",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Beneran nggak sih sekali chat AI nyedot listrik sekencang itu?",
+      "isi": "Data riset OpenAI bilang, satu kali enter prompt itu setara dengan nonton TV selama dua menit. Yuk lebih bijak pakai AI biar nggak boros energi!",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Berapa kali kamu biasanya pakai ChatGPT dalam sehari?",
+      "hashtag": [
+        "#ChatGPTIndonesia",
+        "#KreatorAI",
+        "#KecerdasanBuatan",
+        "#AIEducation"
+      ]
+    },
+    {
+      "baris1": "Satu kali enter prompt ChatGPT setara nonton TV dua menit?",
+      "isi": "Berdasarkan data riset OpenAI, aktivitas chat AI ternyata mengonsumsi daya listrik yang cukup besar. Makanya kita perlu lebih bijak menggunakannya.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Pernah kepikiran nggak kalau AI butuh energi sebesar itu?",
+      "hashtag": [
+        "#TipsAI",
+        "#PenulisAI",
+        "#EdukasiTeknologi",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Berapa banyak energi yang dihabiskan untuk satu prompt AI?",
+      "isi": "Riset dari OpenAI menunjukkan fakta mengejutkan bahwa satu kali enter prompt setara dengan durasi nonton TV dua menit.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Kira-kira apa solusi terbaik untuk menghemat energi AI?",
+      "hashtag": [
+        "#DuniaAI",
+        "#BelajarAI",
+        "#TeknologiMasaDepan",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Satu Prompt AI Setara Nonton TV?",
+  "komentar_pin": "Gimana, makin sadar kan buat nggak boros pakai AI? Coba tulis pendapatmu di bawah!",
+  "llm_provider": "gemini"
+}
