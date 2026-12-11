@@ -802,5 +802,35 @@
     "tanggal": "2026-12-11",
     "angle": "Pelajaran pahit dari luar negeri tentang bagaimana AI menggeser posisi pekerja pemula dan cara kita bertahan.",
     "slot": 5
+  },
+  {
+    "judul": "Singularitas AI",
+    "tanggal": "2026-12-12",
+    "angle": "Bikin penonton paham apa itu singularitas AI dan dampaknya buat kreator lokal tanpa bikin panik berlebihan.",
+    "slot": 1
+  },
+  {
+    "judul": "Diam-Diam Masuk China, Pencipta ChatGPT Serius Bikin Pengganti HP",
+    "tanggal": "2026-12-12",
+    "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+    "slot": 2
+  },
+  {
+    "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
+    "tanggal": "2026-12-12",
+    "angle": "Mengupas batasan nyata AI di dunia kerja kantoran agar pekerja tidak salah langkah mengandalkan teknologi.",
+    "slot": 3
+  },
+  {
+    "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning",
+    "tanggal": "2026-12-12",
+    "angle": "Solusi praktis untuk guru atau kreator edukasi di Indonesia yang butuh cepat bikin materi belajar berbasis AI.",
+    "slot": 4
+  },
+  {
+    "judul": "Fitur rahasia Claude AI yang jarang dipakai orang",
+    "tanggal": "2026-12-12",
+    "angle": "Membongkar kemampuan tersembunyi Claude AI yang bikin produktivitas kerja naik berkali lipat.",
+    "slot": 5
   }
 ]

@@ -1,0 +1,251 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "TAKUT AI",
+    "label_kanan": "ADAPTASI",
+    "judul": "Singularitas AI",
+    "hook": "Manusia beneran bakal digeser AI secepat ini?",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "menyerah"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berjuang"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "global"
+          }
+        ],
+        "gelembung_a": "Wah, AI makin ngeri!",
+        "gelembung_b": "Santai, kita adaptasi yuk.",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "click"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "walk",
+          "x": 0.6,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Kita bakal digeser nih?",
+        "gelembung_b": "Belajar hal baru terus.",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "beep"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 8.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "struggle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "climb",
+          "x": 0.65,
+          "y": 0.5,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "ladder",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Bingung mulai dari mana...",
+        "gelembung_b": "Fokus ke skill unik kita.",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "whoosh"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 12.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.7,
+          "y": 0.4,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Ah, pasrah aja deh.",
+        "gelembung_b": "Teknologi itu alat bantu.",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "ding"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 16.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "fall",
+          "x": 0.3,
+          "y": 0.65,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "global"
+          }
+        ],
+        "gelembung_a": "Tertinggal...",
+        "gelembung_b": "Maju terus tanpa takut!",
+        "efek": [
+          "break"
+        ],
+        "sfx": [
+          "success"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "Singularitas: Waktunya jadi kreator cerd"
+      },
+      {
+        "t": 20.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Andai aku coba...",
+        "gelembung_b": "Yuk mulai adaptasi!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 16.0,
+      "jenis": "break_wall",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "Bukan waktunya takut, tapi waktunya adaptasi."
+  },
+  "judul": "Singularitas AI",
+  "hook": "Manusia beneran bakal digeser AI secepat ini?",
+  "angle": "Bikin penonton paham apa itu singularitas AI dan dampaknya buat kreator lokal tanpa bikin panik berlebihan.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Masih bingung soal Singularitas AI? Ini cara praktis yang bisa kamu coba.\n\nBukan waktunya takut, tapi waktunya adaptasi.\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan asli Sam Altman terkait singularitas",
+    "Definisi sederhana singularitas teknologi"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "ADAPTASI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "Bukan waktunya takut, tapi waktunya adaptasi."
+}

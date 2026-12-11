@@ -803,6 +803,36 @@
       "tanggal": "2026-12-11",
       "angle": "Pelajaran pahit dari luar negeri tentang bagaimana AI menggeser posisi pekerja pemula dan cara kita bertahan.",
       "slot": 5
+    },
+    {
+      "judul": "Singularitas AI",
+      "tanggal": "2026-12-12",
+      "angle": "Bikin penonton paham apa itu singularitas AI dan dampaknya buat kreator lokal tanpa bikin panik berlebihan.",
+      "slot": 1
+    },
+    {
+      "judul": "Diam-Diam Masuk China, Pencipta ChatGPT Serius Bikin Pengganti HP",
+      "tanggal": "2026-12-12",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 2
+    },
+    {
+      "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
+      "tanggal": "2026-12-12",
+      "angle": "Mengupas batasan nyata AI di dunia kerja kantoran agar pekerja tidak salah langkah mengandalkan teknologi.",
+      "slot": 3
+    },
+    {
+      "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning",
+      "tanggal": "2026-12-12",
+      "angle": "Solusi praktis untuk guru atau kreator edukasi di Indonesia yang butuh cepat bikin materi belajar berbasis AI.",
+      "slot": 4
+    },
+    {
+      "judul": "Fitur rahasia Claude AI yang jarang dipakai orang",
+      "tanggal": "2026-12-12",
+      "angle": "Membongkar kemampuan tersembunyi Claude AI yang bikin produktivitas kerja naik berkali lipat.",
+      "slot": 5
     }
   ],
   "days": {
@@ -22426,7 +22456,7 @@
           "id": "2026-12-12-s1-baf62f",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Bos ChatGPT Sebut Manusia di Ambang Singularitas AI, Apa Itu?",
+          "judul": "Singularitas AI",
           "hook": "Manusia beneran bakal digeser AI secepat ini?",
           "topic": {
             "rank": 1,
@@ -22458,8 +22488,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-12T06:02:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-12T06:02:22+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot1/script.json",
+          "caption": "Apa itu singularitas AI dan kapan kita akan mencapainya?\nSingularitas AI adalah titik di mana kecerdasan buatan melampaui kemampuan manusia sepenuhnya. Topik ini terus menjadi perdebatan hangat di kalangan para ilmuwan dunia.\nKomentar jawaban\nMenurut kamu, apakah manusia akan bisa mengendalikan AI jika titik ini benar-benar terjadi?\n#SingularitasAI #KecerdasanBuatan #TeknologiMasaDepan #AIFuture",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-12-s2-16ea4e",
@@ -22497,8 +22542,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-12T06:02:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-12T06:02:22+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot2/script.json",
+          "caption": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong.\nKalau ada tanggal, gelar, atau jumlah, tanyakan dulu dari mana sumber angkanya. Tanpa tautan resmi atau bukti jelas, jangan langsung percaya begitu saja.\nSimpan video ini\nPernah gak percaya berita viral tapi ternyata zonk?\n#literasidigital #ceksfakta #aiindonesia #faktamenarik #factcheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-12-s3-929d6b",
@@ -22536,14 +22597,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-12T06:02:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-12T06:02:22+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot3/script.json",
+          "caption": "Pekerjaan hitung-hitungan bakal musnah diganti AI?\nAI jago merapikan data, input angka, hingga membuat grafik dalam hitungan detik. Namun, urusan analisis mendalam dan tanggung jawab hukum tetap berada di tangan manusia.\nFollow untuk part berikutnya.\nMenurutmu, skill manusia apa yang paling tidak bisa digantikan AI?\n#KecerdasanBuatan #AkuntansiDigital #MasaDepanKerja #AIIndonesia #FutureOfWork",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 29.733333,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-12-s4-b459c8",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning",
           "hook": "Bikin modul ajar anti ribet pakai satu kalimat prompt!",
           "topic": {
             "rank": 4,
@@ -22575,14 +22650,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-12T06:02:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-12T06:02:22+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot4/script.json",
+          "caption": "Pusing tumpukan tugas bikin modul ajar baru?\nKamu bisa pakai ChatGPT buat bikin modul instan. Cukup masukkan prompt spesifik dan hasilnya langsung keluar dalam hitungan detik untuk diedit sesuai kurikulum lokal.\nSimpan video ini buat dicoba nanti.\nApa mata pelajaran tersulit yang sedang kamu buat modul ajarnya sekarang?\n#ModulAjar #ChatGPT #GuruInovatif #DeepLearning",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 23.928,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-12-s5-59417b",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "claude ai skills",
+          "judul": "Fitur rahasia Claude AI yang jarang dipakai orang",
           "hook": "Fitur rahasia Claude AI yang jarang dipakai orang!",
           "topic": {
             "rank": 5,
@@ -22614,8 +22703,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-12T06:02:22+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-12T06:02:22+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-12/slot5/script.json",
+          "caption": "Kenapa banyak yang pakai Claude AI cuma buat nulis teks biasa?\nPadahal ada fitur rahasia seperti Artifacts untuk bikin kode atau desain langsung. Serta fitur Projects untuk menyatukan semua dokumen kerjamu agar produktivitas naik drastis.\nFollow untuk part berikutnya.\nFitur mana nih yang baru kamu tahu hari ini?\n#ClaudeAI #TipsAI #ProduktivitasKerja #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 22.0,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-12T06:02:21+08:00",
@@ -22629,41 +22732,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-26",
-      "slot": 1,
-      "style": "cerita",
-      "judul": "Inovasi Bareng Komunitas",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
-    {
-      "date": "2026-11-26",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Cara Kerja Teknologi BYD TiTAN 7 DM",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-26",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "UMKM Desa Pakai AI",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-26",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "Bagian Khusus AI Transportasi",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-26",
-      "slot": 5,
-      "style": "kolase",
-      "judul": "chatgpt astra",
-      "reason": "rotasi setelah 5× penjelas"
-    },
     {
       "date": "2026-11-27",
       "slot": 1,
@@ -23188,6 +23256,41 @@
       "style": "cerita",
       "judul": "AI Gerus Pekerjaan Pemula",
       "reason": "keragaman batch (dari penjelas, yakin 74)"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "Singularitas AI",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Diam-Diam Masuk China, Pencipta ChatGPT Serius Bikin Pengganti HP",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Fitur rahasia Claude AI yang jarang dipakai orang",
+      "reason": "topik info"
     }
   ]
 }

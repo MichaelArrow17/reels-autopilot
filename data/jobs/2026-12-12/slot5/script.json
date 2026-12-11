@@ -1,0 +1,208 @@
+{
+  "judul": "Fitur rahasia Claude AI yang jarang dipakai orang",
+  "hook": "Fitur rahasia Claude AI yang jarang dipakai orang!",
+  "angle": "Membongkar kemampuan tersembunyi Claude AI yang bikin produktivitas kerja naik berkali lipat.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Banyak yang pakai Claude AI cuma buat nulis teks biasa. Padahal ada fitur rahasia yang bikin kerjaan cepat selesai. Coba pakai Artifacts buat bikin kode atau desain langsung. Lalu gunakan Projects untuk satukan semua dokumen kerjamu. Produktivitasmu dijamin naik drastis tanpa ribet. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Banyak yang pakai Claude AI cuma buat nulis teks biasa. Padahal ada fitur rahasia yang bikin kerjaan cepat selesai.",
+      "teks_layar": "Fitur Rahasia Claude AI!",
+      "pose": "idle",
+      "keyword": "rahasia",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at screen"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Coba pakai Artifacts buat bikin kode atau desain langsung.",
+      "teks_layar": "Gunakan Artifacts",
+      "pose": "typing",
+      "keyword": "Artifacts",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing fast on laptop"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Lalu gunakan Projects untuk satukan semua dokumen kerjamu.",
+      "teks_layar": "Fitur Projects",
+      "pose": "point",
+      "keyword": "Projects",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at floating documents"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Produktivitasmu dijamin naik drastis tanpa ribet.",
+      "teks_layar": "Kerja Lebih Cepat",
+      "pose": "cheer",
+      "keyword": "naik drastis",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating success"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at follow button"
+    }
+  ],
+  "caption": "Bongkar fitur rahasia Claude AI yang jarang dipakai orang lain! Dijamin kerjaan makin cepat selesai. Coba sekarang!",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#ClaudeAI",
+    "#TipsProduktivitas",
+    "#AIIndonesia",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur-fitur unggulan terbaru di Claude AI",
+    "Kasus penggunaan nyata yang relevan"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Fitur Rahasia Claude AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Banyak yang pakai Claude AI cuma buat nulis teks biasa. Padahal ada fitur rahasia yang bikin kerjaan cepat selesai.",
+        "layout": "kinetic_title",
+        "judul_layar": "Fitur Rahasia Claude AI",
+        "subjudul": "Jarang dipakai orang!",
+        "kata_kunci": [
+          {
+            "kata": "rahasia",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "lock"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Coba pakai Artifacts buat bikin kode atau desain langsung.",
+        "layout": "icons",
+        "judul_layar": "Gunakan Artifacts",
+        "subjudul": "Bikin kode & desain instan",
+        "kata_kunci": [
+          {
+            "kata": "Artifacts",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "code"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Lalu gunakan Projects untuk satukan semua dokumen kerjamu.",
+        "layout": "steps",
+        "judul_layar": "Gunakan Projects",
+        "subjudul": "Satukan dokumen kerja",
+        "kata_kunci": [
+          {
+            "kata": "Projects",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "folder"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Produktivitasmu dijamin naik drastis tanpa ribet.",
+        "layout": "progress",
+        "judul_layar": "Produktivitas Naik",
+        "subjudul": "Tanpa ribet",
+        "kata_kunci": [
+          {
+            "kata": "drastis",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "trending-up"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Simpan video ini",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "heart"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning",
+  "hook": "Bikin modul ajar anti ribet pakai satu kalimat prompt!",
+  "angle": "Solusi praktis untuk guru atau kreator edukasi di Indonesia yang butuh cepat bikin materi belajar berbasis AI.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pusing tumpukan tugas bikin modul ajar baru? Tenang, kamu bisa pakai ChatGPT buat bikin modul instan. Masukin prompt ini: buatkan modul ajar deep learning topik apa untuk kelas berapa dengan metode aktif. Hasilnya langsung keluar dalam hitungan detik. Tinggal edit dikit biar pas sama kurikulum lokal. Simpan video ini buat dicoba nanti.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pusing tumpukan tugas bikin modul ajar baru?",
+      "teks_layar": "Modul Ajar Numpuk?",
+      "pose": "shrug",
+      "keyword": "modul ajar",
+      "latar": "studio minimalis",
+      "image_query": "stickman stressed paperwork"
+    },
+    {
+      "id": 2,
+      "nama": "solusi",
+      "narasi": "Tenang, kamu bisa pakai ChatGPT buat bikin modul instan.",
+      "teks_layar": "Modul Instan Pakai AI",
+      "pose": "typing",
+      "keyword": "ChatGPT",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing laptop"
+    },
+    {
+      "id": 3,
+      "nama": "prompt",
+      "narasi": "Masukin prompt ini: buatkan modul ajar deep learning topik apa untuk kelas berapa dengan metode aktif.",
+      "teks_layar": "Prompt Satu Kalimat",
+      "pose": "point",
+      "keyword": "prompt",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing screen"
+    },
+    {
+      "id": 4,
+      "nama": "edit",
+      "narasi": "Hasilnya langsung keluar dalam hitungan detik. Tinggal edit dikit biar pas sama kurikulum lokal.",
+      "teks_layar": "Edit Dikit, Selesai!",
+      "pose": "think",
+      "keyword": "kurikulum",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini buat dicoba nanti.",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman happy celebrating"
+    }
+  ],
+  "caption": "Bikin modul ajar sekarang gak pakai lama. Cukup satu prompt, materi langsung siap dipakai!",
+  "cta": "Simpan video ini buat dicoba nanti.",
+  "hashtag": [
+    "#KreatorAI",
+    "#ModulAjar",
+    "#ChatGPT",
+    "#GuruInovatif",
+    "#DeepLearning"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Contoh prompt efektif untuk modul ajar",
+    "Kesesuaian format dengan kebutuhan pendidik"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Prompt ChatGPT Modul Ajar Instan!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pusing tumpukan tugas bikin modul ajar baru?",
+        "layout": "kinetic_title",
+        "judul_layar": "Modul Ajar Numpuk?",
+        "subjudul": "Pusing tumpukan tugas bikin modul ajar baru?",
+        "kata_kunci": [
+          {
+            "kata": "modul ajar",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "solusi",
+        "narasi": "Tenang, kamu bisa pakai ChatGPT buat bikin modul instan.",
+        "layout": "bullets",
+        "judul_layar": "Modul Instan Pakai AI",
+        "subjudul": "Tenang, kamu bisa pakai ChatGPT buat bikin modul instan.",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "prompt",
+        "narasi": "Masukin prompt ini: buatkan modul ajar deep learning topik apa untuk kelas berapa dengan metode aktif.",
+        "layout": "bullets",
+        "judul_layar": "Prompt Satu Kalimat",
+        "subjudul": "Masukin prompt ini: buatkan modul ajar deep learning topik apa untuk kelas berapa dengan m",
+        "kata_kunci": [
+          {
+            "kata": "prompt",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "edit",
+        "narasi": "Hasilnya langsung keluar dalam hitungan detik. Tinggal edit dikit biar pas sama kurikulum lokal.",
+        "layout": "bullets",
+        "judul_layar": "Edit Dikit, Selesai!",
+        "subjudul": "Hasilnya langsung keluar dalam hitungan detik. Tinggal edit dikit biar pas sama kurikulum ",
+        "kata_kunci": [
+          {
+            "kata": "kurikulum",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini buat dicoba nanti.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Simpan video ini buat dicoba nanti.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

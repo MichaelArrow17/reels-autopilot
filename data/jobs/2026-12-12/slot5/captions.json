@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa banyak yang pakai Claude AI cuma buat nulis teks biasa?",
+      "isi": "Padahal ada fitur rahasia seperti Artifacts untuk bikin kode atau desain langsung. Serta fitur Projects untuk menyatukan semua dokumen kerjamu agar produktivitas naik drastis.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Fitur mana nih yang baru kamu tahu hari ini?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#TipsAI",
+        "#ProduktivitasKerja",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Fitur Rahasia Claude AI",
+  "komentar_pin": "Tulis di komentar, fitur mana yang paling bikin penasaran!",
+  "llm_provider": "gemini"
+}

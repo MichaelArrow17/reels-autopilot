@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Pekerjaan hitung-hitungan bakal musnah diganti AI?",
+      "isi": "AI jago merapikan data, input angka, hingga membuat grafik dalam hitungan detik. Namun, urusan analisis mendalam dan tanggung jawab hukum tetap berada di tangan manusia.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, skill manusia apa yang paling tidak bisa digantikan AI?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#AkuntansiDigital",
+        "#MasaDepanKerja",
+        "#AIIndonesia",
+        "#FutureOfWork"
+      ]
+    },
+    {
+      "baris1": "Benarkah AI akan menggantikan seluruh pekerjaan akuntan?",
+      "isi": "Mesin terbukti bisa merapikan data keuangan dan membuat grafik dengan cepat. Meski demikian, mesin hanyalah alat bantu hitung dan bukan pengambil keputusan.",
+      "cta": "Simpan video ini agar tidak lupa.",
+      "pertanyaan": "Apakah kantormu sudah mulai menggunakan AI untuk laporan keuangan?",
+      "hashtag": [
+        "#PekerjaanAI",
+        "#Akuntan",
+        "#TeknologiKeuangan",
+        "#KecerdasanBuatan",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apakah AI bisa mengambil alih semua tugas akuntansi?",
+      "isi": "AI memang dapat merapikan data dan membuat grafik secara instan. Akan tetapi, tanggung jawab hukum dan analisis mendalam tetap memerlukan keahlian manusia.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Bagian pekerjaan mana dari laporan keuangan yang paling ingin kamu otomatisasikan?",
+      "hashtag": [
+        "#OtomasiAI",
+        "#ProfesiAkuntansi",
+        "#TipsKarier",
+        "#KecerdasanBuatan",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Benarkah AI Gantikan Akuntan?",
+  "komentar_pin": "Tulis jawabanmu di kolom komentar ya! Jangan lupa follow akun Po Chai untuk bahasan menarik seputar AI dan dunia tulis.",
+  "llm_provider": "gemini"
+}

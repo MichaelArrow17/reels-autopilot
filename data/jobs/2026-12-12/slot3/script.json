@@ -1,0 +1,225 @@
+{
+  "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
+  "hook": "Pekerjaan hitung-hitungan bakal musnah diganti AI?",
+  "angle": "Mengupas batasan nyata AI di dunia kerja kantoran agar pekerja tidak salah langkah mengandalkan teknologi.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pekerjaan hitung-hitungan bakal musnah diganti AI? Tenang dulu, jangan panik lihat laporan keuangan beres dalam hitungan detik. AI memang jago merapikan data, input angka, sampai bikin grafik. Tapi, urusan analisis mendalam dan tanggung jawab hukum tetap di tanganmu. Mesin cuma alat bantu hitung, bukan pengambil keputusan. Skill analisis manusianya yang justru makin mahal. Follow buat paham cara kerja AI!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pekerjaan hitung-hitungan bakal musnah diganti AI?",
+      "teks_layar": "Kerjaan Hilang?",
+      "pose": "shrug",
+      "keyword": "musnah",
+      "latar": "kantor",
+      "image_query": "stickman panik depan laptop"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Tenang dulu, jangan panik lihat laporan keuangan beres dalam hitungan detik.",
+      "teks_layar": "Laporan Cepat",
+      "pose": "think",
+      "keyword": "panik",
+      "latar": "kantor",
+      "image_query": "stickman lihat grafik naik"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "AI memang jago merapikan data, input angka, sampai bikin grafik.",
+      "teks_layar": "Yang Bisa AI",
+      "pose": "typing",
+      "keyword": "merapikan data",
+      "latar": "kantor",
+      "image_query": "AI mengetik angka"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Tapi, urusan analisis mendalam dan tanggung jawab hukum tetap di tanganmu. Mesin cuma alat bantu hitung, bukan pengambil keputusan.",
+      "teks_layar": "Batas AI",
+      "pose": "point",
+      "keyword": "tanganmu",
+      "latar": "kantor",
+      "image_query": "stickman tunjuk layar"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Skill analisis manusianya yang justru makin mahal. Follow buat paham cara kerja AI!",
+      "teks_layar": "Skill Manusia Mahal",
+      "pose": "cheer",
+      "keyword": "mahal",
+      "latar": "kantor",
+      "image_query": "stickman tersenyum sukses"
+    }
+  ],
+  "caption": "Emangnya semua pekerjaan akuntansi bisa diganti AI? Cek faktanya di video ini biar kamu gak salah langkah!",
+  "cta": "Follow buat paham cara kerja AI!",
+  "hashtag": [
+    "#KreatorAI",
+    "#Akuntansi",
+    "#KecerdasanBuatan",
+    "#DuniaKerja"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Kemampuan terbaru AI dalam pengolahan data akuntansi",
+    "Batasan audit dan keputusan finansial manusia"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Gantiin Akuntan?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pekerjaan hitung-hitungan bakal musnah diganti AI?",
+        "layout": "kinetic_title",
+        "judul_layar": "Pekerjaan Hitung Musnah?",
+        "subjudul": "Fakta atau Mitos",
+        "kata_kunci": [
+          {
+            "kata": "musnah",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Tenang dulu, jangan panik lihat laporan keuangan beres dalam hitungan detik.",
+        "layout": "card",
+        "judul_layar": "Laporan Cepat",
+        "subjudul": "Selesai detik itu juga",
+        "kata_kunci": [
+          {
+            "kata": "panik",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "clock"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "AI memang jago merapikan data, input angka, sampai bikin grafik.",
+        "layout": "comparison",
+        "judul_layar": "AI vs Manusia",
+        "subjudul": "Apa perbedaannya?",
+        "kata_kunci": [
+          {
+            "kata": "merapikan data",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "chart"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Tapi, urusan analisis mendalam dan tanggung jawab hukum tetap di tanganmu. Mesin cuma alat bantu hitung, bukan pengambil keputusan.",
+        "layout": "steps",
+        "judul_layar": "Batasan AI",
+        "subjudul": "Keputusan tetap di tanganmu",
+        "kata_kunci": [
+          {
+            "kata": "tanganmu",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "user"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Alat Bantu",
+          "Bukan Pengambil Keputusan"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Skill analisis manusianya yang justru makin mahal. Follow buat paham cara kerja AI!",
+        "layout": "cta",
+        "judul_layar": "Skill Mahal",
+        "subjudul": "Asah kemampuananalisis",
+        "kata_kunci": [
+          {
+            "kata": "mahal",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

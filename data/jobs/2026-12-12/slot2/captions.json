@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong.",
+      "isi": "Kalau ada tanggal, gelar, atau jumlah, tanyakan dulu dari mana sumber angkanya. Tanpa tautan resmi atau bukti jelas, jangan langsung percaya begitu saja.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Pernah gak percaya berita viral tapi ternyata zonk?",
+      "hashtag": [
+        "#literasidigital",
+        "#ceksfakta",
+        "#aiindonesia",
+        "#faktamenarik",
+        "#factcheck"
+      ]
+    },
+    {
+      "baris1": "Kenapa banyak video profil orang terkenal terlihat sangat lancar padahal kosong?",
+      "isi": "Pastikan selalu cek tanggal, gelar, dan jumlah dari sumber aslinya. Skandal atau kabar duka tanpa sumber resmi sebaiknya jangan disebar.",
+      "cta": "Tulis di komentar",
+      "pertanyaan": "Bagaimana caramu memfilter informasi hoaks di media sosial?",
+      "hashtag": [
+        "#literasidigital",
+        "#antixoax",
+        "#kreatorai",
+        "#faktadunia",
+        "#factcheck"
+      ]
+    },
+    {
+      "baris1": "Kalau ada tanggal, gelar, atau jumlah di video, tanyakan dulu asal angkanya.",
+      "isi": "Informasi penting seperti skandal atau kabar duka tanpa tautan resmi tidak boleh langsung disebar. Jadilah penonton yang bijak dan kritis.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Setuju gak kalau rasa ingin tahu harus diimbangi riset?",
+      "hashtag": [
+        "#literasidigital",
+        "#beritabohong",
+        "#penulisai",
+        "#tipsandtricks",
+        "#factcheck"
+      ]
+    }
+  ],
+  "cover": "Kenali Fakta Sebelum Percaya Hoaks",
+  "komentar_pin": "Tulis di kolom komentar kalau ada informasi atau klaim yang mau kamu cek kebenarannya!",
+  "llm_provider": "gemini"
+}

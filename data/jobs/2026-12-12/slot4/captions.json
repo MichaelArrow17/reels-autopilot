@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Pusing tumpukan tugas bikin modul ajar baru?",
+      "isi": "Kamu bisa pakai ChatGPT buat bikin modul instan. Cukup masukkan prompt spesifik dan hasilnya langsung keluar dalam hitungan detik untuk diedit sesuai kurikulum lokal.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Apa mata pelajaran tersulit yang sedang kamu buat modul ajarnya sekarang?",
+      "hashtag": [
+        "#ModulAjar",
+        "#ChatGPT",
+        "#GuruInovatif",
+        "#DeepLearning"
+      ]
+    },
+    {
+      "baris1": "Gimana cara bikin modul ajar dalam hitungan detik?",
+      "isi": "Manfaatkan ChatGPT dengan memasukkan prompt topik, kelas, dan metode aktif. Hasilnya langsung jadi dan tinggal disesuaikan sedikit dengan kurikulum lokal.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Sudah pernah coba pakai AI untuk urusan administrasi mengajar belum?",
+      "hashtag": [
+        "#PerangkatPembelajaran",
+        "#KurikulumMerdeka",
+        "#AIGuru",
+        "#TeacherLife"
+      ]
+    },
+    {
+      "baris1": "Mau bikin modul ajar instan pakai AI?",
+      "isi": "Cukup masukkan prompt dengan menentukan topik, kelas, serta metode aktif ke ChatGPT. Hasilnya langsung keluar cepat dan siap diedit untuk kurikulum.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Metode pembelajaran apa yang paling sering kamu pakai di kelas?",
+      "hashtag": [
+        "#MediaPembelajaran",
+        "#GuruKreatif",
+        "#TeknologiPendidikan",
+        "#EdTech"
+      ]
+    }
+  ],
+  "cover": "Bikin Modul Ajar Pakai ChatGPT",
+  "komentar_pin": "Tulis di komentar, mapel apa yang mau dibuatkan contoh promptnya?",
+  "llm_provider": "gemini"
+}

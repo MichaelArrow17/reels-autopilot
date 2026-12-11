@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Apa itu singularitas AI dan kapan kita akan mencapainya?",
+      "isi": "Singularitas AI adalah titik di mana kecerdasan buatan melampaui kemampuan manusia sepenuhnya. Topik ini terus menjadi perdebatan hangat di kalangan para ilmuwan dunia.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurut kamu, apakah manusia akan bisa mengendalikan AI jika titik ini benar-benar terjadi?",
+      "hashtag": [
+        "#SingularitasAI",
+        "#KecerdasanBuatan",
+        "#TeknologiMasaDepan",
+        "#AIFuture"
+      ]
+    }
+  ],
+  "cover": "Apa itu Singularitas AI?",
+  "komentar_pin": "Tulis pendapatmu di komentar ya, dan jangan lupa follow untuk konten AI menarik lainnya!",
+  "llm_provider": "gemini"
+}
