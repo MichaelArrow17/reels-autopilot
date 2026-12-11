@@ -22032,6 +22032,594 @@
       ],
       "scouted_at": "2026-12-11T06:01:14+08:00",
       "notified": false
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Bos ChatGPT Sebut Manusia di Ambang Singularitas AI, Apa Itu?",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 10
+          },
+          "skor_total": 87,
+          "hook": "Manusia beneran bakal digeser AI secepat ini?",
+          "angle": "Bikin penonton paham apa itu singularitas AI dan dampaknya buat kreator lokal tanpa bikin panik berlebihan.",
+          "beats": [
+            "Stickman bingung dengar berita bos OpenAI ngomongin singularitas.",
+            "Penjelasan simpel titik ketika AI lebih pintar dari manusia.",
+            "Pesan santai: bukan waktunya takut, tapi waktunya adaptasi."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pernyataan asli Sam Altman terkait singularitas",
+            "Definisi sederhana singularitas teknologi"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Diam-Diam Masuk China, Pencipta ChatGPT Serius Bikin Pengganti HP",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 85,
+          "hook": "HP pintar yang kita pegang bakal pensiun?",
+          "angle": "Membahas ambisi pencipta ChatGPT bikin perangkat AI baru pengganti <em>smartphone</em> dan apa artinya bagi pengguna awam.",
+          "beats": [
+            "Stickman heran lihat berita pencipta ChatGPT bikin perangkat baru.",
+            "Ilustrasi bentuk perangkat tanpa layar sentuh yang dikendalikan AI penuh.",
+            "Tanya ke penonton: bakal pindah ke perangkat AI atau tetap setia sama HP?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Rencana perangkat keras baru dari kreator ChatGPT",
+            "Kunjungan dan fokus strategi di pasar Asia"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 84,
+          "hook": "Pekerjaan hitung-hitungan bakal musnah diganti AI?",
+          "angle": "Mengupas batasan nyata AI di dunia kerja kantoran agar pekerja tidak salah langkah mengandalkan teknologi.",
+          "beats": [
+            "Stickman panik lihat laporan keuangan dikerjakan AI dalam hitungan detik.",
+            "Bedah sisi yang bisa diganti AI vs sisi yang tetap butuh manusia.",
+            "Kesimpulan: AI cuma alat bantu, skill analisis manusianya yang mahal."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kemampuan terbaru AI dalam pengolahan data akuntansi",
+            "Batasan audit dan keputusan finansial manusia"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 8,
+            "safety": 10
+          },
+          "skor_total": 83,
+          "hook": "Bikin modul ajar anti ribet pakai satu kalimat prompt!",
+          "angle": "Solusi praktis untuk guru atau kreator edukasi di Indonesia yang butuh cepat bikin materi belajar berbasis AI.",
+          "beats": [
+            "Stickman guru pusing tumpukan tugas bikin modul ajar baru.",
+            "Contoh prompt simpel di ChatGPT untuk hasilkan modul instan.",
+            "Tips edit dikit biar hasilnya pas sama kurikulum lokal."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Contoh prompt efektif untuk modul ajar",
+            "Kesesuaian format dengan kebutuhan pendidik"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "claude ai skills",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 81,
+          "hook": "Fitur rahasia Claude AI yang jarang dipakai orang!",
+          "angle": "Membongkar kemampuan tersembunyi Claude AI yang bikin produktivitas kerja naik berkali lipat.",
+          "beats": [
+            "Stickman pakai Claude cuma buat nulis teks biasa, padahal kurang maksimal.",
+            "Demonstrasi singkat skill tingkat lanjut yang jarang dieksplor.",
+            "Ajakan coba trik ini buat kerjaan kantor atau bikin konten."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fitur-fitur unggulan terbaru di Claude AI",
+            "Kasus penggunaan nyata yang relevan"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 6,
+          "judul": "Australia Serukan Respons Global Untuk Hadapi Gelombang Peretasan Berbasis AI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 24,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 10
+          },
+          "skor_total": 79,
+          "hook": "Hati-hati! Penipuan online sekarang pakai AI suara keluarga?",
+          "angle": "Mengingatkan audiens Indonesia soal ancaman kejahatan siber berbasis AI dan cara simpel mengamankan akun.",
+          "beats": [
+            "Stickman kaget denger suara teman pinjam uang lewat telepon tapi ternyata palsu.",
+            "Penjelasan singkat bagaimana penipu pakai AI kloning suara.",
+            "Tiga langkah pengaman dasar buat cegah kena tipu."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Laporan resmi ancaman siber berbasis AI",
+            "Tips pencegahan kejahatan kloning suara/deepfake"
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis dari google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas 2026",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Jembatan Palu IV: Sempat Roboh karena Tsunami, Kini Kokoh Kembali dengan Teknologi Tahan Gempa - Good News From Indonesia",
+          "alasan": "tragedi / berita duka — gerbang safety",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Komdigi Ingatkan Hoaks Bisa Mengancam Keselamatan Pengguna Medsos",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Imbas Rusuh Papua-Kendari, Menkomdigi Minta Warga Tak Sebar Hoaks",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Cara Buat YouTube Recap 2026, Cek Tontonan dan Channel Favorit Setahun",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "niat puasa qadha ramadhan",
+          "alasan": "Diluar niche utama kreator (AI, teknologi, kreator, produktivitas) dan termasuk topik keagamaan sensitif."
+        },
+        {
+          "judul": "sevilla",
+          "alasan": "Topik olahraga sepak bola harian tanpa kaitan dengan tren AI atau produktivitas."
+        },
+        {
+          "judul": "Google Jadi Sponsor Timnas Indonesia, Klaim Perkuat Digitalisasi PSSI",
+          "alasan": "Lebih condong ke berita olahraga/korporasi umum, kurang tajam untuk format explainer AI/kreator singkat."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-12-s1-baf62f",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Bos ChatGPT Sebut Manusia di Ambang Singularitas AI, Apa Itu?",
+          "hook": "Manusia beneran bakal digeser AI secepat ini?",
+          "topic": {
+            "rank": 1,
+            "judul": "Bos ChatGPT Sebut Manusia di Ambang Singularitas AI, Apa Itu?",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 10
+            },
+            "skor_total": 87,
+            "hook": "Manusia beneran bakal digeser AI secepat ini?",
+            "angle": "Bikin penonton paham apa itu singularitas AI dan dampaknya buat kreator lokal tanpa bikin panik berlebihan.",
+            "beats": [
+              "Stickman bingung dengar berita bos OpenAI ngomongin singularitas.",
+              "Penjelasan simpel titik ketika AI lebih pintar dari manusia.",
+              "Pesan santai: bukan waktunya takut, tapi waktunya adaptasi."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pernyataan asli Sam Altman terkait singularitas",
+              "Definisi sederhana singularitas teknologi"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-12T06:02:22+08:00"
+        },
+        {
+          "id": "2026-12-12-s2-16ea4e",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Diam-Diam Masuk China, Pencipta ChatGPT Serius Bikin Pengganti HP",
+          "hook": "HP pintar yang kita pegang bakal pensiun?",
+          "topic": {
+            "rank": 2,
+            "judul": "Diam-Diam Masuk China, Pencipta ChatGPT Serius Bikin Pengganti HP",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 85,
+            "hook": "HP pintar yang kita pegang bakal pensiun?",
+            "angle": "Membahas ambisi pencipta ChatGPT bikin perangkat AI baru pengganti <em>smartphone</em> dan apa artinya bagi pengguna awam.",
+            "beats": [
+              "Stickman heran lihat berita pencipta ChatGPT bikin perangkat baru.",
+              "Ilustrasi bentuk perangkat tanpa layar sentuh yang dikendalikan AI penuh.",
+              "Tanya ke penonton: bakal pindah ke perangkat AI atau tetap setia sama HP?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Rencana perangkat keras baru dari kreator ChatGPT",
+              "Kunjungan dan fokus strategi di pasar Asia"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-12T06:02:22+08:00"
+        },
+        {
+          "id": "2026-12-12-s3-929d6b",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
+          "hook": "Pekerjaan hitung-hitungan bakal musnah diganti AI?",
+          "topic": {
+            "rank": 3,
+            "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 84,
+            "hook": "Pekerjaan hitung-hitungan bakal musnah diganti AI?",
+            "angle": "Mengupas batasan nyata AI di dunia kerja kantoran agar pekerja tidak salah langkah mengandalkan teknologi.",
+            "beats": [
+              "Stickman panik lihat laporan keuangan dikerjakan AI dalam hitungan detik.",
+              "Bedah sisi yang bisa diganti AI vs sisi yang tetap butuh manusia.",
+              "Kesimpulan: AI cuma alat bantu, skill analisis manusianya yang mahal."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kemampuan terbaru AI dalam pengolahan data akuntansi",
+              "Batasan audit dan keputusan finansial manusia"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-12T06:02:22+08:00"
+        },
+        {
+          "id": "2026-12-12-s4-b459c8",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "hook": "Bikin modul ajar anti ribet pakai satu kalimat prompt!",
+          "topic": {
+            "rank": 4,
+            "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 8,
+              "safety": 10
+            },
+            "skor_total": 83,
+            "hook": "Bikin modul ajar anti ribet pakai satu kalimat prompt!",
+            "angle": "Solusi praktis untuk guru atau kreator edukasi di Indonesia yang butuh cepat bikin materi belajar berbasis AI.",
+            "beats": [
+              "Stickman guru pusing tumpukan tugas bikin modul ajar baru.",
+              "Contoh prompt simpel di ChatGPT untuk hasilkan modul instan.",
+              "Tips edit dikit biar hasilnya pas sama kurikulum lokal."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Contoh prompt efektif untuk modul ajar",
+              "Kesesuaian format dengan kebutuhan pendidik"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-12T06:02:22+08:00"
+        },
+        {
+          "id": "2026-12-12-s5-59417b",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "claude ai skills",
+          "hook": "Fitur rahasia Claude AI yang jarang dipakai orang!",
+          "topic": {
+            "rank": 5,
+            "judul": "claude ai skills",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 81,
+            "hook": "Fitur rahasia Claude AI yang jarang dipakai orang!",
+            "angle": "Membongkar kemampuan tersembunyi Claude AI yang bikin produktivitas kerja naik berkali lipat.",
+            "beats": [
+              "Stickman pakai Claude cuma buat nulis teks biasa, padahal kurang maksimal.",
+              "Demonstrasi singkat skill tingkat lanjut yang jarang dieksplor.",
+              "Ajakan coba trik ini buat kerjaan kantor atau bikin konten."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fitur-fitur unggulan terbaru di Claude AI",
+              "Kasus penggunaan nyata yang relevan"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-12T06:02:22+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-12T06:02:21+08:00",
+      "notified": false
     }
   },
   "telegram": {
