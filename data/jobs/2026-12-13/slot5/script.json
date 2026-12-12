@@ -1,0 +1,211 @@
+{
+  "judul": "Faceless Content Creation for Beginners",
+  "hook": "Mau jadi kreator tapi malu muka tampil di kamera?",
+  "angle": "Panduan praktis buat pemula yang mau bikin konten faceless sukses pakai bantuan AI tanpa modal mahal.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau jadi kreator tapi malu muka tampil di kamera? Tenang, kamu bisa bikin konten faceless pakai animasi dan AI voiceover. Caranya gampang banget buat pemula. Cukup manfaatkan teks jadi video otomatis. Kamu bisa konsisten upload tiap hari tanpa harus tunjukin muka. Yuk, mulai sekarang dan follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau jadi kreator tapi malu muka tampil di kamera?",
+      "teks_layar": "Malu Muka Tampil di Kamera?",
+      "pose": "shrug",
+      "keyword": "malu",
+      "latar": "studio polos",
+      "image_query": "stickman confused facing camera"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Tenang, kamu bisa bikin konten faceless pakai animasi dan AI voiceover.",
+      "teks_layar": "Konten Faceless + AI",
+      "pose": "point",
+      "keyword": "faceless",
+      "latar": "studio polos",
+      "image_query": "stickman pointing at ai icon"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Caranya gampang banget buat pemula.",
+      "teks_layar": "Gampang Buat Pemula",
+      "pose": "cheer",
+      "keyword": "gampang",
+      "latar": "studio polos",
+      "image_query": "stickman cheering"
+    },
+    {
+      "id": 4,
+      "nama": "praktik",
+      "narasi": "Cukup manfaatkan teks jadi video otomatis. Kamu bisa konsisten upload tiap hari tanpa harus tunjukin muka.",
+      "teks_layar": "Upload Tiap Hari",
+      "pose": "typing",
+      "keyword": "konsisten",
+      "latar": "studio polos",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Yuk, mulai sekarang dan follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "follow",
+      "latar": "studio polos",
+      "image_query": "stickman pointing down"
+    }
+  ],
+  "caption": "Mau bikin konten tapi gak mau tunjukin muka? Bisa banget! Pakai cara ini buat mulai jadi kreator AI.",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#FacelessContent",
+    "#TipsKonten",
+    "#Pemula"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tren pencarian konten faceless di YouTube Indonesia"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Konten Tanpa Muka Pakai AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau jadi kreator tapi malu muka tampil di kamera?",
+        "layout": "kinetic_title",
+        "judul_layar": "Mau Jadi Kreator Tapi Malu?",
+        "subjudul": "Solusi konten tanpa muka",
+        "kata_kunci": [
+          {
+            "kata": "malu",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Tenang, kamu bisa bikin konten faceless pakai animasi dan AI voiceover.",
+        "layout": "icons",
+        "judul_layar": "Faceless Content",
+        "subjudul": "Animasi dan AI Voiceover",
+        "kata_kunci": [
+          {
+            "kata": "faceless",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bot",
+          "video"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Caranya gampang banget buat pemula.",
+        "layout": "card",
+        "judul_layar": "Gampang Buat Pemula",
+        "subjudul": "Tanpa skill rumit",
+        "kata_kunci": [
+          {
+            "kata": "gampang",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "praktik",
+        "narasi": "Cukup manfaatkan teks jadi video otomatis. Kamu bisa konsisten upload tiap hari tanpa harus tunjukin muka.",
+        "layout": "steps",
+        "judul_layar": "Upload Tiap Hari",
+        "subjudul": "Teks jadi video otomatis",
+        "kata_kunci": [
+          {
+            "kata": "konsisten",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "calendar"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Teks",
+          "AI",
+          "Upload"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Yuk, mulai sekarang dan follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Mulai Sekarang",
+        "subjudul": "Jangan lupa follow",
+        "kata_kunci": [
+          {
+            "kata": "follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "arrow_down"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

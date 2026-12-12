@@ -833,6 +833,36 @@
       "tanggal": "2026-12-12",
       "angle": "Membongkar kemampuan tersembunyi Claude AI yang bikin produktivitas kerja naik berkali lipat.",
       "slot": 5
+    },
+    {
+      "judul": "Kebiasaan AI",
+      "tanggal": "2026-12-13",
+      "angle": "Orang Indonesia punya kebiasaan unik pakai ChatGPT yang beda dari bule, mulai dari nulis chat pacar sampai bikin tugas skripsi.",
+      "slot": 1
+    },
+    {
+      "judul": "OpenAI Klaim Satu Jawaban ChatGPT Pakai Setetes Air",
+      "tanggal": "2026-12-13",
+      "angle": "Di balik canggihnya jawaban AI dalam detik, ada konsumsi air dan listrik nyata yang diungkap sendiri oleh OpenAI.",
+      "slot": 2
+    },
+    {
+      "judul": "GeoFlux, Inovasi AI Anak Aceh Tembus Google DeepMind",
+      "tanggal": "2026-12-13",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 3
+    },
+    {
+      "judul": "Claude AI Full Course & Skills",
+      "tanggal": "2026-12-13",
+      "angle": "Claude AI makin populer untuk coding dan nulis skrip karena kemampuannya yang lebih natural dibanding kompetitornya.",
+      "slot": 4
+    },
+    {
+      "judul": "Faceless Content Creation for Beginners",
+      "tanggal": "2026-12-13",
+      "angle": "Panduan praktis buat pemula yang mau bikin konten faceless sukses pakai bantuan AI tanpa modal mahal.",
+      "slot": 5
     }
   ],
   "days": {
@@ -23076,7 +23106,7 @@
           "id": "2026-12-13-s1-beb51a",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "OpenAI Ungkap 5 Kebiasaan Orang Indonesia Pakai ChatGPT",
+          "judul": "Kebiasaan AI",
           "hook": "Bener nggak, kamu pakai ChatGPT cuma buat hal-hal ini?",
           "topic": {
             "rank": 1,
@@ -23107,8 +23137,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-13T06:01:21+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-13T06:01:21+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi (topik netral)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot1/script.json",
+          "caption": "Benarkah kebiasaan AI ini sedang mengubah cara kita bekerja?\nEksplorasi mendalam mengenai pola pikir baru yang terbentuk karena kehadiran kecerdasan buatan.\nSimpan video ini.\nApa kebiasaan AI yang paling sering kamu gunakan?\n#KebiasaanAI #KecerdasanBuatan #TeknologiMasaDepan #PenulisAI #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-13-s2-024d66",
@@ -23145,8 +23190,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-13T06:01:21+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-13T06:01:21+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot2/script.json",
+          "caption": "Ternyata tiap nge-chat AI, ada air asli yang diminum?\nSemua serba digital, tapi server raksasa butuh pendingin agar mesin tidak overheat. Setiap kali mengetik pertanyaan, ada air nyata yang dipakai.\nSimpan video ini buat info penting lainnya.\nSeberapa sering kamu pakai ChatGPT dalam sehari?\n#KecerdasanBuatan #OpenAI #TeknologiMasaDepan #AIfacts",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 24.456,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-13-s3-6b8bfd",
@@ -23183,8 +23242,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-13T06:01:21+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-13T06:01:21+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 68)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot3/script.json",
+          "caption": "Kenapa banyak video profil orang terkenal terdengar lancar tapi kosong?\nSumber yang tidak jelas sering membuat informasi terdengar menyakinkan padahal kosong. Pastikan selalu mencari tautan resmi sebelum mempercayai sebuah kabar.\nSimpan video ini untuk panduan.\nPernahkah kamu hampir percaya informasi tanpa sumber?\n#literasidigital #cekfakta #antihox #faktamenarik #digitalliteracy",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-13-s4-89c246",
@@ -23221,8 +23296,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-13T06:01:21+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-13T06:01:21+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot4/script.json",
+          "caption": "Kenapa makin banyak kreator pindah haluan pakai Claude AI?\nClaude AI punya gaya bahasa yang lebih natural dan sangat paham konteks rumit. Kamu bisa eksplor fitur gratisnya buat nulis skrip atau coding.\nSimpan video ini sebelum kamu nyoba.\nApa kendala terbesar kamu pas pakai AI selama ini?\n#ClaudeAI #KreatorKonten #PenulisAI #AItools #ContentCreator",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 21.384,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-13-s5-e47df2",
@@ -23259,8 +23348,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-13T06:01:21+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-13T06:01:21+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-13/slot5/script.json",
+          "caption": "Mau jadi kreator tapi malu muka tampil di kamera?\nKamu bisa bikin konten faceless pakai animasi dan AI voiceover. Cukup manfaatkan teks jadi video otomatis untuk pemula.\nFollow untuk part berikutnya.\nPlatform AI apa yang biasa kamu pakai buat bikin video?\n#facelesscontent #aivoiceover #kreatorpemula #bikinvideo #AI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 22.896,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-13T06:01:20+08:00",
@@ -23274,41 +23377,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-27",
-      "slot": 1,
-      "style": "kolase",
-      "judul": "Kenapa Iklan Muncul Usai Dibicarakan? Ini Penjelasan Bos Instagram",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
-    {
-      "date": "2026-11-27",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "AI di Perpustakaan Bukan Sekadar Teknologi",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-27",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "AI untuk Deteksi Dini Alzheimer",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-27",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "ChatGPT Astra?",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-11-27",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "ChatGPT Tanpa Langganan",
-      "reason": "topik info"
-    },
     {
       "date": "2026-11-28",
       "slot": 1,
@@ -23832,6 +23900,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Fitur rahasia Claude AI yang jarang dipakai orang",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "Kebiasaan AI",
+      "reason": "rotasi (topik netral)"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "OpenAI Klaim Satu Jawaban ChatGPT Pakai Setetes Air",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": 3,
+      "style": "kolase",
+      "judul": "GeoFlux, Inovasi AI Anak Aceh Tembus Google DeepMind",
+      "reason": "keragaman batch (dari penjelas, yakin 68)"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Claude AI Full Course & Skills",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Faceless Content Creation for Beginners",
       "reason": "topik info"
     }
   ]

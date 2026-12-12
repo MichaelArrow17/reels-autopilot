@@ -1,0 +1,201 @@
+{
+  "judul": "Claude AI Full Course & Skills",
+  "hook": "Kenapa makin banyak kreator pindah haluan pakai Claude AI?",
+  "angle": "Claude AI makin populer untuk coding dan nulis skrip karena kemampuannya yang lebih natural dibanding kompetitornya.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kenapa makin banyak kreator pindah haluan pakai Claude AI? Kamu pasti capek kan sama jawaban AI yang kaku dan kayak robot? Padahal kuncinya ada di gaya bahasa yang lebih natural dan paham konteks rumit. Makanya, mulai sekarang coba eksplor fitur gratisnya buat nulis skrip atau coding. Simpan video ini sebelum kamu nyoba.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kenapa makin banyak kreator pindah haluan pakai Claude AI?",
+      "teks_layar": "Kreator Pindah ke Claude AI?",
+      "pose": "idle",
+      "keyword": "Claude AI",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at screen"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu pasti capek kan sama jawaban AI yang kaku dan kayak robot?",
+      "teks_layar": "Jawaban AI Terlalu Kaku",
+      "pose": "shrug",
+      "keyword": "kaku",
+      "latar": "studio minimalis",
+      "image_query": "stickman tired facing computer"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Padahal kuncinya ada di gaya bahasa yang lebih natural dan paham konteks rumit.",
+      "teks_layar": "Lebih Natural & Kontekstual",
+      "pose": "point",
+      "keyword": "natural",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at glowing text"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Makanya, mulai sekarang coba eksplor fitur gratisnya buat nulis skrip atau coding.",
+      "teks_layar": "Coba Fitur Gratisnya",
+      "pose": "typing",
+      "keyword": "gratis",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum kamu nyoba.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman smiling holding bookmark icon"
+    }
+  ],
+  "caption": "Banyak kreator sekarang mulai beralih ke Claude AI karena hasilnya jauh lebih natural dan luwes buat nulis maupun coding. Kamu udah coba belum?",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ClaudeAI",
+    "#TipsKreator",
+    "#KecerdasanBuatan",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur utama Claude AI versi terbaru"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Kenapa Kreator Pindah ke Claude AI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kenapa makin banyak kreator pindah haluan pakai Claude AI?",
+        "layout": "kinetic_title",
+        "judul_layar": "Kreator Pindah ke Claude AI?",
+        "subjudul": "Kenapa makin banyak kreator pindah haluan pakai Claude AI?",
+        "kata_kunci": [
+          {
+            "kata": "Claude AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu pasti capek kan sama jawaban AI yang kaku dan kayak robot?",
+        "layout": "bullets",
+        "judul_layar": "Jawaban AI Terlalu Kaku",
+        "subjudul": "Kamu pasti capek kan sama jawaban AI yang kaku dan kayak robot?",
+        "kata_kunci": [
+          {
+            "kata": "kaku",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Padahal kuncinya ada di gaya bahasa yang lebih natural dan paham konteks rumit.",
+        "layout": "bullets",
+        "judul_layar": "Lebih Natural & Kontekstual",
+        "subjudul": "Padahal kuncinya ada di gaya bahasa yang lebih natural dan paham konteks rumit.",
+        "kata_kunci": [
+          {
+            "kata": "natural",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Makanya, mulai sekarang coba eksplor fitur gratisnya buat nulis skrip atau coding.",
+        "layout": "bullets",
+        "judul_layar": "Coba Fitur Gratisnya",
+        "subjudul": "Makanya, mulai sekarang coba eksplor fitur gratisnya buat nulis skrip atau coding.",
+        "kata_kunci": [
+          {
+            "kata": "gratis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum kamu nyoba.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini sebelum kamu nyoba.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

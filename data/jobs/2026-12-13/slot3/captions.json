@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa banyak video profil orang terkenal terdengar lancar tapi kosong?",
+      "isi": "Sumber yang tidak jelas sering membuat informasi terdengar menyakinkan padahal kosong. Pastikan selalu mencari tautan resmi sebelum mempercayai sebuah kabar.",
+      "cta": "Simpan video ini untuk panduan.",
+      "pertanyaan": "Pernahkah kamu hampir percaya informasi tanpa sumber?",
+      "hashtag": [
+        "#literasidigital",
+        "#cekfakta",
+        "#antihox",
+        "#faktamenarik",
+        "#digitalliteracy"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara menyikapi tanggal, gelar, atau jumlah tanpa sumber?",
+      "isi": "Selalu tanyakan asal usul angkanya jika tidak ada tautan resmi yang menyertai. Jangan langsung menyebarkan kabar duka atau skandal tanpa verifikasi.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Apa ciri-ciri berita hoaks yang sering kamu temui?",
+      "hashtag": [
+        "#saringsebelumsharing",
+        "#cekhox",
+        "#edukasidigital",
+        "#literasi",
+        "#factcheck"
+      ]
+    },
+    {
+      "baris1": "Benarkah kabar tanpa sumber resmi tidak boleh langsung disebar?",
+      "isi": "Skandal, kabar duka, hingga jabatan mundur wajib memiliki sumber yang jelas agar tidak menjadi informasi palsu. Mari lebih bijak dalam menyerap informasi.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Siapa yang biasanya paling mudah percaya berita di medsos?",
+      "hashtag": [
+        "#bijakmedsos",
+        "#hukumdigital",
+        "#pemeriksaankecurangan",
+        "#infovalid",
+        "#education"
+      ]
+    }
+  ],
+  "cover": "Jangan Percaya Info Tanpa Sumber",
+  "komentar_pin": "Tulis di komentar kalau ada berita atau informasi yang ingin kamu bantu cek faktanya bareng-bareng!",
+  "llm_provider": "gemini"
+}

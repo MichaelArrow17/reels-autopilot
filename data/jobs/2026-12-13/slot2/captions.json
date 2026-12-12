@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Ternyata tiap nge-chat AI, ada air asli yang diminum?",
+      "isi": "Semua serba digital, tapi server raksasa butuh pendingin agar mesin tidak overheat. Setiap kali mengetik pertanyaan, ada air nyata yang dipakai.",
+      "cta": "Simpan video ini buat info penting lainnya.",
+      "pertanyaan": "Seberapa sering kamu pakai ChatGPT dalam sehari?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#OpenAI",
+        "#TeknologiMasaDepan",
+        "#AIfacts"
+      ]
+    },
+    {
+      "baris1": "Beneran, tiap nge-chat AI ada air asli yang diminum?",
+      "isi": "Di balik dunia digital, server raksasa membutuhkan pendingin untuk mencegah mesin overheat. Inilah alasan setiap pertanyaan memakai air nyata.",
+      "cta": "Simpan video ini buat info penting lainnya.",
+      "pertanyaan": "Baru tahu fakta ini atau sudah dengar sebelumnya?",
+      "hashtag": [
+        "#ChatGPTIndonesia",
+        "#FaktaUnik",
+        "#DuniaDigital",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Tiap nge-chat AI, kenapa ada air asli yang diminum?",
+      "isi": "Anggapan semua serba digital ternyata keliru karena server raksasa butuh pendingin. Setiap pertanyaan yang diketik menggunakan air nyata agar mesin tidak overheat.",
+      "cta": "Simpan video ini buat info penting lainnya.",
+      "pertanyaan": "Mulai sekarang bakal lebih bijak nggak pas nanya ke AI?",
+      "hashtag": [
+        "#ServerAI",
+        "#TeknologiUpdate",
+        "#FaktaMenarik",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Chat AI Minum Air Asli?",
+  "komentar_pin": "Fakta baru lagi nih tentang AI! Coba tulis di komentar, berapa kali kamu chat AI dalam sehari?",
+  "llm_provider": "gemini"
+}

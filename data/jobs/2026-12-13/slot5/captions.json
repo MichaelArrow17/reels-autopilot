@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau jadi kreator tapi malu muka tampil di kamera?",
+      "isi": "Kamu bisa bikin konten faceless pakai animasi dan AI voiceover. Cukup manfaatkan teks jadi video otomatis untuk pemula.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Platform AI apa yang biasa kamu pakai buat bikin video?",
+      "hashtag": [
+        "#facelesscontent",
+        "#aivoiceover",
+        "#kreatorpemula",
+        "#bikinvideo",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya bikin konten tanpa harus tunjukin muka?",
+      "isi": "Cukup manfaatkan teks jadi video otomatis dengan bantuan animasi dan AI voiceover. Cara ini gampang banget buat pemula.",
+      "cta": "Simpan video ini untuk panduan nanti.",
+      "pertanyaan": "Apa kendala terbesar kamu saat mau mulai bikin konten?",
+      "hashtag": [
+        "#kontenfaceless",
+        "#idekonten",
+        "#pemulakreator",
+        "#tekstotextvideo",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Bisa nggak sih konsisten upload tiap hari tanpa tunjukin muka?",
+      "isi": "Bisa banget! Kamu cukup bikin konten faceless pakai animasi dan AI voiceover yang diproses otomatis dari teks.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Lebih suka pakai animasi atau AI voiceover untuk videomu?",
+      "hashtag": [
+        "#facelessvideo",
+        "#buatkonten",
+        "#aigenerator",
+        "#tipsyoutube",
+        "#DigitalCreator"
+      ]
+    }
+  ],
+  "cover": "Bikin Konten Faceless Pakai AI",
+  "komentar_pin": "Tulis di bawah ya, apa kendala kamu saat mau mulai bikin konten?",
+  "llm_provider": "gemini"
+}

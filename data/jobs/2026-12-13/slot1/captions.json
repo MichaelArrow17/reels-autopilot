@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah kebiasaan AI ini sedang mengubah cara kita bekerja?",
+      "isi": "Eksplorasi mendalam mengenai pola pikir baru yang terbentuk karena kehadiran kecerdasan buatan.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apa kebiasaan AI yang paling sering kamu gunakan?",
+      "hashtag": [
+        "#KebiasaanAI",
+        "#KecerdasanBuatan",
+        "#TeknologiMasaDepan",
+        "#PenulisAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Bagaimana kebiasaan AI dapat mempengaruhi proses kreatif kita?",
+      "isi": "Menyelami hubungan antara kebiasaan teknologi modern dan produktivitas harian seorang kreator.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Menurutmu, apakah AI membantu atau justru membatasi kreativitas?",
+      "hashtag": [
+        "#DuniaAI",
+        "#KreatorAI",
+        "#Produktivitas",
+        "#RefleksiTeknologi",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Sudahkah kamu menyadari perubahan akibat kebiasaan AI ini?",
+      "isi": "Pembahasan singkat tentang adaptasi manusia terhadap pola kerja yang didorong oleh sistem pintar.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Kapan terakhir kali kamu mengandalkan AI untuk tugas harianmu?",
+      "hashtag": [
+        "#SistemAI",
+        "#PerubahanTeknologi",
+        "#EvolusiDigital",
+        "#CatatanAI",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Sisi Lain Kebiasaan AI",
+  "komentar_pin": "Bagikan pendapatmu tentang kebiasaan AI di video ini pada kolom komentar ya!",
+  "llm_provider": "gemini"
+}

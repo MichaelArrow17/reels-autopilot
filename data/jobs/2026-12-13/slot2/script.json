@@ -1,0 +1,200 @@
+{
+  "judul": "OpenAI Klaim Satu Jawaban ChatGPT Pakai Setetes Air",
+  "hook": "Ternyata tiap nge-chat AI, ada air asli yang diminum!",
+  "angle": "Di balik canggihnya jawaban AI dalam detik, ada konsumsi air dan listrik nyata yang diungkap sendiri oleh OpenAI.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Ternyata tiap nge-chat AI, ada air asli yang diminum! Kamu mungkin mikir semua serba digital. Tapi server raksasa di belakang layar butuh pendingin. Setiap kali kamu ngetik pertanyaan, ada air nyata yang dipakai. Biar mesinnya nggak overheat. Makanya, bijaklah pas nanya ke AI. Simpan video ini buat info penting lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Ternyata tiap nge-chat AI, ada air asli yang diminum!",
+      "teks_layar": "Chat AI Minum Air?",
+      "pose": "idle",
+      "keyword": "air asli",
+      "latar": "studio minimalis",
+      "image_query": "stickman surprised near water glass"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Kamu mungkin mikir semua serba digital.",
+      "teks_layar": "Serba Digital?",
+      "pose": "think",
+      "keyword": "digital",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking code"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Tapi server raksasa di belakang layar butuh pendingin. Setiap kali kamu ngetik pertanyaan, ada air nyata yang dipakai.",
+      "teks_layar": "Server Butuh Pendingin",
+      "pose": "typing",
+      "keyword": "air nyata",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing server water"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Biar mesinnya nggak overheat. Makanya, bijaklah pas nanya ke AI.",
+      "teks_layar": "Bijak Pakai AI",
+      "pose": "point",
+      "keyword": "bijaklah",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing warning"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini buat info penting lainnya.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan video",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering save"
+    }
+  ],
+  "caption": "Fakta unik di balik canggihnya AI yang jarang orang tahu. Simpan video ini buat info selanjutnya!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#Teknologi",
+    "#EdukasiAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan resmi OpenAI mengenai konsumsi air per kueri ChatGPT"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Minum Air Asli?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Ternyata tiap nge-chat AI, ada air asli yang diminum!",
+        "layout": "kinetic_title",
+        "judul_layar": "Chat AI Minum Air?",
+        "subjudul": "Ternyata tiap nge-chat AI, ada air asli yang diminum!",
+        "kata_kunci": [
+          {
+            "kata": "air asli",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Kamu mungkin mikir semua serba digital.",
+        "layout": "bullets",
+        "judul_layar": "Serba Digital?",
+        "subjudul": "Kamu mungkin mikir semua serba digital.",
+        "kata_kunci": [
+          {
+            "kata": "digital",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Tapi server raksasa di belakang layar butuh pendingin. Setiap kali kamu ngetik pertanyaan, ada air nyata yang dipakai.",
+        "layout": "bullets",
+        "judul_layar": "Server Butuh Pendingin",
+        "subjudul": "Tapi server raksasa di belakang layar butuh pendingin. Setiap kali kamu ngetik pertanyaan,",
+        "kata_kunci": [
+          {
+            "kata": "air nyata",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Biar mesinnya nggak overheat. Makanya, bijaklah pas nanya ke AI.",
+        "layout": "bullets",
+        "judul_layar": "Bijak Pakai AI",
+        "subjudul": "Biar mesinnya nggak overheat. Makanya, bijaklah pas nanya ke AI.",
+        "kata_kunci": [
+          {
+            "kata": "bijaklah",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini buat info penting lainnya.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini buat info penting lainnya.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan video",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

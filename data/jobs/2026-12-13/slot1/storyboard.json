@@ -1,0 +1,198 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 24.0,
+  "label_kiri": "BINGUNG",
+  "label_kanan": "CERDIK",
+  "judul": "Kebiasaan AI",
+  "hook": "Bener nggak, kamu pakai ChatGPT cuma buat hal-hal ini?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "bingung"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "cerdik"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "sit",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Buntu nih...",
+      "gelembung_b": "Tanya AI aja.",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "struggle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Nulis sendiri pusing.",
+      "gelembung_b": "Kerjaan kilat!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "type"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Curhat mulu...",
+      "gelembung_b": "Skripsi beres!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "ding"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Wah curang ya?",
+      "gelembung_b": "Efisisien bro.",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "pop"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Aku ikut deh.",
+      "gelembung_b": "Mantap!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "success"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "AI andalan!"
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "wave",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "wave",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Kamu nomor berapa?",
+      "gelembung_b": "Komen ya!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "end"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "success",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Gunakan teknologi dengan bijak."
+}
