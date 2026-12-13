@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana membuat aset digital tanpa harus memperlihatkan wajah?",
+      "isi": "Pesan visual untuk konten digital bisa dibuat dan disampaikan tanpa harus menunjukkan wajah di depan kamera.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apa tantangan terbesar kamu saat membuat konten tanpa wajah?",
+      "hashtag": [
+        "#KontenTanpaWajah",
+        "#AsetDigital",
+        "#ContentCreator",
+        "#DigitalMarketing",
+        "#FacelessContent"
+      ]
+    },
+    {
+      "baris1": "Mungkinkah membuat konten digital tanpa tampil di kamera?",
+      "isi": "Pesan visual dapat disampaikan secara efektif melalui konten digital meskipun tanpa memperlihatkan wajah sama sekali.",
+      "cta": "Simpan",
+      "pertanyaan": "Lebih suka bikin konten pakai wajah atau tanpa wajah?",
+      "hashtag": [
+        "#AsetDigital",
+        "#KontenKreator",
+        "#PesanVisual",
+        "#DigitalCreator",
+        "#ContentStrategy"
+      ]
+    },
+    {
+      "baris1": "Bisakah kita membuat konten digital tanpa menampilkan wajah?",
+      "isi": "Pembuatan konten digital dan penyampaian pesan visual dapat dilakukan secara utuh tanpa harus memunculkan wajah.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Bagian mana dari pembuatan konten digital yang paling kamu sukai?",
+      "hashtag": [
+        "#KontenDigital",
+        "#PesanVisual",
+        "#IdeKonten",
+        "#KreatorAI",
+        "#ContentCreation"
+      ]
+    }
+  ],
+  "cover": "Aset Digital Tanpa Wajah",
+  "komentar_pin": "Tulis di komentar pendapatmu tentang cara membuat konten tanpa wajah ini!",
+  "llm_provider": "gemini"
+}

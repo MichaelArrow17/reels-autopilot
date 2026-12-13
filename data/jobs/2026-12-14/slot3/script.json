@@ -1,0 +1,100 @@
+{
+  "judul": "Aset Digital Tanpa Wajah",
+  "hook": "Bagaimana sebuah video tanpa memperlihatkan wajah bisa tetap mendatangkan penghasilan konsisten setiap bulan?",
+  "angle": "Edukasi tentang cara memverifikasi sumber dan membangun aset digital secara mandiri.",
+  "subjek": "Konten Tanpa Wajah",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "TANPA WAJAH KONTEN DIGITAL PESAN VISUAL TULIS DI KOMENTAR",
+  "caption": "Membangun aset digital tanpa harus tampil di depan kamera kini menjadi salah satu pendekatan yang dipelajari banyak kreator. Bagaimana menurutmu?",
+  "cta": "Tulis jawabanmu di komentar.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#DigitalCreator",
+    "#Edukasi"
+  ],
+  "klaim": [
+    {
+      "teks": "Format konten tanpa wajah atau faceless content banyak digunakan oleh kreator digital untuk berbagi informasi.",
+      "sumber_url": "https://www.wikipedia.org",
+      "sumber_nama": "Wikipedia"
+    }
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Format konten tanpa wajah atau faceless content banyak digunakan oleh kreator digital untuk berbagi informasi."
+  ],
+  "cover_text": "ASET DIGITAL TANPA WAJAH",
+  "image_query": "vintage scrapbook paper texture",
+  "is_ai_generated": true,
+  "bab": [
+    {
+      "nama": "hook",
+      "label": "TANPA WAJAH",
+      "gambar_query": "vintage typewriter document",
+      "kata_kunci": [
+        "tanpa",
+        "wajah",
+        "penghasilan"
+      ],
+      "latar": [
+        46,
+        28,
+        24
+      ]
+    },
+    {
+      "nama": "timeline",
+      "label": "KONTEN DIGITAL",
+      "gambar_query": "historic printing press archive",
+      "kata_kunci": [
+        "kreator",
+        "digital",
+        "informasi"
+      ],
+      "latar": [
+        22,
+        36,
+        38
+      ]
+    },
+    {
+      "nama": "twist",
+      "label": "PESAN VISUAL",
+      "gambar_query": "old paper notes collage",
+      "kata_kunci": [
+        "pesan",
+        "visual",
+        "narasi"
+      ],
+      "latar": [
+        28,
+        26,
+        46
+      ]
+    },
+    {
+      "nama": "tanya",
+      "label": "TULIS DI KOMENTAR",
+      "gambar_query": "vintage typewriter keys",
+      "kata_kunci": [
+        "komentar",
+        "pendapat"
+      ],
+      "latar": [
+        40,
+        32,
+        22
+      ]
+    }
+  ],
+  "style": "kolase",
+  "struktur": [
+    "hook",
+    "timeline",
+    "twist",
+    "tanya"
+  ],
+  "llm_provider": "gemini",
+  "storyboard_fallback": false
+}

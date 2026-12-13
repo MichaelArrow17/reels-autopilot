@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Tahukah kamu biaya tersembunyi di balik setiap jawaban ChatGPT?",
+      "isi": "Tiap kali kamu nanya ChatGPT, ada air dan listrik yang 'diminum'. Server raksasa bekerja keras dan menguras sumber daya fisik sebesar kota kecil.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Seberapa sering kamu rela pakai AI kalau tahu biayanya?",
+      "hashtag": [
+        "#BiayaChatGPT",
+        "#DampakAI",
+        "#TeknologiMasaDepan",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Benarkah pakai AI bikin kita ikut menguras sumber daya?",
+      "isi": "Di balik layar, server raksasa membutuhkan daya kolosal untuk memproses prompt panjangmu setiap hari. Foya-foya AI ini menguras sumber daya fisik sebesar kota kecil.",
+      "cta": "Komentar jawaban.",
+      "pertanyaan": "Apakah kamu akan mengurangi penggunaan AI setelah tahu fakta ini?",
+      "hashtag": [
+        "#SisiLainAI",
+        "#KreatorAI",
+        "#FaktaUnik",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Berapa banyak air dan listrik yang 'diminum' AI setiap hari?",
+      "isi": "Aktivitas mengetik prompt tanpa beban ternyata memicu kerja server raksasa yang membutuhkan daya kolosal setara kota kecil.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, adakah solusi ramah lingkungan untuk energi AI?",
+      "hashtag": [
+        "#EnergiAI",
+        "#AIIndonesia",
+        "#OpiniPublik",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Biaya Tersembunyi ChatGPT",
+  "komentar_pin": "Fakta mana yang paling bikin kamu kaget tentang penggunaan AI ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

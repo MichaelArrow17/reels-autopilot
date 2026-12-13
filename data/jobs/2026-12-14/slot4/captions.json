@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Punya foto selfie buram yang bikin kamu pasrah diketawain teman?",
+      "isi": "Jangan buru-buru dihapus karena cukup masukkan prompt sakti AI ke ChatGPT, foto biasa langsung berubah total jadi sekeren poster Hollywood dalam hitungan detik.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Kira-kira foto apa nih yang mau kamu coba edit pakai AI?",
+      "hashtag": [
+        "#PromptChatGPT",
+        "#EditFotoAI",
+        "#TipsAI",
+        "#AITutorial",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya bikin foto biasa langsung jadi sekeren poster Hollywood?",
+      "isi": "Cuma ketik kalimat prompt sakti AI ke ChatGPT, foto selfie yang awalnya buram bisa berubah total jadi megah bak poster film box office.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Siapa di sini yang udah sering pakai ChatGPT buat edit foto?",
+      "hashtag": [
+        "#EditFoto",
+        "#ChatGPTIndonesia",
+        "#TeknologiAI",
+        "#TipsKreatif",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Mau tahu cara sulap foto biasa jadi poster Hollywood instan?",
+      "isi": "Hanya dengan memasukkan prompt AI ke ChatGPT, foto kamu yang tadinya biasa aja bisa langsung berubah total jadi sekeren poster film box office.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Lebih suka genre film apa kalau foto kamu dijadiin poster?",
+      "hashtag": [
+        "#PosterHollywood",
+        "#EditFotoMudah",
+        "#IdeKonten",
+        "#TutorialAI",
+        "#Creator"
+      ]
+    }
+  ],
+  "cover": "Ubah Foto Jadi Poster Hollywood",
+  "komentar_pin": "Tulis di bawah, mau dibikinin tutorial prompt AI apa lagi di part dua?",
+  "llm_provider": "gemini"
+}

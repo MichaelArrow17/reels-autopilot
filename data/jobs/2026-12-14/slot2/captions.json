@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "ChatGPT beneran bantu siswa belajar, atau malah bikin malas berpikir?",
+      "isi": "Penggunaan AI di dunia pendidikan sering jadi pedang bermata dua.\nTeknologi ini bisa jadi tutor privat yang sabar, tapi juga bisa bikin otak pasif kalau cuma asal copy-paste jawaban.",
+      "cta": "Tulis pendapat jujurmu di kolom komentar!",
+      "pertanyaan": "Di sekolah atau kampusmu, AI sudah boleh dipakai buat bantu ngerjain tugas belum?",
+      "hashtag": [
+        "#BelajarAI",
+        "#ChatGPTIndonesia",
+        "#KecerdasanBuatan",
+        "#AIEducation"
+      ]
+    },
+    {
+      "baris1": "Siswa pakai ChatGPT itu tanda makin pintar atau malas mikir?",
+      "isi": "AI bisa membantu mengurai konsep materi yang rumit secara instan.\nNamun, ketergantungan penuh pada jawaban otomatis berisiko menumpulkan daya kritis saat memecahkan masalah.",
+      "cta": "Simpan video ini sebagai pengingat batasan penggunaan AI saat belajar!",
+      "pertanyaan": "Kamu tim pakai AI buat cari ide belajar atau langsung terima jawaban mentah?",
+      "hashtag": [
+        "#TeknologiPendidikan",
+        "#TipsChatGPT",
+        "#KreatorAI",
+        "#GenerativeAI"
+      ]
+    },
+    {
+      "baris1": "Apakah ChatGPT perlahan mematikan kemampuan berpikir kritis siswa?",
+      "isi": "Masalah utamanya bukan pada teknologinya, melainkan cara kita memanfaatkannya.\nKalau dipakai sebagai rekan diskusi, AI melatih nalar, tapi kalau sekadar jalan pintas tugas, nalar justru tumpul.",
+      "cta": "Follow akun Po Chai untuk bahasan AI dan cara belajar berikutnya!",
+      "pertanyaan": "Menurutmu, aturan pakai AI di sekolah sebaiknya dilarang total atau diajarkan cara pakainya?",
+      "hashtag": [
+        "#EdukasiAI",
+        "#ChatGPTTips",
+        "#DuniaPendidikan",
+        "#AIforStudents"
+      ]
+    }
+  ],
+  "cover": "ChatGPT Bikin Siswa Malas Berpikir?",
+  "komentar_pin": "Menurut kamu, ChatGPT lebih banyak ngebantu proses belajar atau justru bikin malas mikir? Tulis pandanganmu di bawah ya!",
+  "llm_provider": "gemini"
+}

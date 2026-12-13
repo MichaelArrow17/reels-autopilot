@@ -1,0 +1,409 @@
+[
+  {
+    "text": "Cuma ketik kalimat ini,",
+    "start": 0.0,
+    "end": 1.948427992481203,
+    "words": [
+      {
+        "word": "Cuma",
+        "start": 0.209083,
+        "duration": 0.278661954887218
+      },
+      {
+        "word": "ketik",
+        "start": 0.48774495488721803,
+        "duration": 0.30652815037593983
+      },
+      {
+        "word": "kalimat",
+        "start": 0.7942731052631579,
+        "duration": 0.44585912781954884
+      },
+      {
+        "word": "ini,",
+        "start": 1.2401322330827067,
+        "duration": 0.7082957593984962
+      }
+    ]
+  },
+  {
+    "text": "foto biasa langsung jadi",
+    "start": 1.948427992481203,
+    "end": 3.2024067894736845,
+    "words": [
+      {
+        "word": "foto",
+        "start": 1.948427992481203,
+        "duration": 0.278661954887218
+      },
+      {
+        "word": "biasa",
+        "start": 2.227089947368421,
+        "duration": 0.30652815037593983
+      },
+      {
+        "word": "langsung",
+        "start": 2.5336180977443608,
+        "duration": 0.3901267368421051
+      },
+      {
+        "word": "jadi",
+        "start": 2.923744834586466,
+        "duration": 0.2786619548872187
+      }
+    ]
+  },
+  {
+    "text": "sekeren poster Hollywood!",
+    "start": 3.2024067894736845,
+    "end": 5.54492419548872,
+    "words": [
+      {
+        "word": "sekeren",
+        "start": 3.2024067894736845,
+        "duration": 0.4458591278195483
+      },
+      {
+        "word": "poster",
+        "start": 3.648265917293233,
+        "duration": 1.4786653458646608
+      },
+      {
+        "word": "Hollywood!",
+        "start": 5.126931263157894,
+        "duration": 0.4179929323308267
+      }
+    ]
+  },
+  {
+    "text": "Punya foto selfie buram",
+    "start": 5.54492419548872,
+    "end": 6.77103679699248,
+    "words": [
+      {
+        "word": "Punya",
+        "start": 5.54492419548872,
+        "duration": 0.3065281503759403
+      },
+      {
+        "word": "foto",
+        "start": 5.851452345864661,
+        "duration": 0.2786619548872178
+      },
+      {
+        "word": "selfie",
+        "start": 6.130114300751878,
+        "duration": 0.3343943458646619
+      },
+      {
+        "word": "buram",
+        "start": 6.46450864661654,
+        "duration": 0.3065281503759394
+      }
+    ]
+  },
+  {
+    "text": "yang bikin kamu pasrah",
+    "start": 6.77103679699248,
+    "end": 8.930622616541353,
+    "words": [
+      {
+        "word": "yang",
+        "start": 6.77103679699248,
+        "duration": 0.19506336842105299
+      },
+      {
+        "word": "bikin",
+        "start": 6.966100165413533,
+        "duration": 0.3065281503759394
+      },
+      {
+        "word": "kamu",
+        "start": 7.272628315789472,
+        "duration": 0.2786619548872178
+      },
+      {
+        "word": "pasrah",
+        "start": 7.55129027067669,
+        "duration": 1.379332345864663
+      }
+    ]
+  },
+  {
+    "text": "diketawain teman?",
+    "start": 8.930622616541353,
+    "end": 9.85020706766917,
+    "words": [
+      {
+        "word": "diketawain",
+        "start": 8.930622616541353,
+        "duration": 0.6130563007518788
+      },
+      {
+        "word": "teman?",
+        "start": 9.543678917293231,
+        "duration": 0.3065281503759394
+      }
+    ]
+  },
+  {
+    "text": "Jangan buru-buru dihapus.",
+    "start": 9.85020706766917,
+    "end": 12.218888451127818,
+    "words": [
+      {
+        "word": "Jangan",
+        "start": 9.85020706766917,
+        "duration": 0.33439434586466277
+      },
+      {
+        "word": "buru-buru",
+        "start": 10.184601413533834,
+        "duration": 1.5884279097744347
+      },
+      {
+        "word": "dihapus.",
+        "start": 11.773029323308268,
+        "duration": 0.4458591278195492
+      }
+    ]
+  },
+  {
+    "text": "Cukup masukkan prompt sakti",
+    "start": 12.218888451127818,
+    "end": 13.556465834586461,
+    "words": [
+      {
+        "word": "Cukup",
+        "start": 12.218888451127818,
+        "duration": 0.3065281503759394
+      },
+      {
+        "word": "masukkan",
+        "start": 12.525416601503757,
+        "duration": 0.473725323308269
+      },
+      {
+        "word": "prompt",
+        "start": 12.999141924812026,
+        "duration": 0.2507957593984962
+      },
+      {
+        "word": "sakti",
+        "start": 13.249937684210522,
+        "duration": 0.3065281503759394
+      }
+    ]
+  },
+  {
+    "text": "AI ke ChatGPT buat",
+    "start": 13.556465834586461,
+    "end": 14.308853112781954,
+    "words": [
+      {
+        "word": "AI",
+        "start": 13.556465834586461,
+        "duration": 0.13933097744360978
+      },
+      {
+        "word": "ke",
+        "start": 13.695796812030071,
+        "duration": 0.13933097744360978
+      },
+      {
+        "word": "ChatGPT",
+        "start": 13.835127789473681,
+        "duration": 0.27866195488721957
+      },
+      {
+        "word": "buat",
+        "start": 14.1137897443609,
+        "duration": 0.19506336842105299
+      }
+    ]
+  },
+  {
+    "text": "edit foto jadi instan.",
+    "start": 14.308853112781954,
+    "end": 16.51900432330827,
+    "words": [
+      {
+        "word": "edit",
+        "start": 14.308853112781954,
+        "duration": 0.278661954887216
+      },
+      {
+        "word": "foto",
+        "start": 14.58751506766917,
+        "duration": 0.27866195488721957
+      },
+      {
+        "word": "jadi",
+        "start": 14.86617702255639,
+        "duration": 1.3184329548872178
+      },
+      {
+        "word": "instan.",
+        "start": 16.184609977443607,
+        "duration": 0.33439434586466277
+      }
+    ]
+  },
+  {
+    "text": "Dalam hitungan detik, foto",
+    "start": 16.51900432330827,
+    "end": 18.418697902255637,
+    "words": [
+      {
+        "word": "Dalam",
+        "start": 16.51900432330827,
+        "duration": 0.3065281503759394
+      },
+      {
+        "word": "hitungan",
+        "start": 16.82553247368421,
+        "duration": 1.0079753233082691
+      },
+      {
+        "word": "detik,",
+        "start": 17.83350779699248,
+        "duration": 0.3065281503759394
+      },
+      {
+        "word": "foto",
+        "start": 18.140035947368418,
+        "duration": 0.27866195488721957
+      }
+    ]
+  },
+  {
+    "text": "kamu berubah total.",
+    "start": 18.418697902255637,
+    "end": 20.509684135338343,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 18.418697902255637,
+        "duration": 0.278661954887216
+      },
+      {
+        "word": "berubah",
+        "start": 18.697359857142853,
+        "duration": 1.5057961278195506
+      },
+      {
+        "word": "total.",
+        "start": 20.203155984962404,
+        "duration": 0.3065281503759394
+      }
+    ]
+  },
+  {
+    "text": "Hasil akhirnya terpampang megah",
+    "start": 20.509684135338343,
+    "end": 22.12592347368421,
+    "words": [
+      {
+        "word": "Hasil",
+        "start": 20.509684135338343,
+        "duration": 0.30652815037594294
+      },
+      {
+        "word": "akhirnya",
+        "start": 20.816212285714286,
+        "duration": 0.47372532330827255
+      },
+      {
+        "word": "terpampang",
+        "start": 21.28993760902256,
+        "duration": 0.5294577142857122
+      },
+      {
+        "word": "megah",
+        "start": 21.81939532330827,
+        "duration": 0.3065281503759394
+      }
+    ]
+  },
+  {
+    "text": "bak poster film box",
+    "start": 22.12592347368421,
+    "end": 24.064567533834584,
+    "words": [
+      {
+        "word": "bak",
+        "start": 22.12592347368421,
+        "duration": 0.16719717293233316
+      },
+      {
+        "word": "poster",
+        "start": 22.293120646616543,
+        "duration": 0.3343943458646592
+      },
+      {
+        "word": "film",
+        "start": 22.627514992481203,
+        "duration": 0.19506336842105299
+      },
+      {
+        "word": "box",
+        "start": 22.822578360902256,
+        "duration": 1.2419891729323282
+      }
+    ]
+  },
+  {
+    "text": "office. Mau nyoba juga?",
+    "start": 24.064567533834584,
+    "end": 26.331010744360896,
+    "words": [
+      {
+        "word": "office.",
+        "start": 24.064567533834584,
+        "duration": 0.4179929323308258
+      },
+      {
+        "word": "Mau",
+        "start": 24.48256046616541,
+        "duration": 0.16719717293233316
+      },
+      {
+        "word": "nyoba",
+        "start": 24.649757639097743,
+        "duration": 1.4025911503759332
+      },
+      {
+        "word": "juga?",
+        "start": 26.052348789473676,
+        "duration": 0.27866195488721957
+      }
+    ]
+  },
+  {
+    "text": "Follow buat part dua.",
+    "start": 26.331010744360896,
+    "end": 27.222728999999994,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 26.331010744360896,
+        "duration": 0.3343943458646663
+      },
+      {
+        "word": "buat",
+        "start": 26.665405090225562,
+        "duration": 0.19506336842105299
+      },
+      {
+        "word": "part",
+        "start": 26.860468458646615,
+        "duration": 0.19506336842105299
+      },
+      {
+        "word": "dua.",
+        "start": 27.055531827067668,
+        "duration": 0.16719717293232605
+      }
+    ]
+  }
+]

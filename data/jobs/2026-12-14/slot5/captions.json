@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Capek ngedit video manual berjam-jam tapi hasilnya sepi penonton?",
+      "isi": "Cukup buka fitur AI generator langsung di aplikasi CapCut pakai HP kamu. Video estetik bakal jadi sendiri dalam hitungan detik.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Fitur AI apa yang paling sering kamu pakai di HP?",
+      "hashtag": [
+        "#BikinVideoAI",
+        "#CapCutTutorial",
+        "#EditVideoHP",
+        "#AIGenerator",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya bikin video sinematik pakai AI di CapCut cuma pakai HP?",
+      "isi": "Ada jalan pintas yang gampang banget buat pemula bikin video estetik dalam hitungan detik.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Udah pernah nyobain fitur AI di CapCut belum?",
+      "hashtag": [
+        "#CapCutAI",
+        "#VideoSinematik",
+        "#TipsEditing",
+        "#PemulaBisa",
+        "#AIEditing"
+      ]
+    },
+    {
+      "baris1": "Mau bikin video sinematik siap upload tanpa ribet ngedit manual?",
+      "isi": "Modal HP doang, kamu bisa pakai fitur AI generator di aplikasi CapCut buat bikin video estetik dalam hitungan detik.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Biasanya ngedit video pakai aplikasi apa di HP?",
+      "hashtag": [
+        "#CapCutIndonesia",
+        "#BelajarEditing",
+        "#VideoAI",
+        "#TipsKonten",
+        "#EditingHacks"
+      ]
+    }
+  ],
+  "cover": "Bikin Video AI Pakai HP",
+  "komentar_pin": "Simpan dulu videonya biar gampang dipraktikkan nanti ya! Mau dibikin tutorial apa lagi nih?",
+  "llm_provider": "gemini"
+}

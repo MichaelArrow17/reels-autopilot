@@ -1,0 +1,219 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 24.0,
+  "label_kiri": "ANDALKAN AI",
+  "label_kanan": "PIKIR SENDIRI",
+  "judul": "ChatGPT: Bantu Siswa Belajar atau Bikin Malas Berpikir?",
+  "hook": "AI ngerjain PR sekian detik, otak kita lama-lama tumpul atau makin pintar?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "sit",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "Instan aja bro!",
+      "gelembung_b": "Pelan tapi paham.",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "struggle",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Selesai 3 detik!",
+      "gelembung_b": "Otakku berputar...",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "beep"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "stand",
+        "x": 0.3,
+        "y": 0.55,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.55,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "ladder",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Kok aku linglung ya?",
+      "gelembung_b": "Makin paham ilmunya!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "whoosh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "limp",
+        "x": 0.3,
+        "y": 0.55,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.7,
+        "y": 0.45,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "ladder",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Otakku tumpul...",
+      "gelembung_b": "Ideku makin liar!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "ding"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "fall",
+        "x": 0.3,
+        "y": 0.7,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.35,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Gimana nih?",
+      "gelembung_b": "Aku jadi kreator!",
+      "efek": [
+        "break",
+        "glow"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "AI alat bantu, bukan pengganti otak!"
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.7,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.35,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Menyesal...",
+      "gelembung_b": "Sukses mandiri!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "clap"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "capai_puncak",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "PIKIR SENDIRI sampai di ujung. ANDALKAN AI tetap di tempat."
+}

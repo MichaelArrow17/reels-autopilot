@@ -1,0 +1,211 @@
+{
+  "judul": "Prompt ChatGPT Edit Foto",
+  "hook": "Cuma ketik kalimat ini, foto biasa langsung jadi sekeren poster Hollywood!",
+  "angle": "Trik praktis warga +62 sulap foto biasa jadi sinematik tanpa ribet belajar Photoshop berjam-jam.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Cuma ketik kalimat ini, foto biasa langsung jadi sekeren poster Hollywood! Punya foto selfie buram yang bikin kamu pasrah diketawain teman? Jangan buru-buru dihapus. Cukup masukkan prompt sakti AI ke ChatGPT buat edit foto jadi instan. Dalam hitungan detik, foto kamu berubah total. Hasil akhirnya terpampang megah bak poster film box office. Mau nyoba juga? Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Cuma ketik kalimat ini, foto biasa langsung jadi sekeren poster Hollywood!",
+      "teks_layar": "Foto Biasa Jadi Poster Hollywood!",
+      "pose": "point",
+      "keyword": "Hollywood",
+      "latar": "studio terang",
+      "image_query": "stickman pointing at a cinematic poster"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Punya foto selfie buram yang bikin kamu pasrah diketawain teman? Jangan buru-buru dihapus.",
+      "teks_layar": "Foto Selfie Buram?",
+      "pose": "shrug",
+      "keyword": "buram",
+      "latar": "studio terang",
+      "image_query": "confused stickman looking at blurry photo"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Cukup masukkan prompt sakti AI ke ChatGPT buat edit foto jadi instan.",
+      "teks_layar": "Prompt Sakti AI ChatGPT",
+      "pose": "typing",
+      "keyword": "ChatGPT",
+      "latar": "studio terang",
+      "image_query": "stickman typing on laptop with AI graphics"
+    },
+    {
+      "id": 4,
+      "nama": "hasil",
+      "narasi": "Dalam hitungan detik, foto kamu berubah total. Hasil akhirnya terpampang megah bak poster film box office.",
+      "teks_layar": "Hasil Akhir Megah!",
+      "pose": "cheer",
+      "keyword": "poster",
+      "latar": "studio terang",
+      "image_query": "happy stickman cheering next to a cinematic movie poster"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Mau nyoba juga? Follow buat part dua.",
+      "teks_layar": "Follow Buat Part Dua",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio terang",
+      "image_query": "stickman pointing down to follow button"
+    }
+  ],
+  "caption": "Cuma pakai prompt ChatGPT, foto biasa langsung disulap jadi poster film Hollywood tanpa ribet belajar Photoshop! Gampang banget dicoba buat kamu yang mau feed Instagram makin keren. Simpan video ini dan follow buat tips AI lainnya.",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#EditFotoAI",
+    "#ChatGPTIndonesia",
+    "#TipsEditing",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Contoh struktur prompt dasar untuk editing gambar via ChatGPT/AI."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Edit Foto Pakai ChatGPT!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Cuma ketik kalimat ini, foto biasa langsung jadi sekeren poster Hollywood!",
+        "layout": "kinetic_title",
+        "judul_layar": "FOTO JADI HOLLYWOOD",
+        "subjudul": "Tanpa Photoshop",
+        "kata_kunci": [
+          {
+            "kata": "Hollywood",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "sparkles"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Punya foto selfie buram yang bikin kamu pasrah diketawain teman? Jangan buru-buru dihapus.",
+        "layout": "card",
+        "judul_layar": "Selfie Buram?",
+        "subjudul": "Jangan dihapus dulu",
+        "kata_kunci": [
+          {
+            "kata": "buram",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "x"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Cukup masukkan prompt sakti AI ke ChatGPT buat edit foto jadi instan.",
+        "layout": "steps",
+        "judul_layar": "Prompt Sakti",
+        "subjudul": "Ketik di ChatGPT",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "terminal"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Buka ChatGPT",
+          "Masukkan prompt",
+          "Tunggu hasil"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "hasil",
+        "narasi": "Dalam hitungan detik, foto kamu berubah total. Hasil akhirnya terpampang megah bak poster film box office.",
+        "layout": "hero_number",
+        "judul_layar": "HASIL INSTAN",
+        "subjudul": "Bak Poster Box Office",
+        "kata_kunci": [
+          {
+            "kata": "megah",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "magic"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Mau nyoba juga? Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "MAU NYOBA?",
+        "subjudul": "Follow buat part dua",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "arrow_down"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      }
+    ]
+  }
+}

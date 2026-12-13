@@ -1,0 +1,201 @@
+{
+  "judul": "Bikin Video AI di CapCut",
+  "hook": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu!",
+  "angle": "Jalan pintas kreator pemula bikin video estetik otomatis tanpa skill editing tingkat dewa.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu! Kamu pasti capek kan ngedit video manual berjam-jam tapi hasilnya sepi penonton? Padahal ada jalan pintas yang gampang banget buat pemula. Cukup buka fitur AI generator langsung di aplikasi CapCut pakai HP kamu. Video estetik bakal jadi sendiri dalam hitungan detik, siap di-upload dan panen views. Simpan video ini buat dicoba nanti.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu!",
+      "teks_layar": "Modal HP Bikin Video AI!",
+      "pose": "shrug",
+      "keyword": "sinematik",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at phone"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu pasti capek kan ngedit video manual berjam-jam tapi hasilnya sepi penonton?",
+      "teks_layar": "Ngedit Berjam-jam Sepi Penonton",
+      "pose": "think",
+      "keyword": "capek",
+      "latar": "studio minimalis",
+      "image_query": "stickman tired editing video"
+    },
+    {
+      "id": 3,
+      "nama": "solusi_1",
+      "narasi": "Padahal ada jalan pintas yang gampang banget buat pemula.",
+      "teks_layar": "Jalan Pintas Pemula",
+      "pose": "point",
+      "keyword": "pemula",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at glowing shortcut"
+    },
+    {
+      "id": 4,
+      "nama": "solusi_2",
+      "narasi": "Cukup buka fitur AI generator langsung di aplikasi CapCut pakai HP kamu.",
+      "teks_layar": "Buka Fitur AI di CapCut",
+      "pose": "typing",
+      "keyword": "CapCut",
+      "latar": "studio minimalis",
+      "image_query": "stickman holding phone using ai app"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Video estetik bakal jadi sendiri dalam hitungan detik, siap di-upload dan panen views. Simpan video ini buat dicoba nanti.",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "panen views",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating success"
+    }
+  ],
+  "caption": "Mau bikin video estetik tanpa ribet? Pakai cara ini di CapCut! Simpan video ini biar nggak lupa.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#CapCutAI",
+    "#TipsEditing",
+    "#VideoCinematic",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Ketersediaan fitur pembuat video berbasis AI di aplikasi CapCut versi mobile."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Video AI di CapCut Pakai HP Doang!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu!",
+        "layout": "kinetic_title",
+        "judul_layar": "Modal HP Bikin Video AI!",
+        "subjudul": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu!",
+        "kata_kunci": [
+          {
+            "kata": "sinematik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu pasti capek kan ngedit video manual berjam-jam tapi hasilnya sepi penonton?",
+        "layout": "bullets",
+        "judul_layar": "Ngedit Berjam-jam Sepi Penonton",
+        "subjudul": "Kamu pasti capek kan ngedit video manual berjam-jam tapi hasilnya sepi penonton?",
+        "kata_kunci": [
+          {
+            "kata": "capek",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi_1",
+        "narasi": "Padahal ada jalan pintas yang gampang banget buat pemula.",
+        "layout": "bullets",
+        "judul_layar": "Jalan Pintas Pemula",
+        "subjudul": "Padahal ada jalan pintas yang gampang banget buat pemula.",
+        "kata_kunci": [
+          {
+            "kata": "pemula",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi_2",
+        "narasi": "Cukup buka fitur AI generator langsung di aplikasi CapCut pakai HP kamu.",
+        "layout": "bullets",
+        "judul_layar": "Buka Fitur AI di CapCut",
+        "subjudul": "Cukup buka fitur AI generator langsung di aplikasi CapCut pakai HP kamu.",
+        "kata_kunci": [
+          {
+            "kata": "CapCut",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Video estetik bakal jadi sendiri dalam hitungan detik, siap di-upload dan panen views. Simpan video ini buat dicoba nanti.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Video estetik bakal jadi sendiri dalam hitungan detik, siap di-upload dan panen views. Sim",
+        "kata_kunci": [
+          {
+            "kata": "panen views",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

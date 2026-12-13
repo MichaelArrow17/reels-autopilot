@@ -1,0 +1,68 @@
+[
+  {
+    "text": "TANPA WAJAH KONTEN DIGITAL",
+    "start": 0.0,
+    "end": 1.7369738301886792,
+    "words": [
+      {
+        "word": "TANPA",
+        "start": 0.250771,
+        "duration": 0.32696462264150944
+      },
+      {
+        "word": "WAJAH",
+        "start": 0.5777356226415095,
+        "duration": 0.3269646226415094
+      },
+      {
+        "word": "KONTEN",
+        "start": 0.9047002452830188,
+        "duration": 0.356688679245283
+      },
+      {
+        "word": "DIGITAL",
+        "start": 1.2613889245283019,
+        "duration": 0.47558490566037737
+      }
+    ]
+  },
+  {
+    "text": "PESAN VISUAL TULIS DI",
+    "start": 1.7369738301886792,
+    "end": 2.896212037735849,
+    "words": [
+      {
+        "word": "PESAN",
+        "start": 1.7369738301886792,
+        "duration": 0.3269646226415095
+      },
+      {
+        "word": "VISUAL",
+        "start": 2.0639384528301887,
+        "duration": 0.3566886792452828
+      },
+      {
+        "word": "TULIS",
+        "start": 2.4206271320754715,
+        "duration": 0.3269646226415093
+      },
+      {
+        "word": "DI",
+        "start": 2.747591754716981,
+        "duration": 0.1486202830188681
+      }
+    ]
+  },
+  {
+    "text": "KOMENTAR",
+    "start": 2.896212037735849,
+    "end": 3.496212037735849,
+    "words": [
+      {
+        "word": "KOMENTAR",
+        "start": 2.896212037735849,
+        "duration": 0.5053089622641509
+      }
+    ]
+  }
+]

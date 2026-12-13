@@ -1,0 +1,42 @@
+[
+  {
+    "query": "vintage typewriter document",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_1.jpg",
+    "license": "Public domain",
+    "author": "Earl Derr Biggers",
+    "source_url": "File:Love Insurance - Earl Biggers (1914).djvu",
+    "attribution": "Earl Derr Biggers / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_1_cut.png"
+  },
+  {
+    "query": "historic printing press archive",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_2.jpg",
+    "license": "Public domain",
+    "author": "",
+    "source_url": "File:Historic American Buildings Survey, E.J. Stein, Photographer, July 1927, INTERIOR WITH PRINTING PRESS, Gift of New York State Department of Education. - Shaker Church Family HABS NY,1-COL,29-5.tif",
+    "attribution": "Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_2_cut.png"
+  },
+  {
+    "query": "old paper notes collage",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_3.jpg",
+    "license": "Public domain",
+    "author": "Gimbrede, Thomas, 1781-1832.; Shelton &amp; Kensett, printmaker",
+    "source_url": "File:American star - Design'd, engraved & (Published?) by Thos. Gimbrede, Jany. 30th. 1812 LCCN2003656564.jpg",
+    "attribution": "Gimbrede, Thomas, 1781-1832.; Shelton &amp; Kensett, printmaker / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_3_cut.png"
+  },
+  {
+    "query": "vintage typewriter keys",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_4.jpg",
+    "license": "CC BY 2.0",
+    "author": "Shixart1985",
+    "source_url": "File:Child's hand exploring vintage typewriter in a cozy indoor setting during afternoon light.jpg",
+    "attribution": "Shixart1985 / Wikimedia Commons (CC BY 2.0)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-14/slot3/cutout_4_cut.png"
+  }
+]
