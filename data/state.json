@@ -23368,6 +23368,576 @@
       ],
       "scouted_at": "2026-12-13T06:01:20+08:00",
       "notified": false
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Di Balik Setiap Jawaban ChatGPT, Segini Banyak Air dan Listrik yang Terpakai",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9.5,
+            "niche_fit": 9.0,
+            "trend_velocity": 8.0,
+            "evergreen_vs_viral": 8.5,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 89.25,
+          "hook": "Tiap kali kamu nanya ChatGPT, ada air dan listrik yang 'diminum'!",
+          "angle": "Bongkar sisi gelap AI: kita asyik nulis prompt, tapi bumi yang bayar tagihan listrik dan airnya.",
+          "beats": [
+            "Stickman asyik ngetik prompt panjang ke ChatGPT tiap hari.",
+            "Tiba-tiba meteran air dan listrik raksasa muncul di sebelah layar komputer.",
+            "Foya-foya AI ternyata butuh sumber daya fisik sebesar kota kecil."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Berapa perkiraan konsumsi air dan listrik per prompt/chat di ChatGPT menurut laporan OpenAI terbaru."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "ChatGPT: Bantu Siswa Belajar atau Bikin Malas Berpikir?",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9.0,
+            "niche_fit": 9.5,
+            "trend_velocity": 7.5,
+            "evergreen_vs_viral": 9.0,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 89.0,
+          "hook": "AI ngerjain PR sekian detik, otak kita lama-lama tumpul atau makin pintar?",
+          "angle": "Dilema pelajar Indonesia: pakai AI buat loncat jalur sukses atau justru menjerumuskan diri jadi malas berpikir?",
+          "beats": [
+            "Stickman murid sekolah nyuruh AI nulis esai 500 kata dalam 3 detik.",
+            "Nilai bagus, tapi pas ditanya gurunya, stickman malah linglung nggak ngerti apa-apa.",
+            "Bedah batas tipis antara 'alat bantu belajar' dan 'pencuri kreativitas'."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Argumen umum terkait dampak ketergantungan pelajar pada LLM di artikel opini lokal."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "faceless content monetization",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9.0,
+            "niche_fit": 10.0,
+            "trend_velocity": 8.0,
+            "evergreen_vs_viral": 8.5,
+            "bisa_stickman": 9.5,
+            "safety": 10.0
+          },
+          "skor_total": 91.25,
+          "hook": "Nggak perlu tunjuk muka, channel faceless gini bisa gajian tiap bulan!",
+          "angle": "Rahasia kreator Indonesia bangun aset digital tanpa modal kamera mahal dan malu-malu kucing.",
+          "beats": [
+            "Stickman malu-malu mau bikin konten karena nggak pede tampil di depan kamera.",
+            "Mulai pakai teknik faceless + automation AI buat konsisten upload tiap hari.",
+            "Dompet digital berbunyi tanda gajian masuk walau wajah nggak pernah keliatan."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Format umum monetisasi konten tanpa wajah di Reels/TikTok saat ini."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "prompt chatgpt edit foto",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8.5,
+            "niche_fit": 9.0,
+            "trend_velocity": 8.5,
+            "evergreen_vs_viral": 8.0,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 87.25,
+          "hook": "Cuma ketik kalimat ini, foto biasa langsung jadi sekeren poster Hollywood!",
+          "angle": "Trik praktis warga +62 sulap foto biasa jadi sinematik tanpa ribet belajar Photoshop berjam-jam.",
+          "beats": [
+            "Stickman punya foto selfie buram dan pasrah diketawain teman.",
+            "Masukkan prompt sakti AI ke ChatGPT/Midjourney buat edit foto instan.",
+            "Hasil akhir terpampang megah bak poster film box office."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Contoh struktur prompt dasar untuk editing gambar via ChatGPT/AI."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "bikin video ai di capcut",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8.5,
+            "niche_fit": 9.5,
+            "trend_velocity": 8.0,
+            "evergreen_vs_viral": 8.0,
+            "bisa_stickman": 9.5,
+            "safety": 10.0
+          },
+          "skor_total": 87.75,
+          "hook": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu!",
+          "angle": "Jalan pintas kreator pemula bikin video estetik otomatis tanpa skill editing tingkat dewa.",
+          "beats": [
+            "Stickman pusing tujuh keliling ngedit video manual berjam-jam tapi sepi penonton.",
+            "Buka fitur AI generator di aplikasi CapCut di HP kentang.",
+            "Video jadi sendiri, siap di-upload ke Reels dan panen views."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Ketersediaan fitur pembuat video berbasis AI di aplikasi CapCut versi mobile."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 6,
+          "judul": "Polres Bogor andalkan AI untuk atur arus dua arah di Puncak saat Tahun Baru",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9.0,
+            "niche_fit": 7.5,
+            "trend_velocity": 9.0,
+            "evergreen_vs_viral": 6.0,
+            "bisa_stickman": 9.0,
+            "safety": 10.0
+          },
+          "skor_total": 83.25,
+          "hook": "Jalur Puncak pas Tahun Baru bakal diatur sama otak AI, anti macet?",
+          "angle": "Solusi atau mitos? Saat polisi Puncak pakai teknologi AI demi urai kemacetan horor tahunan.",
+          "beats": [
+            "Stickman kejebak macet total berjam-jam di jalur Puncak pas liburan.",
+            "Sistem AI mulai memindai dan mengatur buka-tutup jalan secara otomatis.",
+            "Apakah teknologi ini benar-benar ampuh atau bikin tambah pusing?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Berita resmi penggunaan AI oleh Polres Bogor untuk pengaturan lalu lintas di Puncak."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content creation for beginners",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Komdigi Ingatkan Hoaks Bisa Mengancam Keselamatan Pengguna Medsos",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Imbas Rusuh Papua-Kendari, Menkomdigi Minta Warga Tak Sebar Hoaks",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bansos nasional",
+          "alasan": "Masuk kategori bantuan sosial/politik kebijakan publik, tidak sesuai dengan niche AI/teknologi kreator Po Chai dan rentan isu sensitif."
+        },
+        {
+          "judul": "persis vs barito putera / jadwal laliga / hasil liga inggris",
+          "alasan": "Topik olahraga sepak bola murni, melenceng jauh dari niche utama kreator (AI, teknologi, produktivitas, faceless content)."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-14-s1-07136b",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Di Balik Setiap Jawaban ChatGPT, Segini Banyak Air dan Listrik yang Terpakai",
+          "hook": "Tiap kali kamu nanya ChatGPT, ada air dan listrik yang 'diminum'!",
+          "topic": {
+            "rank": 1,
+            "judul": "Di Balik Setiap Jawaban ChatGPT, Segini Banyak Air dan Listrik yang Terpakai",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9.5,
+              "niche_fit": 9.0,
+              "trend_velocity": 8.0,
+              "evergreen_vs_viral": 8.5,
+              "bisa_stickman": 9.0,
+              "safety": 10.0
+            },
+            "skor_total": 89.25,
+            "hook": "Tiap kali kamu nanya ChatGPT, ada air dan listrik yang 'diminum'!",
+            "angle": "Bongkar sisi gelap AI: kita asyik nulis prompt, tapi bumi yang bayar tagihan listrik dan airnya.",
+            "beats": [
+              "Stickman asyik ngetik prompt panjang ke ChatGPT tiap hari.",
+              "Tiba-tiba meteran air dan listrik raksasa muncul di sebelah layar komputer.",
+              "Foya-foya AI ternyata butuh sumber daya fisik sebesar kota kecil."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Berapa perkiraan konsumsi air dan listrik per prompt/chat di ChatGPT menurut laporan OpenAI terbaru."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-14T06:01:11+08:00"
+        },
+        {
+          "id": "2026-12-14-s2-1de084",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "ChatGPT: Bantu Siswa Belajar atau Bikin Malas Berpikir?",
+          "hook": "AI ngerjain PR sekian detik, otak kita lama-lama tumpul atau makin pintar?",
+          "topic": {
+            "rank": 2,
+            "judul": "ChatGPT: Bantu Siswa Belajar atau Bikin Malas Berpikir?",
+            "sumber": [
+              "google_news_ai",
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9.0,
+              "niche_fit": 9.5,
+              "trend_velocity": 7.5,
+              "evergreen_vs_viral": 9.0,
+              "bisa_stickman": 9.0,
+              "safety": 10.0
+            },
+            "skor_total": 89.0,
+            "hook": "AI ngerjain PR sekian detik, otak kita lama-lama tumpul atau makin pintar?",
+            "angle": "Dilema pelajar Indonesia: pakai AI buat loncat jalur sukses atau justru menjerumuskan diri jadi malas berpikir?",
+            "beats": [
+              "Stickman murid sekolah nyuruh AI nulis esai 500 kata dalam 3 detik.",
+              "Nilai bagus, tapi pas ditanya gurunya, stickman malah linglung nggak ngerti apa-apa.",
+              "Bedah batas tipis antara 'alat bantu belajar' dan 'pencuri kreativitas'."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Argumen umum terkait dampak ketergantungan pelajar pada LLM di artikel opini lokal."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-14T06:01:11+08:00"
+        },
+        {
+          "id": "2026-12-14-s3-f95966",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "faceless content monetization",
+          "hook": "Nggak perlu tunjuk muka, channel faceless gini bisa gajian tiap bulan!",
+          "topic": {
+            "rank": 3,
+            "judul": "faceless content monetization",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9.0,
+              "niche_fit": 10.0,
+              "trend_velocity": 8.0,
+              "evergreen_vs_viral": 8.5,
+              "bisa_stickman": 9.5,
+              "safety": 10.0
+            },
+            "skor_total": 91.25,
+            "hook": "Nggak perlu tunjuk muka, channel faceless gini bisa gajian tiap bulan!",
+            "angle": "Rahasia kreator Indonesia bangun aset digital tanpa modal kamera mahal dan malu-malu kucing.",
+            "beats": [
+              "Stickman malu-malu mau bikin konten karena nggak pede tampil di depan kamera.",
+              "Mulai pakai teknik faceless + automation AI buat konsisten upload tiap hari.",
+              "Dompet digital berbunyi tanda gajian masuk walau wajah nggak pernah keliatan."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Format umum monetisasi konten tanpa wajah di Reels/TikTok saat ini."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-14T06:01:11+08:00"
+        },
+        {
+          "id": "2026-12-14-s4-9794d7",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "prompt chatgpt edit foto",
+          "hook": "Cuma ketik kalimat ini, foto biasa langsung jadi sekeren poster Hollywood!",
+          "topic": {
+            "rank": 4,
+            "judul": "prompt chatgpt edit foto",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8.5,
+              "niche_fit": 9.0,
+              "trend_velocity": 8.5,
+              "evergreen_vs_viral": 8.0,
+              "bisa_stickman": 9.0,
+              "safety": 10.0
+            },
+            "skor_total": 87.25,
+            "hook": "Cuma ketik kalimat ini, foto biasa langsung jadi sekeren poster Hollywood!",
+            "angle": "Trik praktis warga +62 sulap foto biasa jadi sinematik tanpa ribet belajar Photoshop berjam-jam.",
+            "beats": [
+              "Stickman punya foto selfie buram dan pasrah diketawain teman.",
+              "Masukkan prompt sakti AI ke ChatGPT/Midjourney buat edit foto instan.",
+              "Hasil akhir terpampang megah bak poster film box office."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Contoh struktur prompt dasar untuk editing gambar via ChatGPT/AI."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-14T06:01:11+08:00"
+        },
+        {
+          "id": "2026-12-14-s5-1917cf",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "bikin video ai di capcut",
+          "hook": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu!",
+          "topic": {
+            "rank": 5,
+            "judul": "bikin video ai di capcut",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8.5,
+              "niche_fit": 9.5,
+              "trend_velocity": 8.0,
+              "evergreen_vs_viral": 8.0,
+              "bisa_stickman": 9.5,
+              "safety": 10.0
+            },
+            "skor_total": 87.75,
+            "hook": "Modal HP doang, bikin video sinematik pakai AI di CapCut semudah itu!",
+            "angle": "Jalan pintas kreator pemula bikin video estetik otomatis tanpa skill editing tingkat dewa.",
+            "beats": [
+              "Stickman pusing tujuh keliling ngedit video manual berjam-jam tapi sepi penonton.",
+              "Buka fitur AI generator di aplikasi CapCut di HP kentang.",
+              "Video jadi sendiri, siap di-upload ke Reels dan panen views."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Ketersediaan fitur pembuat video berbasis AI di aplikasi CapCut versi mobile."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-14T06:01:11+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-14T06:01:10+08:00",
+      "notified": false
     }
   },
   "telegram": {
