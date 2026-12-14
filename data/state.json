@@ -893,6 +893,36 @@
       "tanggal": "2026-12-14",
       "angle": "Jalan pintas kreator pemula bikin video estetik otomatis tanpa skill editing tingkat dewa.",
       "slot": 5
+    },
+    {
+      "judul": "Ketika Mesin Menjawab, tapi Kepala Kita Ikut Berhenti Bekerja",
+      "tanggal": "2026-12-15",
+      "angle": "Kebiasaan mengandalkan AI untuk menjawab segalanya membuat anak muda Indonesia malas berpikir kritis dan problem solving.",
+      "slot": 1
+    },
+    {
+      "judul": "Ancaman Deepfake Suara Mengintai Keluarga",
+      "tanggal": "2026-12-15",
+      "angle": "Ancaman penipuan berbasis kloning audio dan video AI terhadap keluarga serta metode verifikasi kata sandi pribadi.",
+      "slot": 2
+    },
+    {
+      "judul": "Gemini Live Tugas Paralel",
+      "tanggal": "2026-12-15",
+      "angle": "Cara maksimalin fitur multi-tasking Gemini Live buat anak Indonesia yang hobi keteteran ngerjain tugas.",
+      "slot": 3
+    },
+    {
+      "judul": "Perplexity Tutup Pendanaan Valuasi US$35 Miliar",
+      "tanggal": "2026-12-15",
+      "angle": "Kenapa anak muda milenial dan gen Z di Indonesia mulai meninggalkan Google Search dan beralih ke Perplexity AI.",
+      "slot": 4
+    },
+    {
+      "judul": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?",
+      "tanggal": "2026-12-15",
+      "angle": "Perubahan cara kerja SEO di Indonesia ketika mesin pencari lebih memilih merangkum jawaban lewat AI ketimbang lempar link.",
+      "slot": 5
     }
   ],
   "days": {
@@ -24447,14 +24477,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-15T06:01:48+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-15T06:01:48+08:00",
+          "style": "cerita",
+          "style_reason": "topik motivasi",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot1/script.json",
+          "caption": "Ketika mesin menjawab, tapi kepala kita ikut berhenti bekerja?\nKetergantungan pada teknologi membuat proses berpikir kritis kita perlahan mulai tumpul tanpa disadari.\nKomentar jawaban\nMenurutmu, apakah AI membuat kita lebih pintar atau justru sebaliknya?\n#KecerdasanBuatan #AIindonesia #PikirKritis #Teknologi #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-15-s2-3ccd00",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Penyalahgunaan Deepfake Berbasis AI Kian Meluas",
+          "judul": "Ancaman Deepfake Suara Mengintai Keluarga",
           "hook": "Waspada! Video call muka orang tua kamu sekarang bisa dipalsukan AI!",
           "topic": {
             "rank": 2,
@@ -24485,14 +24530,41 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-15T06:01:48+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-15T06:01:48+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 62)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/script.json",
+          "caption": "Suara dan wajah orang terdekat di telepon kini bisa ditiru AI.\nPelaku penipuan menggunakan potongan audio media sosial untuk meniru nada bicara dan memicu kepanikan transfer uang. Rekayasa canggih ini dapat dipatahkan lewat kata sandi rahasia keluarga yang tidak pernah dibagikan ke internet.\nSimpan video ini.\nApakah keluargamu sudah punya kata sandi rahasia untuk verifikasi panggilan?\n#deepfake #keamanan #edukasiai #keluarga #cybersecurity\n\nFoto: Atelier Elegance, Malmö (Demitz files acquired by FamSAC) / Wikimedia Commons (Public domain)",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 37.433333,
+            "errors": []
+          },
+          "credits": "Foto: Atelier Elegance, Malmö (Demitz files acquired by FamSAC) / Wikimedia Commons (Public domain)",
+          "klaim": [
+            {
+              "teks": "Pelaku kejahatan siber dapat menggunakan kloning audio kecerdasan buatan dari sampel suara singkat di media sosial untuk meniru anggota keluarga dalam skenario darurat palsu.",
+              "sumber_url": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
+              "sumber_nama": "Federal Trade Commission (FTC)"
+            },
+            {
+              "teks": "Otoritas perlindungan konsumen menyarankan pembuatan kata sandi rahasia keluarga yang tidak dipublikasikan ke internet untuk memverifikasi identitas penelepon darurat.",
+              "sumber_url": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
+              "sumber_nama": "Federal Trade Commission (FTC)"
+            }
+          ]
         },
         {
           "id": "2026-12-15-s3-18044d",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Gemini Live Mulai Meluncurkan Fitur Tugas Paralel",
+          "judul": "Gemini Live Tugas Paralel",
           "hook": "Fitur baru Gemini ini bikin kamu kayak punya asisten pribadi 24 jam!",
           "topic": {
             "rank": 3,
@@ -24523,8 +24595,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-15T06:01:48+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-15T06:01:48+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot3/script.json",
+          "caption": "Kerjaan numpuk tapi chat AI satu-satu kelamaan?\nFitur tugas paralel Gemini Live bisa dipakai buat urus banyak hal sekaligus di latar belakang. Waktu luang bertambah dan kerjaan beres.\nSimpan video ini.\nFitur AI apa yang paling sering kamu pakai buat bantu kerjaan?\n#GeminiLive #ProduktivitasKerja #TipsAI #KecerdasanBuatan #AIHacks",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.5,
+            "duration": 17.566016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-15-s4-0750b1",
@@ -24561,8 +24647,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-15T06:01:48+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-15T06:01:48+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot4/script.json",
+          "caption": "Cari info di Google isinya cuma iklan dan SEO sampah?\nPerplexity menjawab langsung secara ringkas dan lengkap dengan sumber aslinya, membuat valuasinya kini tembus 35 miliar dolar.\nSimpan video ini buat cek nanti.\nMenurutmu, apakah era Google Search benar-benar akan digantikan oleh AI?\n#PerplexityAI #GoogleSearch #KecerdasanBuatan #Teknologi #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 24.024,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-15-s5-77ac7a",
@@ -24599,8 +24699,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-15T06:01:48+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-15T06:01:48+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot5/script.json",
+          "caption": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?\nOrang sekarang cukup baca jawaban instan dari Gemini di atas hasil pencarian. Supaya bisa bertahan, kita tidak boleh cuma kejar keyword tapi harus fokus ke opini unik.\nSimpan video ini sebelum tulisanmu tenggelam.\nMenurutmu, apakah artikel blog masih akan dibaca orang tahun depan?\n#SEOIndonesia #ArtificialIntelligence #BloggerIndonesia #ContentCreator #AI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 27.033008,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-15T06:01:47+08:00",
@@ -24614,41 +24728,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-29",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "AI Prediksi Banjir Delta Mekong",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-29",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Wall Street Menguat Tajam Dipimpin Saham Teknologi",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-29",
-      "slot": 3,
-      "style": "kolase",
-      "judul": "chatgpt without subscription",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-11-29",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "AI Gratis Animasi",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
-    {
-      "date": "2026-11-29",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "AI Gratis Generate Video",
-      "reason": "topik info"
-    },
     {
       "date": "2026-11-30",
       "slot": 1,
@@ -25172,6 +25251,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Bikin Video AI di CapCut",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "Ketika Mesin Menjawab, tapi Kepala Kita Ikut Berhenti Bekerja",
+      "reason": "topik motivasi"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Ancaman Deepfake Suara Mengintai Keluarga",
+      "reason": "keragaman batch (dari penjelas, yakin 62)"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Gemini Live Tugas Paralel",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Perplexity Tutup Pendanaan Valuasi US$35 Miliar",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?",
       "reason": "topik info"
     }
   ]

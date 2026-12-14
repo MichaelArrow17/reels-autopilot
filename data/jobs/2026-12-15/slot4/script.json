@@ -1,0 +1,201 @@
+{
+  "judul": "Perplexity Tutup Pendanaan Valuasi US$35 Miliar",
+  "hook": "Cari info di Google tapi isinya cuma iklan dan SEO sampah?",
+  "angle": "Kenapa anak muda milenial dan gen Z di Indonesia mulai meninggalkan Google Search dan beralih ke Perplexity AI.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Cari info di Google tapi isinya cuma iklan dan SEO sampah? Kamu pasti capek scroll panjang cuma buat nyari satu jawaban. Coba pindah ke Perplexity, semua langsung dijawab ringkas lengkap dengan sumber aslinya. Makanya valuasi mereka sekarang tembus 35 miliar dolar. Tanda era Google Search bakal digantikan AI? Simpan video ini buat cek nanti.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Cari info di Google tapi isinya cuma iklan dan SEO sampah?",
+      "teks_layar": "Iklan & SEO Sampah?",
+      "pose": "shrug",
+      "keyword": "iklan",
+      "latar": "minimalis terang",
+      "image_query": "stickman frustrated looking at cluttered search results"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu pasti capek scroll panjang cuma buat nyari satu jawaban.",
+      "teks_layar": "Capek Scroll?",
+      "pose": "think",
+      "keyword": "capek",
+      "latar": "minimalis terang",
+      "image_query": "stickman tired scrolling long phone screen"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Coba pindah ke Perplexity, semua langsung dijawab ringkas lengkap dengan sumber aslinya.",
+      "teks_layar": "Langsung Dijawab!",
+      "pose": "point",
+      "keyword": "Perplexity",
+      "latar": "minimalis terang",
+      "image_query": "stickman happy using ai search with sources"
+    },
+    {
+      "id": 4,
+      "nama": "fakta",
+      "narasi": "Makanya valuasi mereka sekarang tembus 35 miliar dolar.",
+      "teks_layar": "Valuasi 35 Miliar Dolar",
+      "pose": "cheer",
+      "keyword": "35 miliar",
+      "latar": "minimalis terang",
+      "image_query": "stickman celebrating big valuation number"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Tanda era Google Search bakal digantikan AI? Simpan video ini buat cek nanti.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "typing",
+      "keyword": "Simpan",
+      "latar": "minimalis terang",
+      "image_query": "stickman pointing at save button"
+    }
+  ],
+  "caption": "Pernah merasa Google sekarang terlalu banyak iklan? Perplexity AI hadir dengan cara baru cari informasi yang lebih bersih dan langsung ke poinnya. Menurut kamu Google bakal tersaingi?",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#PerplexityAI",
+    "#GoogleSearch",
+    "#Teknologi",
+    "#AI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Valuasi pendanaan Perplexity terbaru senilai US$35 miliar"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Google Mulai Ditinggal?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Cari info di Google tapi isinya cuma iklan dan SEO sampah?",
+        "layout": "kinetic_title",
+        "judul_layar": "Iklan & SEO Sampah?",
+        "subjudul": "Cari info di Google tapi isinya cuma iklan dan SEO sampah?",
+        "kata_kunci": [
+          {
+            "kata": "iklan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu pasti capek scroll panjang cuma buat nyari satu jawaban.",
+        "layout": "bullets",
+        "judul_layar": "Capek Scroll?",
+        "subjudul": "Kamu pasti capek scroll panjang cuma buat nyari satu jawaban.",
+        "kata_kunci": [
+          {
+            "kata": "capek",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Coba pindah ke Perplexity, semua langsung dijawab ringkas lengkap dengan sumber aslinya.",
+        "layout": "bullets",
+        "judul_layar": "Langsung Dijawab!",
+        "subjudul": "Coba pindah ke Perplexity, semua langsung dijawab ringkas lengkap dengan sumber aslinya.",
+        "kata_kunci": [
+          {
+            "kata": "Perplexity",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "fakta",
+        "narasi": "Makanya valuasi mereka sekarang tembus 35 miliar dolar.",
+        "layout": "bullets",
+        "judul_layar": "Valuasi 35 Miliar Dolar",
+        "subjudul": "Makanya valuasi mereka sekarang tembus 35 miliar dolar.",
+        "kata_kunci": [
+          {
+            "kata": "35 miliar",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Tanda era Google Search bakal digantikan AI? Simpan video ini buat cek nanti.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Tanda era Google Search bakal digantikan AI? Simpan video ini buat cek nanti.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

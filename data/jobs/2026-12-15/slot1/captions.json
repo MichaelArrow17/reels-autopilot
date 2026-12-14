@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Ketika mesin menjawab, tapi kepala kita ikut berhenti bekerja?",
+      "isi": "Ketergantungan pada teknologi membuat proses berpikir kritis kita perlahan mulai tumpul tanpa disadari.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apakah AI membuat kita lebih pintar atau justru sebaliknya?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#AIindonesia",
+        "#PikirKritis",
+        "#Teknologi",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa kepala kita ikut berhenti bekerja saat mesin menjawab?",
+      "isi": "Kemudahan instan dari teknologi seringkali mereduksi kapasitas kita untuk menganalisis masalah secara mandiri.",
+      "cta": "Simpan",
+      "pertanyaan": "Seberapa sering kamu langsung percaya jawaban dari AI tanpa mengecek ulang?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#KetergantunganAI",
+        "#RefleksiDiri",
+        "#MasaDepan",
+        "#TechEthics"
+      ]
+    },
+    {
+      "baris1": "Saat mesin menjawab dan kepala kita ikut berhenti bekerja...",
+      "isi": "Kita perlu waspada agar kemudahan tidak mengubah kita menjadi penonton dari kepintaran buatan sendiri.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Bagaimana caramu menjaga keseimbangan antara menggunakan AI dan berpikir mandiri?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#OpiniAI",
+        "#HumanSkills",
+        "#Edukasi",
+        "#FutureOfWork"
+      ]
+    }
+  ],
+  "cover": "Saat Mesin Berhenti Berpikir",
+  "komentar_pin": "Bagaimana pengalamanmu menghadapi fenomena ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

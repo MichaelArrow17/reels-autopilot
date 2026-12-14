@@ -1,0 +1,42 @@
+[
+  {
+    "query": "vintage telephone handset receiver antique desk monochrome",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_1_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_1_cut.png"
+  },
+  {
+    "query": "sound wave audio frequency visualization retro oscilloscope screen",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_2_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_2_cut.png"
+  },
+  {
+    "query": "handwritten secret code note antique paper scrap",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_3_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_3_cut.png"
+  },
+  {
+    "query": "family portrait photograph vintage black and white archive",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_4.jpg",
+    "license": "Public domain",
+    "author": "Atelier Elegance, Malmö (Demitz files acquired by FamSAC)",
+    "source_url": "File:Olof Landgren family c 1903.jpg",
+    "attribution": "Atelier Elegance, Malmö (Demitz files acquired by FamSAC) / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-15/slot2/cutout_4_cut.png"
+  }
+]

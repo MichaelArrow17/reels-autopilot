@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Suara dan wajah orang terdekat di telepon kini bisa ditiru AI.",
+      "isi": "Pelaku penipuan menggunakan potongan audio media sosial untuk meniru nada bicara dan memicu kepanikan transfer uang. Rekayasa canggih ini dapat dipatahkan lewat kata sandi rahasia keluarga yang tidak pernah dibagikan ke internet.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apakah keluargamu sudah punya kata sandi rahasia untuk verifikasi panggilan?",
+      "hashtag": [
+        "#deepfake",
+        "#keamanan",
+        "#edukasiai",
+        "#keluarga",
+        "#cybersecurity"
+      ]
+    },
+    {
+      "baris1": "Benarkah suara panik keluarga di telepon belum tentu nyata?",
+      "isi": "AI kini mampu meniru nada bicara dan mimik seseorang hanya berbekal potongan audio pendek dari media sosial. Cara paling efektif untuk mematahkan teknologi ini adalah dengan membuat kata sandi rahasia keluarga.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Bagaimana caramu mengenali panggilan darurat palsu?",
+      "hashtag": [
+        "#suara",
+        "#penipuan",
+        "#kecerdasanbuatan",
+        "#literasidigital",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara mengenali panggilan darurat palsu dari AI?",
+      "isi": "Pelaku memanfaatkan kecerdasan buatan untuk menirukan suara dan mimik demi meminta transfer uang darurat. Solusi sederhananya adalah menggunakan kata sandi rahasia yang tidak pernah diunggah ke internet.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Sudahkah kamu mendiskusikan kata sandi keluarga ini dengan orang rumah?",
+      "hashtag": [
+        "#waspada",
+        "#deepfakes",
+        "#teknologi",
+        "#edukasidigital",
+        "#tips"
+      ]
+    }
+  ],
+  "cover": "Awas Penipuan Deepfake Suara",
+  "komentar_pin": "Yuk diskusikan di sini: Apa kata sandi rahasia yang akan kamu gunakan untuk keluargamu?",
+  "llm_provider": "gemini"
+}

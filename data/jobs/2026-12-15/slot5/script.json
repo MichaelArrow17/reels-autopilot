@@ -1,0 +1,224 @@
+{
+  "judul": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?",
+  "hook": "Kiamat blogger? Kalau Google dirajai AI, gimana nasib tukang ketik artikel?",
+  "angle": "Perubahan cara kerja SEO di Indonesia ketika mesin pencari lebih memilih merangkum jawaban lewat AI ketimbang lempar link.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kiamat blogger? Kalau Google dirajai AI, gimana nasib tukang ketik artikel? Kamu capek nulis blog panjang-panjang tapi tetap sepi pengunjung. Padahal, orang sekarang cukup baca jawaban instan dari Gemini di atas hasil pencarian. Mau bertahan? Jangan cuma kejar keyword, tapi fokus ke opini unik yang tidak bisa dibuat mesin. Simpan video ini sebelum tulisanmu tenggelam.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kiamat blogger? Kalau Google dirajai AI, gimana nasib tukang ketik artikel?",
+      "teks_layar": "Kiamat Blogger?",
+      "pose": "shrug",
+      "keyword": "Kiamat blogger",
+      "latar": "studio gelap",
+      "image_query": "stickman confused looking at screen"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu capek nulis blog panjang-panjang tapi tetap sepi pengunjung.",
+      "teks_layar": "Nulis Capek, Sepi Penonton",
+      "pose": "typing",
+      "keyword": "sepi pengunjung",
+      "latar": "studio gelap",
+      "image_query": "stickman typing tired"
+    },
+    {
+      "id": 3,
+      "nama": "realitas",
+      "narasi": "Padahal, orang sekarang cukup baca jawaban instan dari Gemini di atas hasil pencarian.",
+      "teks_layar": "Jawaban Instan Gemini",
+      "pose": "point",
+      "keyword": "Gemini",
+      "latar": "studio gelap",
+      "image_query": "stickman pointing at search result"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Mau bertahan? Jangan cuma kejar keyword, tapi fokus ke opini unik yang tidak bisa dibuat mesin.",
+      "teks_layar": "Fokus Opini Unik",
+      "pose": "think",
+      "keyword": "opini unik",
+      "latar": "studio gelap",
+      "image_query": "stickman thinking bright idea"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum tulisanmu tenggelam.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan video",
+      "latar": "studio gelap",
+      "image_query": "stickman smiling holding save icon"
+    }
+  ],
+  "caption": "Google makin canggih pakai AI, terus gimana nasib kreator artikel? Jangan cuma ngandelin teknik lama. Simpan video ini biar kontenmu tetap dibaca!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#SEO",
+    "#GeminiAI",
+    "#TipsBlogger",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Dampak integrasi AI terhadap trafik organic search engine"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "NASIB SEO DI ERA AI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kiamat blogger? Kalau Google dirajai AI, gimana nasib tukang ketik artikel?",
+        "layout": "kinetic_title",
+        "judul_layar": "Kiamat Blogger?",
+        "subjudul": "Google dirajai AI",
+        "kata_kunci": [
+          {
+            "kata": "Kiamat",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu capek nulis blog panjang-panjang tapi tetap sepi pengunjung.",
+        "layout": "comparison",
+        "judul_layar": "Realitas Baru SEO",
+        "subjudul": "Perubahan cara kerja pencarian",
+        "kata_kunci": [
+          {
+            "kata": "Gemini",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "search"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "realitas",
+        "narasi": "Padahal, orang sekarang cukup baca jawaban instan dari Gemini di atas hasil pencarian.",
+        "layout": "steps",
+        "judul_layar": "Strategi Baru",
+        "subjudul": "Cara bertahan untuk kreator",
+        "kata_kunci": [
+          {
+            "kata": "opini unik",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Jangan kejar keyword",
+          "Fokus ke opini unik"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Mau bertahan? Jangan cuma kejar keyword, tapi fokus ke opini unik yang tidak bisa dibuat mesin.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Sebelum tulisanmu tenggelam",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum tulisanmu tenggelam.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini sebelum tulisanmu tenggelam.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan video",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

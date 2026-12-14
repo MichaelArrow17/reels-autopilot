@@ -1,0 +1,200 @@
+{
+  "judul": "Gemini Live Tugas Paralel",
+  "hook": "Kerjaan numpuk tapi chat AI satu-satu kelamaan?",
+  "angle": "Cara maksimalin fitur multi-tasking Gemini Live buat anak Indonesia yang hobi keteteran ngerjain tugas.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kerjaan numpuk tapi chat AI satu-satu kelamaan? Tenang, pakai fitur tugas paralel Gemini Live. Buat urus banyak hal sekaligus di latar belakang. Waktu luang bertambah, kerjaan beres tanpa bikin kepala botak. Simpan video ini.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kerjaan numpuk tapi chat AI satu-satu kelamaan?",
+      "teks_layar": "Kerjaan Numpuk?",
+      "pose": "shrug",
+      "keyword": "numpuk",
+      "latar": "kantor",
+      "image_query": "stickman stressed overwhelmed desk"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Tenang, pakai fitur tugas paralel Gemini Live.",
+      "teks_layar": "Tugas Paralel",
+      "pose": "point",
+      "keyword": "paralel",
+      "latar": "studio",
+      "image_query": "stickman pointing to glowing screen"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Buat urus banyak hal sekaligus di latar belakang.",
+      "teks_layar": "Jalan di Background",
+      "pose": "typing",
+      "keyword": "latar belakang",
+      "latar": "minimalis",
+      "image_query": "stickman multitasking"
+    },
+    {
+      "id": 4,
+      "nama": "manfaat",
+      "narasi": "Waktu luang bertambah, kerjaan beres tanpa bikin kepala botak.",
+      "teks_layar": "Kerjaan Beres",
+      "pose": "cheer",
+      "keyword": "beres",
+      "latar": "cerah",
+      "image_query": "stickman happy celebrating"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini.",
+      "teks_layar": "Simpan Video",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "bersih",
+      "image_query": "stickman pointing down"
+    }
+  ],
+  "caption": "Pernah ngerasa keteteran karena kerjaan numpuk? Coba fitur baru Gemini Live buat urus tugas secara paralel di latar belakang. Kerja beres, waktu luang makin banyak! Simpan video ini buat dicoba nanti.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#GeminiLive",
+    "#TipsAI",
+    "#Produktivitas"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Rilis fitur background tasks dan parallel processing Gemini Live"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Kerjaan Numpuk? Pakai Ini!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kerjaan numpuk tapi chat AI satu-satu kelamaan?",
+        "layout": "kinetic_title",
+        "judul_layar": "Kerjaan Numpuk?",
+        "subjudul": "Kerjaan numpuk tapi chat AI satu-satu kelamaan?",
+        "kata_kunci": [
+          {
+            "kata": "numpuk",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Tenang, pakai fitur tugas paralel Gemini Live.",
+        "layout": "bullets",
+        "judul_layar": "Tugas Paralel",
+        "subjudul": "Tenang, pakai fitur tugas paralel Gemini Live.",
+        "kata_kunci": [
+          {
+            "kata": "paralel",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Buat urus banyak hal sekaligus di latar belakang.",
+        "layout": "bullets",
+        "judul_layar": "Jalan di Background",
+        "subjudul": "Buat urus banyak hal sekaligus di latar belakang.",
+        "kata_kunci": [
+          {
+            "kata": "latar belakang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "manfaat",
+        "narasi": "Waktu luang bertambah, kerjaan beres tanpa bikin kepala botak.",
+        "layout": "bullets",
+        "judul_layar": "Kerjaan Beres",
+        "subjudul": "Waktu luang bertambah, kerjaan beres tanpa bikin kepala botak.",
+        "kata_kunci": [
+          {
+            "kata": "beres",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video",
+        "subjudul": "Simpan video ini.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

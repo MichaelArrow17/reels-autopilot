@@ -1,0 +1,105 @@
+{
+  "judul": "Ancaman Deepfake Suara Mengintai Keluarga",
+  "hook": "Suara orang terdekat yang memohon bantuan lewat panggilan telepon kini belum tentu nyata, bahkan ketika wajah mereka tampak bergerak di layar ponsel.",
+  "angle": "Ancaman penipuan berbasis kloning audio dan video AI terhadap keluarga serta metode verifikasi kata sandi pribadi.",
+  "subjek": "Penyalahgunaan Deepfake Berbasis AI",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Suara orang terdekat yang memohon bantuan lewat panggilan telepon kini belum tentu nyata, bahkan ketika wajah mereka tampak bergerak di layar ponsel. Melalui teknologi kecerdasan buatan, pelaku penipuan dapat meniru nada bicara dan mimik seseorang hanya berbekal potongan audio pendek dari media sosial, lalu memicu kepanikan demi meminta transfer uang darurat. Menariknya, rekayasa digital yang begitu canggih ini justru paling efektif dipatahkan lewat kesepakatan sederhana: sebuah kata sandi rahasia keluarga yang tidak pernah dibagikan ke internet. Apakah keluargamu sudah memiliki kata sandi rahasia untuk memverifikasi panggilan mencurigakan semacam ini?",
+  "caption": "Teknologi kloning suara dan deepfake video makin sering dimanfaatkan untuk memicu kepanikan keluarga. Jangan langsung percaya sebelum verifikasi dengan kata sandi pribadi.\n\n#KreatorAI #PoChai #LiterasiDigital #KecerdasanBuatan #EdukasiAI",
+  "cta": "Tulis jawabanmu di komentar.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#LiterasiDigital",
+    "#EdukasiAI"
+  ],
+  "klaim": [
+    {
+      "teks": "Pelaku kejahatan siber dapat menggunakan kloning audio kecerdasan buatan dari sampel suara singkat di media sosial untuk meniru anggota keluarga dalam skenario darurat palsu.",
+      "sumber_url": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
+      "sumber_nama": "Federal Trade Commission (FTC)"
+    },
+    {
+      "teks": "Otoritas perlindungan konsumen menyarankan pembuatan kata sandi rahasia keluarga yang tidak dipublikasikan ke internet untuk memverifikasi identitas penelepon darurat.",
+      "sumber_url": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
+      "sumber_nama": "Federal Trade Commission (FTC)"
+    }
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pelaku kejahatan siber dapat menggunakan kloning audio kecerdasan buatan dari sampel suara singkat di media sosial untuk meniru anggota keluarga dalam skenario darurat palsu.",
+    "Otoritas perlindungan konsumen menyarankan pembuatan kata sandi rahasia keluarga yang tidak dipublikasikan ke internet untuk memverifikasi identitas penelepon darurat."
+  ],
+  "cover_text": "AI Bisa Tiru Suara Keluargamu?",
+  "image_query": "vintage telephone receiver dramatic shadows archival scrapbook",
+  "is_ai_generated": true,
+  "bab": [
+    {
+      "nama": "hook",
+      "label": "PANGGILAN PALSU",
+      "gambar_query": "vintage telephone handset receiver antique desk monochrome",
+      "kata_kunci": [
+        "telepon",
+        "panggilan",
+        "layar ponsel"
+      ],
+      "latar": [
+        46,
+        28,
+        24
+      ]
+    },
+    {
+      "nama": "timeline",
+      "label": "REKAYASA SUARA",
+      "gambar_query": "sound wave audio frequency visualization retro oscilloscope screen",
+      "kata_kunci": [
+        "kecerdasan buatan",
+        "audio",
+        "transfer uang"
+      ],
+      "latar": [
+        22,
+        36,
+        38
+      ]
+    },
+    {
+      "nama": "twist",
+      "label": "KATA SANDI",
+      "gambar_query": "handwritten secret code note antique paper scrap",
+      "kata_kunci": [
+        "kata sandi",
+        "rahasia keluarga",
+        "verifikasi"
+      ],
+      "latar": [
+        28,
+        26,
+        46
+      ]
+    },
+    {
+      "nama": "tanya",
+      "label": "TULIS DI KOMENTAR",
+      "gambar_query": "family portrait photograph vintage black and white archive",
+      "kata_kunci": [
+        "komentar"
+      ],
+      "latar": [
+        40,
+        32,
+        22
+      ]
+    }
+  ],
+  "style": "kolase",
+  "struktur": [
+    "hook",
+    "timeline",
+    "twist",
+    "tanya"
+  ],
+  "llm_provider": "gemini",
+  "storyboard_fallback": false
+}

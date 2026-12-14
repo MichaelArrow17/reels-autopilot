@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kerjaan numpuk tapi chat AI satu-satu kelamaan?",
+      "isi": "Fitur tugas paralel Gemini Live bisa dipakai buat urus banyak hal sekaligus di latar belakang. Waktu luang bertambah dan kerjaan beres.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Fitur AI apa yang paling sering kamu pakai buat bantu kerjaan?",
+      "hashtag": [
+        "#GeminiLive",
+        "#ProduktivitasKerja",
+        "#TipsAI",
+        "#KecerdasanBuatan",
+        "#AIHacks"
+      ]
+    },
+    {
+      "baris1": "Mau urus banyak hal sekaligus tanpa chat AI satu-satu?",
+      "isi": "Manfaatkan tugas paralel Gemini Live yang bekerja di latar belakang agar kerjaan cepat beres.",
+      "cta": "Komentar jawaban.",
+      "pertanyaan": "Sudah pernah coba fitur multitasking dari AI ini belum?",
+      "hashtag": [
+        "#TipsProduktivitas",
+        "#GoogleGemini",
+        "#KerjaCepat",
+        "#ArtificialIntelligence",
+        "#LifeHacks"
+      ]
+    },
+    {
+      "baris1": "Bikin kerjaan cepat beres tanpa bikin kepala botak?",
+      "isi": "Gunakan fitur tugas paralel Gemini Live untuk menyelesaikan berbagai urusan sekaligus di latar belakang.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Apa tantangan terbesar kamu saat ngerjain tugas numpuk?",
+      "hashtag": [
+        "#GeminiLive",
+        "#KerjaanMenumpuk",
+        "#TipsKerja",
+        "#KreatorAI",
+        "#Productivity"
+      ]
+    }
+  ],
+  "cover": "Kerjaan Cepat Beres Pakai Gemini Live",
+  "komentar_pin": "Mau tahu tips AI lainnya yang bikin kerjaan makin enteng? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}
