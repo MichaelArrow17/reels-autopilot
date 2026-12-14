@@ -24047,6 +24047,564 @@
       ],
       "scouted_at": "2026-12-14T06:01:10+08:00",
       "notified": false
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Ketika Mesin Menjawab, tapi Kepala Kita Ikut Berhenti Bekerja",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 91,
+          "hook": "Hati-hati! Makin sering pakai AI, otak kita malah makin tumpul?",
+          "angle": "Kebiasaan mengandalkan AI untuk menjawab segalanya membuat anak muda Indonesia malas berpikir kritis dan problem solving.",
+          "beats": [
+            "Stickman nanya semua tugas kantor ke ChatGPT tanpa mikir.",
+            "Lama-kelamaan, pas kerjaan offline tanpa AI, otak nge-lag total.",
+            "Solusi: Jadikan AI sebagai co-pilot, bukan pengganti kepala untuk berpikir."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fenomena penurunan cognitive lazy akibat over-reliance pada AI"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Penyalahgunaan Deepfake Berbasis AI Kian Meluas",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 8,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 85,
+          "hook": "Waspada! Video call muka orang tua kamu sekarang bisa dipalsukan AI!",
+          "angle": "Ancaman deepfake di Indonesia kini menyasar orang biasa lewat modus penipuan suara dan video call keluarga.",
+          "beats": [
+            "Stickman kaget ditelepon 'anaknya' minta transfer uang karena darurat.",
+            "Ternyata itu suara hasil kloning AI, penipu pakai deepfake audio!",
+            "Cara aman: Bikin kata sandi keluarga atau verifikasi manual sebelum panik."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kasus penipuan deepfake suara/video yang marak di Asia Tenggara"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Gemini Live Mulai Meluncurkan Fitur Tugas Paralel",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 84,
+          "hook": "Fitur baru Gemini ini bikin kamu kayak punya asisten pribadi 24 jam!",
+          "angle": "Cara maksimalin fitur multi-tasking Gemini Live buat anak Indonesia yang hobi keteteran ngerjain tugas.",
+          "beats": [
+            "Stickman stres kerjaan numpuk, chat satu-satu kelamaan.",
+            "Pakai fitur tugas paralel Gemini Live buat urus banyak hal sekaligus di latar belakang.",
+            "Waktu luang bertambah, kerjaan beres tanpa bikin kepala botak."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Rilis fitur background tasks dan parallel processing Gemini Live"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Perplexity Tutup Pendanaan Valuasi US$35 Miliar",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 24,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 82,
+          "hook": "Google mulai ketar-ketir! Mesin pencari AI Perplexity disuntik dana raksasa.",
+          "angle": "Kenapa anak muda milenial dan gen Z di Indonesia mulai meninggalkan Google Search dan beralih ke Perplexity AI.",
+          "beats": [
+            "Stickman cari info di Google tapi isinya kebanyakan iklan dan SEO sampah.",
+            "Pindah ke Perplexity, langsung dijawab ringkas lengkap dengan sumber aslinya.",
+            "Valuasi tembus 35 miliar dolar, tanda era Google Search bakal digantikan AI?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Valuasi pendanaan Perplexity terbaru senilai US$35 miliar"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 81,
+          "hook": "Kiamat blogger? Kalau Google dirajai AI, gimana nasib tukang ketik artikel?",
+          "angle": "Perubahan cara kerja SEO di Indonesia ketika mesin pencari lebih memilih merangkum jawaban lewat AI ketimbang lempar link.",
+          "beats": [
+            "Stickman nulis blog panjang-panjang tapi sepi pengunjung.",
+            "Orang sekarang cukup baca jawaban instan dari Gemini di atas hasil pencarian.",
+            "Strategi baru buat kreator konten teks: Fokus ke opini unik, bukan sekadar keyword."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Dampak integrasi AI terhadap trafik organic search engine"
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content creation for beginners",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "[HOAKS] - FOTO GIBRAN DIBUANG DI TRUK SAMPAH - Jala Hoaks",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Unggahan Buatan AI dan Video Lama Jadi Hoaks, Begini Cara Pemeriksa Fakta Mengujinya - NNC Netralnews",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Komdigi Ingatkan Hoaks Bisa Mengancam Keselamatan Pengguna Medsos",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "demo mahasiswa papua",
+          "alasan": "Melanggar gerbang safety: berkaitan dengan isu sensitif/politik identitas dan potensi SARA."
+        },
+        {
+          "judul": "Trump Resmi Buka KTT G20 di Miami, Bahas Kecerdasan Buatan hingga Perang Ukraina",
+          "alasan": "Melanggar topik utama: terlalu condong ke berita geopolitik/politik internasional umum."
+        },
+        {
+          "judul": "juventus f.c.",
+          "alasan": "Di luar niche utama kreator (AI, teknologi, kreator, produktivitas)."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-15-s1-afb6d8",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Ketika Mesin Menjawab, tapi Kepala Kita Ikut Berhenti Bekerja",
+          "hook": "Hati-hati! Makin sering pakai AI, otak kita malah makin tumpul?",
+          "topic": {
+            "rank": 1,
+            "judul": "Ketika Mesin Menjawab, tapi Kepala Kita Ikut Berhenti Bekerja",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 91,
+            "hook": "Hati-hati! Makin sering pakai AI, otak kita malah makin tumpul?",
+            "angle": "Kebiasaan mengandalkan AI untuk menjawab segalanya membuat anak muda Indonesia malas berpikir kritis dan problem solving.",
+            "beats": [
+              "Stickman nanya semua tugas kantor ke ChatGPT tanpa mikir.",
+              "Lama-kelamaan, pas kerjaan offline tanpa AI, otak nge-lag total.",
+              "Solusi: Jadikan AI sebagai co-pilot, bukan pengganti kepala untuk berpikir."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fenomena penurunan cognitive lazy akibat over-reliance pada AI"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-15T06:01:48+08:00"
+        },
+        {
+          "id": "2026-12-15-s2-3ccd00",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Penyalahgunaan Deepfake Berbasis AI Kian Meluas",
+          "hook": "Waspada! Video call muka orang tua kamu sekarang bisa dipalsukan AI!",
+          "topic": {
+            "rank": 2,
+            "judul": "Penyalahgunaan Deepfake Berbasis AI Kian Meluas",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 8,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 85,
+            "hook": "Waspada! Video call muka orang tua kamu sekarang bisa dipalsukan AI!",
+            "angle": "Ancaman deepfake di Indonesia kini menyasar orang biasa lewat modus penipuan suara dan video call keluarga.",
+            "beats": [
+              "Stickman kaget ditelepon 'anaknya' minta transfer uang karena darurat.",
+              "Ternyata itu suara hasil kloning AI, penipu pakai deepfake audio!",
+              "Cara aman: Bikin kata sandi keluarga atau verifikasi manual sebelum panik."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kasus penipuan deepfake suara/video yang marak di Asia Tenggara"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-15T06:01:48+08:00"
+        },
+        {
+          "id": "2026-12-15-s3-18044d",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Gemini Live Mulai Meluncurkan Fitur Tugas Paralel",
+          "hook": "Fitur baru Gemini ini bikin kamu kayak punya asisten pribadi 24 jam!",
+          "topic": {
+            "rank": 3,
+            "judul": "Gemini Live Mulai Meluncurkan Fitur Tugas Paralel",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 84,
+            "hook": "Fitur baru Gemini ini bikin kamu kayak punya asisten pribadi 24 jam!",
+            "angle": "Cara maksimalin fitur multi-tasking Gemini Live buat anak Indonesia yang hobi keteteran ngerjain tugas.",
+            "beats": [
+              "Stickman stres kerjaan numpuk, chat satu-satu kelamaan.",
+              "Pakai fitur tugas paralel Gemini Live buat urus banyak hal sekaligus di latar belakang.",
+              "Waktu luang bertambah, kerjaan beres tanpa bikin kepala botak."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Rilis fitur background tasks dan parallel processing Gemini Live"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-15T06:01:48+08:00"
+        },
+        {
+          "id": "2026-12-15-s4-0750b1",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Perplexity Tutup Pendanaan Valuasi US$35 Miliar",
+          "hook": "Google mulai ketar-ketir! Mesin pencari AI Perplexity disuntik dana raksasa.",
+          "topic": {
+            "rank": 4,
+            "judul": "Perplexity Tutup Pendanaan Valuasi US$35 Miliar",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 24,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 82,
+            "hook": "Google mulai ketar-ketir! Mesin pencari AI Perplexity disuntik dana raksasa.",
+            "angle": "Kenapa anak muda milenial dan gen Z di Indonesia mulai meninggalkan Google Search dan beralih ke Perplexity AI.",
+            "beats": [
+              "Stickman cari info di Google tapi isinya kebanyakan iklan dan SEO sampah.",
+              "Pindah ke Perplexity, langsung dijawab ringkas lengkap dengan sumber aslinya.",
+              "Valuasi tembus 35 miliar dolar, tanda era Google Search bakal digantikan AI?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Valuasi pendanaan Perplexity terbaru senilai US$35 miliar"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-15T06:01:48+08:00"
+        },
+        {
+          "id": "2026-12-15-s5-77ac7a",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?",
+          "hook": "Kiamat blogger? Kalau Google dirajai AI, gimana nasib tukang ketik artikel?",
+          "topic": {
+            "rank": 5,
+            "judul": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 81,
+            "hook": "Kiamat blogger? Kalau Google dirajai AI, gimana nasib tukang ketik artikel?",
+            "angle": "Perubahan cara kerja SEO di Indonesia ketika mesin pencari lebih memilih merangkum jawaban lewat AI ketimbang lempar link.",
+            "beats": [
+              "Stickman nulis blog panjang-panjang tapi sepi pengunjung.",
+              "Orang sekarang cukup baca jawaban instan dari Gemini di atas hasil pencarian.",
+              "Strategi baru buat kreator konten teks: Fokus ke opini unik, bukan sekadar keyword."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Dampak integrasi AI terhadap trafik organic search engine"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-15T06:01:48+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-15T06:01:47+08:00",
+      "notified": false
     }
   },
   "telegram": {
