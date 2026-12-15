@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Lagu viral ini ternyata buatan AI sepenuhnya?",
+      "isi": "Perkembangan musik berbasis kecerdasan buatan kini semakin canggih dan bisa menghasilkan karya yang mirip buatan manusia. Penasaran bagaimana proses pembuatannya bekerja di balik layar?",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apakah lagu buatan AI bisa menggantikan musisi manusia di masa depan?",
+      "hashtag": [
+        "#AImusic",
+        "#LaguViral",
+        "#KecerdasanBuatan",
+        "#TeknologiMusik"
+      ]
+    }
+  ],
+  "cover": "Lagu Viral Buatan AI",
+  "komentar_pin": "Gimana menurut kalian, tulis pendapat kalian di kolom komentar ya!",
+  "llm_provider": "gemini"
+}

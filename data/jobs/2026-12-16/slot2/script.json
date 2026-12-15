@@ -1,0 +1,225 @@
+{
+  "judul": "3 Cara Melindungi Data Pribadi dari AI",
+  "hook": "Data kamu bisa dicuri AI kalau nggak lakukan 3 hal ini.",
+  "angle": "Tips praktis melindungi privasi di tengah gempuran AI yang haus data.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Data kamu bisa dicuri AI kalau nggak lakukan 3 hal ini. AI butuh banyak data untuk terus belajar, termasuk data pribadi kamu yang tersimpan di internet. Biar tetap aman, coba lakukan 3 cara simpel ini mulai sekarang. Pertama, selalu hapus riwayat pencarian secara berkala. Kedua, jangan pernah input data sensitif ke dalam sistem. Ketiga, rajin cek izin akses aplikasi yang kamu pakai. Tetap pakai AI, tapi kamu harus tetap waspada. Simpan video ini sebelum datamu bocor.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Data kamu bisa dicuri AI kalau nggak lakukan 3 hal ini.",
+      "teks_layar": "DATA PRIBADI DICURI AI?",
+      "pose": "shrug",
+      "keyword": "dicuri AI",
+      "latar": "studio terang",
+      "image_query": "stickman confused alert"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "AI butuh banyak data untuk terus belajar, termasuk data pribadi kamu yang tersimpan di internet.",
+      "teks_layar": "AI Haus Data",
+      "pose": "think",
+      "keyword": "data pribadi",
+      "latar": "studio terang",
+      "image_query": "stickman thinking big data"
+    },
+    {
+      "id": 3,
+      "nama": "solusi_1",
+      "narasi": "Biar tetap aman, coba lakukan 3 cara simpel ini mulai sekarang. Pertama, selalu hapus riwayat pencarian secara berkala.",
+      "teks_layar": "1. Hapus Riwayat",
+      "pose": "point",
+      "keyword": "hapus riwayat",
+      "latar": "studio terang",
+      "image_query": "stickman pointing to list"
+    },
+    {
+      "id": 4,
+      "nama": "solusi_2_3",
+      "narasi": "Kedua, jangan pernah input data sensitif ke dalam sistem. Ketiga, rajin cek izin akses aplikasi yang kamu pakai.",
+      "teks_layar": "2. Data Sensitif\n3. Izin Aplikasi",
+      "pose": "typing",
+      "keyword": "izin akses",
+      "latar": "studio terang",
+      "image_query": "stickman typing safely"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Tetap pakai AI, tapi kamu harus tetap waspada. Simpan video ini sebelum datamu bocor.",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan video",
+      "latar": "studio terang",
+      "image_query": "stickman smiling saving"
+    }
+  ],
+  "caption": "Jangan sampai datamu dipakai sembarangan sama AI! Lakukan 3 langkah tadi biar privasi kamu tetap aman. Simpan video ini dan share ke teman kamu!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#DataPribadi",
+    "#TipsAI",
+    "#KeamananSiber",
+    "#EdukasiAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Poin-poin perlindungan data dari sumber Jawa Pos"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "3 Cara Lindungi Data dari AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Data kamu bisa dicuri AI kalau nggak lakukan 3 hal ini.",
+        "layout": "kinetic_title",
+        "judul_layar": "DATA KAMU BISA DICURI AI?",
+        "subjudul": "Waspada sebelum terlambat",
+        "kata_kunci": [
+          {
+            "kata": "dicuri AI",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "AI butuh banyak data untuk terus belajar, termasuk data pribadi kamu yang tersimpan di internet.",
+        "layout": "hero_number",
+        "judul_layar": "AI BUTUH DATA",
+        "subjudul": "Termasuk data pribadi kamu",
+        "kata_kunci": [
+          {
+            "kata": "data pribadi",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "database"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi_1",
+        "narasi": "Biar tetap aman, coba lakukan 3 cara simpel ini mulai sekarang. Pertama, selalu hapus riwayat pencarian secara berkala.",
+        "layout": "steps",
+        "judul_layar": "3 CARA SIMPEL",
+        "subjudul": "Langkah awal perlindungan",
+        "kata_kunci": [
+          {
+            "kata": "hapus riwayat",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": {
+          "dari": 0.0,
+          "ke": 3.0,
+          "label": "",
+          "awalan": ""
+        },
+        "langkah": [
+          "Hapus riwayat",
+          "Hindari data sensitif",
+          "Cek izin akses"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi_2_3",
+        "narasi": "Kedua, jangan pernah input data sensitif ke dalam sistem. Ketiga, rajin cek izin akses aplikasi yang kamu pakai.",
+        "layout": "bullets",
+        "judul_layar": "CEK IZIN APLIKASI",
+        "subjudul": "Kontrol privasimu",
+        "kata_kunci": [
+          {
+            "kata": "izin akses",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [
+          {
+            "label": "Jangan input data sensit",
+            "nilai": 0.0
+          },
+          {
+            "label": "Rajin cek izin akses",
+            "nilai": 0.0
+          }
+        ],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Tetap pakai AI, tapi kamu harus tetap waspada. Simpan video ini sebelum datamu bocor.",
+        "layout": "cta",
+        "judul_layar": "TETAP WASPADA",
+        "subjudul": "Simpan video ini",
+        "kata_kunci": [
+          {
+            "kata": "Simpan video",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "judul": "Google Gemini Jadi AI Agent",
+  "hook": "Google Gemini berubah total, siap saingi OpenAI dengan fitur baru!",
+  "angle": "Perang AI Agent dimulai: Gemini, Muse, dan Dots berebut jadi asisten utama.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Google Gemini baru saja berubah total, bukan lagi sekadar chatbot biasa. Sekarang, Gemini resmi jadi AI Agent yang bisa eksekusi tugas buat kamu. Bedanya apa? Chatbot cuma bisa jawab pertanyaan, tapi AI Agent bisa langsung kerjain perintah, kayak pesan tiket atau atur jadwal. Perang AI Agent sudah dimulai, dengan Muse dan Dots yang juga berebut posisi asisten utama. Pertanyaannya, siapa yang bakal menang di tahun 2027 nanti? Kalau menurut kamu, AI mana yang paling bisa diandalkan? Tulis pendapatmu di kolom komentar.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Google Gemini baru saja berubah total, bukan lagi sekadar chatbot biasa.",
+      "teks_layar": "Gemini Berubah Total!",
+      "pose": "idle",
+      "keyword": "berubah total",
+      "latar": "putih",
+      "image_query": "futuristic google gemini logo"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan_agent",
+      "narasi": "Sekarang, Gemini resmi jadi AI Agent yang bisa eksekusi tugas buat kamu.",
+      "teks_layar": "Gemini Jadi AI Agent",
+      "pose": "point",
+      "keyword": "AI Agent",
+      "latar": "putih",
+      "image_query": "robot assistant icon"
+    },
+    {
+      "id": 3,
+      "nama": "perbandingan",
+      "narasi": "Bedanya apa? Chatbot cuma bisa jawab pertanyaan, tapi AI Agent bisa langsung kerjain perintah, kayak pesan tiket atau atur jadwal.",
+      "teks_layar": "Chatbot vs AI Agent",
+      "pose": "think",
+      "keyword": "eksekusi",
+      "latar": "putih",
+      "image_query": "comparison chart"
+    },
+    {
+      "id": 4,
+      "nama": "persaingan",
+      "narasi": "Perang AI Agent sudah dimulai, dengan Muse dan Dots yang juga berebut posisi asisten utama. Pertanyaannya, siapa yang bakal menang di tahun 2027 nanti?",
+      "teks_layar": "Siapa Menang di 2027?",
+      "pose": "shrug",
+      "keyword": "2027",
+      "latar": "putih",
+      "image_query": "competition graph"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Kalau menurut kamu, AI mana yang paling bisa diandalkan? Tulis pendapatmu di kolom komentar.",
+      "teks_layar": "Komen AI Pilihanmu!",
+      "pose": "typing",
+      "keyword": "pendapatmu",
+      "latar": "putih",
+      "image_query": "comment icon"
+    }
+  ],
+  "caption": "Google Gemini resmi upgrade jadi AI Agent! Bukan cuma chat, sekarang bisa eksekusi tugas. Kira-kira siapa yang bakal menang di 2027? Tulis pendapatmu di bawah! #KreatorAI #GoogleGemini #AIAgent #Teknologi",
+  "cta": "Tulis pendapatmu di kolom komentar.",
+  "hashtag": [
+    "#KreatorAI",
+    "#GoogleGemini",
+    "#AIAgent",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur spesifik AI Agent Google Gemini"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Gemini Jadi AI Agent!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Google Gemini baru saja berubah total, bukan lagi sekadar chatbot biasa.",
+        "layout": "kinetic_title",
+        "judul_layar": "Gemini Berubah Total",
+        "subjudul": "Bukan Chatbot Biasa",
+        "kata_kunci": [
+          {
+            "kata": "Total",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan_agent",
+        "narasi": "Sekarang, Gemini resmi jadi AI Agent yang bisa eksekusi tugas buat kamu.",
+        "layout": "bullets",
+        "judul_layar": "Gemini Jadi AI Agent",
+        "subjudul": "Sekarang, Gemini resmi jadi AI Agent yang bisa eksekusi tugas buat kamu.",
+        "kata_kunci": [
+          {
+            "kata": "AI Agent",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "perbandingan",
+        "narasi": "Bedanya apa? Chatbot cuma bisa jawab pertanyaan, tapi AI Agent bisa langsung kerjain perintah, kayak pesan tiket atau atur jadwal.",
+        "layout": "comparison",
+        "judul_layar": "Chatbot vs AI Agent",
+        "subjudul": "Bedanya apa? Chatbot cuma bisa jawab pertanyaan, tapi AI Agent bisa langsung kerjain perin",
+        "kata_kunci": [
+          {
+            "kata": "eksekusi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "persaingan",
+        "narasi": "Perang AI Agent sudah dimulai, dengan Muse dan Dots yang juga berebut posisi asisten utama. Pertanyaannya, siapa yang bakal menang di tahun 2027 nanti?",
+        "layout": "steps",
+        "judul_layar": "Siapa Menang di 2027?",
+        "subjudul": "Perang AI Agent sudah dimulai, dengan Muse dan Dots yang juga berebut posisi asisten utama",
+        "kata_kunci": [
+          {
+            "kata": "2027",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Kalau menurut kamu, AI mana yang paling bisa diandalkan? Tulis pendapatmu di kolom komentar.",
+        "layout": "cta",
+        "judul_layar": "Komen AI Pilihanmu!",
+        "subjudul": "Kalau menurut kamu, AI mana yang paling bisa diandalkan? Tulis pendapatmu di kolom komenta",
+        "kata_kunci": [
+          {
+            "kata": "pendapatmu",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

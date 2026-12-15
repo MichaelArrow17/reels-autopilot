@@ -1,0 +1,171 @@
+{
+  "style": "cerita",
+  "environment": "road",
+  "durasi_detik": 24.0,
+  "label_kiri": "MANUAL",
+  "label_kanan": "AI",
+  "judul": "Lagu Viral Buatan AI",
+  "hook": "Lagu ini viral, tapi penyanyinya bukan manusia!",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "walk",
+        "x": 0.6,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Bingung bikin lagu...",
+      "gelembung_b": "Coba pakai AI yuk!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.65,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "",
+      "gelembung_b": "Melodi langsung jadi!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "chord"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.68,
+        "y": 0.55,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Kok bisa sekeren itu?",
+      "gelembung_b": "Viral di mana-mana!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "bell"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "struggle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Tertinggal nih...",
+      "gelembung_b": "Jutaan pendengar!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 8.0,
+      "aksi_a": {
+        "nama": "stand",
+        "x": 0.35,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.75,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Harus ikut adaptasi.",
+      "gelembung_b": "Masa depan musik!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "taada"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "Lagu AI Rajai Tangga Lagu!"
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "finish_line",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Teknologi adalah alat, kreativitas tetap dari manusia."
+}

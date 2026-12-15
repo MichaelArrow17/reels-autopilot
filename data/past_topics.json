@@ -922,5 +922,35 @@
     "tanggal": "2026-12-15",
     "angle": "Perubahan cara kerja SEO di Indonesia ketika mesin pencari lebih memilih merangkum jawaban lewat AI ketimbang lempar link.",
     "slot": 5
+  },
+  {
+    "judul": "Fitur ChatGPT Baru: Bisa Kontrol PC dari Suara",
+    "tanggal": "2026-12-16",
+    "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+    "slot": 1
+  },
+  {
+    "judul": "3 Cara Melindungi Data Pribadi dari AI",
+    "tanggal": "2026-12-16",
+    "angle": "Tips praktis melindungi privasi di tengah gempuran AI yang haus data.",
+    "slot": 2
+  },
+  {
+    "judul": "Google Gemini Jadi AI Agent",
+    "tanggal": "2026-12-16",
+    "angle": "Perang AI Agent dimulai: Gemini, Muse, dan Dots berebut jadi asisten utama.",
+    "slot": 3
+  },
+  {
+    "judul": "Strategi Monetisasi Konten Faceless",
+    "tanggal": "2026-12-16",
+    "angle": "Strategi membangun channel faceless yang menghasilkan uang di era AI.",
+    "slot": 4
+  },
+  {
+    "judul": "Lagu Viral Buatan AI",
+    "tanggal": "2026-12-16",
+    "angle": "AI sudah bisa bikin musik yang emosional dan disukai jutaan orang.",
+    "slot": 5
   }
 ]

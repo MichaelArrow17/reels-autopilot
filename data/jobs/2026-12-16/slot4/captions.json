@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau cuan dari konten tanpa tunjukin muka?",
+      "isi": "Kamu bisa pakai AI buat bikin script, voiceover, sampai visualnya. Ada 3 cara utama buat monetisasi channel faceless kamu mulai dari affiliate, adsense, hingga jasa konten.",
+      "cta": "Simpan video ini buat panduan mulai kontenmu.",
+      "pertanyaan": "Cara monetisasi mana nih yang paling menarik buat kamu coba duluan?",
+      "hashtag": [
+        "#facelesscreator",
+        "#monetisasikonten",
+        "#aiuntukkreator",
+        "#contentcreatorindonesia"
+      ]
+    },
+    {
+      "baris1": "Malu tampil di kamera tapi pengen jadi kreator?",
+      "isi": "Tenang, kamu bisa pakai AI buat bikin script, voiceover, sampai visualnya. Cukup fokus di kualitas cerita dan konsistensi tanpa perlu pusing mikirin lighting atau makeup.",
+      "cta": "Simpan video ini buat panduan mulai kontenmu.",
+      "pertanyaan": "Bagian mana dari pembuatan konten pakai AI yang paling bikin kamu penasaran?",
+      "hashtag": [
+        "#facelesschannel",
+        "#belajarkonten",
+        "#penuliskonten",
+        "#AIwriting"
+      ]
+    },
+    {
+      "baris1": "Bingung cara dapet cuan tanpa harus tunjukin muka?",
+      "isi": "Ada 3 cara utama buat monetisasi channel faceless kamu, yaitu lewat affiliate marketing, kejar adsense dari views, dan buka jasa pembuatan konten buat brand lain.",
+      "cta": "Simpan video ini buat panduan mulai kontenmu.",
+      "pertanyaan": "Kira-kira tantangan apa nih yang bikin kamu belum mulai bikin channel faceless?",
+      "hashtag": [
+        "#cuaninteret",
+        "#strategikonten",
+        "#kreatorai",
+        "#passiveincome"
+      ]
+    }
+  ],
+  "cover": "Cuan Tanpa Tunjuk Muka Pakai AI",
+  "komentar_pin": "Simpan videonya sekarang biar gak lupa langkah-langkah monetisasinya!",
+  "llm_provider": "gemini"
+}

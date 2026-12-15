@@ -923,6 +923,36 @@
       "tanggal": "2026-12-15",
       "angle": "Perubahan cara kerja SEO di Indonesia ketika mesin pencari lebih memilih merangkum jawaban lewat AI ketimbang lempar link.",
       "slot": 5
+    },
+    {
+      "judul": "Fitur ChatGPT Baru: Bisa Kontrol PC dari Suara",
+      "tanggal": "2026-12-16",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 1
+    },
+    {
+      "judul": "3 Cara Melindungi Data Pribadi dari AI",
+      "tanggal": "2026-12-16",
+      "angle": "Tips praktis melindungi privasi di tengah gempuran AI yang haus data.",
+      "slot": 2
+    },
+    {
+      "judul": "Google Gemini Jadi AI Agent",
+      "tanggal": "2026-12-16",
+      "angle": "Perang AI Agent dimulai: Gemini, Muse, dan Dots berebut jadi asisten utama.",
+      "slot": 3
+    },
+    {
+      "judul": "Strategi Monetisasi Konten Faceless",
+      "tanggal": "2026-12-16",
+      "angle": "Strategi membangun channel faceless yang menghasilkan uang di era AI.",
+      "slot": 4
+    },
+    {
+      "judul": "Lagu Viral Buatan AI",
+      "tanggal": "2026-12-16",
+      "angle": "AI sudah bisa bikin musik yang emosional dan disukai jutaan orang.",
+      "slot": 5
     }
   ],
   "days": {
@@ -24719,6 +24749,636 @@
       ],
       "scouted_at": "2026-12-15T06:01:47+08:00",
       "notified": false
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Fitur ChatGPT Baru: Bisa Kontrol PC dari Suara",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 10,
+            "niche_fit": 10,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 95,
+          "hook": "ChatGPT sekarang bisa gerakin mouse dan ketik di PC kamu!",
+          "angle": "AI bukan cuma chat, tapi sudah jadi asisten fisik yang bisa kendaliin komputer.",
+          "beats": [
+            "ChatGPT update terbaru bisa akses PC secara langsung.",
+            "Kasih contoh perintah suara: 'Buka Excel, buat tabel, kirim email'.",
+            "Bayangkan betapa cepatnya kerjaan kamu selesai tanpa sentuh keyboard."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fitur kontrol PC ChatGPT (Skydive/Agent) sudah tersedia untuk publik atau masih beta"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "9 Cara Melindungi Data Pribadi di Era AI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 10,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 88,
+          "hook": "Data kamu bisa dicuri AI kalau nggak lakukan 3 hal ini.",
+          "angle": "Tips praktis melindungi privasi di tengah gempuran AI yang haus data.",
+          "beats": [
+            "AI butuh data untuk belajar, termasuk data pribadi kamu.",
+            "Tunjukkan 3 cara simpel: hapus riwayat, jangan input data sensitif, cek izin akses.",
+            "Kesimpulan: Tetap pakai AI, tapi tetap waspada."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Poin-poin perlindungan data dari sumber Jawa Pos"
+          ],
+          "angle_baru": false
+        },
+        {
+          "rank": 3,
+          "judul": "Google Rombak Gemini Jadi AI Agent",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 24,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 10
+          },
+          "skor_total": 87,
+          "hook": "Google Gemini berubah total, siap saingi OpenAI dengan fitur baru!",
+          "angle": "Perang AI Agent dimulai: Gemini, Muse, dan Dots berebut jadi asisten utama.",
+          "beats": [
+            "Google upgrade Gemini jadi AI Agent, bukan sekadar chatbot.",
+            "Apa bedanya chatbot vs AI Agent? (Agent bisa eksekusi tugas).",
+            "Siapa yang bakal menang di 2027?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fitur spesifik AI Agent Google Gemini"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Faceless Content Monetization",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 6,
+            "evergreen_vs_viral": 10,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 86,
+          "hook": "Mau cuan dari konten tanpa tunjukin muka? Ini rahasianya.",
+          "angle": "Strategi membangun channel faceless yang menghasilkan uang di era AI.",
+          "beats": [
+            "Banyak yang mau jadi kreator tapi malu tampil di kamera.",
+            "Gunakan AI untuk script, voiceover, dan visual.",
+            "Cara monetisasi: Affiliate, adsense, atau jasa konten."
+          ],
+          "fakta_yang_wajib_dicek": [
+            null
+          ],
+          "angle_baru": false
+        },
+        {
+          "rank": 5,
+          "judul": "Lagu Viral Dibuat dengan AI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 72,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 8,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 83,
+          "hook": "Lagu ini viral, tapi ternyata penyanyinya bukan manusia!",
+          "angle": "AI sudah bisa bikin musik yang emosional dan disukai jutaan orang.",
+          "beats": [
+            "Bahasan tentang lagu 'Watashi no Na o Yonde'.",
+            "Bagaimana AI bisa bikin melodi dan lirik sekelas musisi.",
+            "Apakah musisi manusia bakal terancam?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kebenaran lagu Watashi no Na o Yonde dibuat AI"
+          ],
+          "angle_baru": false
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content creation for beginners",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Ketika Mesin Menjawab, tapi Kepala Kita Ikut Berhenti Bekerja - JurnalPost",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Komdigi Ingatkan Hoaks Bisa Mengancam Keselamatan Pengguna Medsos",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "levski sofia",
+          "alasan": "Tidak relevan dengan niche AI/kreator/produktivitas."
+        },
+        {
+          "judul": "nur afni octavia meninggal",
+          "alasan": "Tragedi/berita duka, tidak sesuai dengan konten edukasi AI."
+        },
+        {
+          "judul": "al hazm vs al-qadisiyah",
+          "alasan": "Topik olahraga, tidak sesuai dengan niche."
+        },
+        {
+          "judul": "cara pakai air cooler/air fryer",
+          "alasan": "Tidak relevan dengan niche AI."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-16-s1-ff8aaa",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Fitur ChatGPT Baru: Bisa Kontrol PC dari Suara",
+          "hook": "ChatGPT sekarang bisa gerakin mouse dan ketik di PC kamu!",
+          "topic": {
+            "rank": 1,
+            "judul": "Fitur ChatGPT Baru: Bisa Kontrol PC dari Suara",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 10,
+              "niche_fit": 10,
+              "trend_velocity": 10,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 95,
+            "hook": "ChatGPT sekarang bisa gerakin mouse dan ketik di PC kamu!",
+            "angle": "AI bukan cuma chat, tapi sudah jadi asisten fisik yang bisa kendaliin komputer.",
+            "beats": [
+              "ChatGPT update terbaru bisa akses PC secara langsung.",
+              "Kasih contoh perintah suara: 'Buka Excel, buat tabel, kirim email'.",
+              "Bayangkan betapa cepatnya kerjaan kamu selesai tanpa sentuh keyboard."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fitur kontrol PC ChatGPT (Skydive/Agent) sudah tersedia untuk publik atau masih beta"
+            ],
+            "angle_baru": true
+          },
+          "status": "rendered",
+          "created_at": "2026-12-16T00:11:59+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot1/script.json",
+          "caption": "Kenapa banyak video orang terkenal terdengar lancar tapi sumbernya kosong?\nBanyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong. Kalau ada tanggal, gelar, atau jumlah, pastikan tanyakan dulu dari mana angkanya.\nSimpan video ini\nPernahkah kamu hampir percaya berita tanpa sumber resmi?\n#literasidigital #cekt fakta #aiindonesia #contentcreator #factcheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
+        },
+        {
+          "id": "2026-12-16-s2-131064",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "3 Cara Melindungi Data Pribadi dari AI",
+          "hook": "Data kamu bisa dicuri AI kalau nggak lakukan 3 hal ini.",
+          "topic": {
+            "rank": 2,
+            "judul": "9 Cara Melindungi Data Pribadi di Era AI",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 10,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 88,
+            "hook": "Data kamu bisa dicuri AI kalau nggak lakukan 3 hal ini.",
+            "angle": "Tips praktis melindungi privasi di tengah gempuran AI yang haus data.",
+            "beats": [
+              "AI butuh data untuk belajar, termasuk data pribadi kamu.",
+              "Tunjukkan 3 cara simpel: hapus riwayat, jangan input data sensitif, cek izin akses.",
+              "Kesimpulan: Tetap pakai AI, tapi tetap waspada."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Poin-poin perlindungan data dari sumber Jawa Pos"
+            ],
+            "angle_baru": false
+          },
+          "status": "rendered",
+          "created_at": "2026-12-16T00:11:59+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot2/script.json",
+          "caption": "Data kamu bisa dicuri AI kalau nggak lakukan 3 cara simpel ini?\nAI terus belajar menggunakan banyak data yang tersimpan di internet, termasuk data pribadi. Biar aman, selalu hapus riwayat pencarian secara berkala dan rajin cek izin akses aplikasi.\nSimpan video ini sebelum data pribadimu bocor!\nDari 3 cara di atas, mana yang paling sering kamu lupakan?\n#KeamananData #EdukasiAI #TipsTeknologi #PoChai #AIDataPrivacy",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.3,
+            "duration": 34.7,
+            "errors": []
+          }
+        },
+        {
+          "id": "2026-12-16-s3-5e031b",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Google Gemini Jadi AI Agent",
+          "hook": "Google Gemini berubah total, siap saingi OpenAI dengan fitur baru!",
+          "topic": {
+            "rank": 3,
+            "judul": "Google Rombak Gemini Jadi AI Agent",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 24,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 10
+            },
+            "skor_total": 87,
+            "hook": "Google Gemini berubah total, siap saingi OpenAI dengan fitur baru!",
+            "angle": "Perang AI Agent dimulai: Gemini, Muse, dan Dots berebut jadi asisten utama.",
+            "beats": [
+              "Google upgrade Gemini jadi AI Agent, bukan sekadar chatbot.",
+              "Apa bedanya chatbot vs AI Agent? (Agent bisa eksekusi tugas).",
+              "Siapa yang bakal menang di 2027?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fitur spesifik AI Agent Google Gemini"
+            ],
+            "angle_baru": true
+          },
+          "status": "rendered",
+          "created_at": "2026-12-16T00:11:59+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot3/script.json",
+          "caption": "Siapa yang bakal menang di tahun 2027 nanti?\nGoogle Gemini resmi jadi AI Agent yang bisa langsung kerjain perintah seperti pesan tiket atau atur jadwal, bukan sekadar jawab pertanyaan lagi.\nkomentar jawaban\nKalau menurut kamu, AI mana yang paling bisa diandalkan?\n#GoogleGemini #AIAgent #KecerdasanBuatan #TeknologiMasaDepan #AI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.5,
+            "duration": 37.728,
+            "errors": []
+          }
+        },
+        {
+          "id": "2026-12-16-s4-b44662",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Strategi Monetisasi Konten Faceless",
+          "hook": "Mau cuan dari konten tanpa tunjukin muka? Ini rahasianya.",
+          "topic": {
+            "rank": 4,
+            "judul": "Faceless Content Monetization",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 6,
+              "evergreen_vs_viral": 10,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 86,
+            "hook": "Mau cuan dari konten tanpa tunjukin muka? Ini rahasianya.",
+            "angle": "Strategi membangun channel faceless yang menghasilkan uang di era AI.",
+            "beats": [
+              "Banyak yang mau jadi kreator tapi malu tampil di kamera.",
+              "Gunakan AI untuk script, voiceover, dan visual.",
+              "Cara monetisasi: Affiliate, adsense, atau jasa konten."
+            ],
+            "fakta_yang_wajib_dicek": [
+              null
+            ],
+            "angle_baru": false
+          },
+          "status": "rendered",
+          "created_at": "2026-12-16T00:11:59+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot4/script.json",
+          "caption": "Mau cuan dari konten tanpa tunjukin muka?\nKamu bisa pakai AI buat bikin script, voiceover, sampai visualnya. Ada 3 cara utama buat monetisasi channel faceless kamu mulai dari affiliate, adsense, hingga jasa konten.\nSimpan video ini buat panduan mulai kontenmu.\nCara monetisasi mana nih yang paling menarik buat kamu coba duluan?\n#facelesscreator #monetisasikonten #aiuntukkreator #contentcreatorindonesia",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 39.066016,
+            "errors": []
+          }
+        },
+        {
+          "id": "2026-12-16-s5-28f709",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Lagu Viral Buatan AI",
+          "hook": "Lagu ini viral, tapi ternyata penyanyinya bukan manusia!",
+          "topic": {
+            "rank": 5,
+            "judul": "Lagu Viral Dibuat dengan AI",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 72,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 8,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 83,
+            "hook": "Lagu ini viral, tapi ternyata penyanyinya bukan manusia!",
+            "angle": "AI sudah bisa bikin musik yang emosional dan disukai jutaan orang.",
+            "beats": [
+              "Bahasan tentang lagu 'Watashi no Na o Yonde'.",
+              "Bagaimana AI bisa bikin melodi dan lirik sekelas musisi.",
+              "Apakah musisi manusia bakal terancam?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kebenaran lagu Watashi no Na o Yonde dibuat AI"
+            ],
+            "angle_baru": false
+          },
+          "status": "rendered",
+          "created_at": "2026-12-16T00:11:59+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi setelah 7× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-16/slot5/script.json",
+          "caption": "Lagu viral ini ternyata buatan AI sepenuhnya?\nPerkembangan musik berbasis kecerdasan buatan kini semakin canggih dan bisa menghasilkan karya yang mirip buatan manusia. Penasaran bagaimana proses pembuatannya bekerja di balik layar?\nKomentar jawaban\nMenurutmu, apakah lagu buatan AI bisa menggantikan musisi manusia di masa depan?\n#AImusic #LaguViral #KecerdasanBuatan #TeknologiMusik",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
+        }
+      ],
+      "scouted_at": "2026-12-16T00:11:58+08:00",
+      "notified": false
     }
   },
   "telegram": {
@@ -24728,41 +25388,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-11-30",
-      "slot": 1,
-      "style": "kolase",
-      "judul": "Cara Membuat Poster Hari KORPRI 2026 dengan Google Gemini - RRI.co.id",
-      "reason": "keragaman batch (dari penjelas, yakin 98)"
-    },
-    {
-      "date": "2026-11-30",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Investasi Fintech AI Global Meningkat Mengapa Teknologi Mahal Tak Menjamin Prediksi Mahjong",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-30",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Digital Watermark untuk Ilustrasi Mahjong Ways",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-11-30",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "Haptic Getaran",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
-    {
-      "date": "2026-11-30",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Beda Neural Engine dan Grafis Game",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-01",
       "slot": 1,
@@ -25287,6 +25912,41 @@
       "style": "penjelas",
       "judul": "Gemini AI Masuk 3 Besar Google, Apa Nasib SEO?",
       "reason": "topik info"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": 1,
+      "style": "kolase",
+      "judul": "Fitur ChatGPT Baru: Bisa Kontrol PC dari Suara",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "3 Cara Melindungi Data Pribadi dari AI",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Google Gemini Jadi AI Agent",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Strategi Monetisasi Konten Faceless",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": 5,
+      "style": "cerita",
+      "judul": "Lagu Viral Buatan AI",
+      "reason": "rotasi setelah 7× penjelas"
     }
   ]
 }

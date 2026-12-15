@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Siapa yang bakal menang di tahun 2027 nanti?",
+      "isi": "Google Gemini resmi jadi AI Agent yang bisa langsung kerjain perintah seperti pesan tiket atau atur jadwal, bukan sekadar jawab pertanyaan lagi.",
+      "cta": "komentar jawaban",
+      "pertanyaan": "Kalau menurut kamu, AI mana yang paling bisa diandalkan?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#AIAgent",
+        "#KecerdasanBuatan",
+        "#TeknologiMasaDepan",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Apa bedanya chatbot biasa dengan AI Agent terbaru?",
+      "isi": "Chatbot cuma bisa jawab pertanyaan, sementara AI Agent bisa langsung eksekusi tugas buat kamu seperti pesan tiket atau atur jadwal.",
+      "cta": "komentar jawaban",
+      "pertanyaan": "Siapa yang bakal jadi pemenang dalam perang AI Agent ini?",
+      "hashtag": [
+        "#GeminiAI",
+        "#AIAgent",
+        "#TrenTeknologi",
+        "#MasaDepanAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa Google Gemini sekarang disebut bukan sekadar chatbot?",
+      "isi": "Google Gemini kini hadir sebagai AI Agent yang siap bersaing dengan Muse dan Dots untuk merebut posisi asisten utama.",
+      "cta": "komentar jawaban",
+      "pertanyaan": "AI mana yang jadi jagoanmu untuk urusan atur jadwal dan tugas?",
+      "hashtag": [
+        "#AIUpdate",
+        "#GoogleGemini",
+        "#InovasiAI",
+        "#TeknologiTerbaru",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Google Gemini Jadi AI Agent",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar ya! Siapa AI jagoanmu?",
+  "llm_provider": "gemini"
+}

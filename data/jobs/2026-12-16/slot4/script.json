@@ -1,0 +1,204 @@
+{
+  "judul": "Strategi Monetisasi Konten Faceless",
+  "hook": "Mau cuan dari konten tanpa tunjukin muka? Ini rahasianya.",
+  "angle": "Strategi membangun channel faceless yang menghasilkan uang di era AI.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau cuan dari konten tanpa tunjukin muka? Banyak yang pengen jadi kreator tapi malu tampil di kamera. Tenang, kamu bisa pakai AI buat bikin script, voiceover, sampai visualnya. Ada 3 cara utama buat monetisasi channel faceless kamu. Pertama, lewat affiliate marketing. Kedua, kejar adsense dari views. Ketiga, buka jasa pembuatan konten buat brand lain. Kamu nggak perlu pusing mikirin lighting atau makeup lagi. Cukup fokus di kualitas cerita dan konsistensi. Simpan video ini buat panduan mulai kontenmu.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau cuan dari konten tanpa tunjukin muka?",
+      "teks_layar": "Cuan Tanpa Muka?",
+      "pose": "idle",
+      "keyword": "Cuan",
+      "latar": "minimalis",
+      "image_query": "question mark icon"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Banyak yang pengen jadi kreator tapi malu tampil di kamera.",
+      "teks_layar": "Malu di depan kamera?",
+      "pose": "shrug",
+      "keyword": "malu",
+      "latar": "minimalis",
+      "image_query": "shy stickman"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Tenang, kamu bisa pakai AI buat bikin script, voiceover, sampai visualnya.",
+      "teks_layar": "AI Solusinya!",
+      "pose": "typing",
+      "keyword": "AI",
+      "latar": "minimalis",
+      "image_query": "robot head"
+    },
+    {
+      "id": 4,
+      "nama": "3_cara",
+      "narasi": "Ada 3 cara utama buat monetisasi channel faceless kamu. Pertama, lewat affiliate marketing. Kedua, kejar adsense dari views. Ketiga, buka jasa pembuatan konten buat brand lain.",
+      "teks_layar": "3 Cara Monetisasi",
+      "pose": "point",
+      "keyword": "3",
+      "latar": "minimalis",
+      "image_query": "money bag"
+    },
+    {
+      "id": 5,
+      "nama": "penutup",
+      "narasi": "Kamu nggak perlu pusing mikirin lighting atau makeup lagi. Cukup fokus di kualitas cerita dan konsistensi. Simpan video ini buat panduan mulai kontenmu.",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "minimalis",
+      "image_query": "bookmark icon"
+    }
+  ],
+  "caption": "Malu tampil di depan kamera bukan halangan buat jadi kreator. Pakai AI, kamu bisa bangun channel faceless yang tetap cuan! Simak 3 cara monetisasinya di video ini. #KreatorAI #FacelessChannel #TipsKonten",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#FacelessChannel",
+    "#TipsKonten"
+  ],
+  "fakta_yang_wajib_dicek": [
+    null
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Cuan Tanpa Muka? Pakai AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau cuan dari konten tanpa tunjukin muka?",
+        "layout": "kinetic_title",
+        "judul_layar": "Cuan Tanpa Muka?",
+        "subjudul": "Strategi Faceless Content",
+        "kata_kunci": [
+          {
+            "kata": "Cuan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Banyak yang pengen jadi kreator tapi malu tampil di kamera.",
+        "layout": "steps",
+        "judul_layar": "3 Cara Monetisasi",
+        "subjudul": "Pilih yang paling cocok",
+        "kata_kunci": [
+          {
+            "kata": "malu",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Affiliate",
+          "Adsense",
+          "Jasa Konten"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Tenang, kamu bisa pakai AI buat bikin script, voiceover, sampai visualnya.",
+        "layout": "bullets",
+        "judul_layar": "AI Solusinya!",
+        "subjudul": "Tenang, kamu bisa pakai AI buat bikin script, voiceover, sampai visualnya.",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "3_cara",
+        "narasi": "Ada 3 cara utama buat monetisasi channel faceless kamu. Pertama, lewat affiliate marketing. Kedua, kejar adsense dari views. Ketiga, buka jasa pembuatan konten buat brand lain.",
+        "layout": "steps",
+        "judul_layar": "3 Cara Monetisasi",
+        "subjudul": "Ada 3 cara utama buat monetisasi channel faceless kamu. Pertama, lewat affiliate marketing",
+        "kata_kunci": [
+          {
+            "kata": "3",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "penutup",
+        "narasi": "Kamu nggak perlu pusing mikirin lighting atau makeup lagi. Cukup fokus di kualitas cerita dan konsistensi. Simpan video ini buat panduan mulai kontenmu.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Kamu nggak perlu pusing mikirin lighting atau makeup lagi. Cukup fokus di kualitas cerita ",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

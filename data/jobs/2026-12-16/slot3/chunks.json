@@ -1,0 +1,568 @@
+[
+  {
+    "text": "Google Gemini baru saja",
+    "start": 0.0,
+    "end": 1.5459546025641024,
+    "words": [
+      {
+        "word": "Google",
+        "start": 0.221729,
+        "duration": 0.3381001538461537
+      },
+      {
+        "word": "Gemini",
+        "start": 0.5598291538461537,
+        "duration": 0.42262519230769224
+      },
+      {
+        "word": "baru",
+        "start": 0.982454346153846,
+        "duration": 0.28175012820512824
+      },
+      {
+        "word": "saja",
+        "start": 1.2642044743589742,
+        "duration": 0.28175012820512824
+      }
+    ]
+  },
+  {
+    "text": "berubah total, bukan lagi",
+    "start": 1.5459546025641024,
+    "end": 3.293563217948717,
+    "words": [
+      {
+        "word": "berubah",
+        "start": 1.5459546025641024,
+        "duration": 0.4508002051282052
+      },
+      {
+        "word": "total,",
+        "start": 1.9967548076923076,
+        "duration": 0.7051331410256407
+      },
+      {
+        "word": "bukan",
+        "start": 2.7018879487179484,
+        "duration": 0.3099251410256407
+      },
+      {
+        "word": "lagi",
+        "start": 3.011813089743589,
+        "duration": 0.281750128205128
+      }
+    ]
+  },
+  {
+    "text": "sekadar chatbot biasa.",
+    "start": 3.293563217948717,
+    "end": 4.42056373076923,
+    "words": [
+      {
+        "word": "sekadar",
+        "start": 3.293563217948717,
+        "duration": 0.4508002051282052
+      },
+      {
+        "word": "chatbot",
+        "start": 3.7443634230769223,
+        "duration": 0.3662751666666666
+      },
+      {
+        "word": "biasa.",
+        "start": 4.110638589743589,
+        "duration": 0.3099251410256407
+      }
+    ]
+  },
+  {
+    "text": "Sekarang, Gemini resmi jadi",
+    "start": 4.42056373076923,
+    "end": 7.356714410256409,
+    "words": [
+      {
+        "word": "Sekarang,",
+        "start": 4.42056373076923,
+        "duration": 1.511746217948719
+      },
+      {
+        "word": "Gemini",
+        "start": 5.932309948717949,
+        "duration": 0.832729192307692
+      },
+      {
+        "word": "resmi",
+        "start": 6.765039141025641,
+        "duration": 0.3099251410256407
+      },
+      {
+        "word": "jadi",
+        "start": 7.0749642820512815,
+        "duration": 0.2817501282051271
+      }
+    ]
+  },
+  {
+    "text": "AI Agent yang bisa",
+    "start": 7.356714410256409,
+    "end": 8.286489833333333,
+    "words": [
+      {
+        "word": "AI",
+        "start": 7.356714410256409,
+        "duration": 0.14087506410256445
+      },
+      {
+        "word": "Agent",
+        "start": 7.497589474358973,
+        "duration": 0.3099251410256407
+      },
+      {
+        "word": "yang",
+        "start": 7.807514615384614,
+        "duration": 0.19722508974358988
+      },
+      {
+        "word": "bisa",
+        "start": 8.004739705128204,
+        "duration": 0.2817501282051289
+      }
+    ]
+  },
+  {
+    "text": "eksekusi tugas buat kamu.",
+    "start": 8.286489833333333,
+    "end": 9.638890448717946,
+    "words": [
+      {
+        "word": "eksekusi",
+        "start": 8.286489833333333,
+        "duration": 0.563500256410256
+      },
+      {
+        "word": "tugas",
+        "start": 8.849990089743589,
+        "duration": 0.3099251410256407
+      },
+      {
+        "word": "buat",
+        "start": 9.15991523076923,
+        "duration": 0.19722508974358988
+      },
+      {
+        "word": "kamu.",
+        "start": 9.35714032051282,
+        "duration": 0.2817501282051271
+      }
+    ]
+  },
+  {
+    "text": "Bedanya apa?",
+    "start": 9.638890448717946,
+    "end": 11.402369769230766,
+    "words": [
+      {
+        "word": "Bedanya",
+        "start": 9.638890448717946,
+        "duration": 1.5099042051282048
+      },
+      {
+        "word": "apa?",
+        "start": 11.148794653846151,
+        "duration": 0.2535751153846153
+      }
+    ]
+  },
+  {
+    "text": "Chatbot cuma bisa jawab",
+    "start": 11.402369769230766,
+    "end": 13.657195333333332,
+    "words": [
+      {
+        "word": "Chatbot",
+        "start": 11.402369769230766,
+        "duration": 1.3814001666666673
+      },
+      {
+        "word": "cuma",
+        "start": 12.783769935897434,
+        "duration": 0.2817501282051289
+      },
+      {
+        "word": "bisa",
+        "start": 13.065520064102563,
+        "duration": 0.2817501282051289
+      },
+      {
+        "word": "jawab",
+        "start": 13.347270192307692,
+        "duration": 0.3099251410256407
+      }
+    ]
+  },
+  {
+    "text": "pertanyaan, tapi AI Agent",
+    "start": 13.657195333333332,
+    "end": 15.33196691025641,
+    "words": [
+      {
+        "word": "pertanyaan,",
+        "start": 13.657195333333332,
+        "duration": 0.5353252435897442
+      },
+      {
+        "word": "tapi",
+        "start": 14.192520576923076,
+        "duration": 0.6886461282051286
+      },
+      {
+        "word": "AI",
+        "start": 14.881166705128205,
+        "duration": 0.14087506410256445
+      },
+      {
+        "word": "Agent",
+        "start": 15.02204176923077,
+        "duration": 0.3099251410256407
+      }
+    ]
+  },
+  {
+    "text": "bisa langsung kerjain perintah,",
+    "start": 15.33196691025641,
+    "end": 16.853417602564104,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 15.33196691025641,
+        "duration": 0.2817501282051289
+      },
+      {
+        "word": "langsung",
+        "start": 15.61371703846154,
+        "duration": 0.394450179487178
+      },
+      {
+        "word": "kerjain",
+        "start": 16.008167217948717,
+        "duration": 0.36627516666666793
+      },
+      {
+        "word": "perintah,",
+        "start": 16.374442384615385,
+        "duration": 0.4789752179487188
+      }
+    ]
+  },
+  {
+    "text": "kayak pesan tiket atau",
+    "start": 16.853417602564104,
+    "end": 18.487110153846157,
+    "words": [
+      {
+        "word": "kayak",
+        "start": 16.853417602564104,
+        "duration": 0.7320921410256425
+      },
+      {
+        "word": "pesan",
+        "start": 17.585509743589746,
+        "duration": 0.3099251410256407
+      },
+      {
+        "word": "tiket",
+        "start": 17.895434884615387,
+        "duration": 0.3099251410256407
+      },
+      {
+        "word": "atau",
+        "start": 18.205360025641028,
+        "duration": 0.2817501282051289
+      }
+    ]
+  },
+  {
+    "text": "atur jadwal.",
+    "start": 18.487110153846157,
+    "end": 20.123293435897438,
+    "words": [
+      {
+        "word": "atur",
+        "start": 18.487110153846157,
+        "duration": 0.2817501282051289
+      },
+      {
+        "word": "jadwal.",
+        "start": 18.768860282051286,
+        "duration": 1.354433153846152
+      }
+    ]
+  },
+  {
+    "text": "Perang AI Agent sudah",
+    "start": 20.123293435897438,
+    "end": 21.22211893589744,
+    "words": [
+      {
+        "word": "Perang",
+        "start": 20.123293435897438,
+        "duration": 0.3381001538461561
+      },
+      {
+        "word": "AI",
+        "start": 20.461393589743594,
+        "duration": 0.14087506410256623
+      },
+      {
+        "word": "Agent",
+        "start": 20.60226865384616,
+        "duration": 0.3099251410256372
+      },
+      {
+        "word": "sudah",
+        "start": 20.912193794871797,
+        "duration": 0.3099251410256443
+      }
+    ]
+  },
+  {
+    "text": "dimulai, dengan Muse dan",
+    "start": 21.22211893589744,
+    "end": 22.864152500000007,
+    "words": [
+      {
+        "word": "dimulai,",
+        "start": 21.22211893589744,
+        "duration": 0.8531332051282057
+      },
+      {
+        "word": "dengan",
+        "start": 22.075252141025647,
+        "duration": 0.33810015384615255
+      },
+      {
+        "word": "Muse",
+        "start": 22.4133522948718,
+        "duration": 0.2817501282051289
+      },
+      {
+        "word": "dan",
+        "start": 22.69510242307693,
+        "duration": 0.16905007692307805
+      }
+    ]
+  },
+  {
+    "text": "Dots yang juga berebut",
+    "start": 22.864152500000007,
+    "end": 23.99115301282052,
+    "words": [
+      {
+        "word": "Dots",
+        "start": 22.864152500000007,
+        "duration": 0.19722508974358988
+      },
+      {
+        "word": "yang",
+        "start": 23.061377589743596,
+        "duration": 0.19722508974358988
+      },
+      {
+        "word": "juga",
+        "start": 23.258602679487186,
+        "duration": 0.2817501282051289
+      },
+      {
+        "word": "berebut",
+        "start": 23.540352807692315,
+        "duration": 0.4508002051282034
+      }
+    ]
+  },
+  {
+    "text": "posisi asisten utama.",
+    "start": 23.99115301282052,
+    "end": 26.285007589743596,
+    "words": [
+      {
+        "word": "posisi",
+        "start": 23.99115301282052,
+        "duration": 0.4226251923076916
+      },
+      {
+        "word": "asisten",
+        "start": 24.41377820512821,
+        "duration": 0.4508002051282034
+      },
+      {
+        "word": "utama.",
+        "start": 24.864578410256414,
+        "duration": 1.4204291794871828
+      }
+    ]
+  },
+  {
+    "text": "Pertanyaannya, siapa yang bakal",
+    "start": 26.285007589743596,
+    "end": 28.269125282051288,
+    "words": [
+      {
+        "word": "Pertanyaannya,",
+        "start": 26.285007589743596,
+        "duration": 1.1670423205128202
+      },
+      {
+        "word": "siapa",
+        "start": 27.452049910256417,
+        "duration": 0.3099251410256407
+      },
+      {
+        "word": "yang",
+        "start": 27.761975051282057,
+        "duration": 0.19722508974358988
+      },
+      {
+        "word": "bakal",
+        "start": 27.959200141025647,
+        "duration": 0.3099251410256407
+      }
+    ]
+  },
+  {
+    "text": "menang di tahun 2027",
+    "start": 28.269125282051288,
+    "end": 29.255250730769234,
+    "words": [
+      {
+        "word": "menang",
+        "start": 28.269125282051288,
+        "duration": 0.33810015384615255
+      },
+      {
+        "word": "di",
+        "start": 28.60722543589744,
+        "duration": 0.14087506410255912
+      },
+      {
+        "word": "tahun",
+        "start": 28.7481005,
+        "duration": 0.3099251410256443
+      },
+      {
+        "word": "2027",
+        "start": 29.058025641025644,
+        "duration": 0.19722508974358988
+      }
+    ]
+  },
+  {
+    "text": "nanti? Kalau menurut kamu,",
+    "start": 29.255250730769234,
+    "end": 31.656380346153846,
+    "words": [
+      {
+        "word": "nanti?",
+        "start": 29.255250730769234,
+        "duration": 0.3099251410256372
+      },
+      {
+        "word": "Kalau",
+        "start": 29.56517587179487,
+        "duration": 0.3099251410256443
+      },
+      {
+        "word": "menurut",
+        "start": 29.875101012820515,
+        "duration": 1.499529205128205
+      },
+      {
+        "word": "kamu,",
+        "start": 31.37463021794872,
+        "duration": 0.28175012820512535
+      }
+    ]
+  },
+  {
+    "text": "AI mana yang paling",
+    "start": 31.656380346153846,
+    "end": 33.058747782051285,
+    "words": [
+      {
+        "word": "AI",
+        "start": 31.656380346153846,
+        "duration": 0.14087506410256623
+      },
+      {
+        "word": "mana",
+        "start": 31.797255410256412,
+        "duration": 0.7261671282051267
+      },
+      {
+        "word": "yang",
+        "start": 32.52342253846154,
+        "duration": 0.19722508974358988
+      },
+      {
+        "word": "paling",
+        "start": 32.72064762820513,
+        "duration": 0.3381001538461561
+      }
+    ]
+  },
+  {
+    "text": "bisa diandalkan?",
+    "start": 33.058747782051285,
+    "end": 33.875823153846156,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 33.058747782051285,
+        "duration": 0.28175012820512535
+      },
+      {
+        "word": "diandalkan?",
+        "start": 33.34049791025641,
+        "duration": 0.535325243589746
+      }
+    ]
+  },
+  {
+    "text": "Tulis pendapatmu di kolom",
+    "start": 33.875823153846156,
+    "end": 36.304628782051275,
+    "words": [
+      {
+        "word": "Tulis",
+        "start": 33.875823153846156,
+        "duration": 1.3581551410256338
+      },
+      {
+        "word": "pendapatmu",
+        "start": 35.23397829487179,
+        "duration": 0.6198502820512815
+      },
+      {
+        "word": "di",
+        "start": 35.85382857692307,
+        "duration": 0.14087506410256623
+      },
+      {
+        "word": "kolom",
+        "start": 35.99470364102564,
+        "duration": 0.3099251410256372
+      }
+    ]
+  },
+  {
+    "text": "komentar.",
+    "start": 36.304628782051275,
+    "end": 36.904628782051276,
+    "words": [
+      {
+        "word": "komentar.",
+        "start": 36.304628782051275,
+        "duration": 0.47897521794872233
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Data kamu bisa dicuri AI kalau nggak lakukan 3 cara simpel ini?",
+      "isi": "AI terus belajar menggunakan banyak data yang tersimpan di internet, termasuk data pribadi. Biar aman, selalu hapus riwayat pencarian secara berkala dan rajin cek izin akses aplikasi.",
+      "cta": "Simpan video ini sebelum data pribadimu bocor!",
+      "pertanyaan": "Dari 3 cara di atas, mana yang paling sering kamu lupakan?",
+      "hashtag": [
+        "#KeamananData",
+        "#EdukasiAI",
+        "#TipsTeknologi",
+        "#PoChai",
+        "#AIDataPrivacy"
+      ]
+    },
+    {
+      "baris1": "Tahu nggak kalau data pribadi di internet bisa dipakai AI buat belajar?",
+      "isi": "AI butuh banyak data untuk terus belajar dari sistem. Kamu bisa mencegah kebocoran dengan cara tidak pernah menginput data sensitif ke dalam sistem AI.",
+      "cta": "Follow akun ini untuk update tips keamanan AI berikutnya!",
+      "pertanyaan": "Pernahkah kamu tanpa sengaja memasukkan data sensitif saat pakai AI?",
+      "hashtag": [
+        "#PrivasiData",
+        "#TipsAI",
+        "#TeknologiAI",
+        "#KreatorAI",
+        "#CyberSecurity"
+      ]
+    },
+    {
+      "baris1": "Gimana cara tetap pakai AI tapi data pribadi kamu tetap aman?",
+      "isi": "Kamu harus tetap waspada saat memanfaatkan teknologi. Cukup hapus riwayat pencarian, batasi data sensitif, dan periksa izin akses aplikasi yang terpasang.",
+      "cta": "Simpan post ini sebagai pengingat keamanan data kamu!",
+      "pertanyaan": "Seberapa sering kamu memeriksa izin akses aplikasi di ponselmu?",
+      "hashtag": [
+        "#DataPribadi",
+        "#BelajarAI",
+        "#DuniaAI",
+        "#PoChaiAI",
+        "#AIPrivacy"
+      ]
+    }
+  ],
+  "cover": "3 Cara Amankan Data dari AI",
+  "komentar_pin": "Simpan video ini biar nggak lupa hapus riwayat & cek izin aplikasi kamu! Menurutmu, langkah mana yang paling susah dilakukan?",
+  "llm_provider": "gemini"
+}
