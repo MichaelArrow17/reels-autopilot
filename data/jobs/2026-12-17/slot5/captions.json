@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa AI dari kampus UNAIR bisa prediksi lonjakan DBD?",
+      "isi": "Kampus UNAIR mengembangkan teknologi kecerdasan buatan untuk memprediksi lonjakan kasus DBD dengan lebih akurat agar penyebaran wabah dapat dicegah.",
+      "cta": "Simpan video ini buat info penting lainnya!",
+      "pertanyaan": "Menurutmu, teknologi apa lagi yang bisa dibantu AI untuk kesehatan?",
+      "hashtag": [
+        "#DBDIndonesia",
+        "#KesehatanAI",
+        "#UNAIR",
+        "#TechForGood"
+      ]
+    },
+    {
+      "baris1": "Bagaimana teknologi AI bantu cegah wabah DBD di Indonesia?",
+      "isi": "Lewat kecerdasan buatan, prediksi lonjakan kasus DBD jadi lebih akurat dan penyebaran wabah bisa dicegah sebelum makin parah.",
+      "cta": "Simpan video ini buat info penting lainnya!",
+      "pertanyaan": "Seberapa optimis kamu dengan pencegahan DBD pakai teknologi ini?",
+      "hashtag": [
+        "#CegahDBD",
+        "#AIIndonesia",
+        "#InovasiAnakBangsa",
+        "#PublicHealth"
+      ]
+    },
+    {
+      "baris1": "Bisakah AI selamatkan nyawa dari ancaman demam berdarah?",
+      "isi": "Penerapan kecerdasan buatan oleh UNAIR membuat prediksi lonjakan kasus DBD lebih akurat sehingga penyelamatan nyawa di dunia nyata makin cepat.",
+      "cta": "Simpan video ini buat info penting lainnya!",
+      "pertanyaan": "Apa kamu sudah siap menghadapi musim hujan tahun ini?",
+      "hashtag": [
+        "#DemamBerdarah",
+        "#ArtificialIntelligence",
+        "#TeknologiKesehatan",
+        "#HealthTech"
+      ]
+    }
+  ],
+  "cover": "AI Prediksi Lonjakan DBD UNAIR",
+  "komentar_pin": "Simpan video ini biar nggak lupa sama infonya, dan tulis pendapatmu di komentar ya!",
+  "llm_provider": "gemini"
+}

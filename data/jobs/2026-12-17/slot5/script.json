@@ -1,0 +1,208 @@
+{
+  "judul": "AI Prediksi Lonjakan DBD di Indonesia",
+  "hook": "AI di Indonesia sekarang bisa tebak kapan DBD bakal meledak!",
+  "angle": "Kerennya riset kampus lokal pakai AI untuk deteksi dini wabah penyakit di Indonesia.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Musim hujan datang, dan kamu pasti khawatir sama ancaman nyamuk demam berdarah. Tenang, kampus UNAIR baru saja bikin gebrakan keren. Mereka pakai kecerdasan buatan untuk memprediksi lonjakan kasus DBD lebih akurat. Lewat teknologi ini, penyebaran wabah bisa dicegah sebelum makin parah. Penyelamatan nyawa di dunia nyata jadi makin cepat. Simpan video ini buat info penting lainnya!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Musim hujan datang, dan kamu pasti khawatir sama ancaman nyamuk demam berdarah.",
+      "teks_layar": "Wabah DBD Bikin Ngeri?",
+      "pose": "shrug",
+      "keyword": "demam berdarah",
+      "latar": "Polos",
+      "image_query": "mosquito rain danger stickman"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Tenang, kampus UNAIR baru saja bikin gebrakan keren.",
+      "teks_layar": "Riset UNAIR",
+      "pose": "point",
+      "keyword": "UNAIR",
+      "latar": "Polos",
+      "image_query": "university campus research stickman"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Mereka pakai kecerdasan buatan untuk memprediksi lonjakan kasus DBD lebih akurat.",
+      "teks_layar": "AI Deteksi DBD",
+      "pose": "typing",
+      "keyword": "kecerdasan buatan",
+      "latar": "Polos",
+      "image_query": "AI computer prediction data stickman"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Lewat teknologi ini, penyebaran wabah bisa dicegah sebelum makin parah. Penyelamatan nyawa di dunia nyata jadi makin cepat.",
+      "teks_layar": "Cegah Lebih Dini",
+      "pose": "think",
+      "keyword": "cegah",
+      "latar": "Polos",
+      "image_query": "health protection early warning stickman"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini buat info penting lainnya!",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "Polos",
+      "image_query": "save bookmark button stickman"
+    }
+  ],
+  "caption": "Teknologi AI dari riset kampus lokal bantu prediksi wabah DBD lebih awal. Pintar banget kan?",
+  "cta": "Simpan video ini buat info penting lainnya!",
+  "hashtag": [
+    "#KreatorAI",
+    "#AIIndonesia",
+    "#DBD",
+    "#UNAIR",
+    "#Kesehatan"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Detail riset dosen UNAIR terkait prediksi DBD menggunakan citra/data AI"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI PREDIKSI DBD!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Musim hujan datang, dan kamu pasti khawatir sama ancaman nyamuk demam berdarah.",
+        "layout": "kinetic_title",
+        "judul_layar": "Wabah DBD?",
+        "subjudul": "Ancaman Musim Hujan",
+        "kata_kunci": [
+          {
+            "kata": "demam berdarah",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Tenang, kampus UNAIR baru saja bikin gebrakan keren.",
+        "layout": "card",
+        "judul_layar": "Riset UNAIR",
+        "subjudul": "Inovasi Kampus Lokal",
+        "kata_kunci": [
+          {
+            "kata": "UNAIR",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "school"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Mereka pakai kecerdasan buatan untuk memprediksi lonjakan kasus DBD lebih akurat.",
+        "layout": "steps",
+        "judul_layar": "Peran AI",
+        "subjudul": "Prediksi Lebih Akurat",
+        "kata_kunci": [
+          {
+            "kata": "kecerdasan buatan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Lewat teknologi ini, penyebaran wabah bisa dicegah sebelum makin parah. Penyelamatan nyawa di dunia nyata jadi makin cepat.",
+        "layout": "icons",
+        "judul_layar": "Pencegahan Dini",
+        "subjudul": "Selamatkan Nyawa",
+        "kata_kunci": [
+          {
+            "kata": "cegah",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "shield",
+          "heart"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini buat info penting lainnya!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Jangan Sampai Lupa",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

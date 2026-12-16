@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah pusing bikin konten jualan tiap hari?",
+      "isi": "Kamu bisa pakai lima cara cerdas Gemini AI buat bikin produk lokal makin dikenal, mulai dari riset tren pasar hingga evaluasi iklan tanpa pusing angka.",
+      "cta": "Simpan video ini sebelum lupa!",
+      "pertanyaan": "Cara nomor berapa yang paling kamu butuhin buat jualanmu sekarang?",
+      "hashtag": [
+        "#GeminiAI",
+        "#MarketingDigital",
+        "#KontenJualan",
+        "#TipsBisnis",
+        "#AIForBusiness"
+      ]
+    },
+    {
+      "baris1": "Gimana cara bikin produk lokal makin dikenal pakai AI?",
+      "isi": "Manfaatkan Gemini AI untuk menyusun kalimat promosi yang emosional, bikin jadwal posting sebulan penuh, hingga balas chat pelanggan dengan ramah.",
+      "cta": "Simpan video ini sebelum lupa!",
+      "pertanyaan": "Udah pernah coba pakai AI buat bantu bisnismu belum?",
+      "hashtag": [
+        "#AItoMarketing",
+        "#ProdukLokal",
+        "#StrategiKonten",
+        "#BisnisOnline",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Mau jualan makin ngebut dan hemat waktu?",
+      "isi": "Gunakan lima fungsi Gemini AI untuk riset tren pasar dengan cepat, menyusun promosi emosional, sampai evaluasi hasil iklan tanpa pusing.",
+      "cta": "Simpan video ini sebelum lupa!",
+      "pertanyaan": "Apa kendala terbesar kamu saat bikin konten jualan tiap hari?",
+      "hashtag": [
+        "#TipsMarketing",
+        "#GeminiAIIndonesia",
+        "#JualanOnline",
+        "#ContentCreator",
+        "#MarketingTips"
+      ]
+    }
+  ],
+  "cover": "5 Cara Gemini AI untuk Marketing",
+  "komentar_pin": "Tulis di komentar, cara nomor berapa yang mau kamu coba duluan!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong?",
+      "isi": "Kalau ada tanggal, gelar, atau jumlah, selalu tanyakan dari mana angkanya. Tanpa tautan resmi atau sumber yang jelas, jangan langsung percaya begitu saja.",
+      "cta": "Simpan video ini, dan kalau ada yang mau kamu cek, tulis di komentar.",
+      "pertanyaan": "Pernah gak hampir percaya informasi bohong di media sosial?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AntiHoax",
+        "#AiCreator"
+      ]
+    }
+  ],
+  "cover": "Kenali Fakta Sebelum Percaya",
+  "komentar_pin": "Tulis di sini kalau ada informasi yang mau kamu bantu cek kebenarannya!",
+  "llm_provider": "gemini"
+}

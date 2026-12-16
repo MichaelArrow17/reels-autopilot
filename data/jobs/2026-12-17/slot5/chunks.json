@@ -1,0 +1,380 @@
+[
+  {
+    "text": "Musim hujan datang, dan",
+    "start": 0.0,
+    "end": 1.6981648404558403,
+    "words": [
+      {
+        "word": "Musim",
+        "start": 0.2065,
+        "duration": 0.29423235612535614
+      },
+      {
+        "word": "hujan",
+        "start": 0.5007323561253562,
+        "duration": 0.29423235612535625
+      },
+      {
+        "word": "datang,",
+        "start": 0.7949647122507124,
+        "duration": 0.32098075213675203
+      },
+      {
+        "word": "dan",
+        "start": 1.1159454643874644,
+        "duration": 0.5822193760683758
+      }
+    ]
+  },
+  {
+    "text": "kamu pasti khawatir sama",
+    "start": 1.6981648404558403,
+    "end": 2.9820878490028493,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 1.6981648404558403,
+        "duration": 0.26748396011396025
+      },
+      {
+        "word": "pasti",
+        "start": 1.9656488005698005,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "khawatir",
+        "start": 2.2598811566951564,
+        "duration": 0.4547227321937326
+      },
+      {
+        "word": "sama",
+        "start": 2.714603888888889,
+        "duration": 0.26748396011396025
+      }
+    ]
+  },
+  {
+    "text": "ancaman nyamuk demam berdarah.",
+    "start": 2.9820878490028493,
+    "end": 5.565644025641026,
+    "words": [
+      {
+        "word": "ancaman",
+        "start": 2.9820878490028493,
+        "duration": 0.4279743361823365
+      },
+      {
+        "word": "nyamuk",
+        "start": 3.410062185185186,
+        "duration": 0.32098075213675203
+      },
+      {
+        "word": "demam",
+        "start": 3.731042937321938,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "berdarah.",
+        "start": 4.025275293447294,
+        "duration": 1.5403687321937323
+      }
+    ]
+  },
+  {
+    "text": "Tenang, kampus UNAIR baru",
+    "start": 5.565644025641026,
+    "end": 7.204133846153846,
+    "words": [
+      {
+        "word": "Tenang,",
+        "start": 5.565644025641026,
+        "duration": 0.3209807521367516
+      },
+      {
+        "word": "kampus",
+        "start": 5.886624777777778,
+        "duration": 0.7557927521367525
+      },
+      {
+        "word": "UNAIR",
+        "start": 6.64241752991453,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "baru",
+        "start": 6.936649886039886,
+        "duration": 0.26748396011396025
+      }
+    ]
+  },
+  {
+    "text": "saja bikin gebrakan keren.",
+    "start": 7.204133846153846,
+    "end": 8.514805250712252,
+    "words": [
+      {
+        "word": "saja",
+        "start": 7.204133846153846,
+        "duration": 0.26748396011396025
+      },
+      {
+        "word": "bikin",
+        "start": 7.4716178062678065,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "gebrakan",
+        "start": 7.765850162393162,
+        "duration": 0.4547227321937335
+      },
+      {
+        "word": "keren.",
+        "start": 8.220572894586896,
+        "duration": 0.2942323561253559
+      }
+    ]
+  },
+  {
+    "text": "Mereka pakai kecerdasan buatan",
+    "start": 8.514805250712252,
+    "end": 11.166605011396012,
+    "words": [
+      {
+        "word": "Mereka",
+        "start": 8.514805250712252,
+        "duration": 1.4481219401709389
+      },
+      {
+        "word": "pakai",
+        "start": 9.96292719088319,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "kecerdasan",
+        "start": 10.257159547008547,
+        "duration": 0.5884647122507118
+      },
+      {
+        "word": "buatan",
+        "start": 10.845624259259258,
+        "duration": 0.32098075213675337
+      }
+    ]
+  },
+  {
+    "text": "untuk memprediksi lonjakan kasus",
+    "start": 11.166605011396012,
+    "end": 12.825005564102563,
+    "words": [
+      {
+        "word": "untuk",
+        "start": 11.166605011396012,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "memprediksi",
+        "start": 11.460837367521368,
+        "duration": 0.6152131082621075
+      },
+      {
+        "word": "lonjakan",
+        "start": 12.076050475783475,
+        "duration": 0.4547227321937317
+      },
+      {
+        "word": "kasus",
+        "start": 12.530773207977207,
+        "duration": 0.2942323561253559
+      }
+    ]
+  },
+  {
+    "text": "DBD lebih akurat.",
+    "start": 12.825005564102563,
+    "end": 13.680954236467235,
+    "words": [
+      {
+        "word": "DBD",
+        "start": 12.825005564102563,
+        "duration": 0.1604903760683758
+      },
+      {
+        "word": "lebih",
+        "start": 12.985495940170939,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "akurat.",
+        "start": 13.279728296296295,
+        "duration": 0.4012259401709404
+      }
+    ]
+  },
+  {
+    "text": "Lewat teknologi ini, penyebaran",
+    "start": 13.680954236467235,
+    "end": 16.948833185185187,
+    "words": [
+      {
+        "word": "Lewat",
+        "start": 13.680954236467235,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "teknologi",
+        "start": 13.97518659259259,
+        "duration": 1.6850293162393157
+      },
+      {
+        "word": "ini,",
+        "start": 15.660215908831907,
+        "duration": 0.24073556410256458
+      },
+      {
+        "word": "penyebaran",
+        "start": 15.900951472934471,
+        "duration": 1.0478817122507156
+      }
+    ]
+  },
+  {
+    "text": "wabah bisa dicegah sebelum makin parah.",
+    "start": 16.948833185185187,
+    "end": 18.954962886039887,
+    "words": [
+      {
+        "word": "wabah",
+        "start": 16.948833185185187,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "bisa",
+        "start": 17.243065541310543,
+        "duration": 0.26748396011396025
+      },
+      {
+        "word": "dicegah",
+        "start": 17.510549501424503,
+        "duration": 0.42797433618233427
+      },
+      {
+        "word": "sebelum",
+        "start": 17.938523837606837,
+        "duration": 0.4279743361823378
+      },
+      {
+        "word": "makin",
+        "start": 18.366498173789175,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "parah.",
+        "start": 18.66073052991453,
+        "duration": 0.2942323561253559
+      }
+    ]
+  },
+  {
+    "text": "Penyelamatan nyawa di dunia",
+    "start": 18.954962886039887,
+    "end": 21.49098027065527,
+    "words": [
+      {
+        "word": "Penyelamatan",
+        "start": 18.954962886039887,
+        "duration": 1.8138106923076904
+      },
+      {
+        "word": "nyawa",
+        "start": 20.768773578347577,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "di",
+        "start": 21.063005934472933,
+        "duration": 0.1337419800569819
+      },
+      {
+        "word": "dunia",
+        "start": 21.196747914529915,
+        "duration": 0.2942323561253559
+      }
+    ]
+  },
+  {
+    "text": "nyata jadi makin cepat.",
+    "start": 21.49098027065527,
+    "end": 23.744224299145298,
+    "words": [
+      {
+        "word": "nyata",
+        "start": 21.49098027065527,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "jadi",
+        "start": 21.785212626780627,
+        "duration": 0.26748396011396025
+      },
+      {
+        "word": "makin",
+        "start": 22.052696586894587,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "cepat.",
+        "start": 22.346928943019943,
+        "duration": 1.3972953561253547
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini buat",
+    "start": 23.744224299145298,
+    "end": 24.787411743589743,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 23.744224299145298,
+        "duration": 0.3209807521367516
+      },
+      {
+        "word": "video",
+        "start": 24.06520505128205,
+        "duration": 0.2942323561253559
+      },
+      {
+        "word": "ini",
+        "start": 24.359437407407405,
+        "duration": 0.24073556410256458
+      },
+      {
+        "word": "buat",
+        "start": 24.60017297150997,
+        "duration": 0.18723877207977324
+      }
+    ]
+  },
+  {
+    "text": "info penting lainnya!",
+    "start": 24.787411743589743,
+    "end": 25.750353999999998,
+    "words": [
+      {
+        "word": "info",
+        "start": 24.787411743589743,
+        "duration": 0.26748396011396025
+      },
+      {
+        "word": "penting",
+        "start": 25.054895703703703,
+        "duration": 0.34772914814814726
+      },
+      {
+        "word": "lainnya!",
+        "start": 25.40262485185185,
+        "duration": 0.34772914814814726
+      }
+    ]
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "judul": "Monetisasi Faceless Content dengan AI",
+  "hook": "Mau dapet cuan dari Reels tapi malon tunjuk muka? Ini caranya!",
+  "angle": "Panduan realistis monetisasi konten faceless menggunakan bantuan AI bagi kreator pemula Indonesia.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau dapet cuan dari Reels tapi malon tunjuk muka? Ini caranya! Tenang, mitos kalau bikin konten harus pamer muka demi bisa dimonetisasi. Kamu cukup pakai formula 3 langkah bikin video faceless otomatis pakai AI dari HP. Tinggal pilih kanal penarikan cuan kreator faceless yang paling gampang diakses di Indonesia. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau dapet cuan dari Reels tapi malon tunjuk muka? Ini caranya!",
+      "teks_layar": "Cuan Reels Tanpa Muka!",
+      "pose": "idle",
+      "keyword": "cuan",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused facing phone"
+    },
+    {
+      "id": 2,
+      "nama": "mitos",
+      "narasi": "Tenang, mitos kalau bikin konten harus pamer muka demi bisa dimonetisasi.",
+      "teks_layar": "Mitos Pamer Muka",
+      "pose": "shrug",
+      "keyword": "mitos",
+      "latar": "studio minimalis",
+      "image_query": "stickman shrug"
+    },
+    {
+      "id": 3,
+      "nama": "langkah",
+      "narasi": "Kamu cukup pakai formula 3 langkah bikin video faceless otomatis pakai AI dari HP.",
+      "teks_layar": "3 Langkah AI",
+      "pose": "point",
+      "keyword": "3 langkah",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing to screen"
+    },
+    {
+      "id": 4,
+      "nama": "kanal",
+      "narasi": "Tinggal pilih kanal penarikan cuan kreator faceless yang paling gampang diakses di Indonesia.",
+      "teks_layar": "Kanal Penarikan Cuan",
+      "pose": "typing",
+      "keyword": "kanal",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering"
+    }
+  ],
+  "caption": "Mau bikin konten tanpa nunjuk muka tapi tetap bisa dimonetisasi? Simpan video ini dan mulai pakai AI dari HP kamu sekarang! #KreatorAI",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#FacelessContent",
+    "#MonetisasiReels"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Syarat monetisasi Reels Facebook dan Instagram terbaru"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Cuan Reels Tanpa Pamer Muka!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau dapet cuan dari Reels tapi malon tunjuk muka? Ini caranya!",
+        "layout": "kinetic_title",
+        "judul_layar": "Cuan Reels Tanpa Muka!",
+        "subjudul": "Mau dapet cuan dari Reels tapi malon tunjuk muka? Ini caranya!",
+        "kata_kunci": [
+          {
+            "kata": "cuan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "mitos",
+        "narasi": "Tenang, mitos kalau bikin konten harus pamer muka demi bisa dimonetisasi.",
+        "layout": "bullets",
+        "judul_layar": "Mitos Pamer Muka",
+        "subjudul": "Tenang, mitos kalau bikin konten harus pamer muka demi bisa dimonetisasi.",
+        "kata_kunci": [
+          {
+            "kata": "mitos",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "langkah",
+        "narasi": "Kamu cukup pakai formula 3 langkah bikin video faceless otomatis pakai AI dari HP.",
+        "layout": "bullets",
+        "judul_layar": "3 Langkah AI",
+        "subjudul": "Kamu cukup pakai formula 3 langkah bikin video faceless otomatis pakai AI dari HP.",
+        "kata_kunci": [
+          {
+            "kata": "3 langkah",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "kanal",
+        "narasi": "Tinggal pilih kanal penarikan cuan kreator faceless yang paling gampang diakses di Indonesia.",
+        "layout": "bullets",
+        "judul_layar": "Kanal Penarikan Cuan",
+        "subjudul": "Tinggal pilih kanal penarikan cuan kreator faceless yang paling gampang diakses di Indones",
+        "kata_kunci": [
+          {
+            "kata": "kanal",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Follow buat part 2.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

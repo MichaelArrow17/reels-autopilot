@@ -1,0 +1,220 @@
+{
+  "judul": "Gemini AI untuk Marketing, 5 Cara Memanfaatkannya",
+  "hook": "Bukan cuma buat nulis, 5 cara Gemini AI ini bikin jualan laris manis!",
+  "angle": "Strategi praktis pakai Gemini AI buat kreator dan pelaku usaha rumahan di Indonesia tanpa ribet.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah pusing bikin konten jualan tiap hari? Tenang, kamu bisa pakai lima cara cerdas Gemini AI buat bikin produk lokal kamu makin dikenal. Pertama, buat riset tren pasar dengan cepat. Kedua, susun kalimat promosi yang emosional. Ketiga, buat jadwal posting otomatis sebulan penuh. Keempat, balas chat pelanggan dengan template ramah. Kelima, evaluasi hasil iklan tanpa pusing angka. Jualan jadi makin ngebut dan hemat waktu. Simpan video ini sebelum lupa!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah pusing bikin konten jualan tiap hari?",
+      "teks_layar": "Pusing Konten Jualan?",
+      "pose": "shrug",
+      "keyword": "pusing",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused marketing"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Tenang, kamu bisa pakai lima cara cerdas Gemini AI buat bikin produk lokal kamu makin dikenal.",
+      "teks_layar": "5 Cara Gemini AI",
+      "pose": "point",
+      "keyword": "lima cara",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing to screen"
+    },
+    {
+      "id": 3,
+      "nama": "solusi_1",
+      "narasi": "Pertama, buat riset tren pasar dengan cepat. Kedua, susun kalimat promosi yang emosional. Ketiga, buat jadwal posting otomatis sebulan penuh.",
+      "teks_layar": "Riset, Promosi, Jadwal",
+      "pose": "typing",
+      "keyword": "cepat",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing laptop"
+    },
+    {
+      "id": 4,
+      "nama": "solusi_2",
+      "narasi": "Keempat, balas chat pelanggan dengan template ramah. Kelima, evaluasi hasil iklan tanpa pusing angka. Jualan jadi makin ngebut dan hemat waktu.",
+      "teks_layar": "Chat & Evaluasi Iklan",
+      "pose": "cheer",
+      "keyword": "hemat waktu",
+      "latar": "studio minimalis",
+      "image_query": "stickman happy celebrating"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum lupa!",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman call to action"
+    }
+  ],
+  "caption": "Pernah pusing mikirin konten jualan tiap hari? Coba 5 cara pakai Gemini AI ini biar jualan makin ngebut tanpa ribet! Follow akun Po Chai buat tips Kreator AI lainnya.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#GeminiAI",
+    "#MarketingPemula",
+    "#TipsJualan",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur marketing terbaru yang disediakan oleh Gemini AI"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "5 Cara Gemini AI Buat Jualan",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah pusing bikin konten jualan tiap hari?",
+        "layout": "kinetic_title",
+        "judul_layar": "Pusing Konten Jualan?",
+        "subjudul": "Solusi AI untuk bisnis",
+        "kata_kunci": [
+          {
+            "kata": "Pusing",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Tenang, kamu bisa pakai lima cara cerdas Gemini AI buat bikin produk lokal kamu makin dikenal.",
+        "layout": "hero_number",
+        "judul_layar": "5 Cara Gemini AI",
+        "subjudul": "Marketing praktis",
+        "kata_kunci": [
+          {
+            "kata": "5",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi_1",
+        "narasi": "Pertama, buat riset tren pasar dengan cepat. Kedua, susun kalimat promosi yang emosional. Ketiga, buat jadwal posting otomatis sebulan penuh.",
+        "layout": "steps",
+        "judul_layar": "Langkah Praktis",
+        "subjudul": "Riset hingga jadwal",
+        "kata_kunci": [
+          {
+            "kata": "cepat",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Riset tren",
+          "Promosi emosional",
+          "Jadwal posting"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi_2",
+        "narasi": "Keempat, balas chat pelanggan dengan template ramah. Kelima, evaluasi hasil iklan tanpa pusing angka. Jualan jadi makin ngebut dan hemat waktu.",
+        "layout": "progress",
+        "judul_layar": "Jualan Ngebut",
+        "subjudul": "Hemat waktu kerja",
+        "kata_kunci": [
+          {
+            "kata": "hemat waktu",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "chart"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [
+          {
+            "label": "Chat otomatis",
+            "nilai": 0.0
+          },
+          {
+            "label": "Evaluasi iklan",
+            "nilai": 0.0
+          }
+        ],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum lupa!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Biar nggak lupa",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

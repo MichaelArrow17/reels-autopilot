@@ -1,0 +1,20 @@
+{
+  "varian": [
+    {
+      "baris1": "Kapan Indonesia punya AI lokal gratis?",
+      "isi": "Pertanyaan ini sering muncul di tengah dominasi teknologi asing. Mari kita bedah kesiapan infrastruktur dan talenta digital kita.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apa tantangan terbesar pembuatan AI buatan Indonesia?",
+      "hashtag": [
+        "#AILokal",
+        "#TeknologiIndonesia",
+        "#KecerdasanBuatan",
+        "#KreatorAI",
+        "AITech"
+      ]
+    }
+  ],
+  "cover": "Kapan Indonesia Punya AI Lokal?",
+  "komentar_pin": "Bagikan pendapatmu di kolom komentar dan mari berdiskusi tentang masa depan teknologi lokal!",
+  "llm_provider": "gemini"
+}

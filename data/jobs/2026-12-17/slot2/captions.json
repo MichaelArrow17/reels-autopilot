@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau dapet cuan dari Reels tapi malon tunjuk muka?",
+      "isi": "Mitos kalau bikin konten harus pamer muka demi bisa dimonetisasi. Cukup pakai formula 3 langkah bikin video faceless otomatis pakai AI dari HP.",
+      "cta": "Follow buat part 2.",
+      "pertanyaan": "Kanal penarikan cuan kreator mana yang paling sering kamu pakai?",
+      "hashtag": [
+        "#FacelessContent",
+        "#MonetisasiReels",
+        "#Konten Kreator",
+        "#AIIndonesia",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Bisa nggak sih dapet cuan dari Reels tanpa tunjuk muka?",
+      "isi": "Ada formula 3 langkah bikin video faceless otomatis pakai AI langsung dari HP tanpa harus pamer muka demi bisa dimonetisasi.",
+      "cta": "Follow buat part 2.",
+      "pertanyaan": "Menurutmu, bikin konten faceless pakai AI susah atau gampang?",
+      "hashtag": [
+        "#AIIndonesia",
+        "#MonetisasiReels",
+        "#VideoFaceless",
+        "#TipsKreator",
+        "#PassiveIncome"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya dapet cuan dari Reels tanpa tunjuk muka?",
+      "isi": "Kamu cukup pakai formula 3 langkah bikin video faceless otomatis pakai AI dari HP karena mitos kalau bikin konten harus pamer muka.",
+      "cta": "Follow buat part 2.",
+      "pertanyaan": "Siapa nih yang udah coba bikin video faceless pakai AI?",
+      "hashtag": [
+        "#FacelessCreator",
+        "#MonetisasiReels",
+        "#AIIndonesia",
+        "#TipsKonten",
+        "#ContentCreator"
+      ]
+    }
+  ],
+  "cover": "Cuan Reels Tanpa Tunjuk Muka",
+  "komentar_pin": "Siapa di sini yang mau dibocorin formula 3 langkah bikin video faceless pakai AI di part 2? Komen 'Mau' ya!",
+  "llm_provider": "gemini"
+}

@@ -953,6 +953,36 @@
       "tanggal": "2026-12-16",
       "angle": "AI sudah bisa bikin musik yang emosional dan disukai jutaan orang.",
       "slot": 5
+    },
+    {
+      "judul": "Gemini AI untuk Marketing, 5 Cara Memanfaatkannya",
+      "tanggal": "2026-12-17",
+      "angle": "Strategi praktis pakai Gemini AI buat kreator dan pelaku usaha rumahan di Indonesia tanpa ribet.",
+      "slot": 1
+    },
+    {
+      "judul": "Monetisasi Faceless Content dengan AI",
+      "tanggal": "2026-12-17",
+      "angle": "Panduan realistis monetisasi konten faceless menggunakan bantuan AI bagi kreator pemula Indonesia.",
+      "slot": 2
+    },
+    {
+      "judul": "Kapan Indonesia Punya AI Lokal Gratis?",
+      "tanggal": "2026-12-17",
+      "angle": "Pelajaran dari langkah Korsel sediakan AI lokal gratis untuk warganya, kapan giliran kita?",
+      "slot": 3
+    },
+    {
+      "judul": "claude ai coding",
+      "tanggal": "2026-12-17",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 4
+    },
+    {
+      "judul": "AI Prediksi Lonjakan DBD di Indonesia",
+      "tanggal": "2026-12-17",
+      "angle": "Kerennya riset kampus lokal pakai AI untuk deteksi dini wabah penyakit di Indonesia.",
+      "slot": 5
     }
   ],
   "days": {
@@ -25769,14 +25799,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-17T06:02:24+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-17T06:02:24+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot1/script.json",
+          "caption": "Pernah pusing bikin konten jualan tiap hari?\nKamu bisa pakai lima cara cerdas Gemini AI buat bikin produk lokal makin dikenal, mulai dari riset tren pasar hingga evaluasi iklan tanpa pusing angka.\nSimpan video ini sebelum lupa!\nCara nomor berapa yang paling kamu butuhin buat jualanmu sekarang?\n#GeminiAI #MarketingDigital #KontenJualan #TipsBisnis #AIForBusiness",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.4,
+            "duration": 35.0,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-17-s2-bb9c11",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "faceless content monetization",
+          "judul": "Monetisasi Faceless Content dengan AI",
           "hook": "Mau dapet cuan dari Reels tapi malon tunjuk muka? Ini caranya!",
           "topic": {
             "rank": 2,
@@ -25807,14 +25851,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-17T06:02:24+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-17T06:02:24+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot2/script.json",
+          "caption": "Mau dapet cuan dari Reels tapi malon tunjuk muka?\nMitos kalau bikin konten harus pamer muka demi bisa dimonetisasi. Cukup pakai formula 3 langkah bikin video faceless otomatis pakai AI dari HP.\nFollow buat part 2.\nKanal penarikan cuan kreator mana yang paling sering kamu pakai?\n#FacelessContent #MonetisasiReels #Konten Kreator #AIIndonesia #ContentCreator",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 23.533008,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-17-s3-04629c",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Korea Selatan Luncurkan AI Buatan Lokal, Gratis untuk Seluruh Warga",
+          "judul": "Kapan Indonesia Punya AI Lokal Gratis?",
           "hook": "Kapan Indonesia bikin AI gratis kayak Korea Selatan?",
           "topic": {
             "rank": 3,
@@ -25845,8 +25903,25 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-17T06:02:24+08:00"
+          "status": "qc_failed",
+          "created_at": "2026-12-17T06:02:24+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 74)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot3/script.json",
+          "caption": "Kapan Indonesia punya AI lokal gratis?\nPertanyaan ini sering muncul di tengah dominasi teknologi asing. Mari kita bedah kesiapan infrastruktur dan talenta digital kita.\nKomentar jawaban\nMenurutmu, apa tantangan terbesar pembuatan AI buatan Indonesia?\n#AILokal #TeknologiIndonesia #KecerdasanBuatan #KreatorAI AITech",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": false,
+          "qc": {
+            "lufs": -14.3,
+            "peak": 0.1,
+            "duration": 24.0,
+            "errors": [
+              "true peak 0.10 dBTP melebihi batas -0.5 dBTP"
+            ]
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-17-s4-af20b4",
@@ -25883,14 +25958,30 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-17T06:02:24+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-17T06:02:24+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot4/script.json",
+          "caption": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong?\nKalau ada tanggal, gelar, atau jumlah, selalu tanyakan dari mana angkanya. Tanpa tautan resmi atau sumber yang jelas, jangan langsung percaya begitu saja.\nSimpan video ini, dan kalau ada yang mau kamu cek, tulis di komentar.\nPernah gak hampir percaya informasi bohong di media sosial?\n#LiterasiDigital #CekFakta #AntiHoax #AiCreator",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-17-s5-8c6b8d",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Mencegah Wabah Lebih Dini: Kecerdasan Buatan Lebih Akurat Memprediksi Lonjakan Demam Berdarah di Indonesia - Universitas Airlangga",
+          "judul": "AI Prediksi Lonjakan DBD di Indonesia",
           "hook": "AI di Indonesia sekarang bisa tebak kapan DBD bakal meledak!",
           "topic": {
             "rank": 5,
@@ -25921,8 +26012,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-17T06:02:24+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-17T06:02:24+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-17/slot5/script.json",
+          "caption": "Kenapa AI dari kampus UNAIR bisa prediksi lonjakan DBD?\nKampus UNAIR mengembangkan teknologi kecerdasan buatan untuk memprediksi lonjakan kasus DBD dengan lebih akurat agar penyebaran wabah dapat dicegah.\nSimpan video ini buat info penting lainnya!\nMenurutmu, teknologi apa lagi yang bisa dibantu AI untuk kesehatan?\n#DBDIndonesia #KesehatanAI #UNAIR #TechForGood",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 26.688,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-17T06:02:23+08:00",
@@ -25936,41 +26041,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-01",
-      "slot": 1,
-      "style": "kolase",
-      "judul": "Claude AI Gratis, Unlimited, & Fitur Tersembunyi",
-      "reason": "keragaman batch (dari penjelas, yakin 98)"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Grab dan OpenAI Latih 50 UMKM Kuliner Gunakan ChatGPT",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": 3,
-      "style": "cerita",
-      "judul": "Formula AI",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "AI Gratis untuk Membuat Video Animasi & Durasi Panjang",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-01",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "AI Lokal vs Cloud di Smartphone",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-02",
       "slot": 1,
@@ -26495,6 +26565,41 @@
       "style": "cerita",
       "judul": "Lagu Viral Buatan AI",
       "reason": "rotasi setelah 7× penjelas"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "Gemini AI untuk Marketing, 5 Cara Memanfaatkannya",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Monetisasi Faceless Content dengan AI",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Kapan Indonesia Punya AI Lokal Gratis?",
+      "reason": "keragaman batch (dari penjelas, yakin 74)"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": 4,
+      "style": "kolase",
+      "judul": "claude ai coding",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "AI Prediksi Lonjakan DBD di Indonesia",
+      "reason": "topik info"
     }
   ]
 }

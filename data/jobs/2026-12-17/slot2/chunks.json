@@ -1,0 +1,365 @@
+[
+  {
+    "text": "Mau dapet cuan dari",
+    "start": 0.0,
+    "end": 1.1816308963210702,
+    "words": [
+      {
+        "word": "Mau",
+        "start": 0.239833,
+        "duration": 0.16619962876254177
+      },
+      {
+        "word": "dapet",
+        "start": 0.40603262876254176,
+        "duration": 0.30469931939799333
+      },
+      {
+        "word": "cuan",
+        "start": 0.7107319481605351,
+        "duration": 0.19389956688963206
+      },
+      {
+        "word": "dari",
+        "start": 0.9046315150501671,
+        "duration": 0.27699938127090307
+      }
+    ]
+  },
+  {
+    "text": "Reels tapi malon tunjuk",
+    "start": 1.1816308963210702,
+    "end": 2.3173283595317726,
+    "words": [
+      {
+        "word": "Reels",
+        "start": 1.1816308963210702,
+        "duration": 0.22159950501672232
+      },
+      {
+        "word": "tapi",
+        "start": 1.4032304013377925,
+        "duration": 0.27699938127090307
+      },
+      {
+        "word": "malon",
+        "start": 1.6802297826086956,
+        "duration": 0.30469931939799344
+      },
+      {
+        "word": "tunjuk",
+        "start": 1.984929102006689,
+        "duration": 0.3323992575250836
+      }
+    ]
+  },
+  {
+    "text": "muka? Ini caranya!",
+    "start": 2.3173283595317726,
+    "end": 4.396742193979932,
+    "words": [
+      {
+        "word": "muka?",
+        "start": 2.3173283595317726,
+        "duration": 1.3869153812709025
+      },
+      {
+        "word": "Ini",
+        "start": 3.704243740802675,
+        "duration": 0.24929944314381292
+      },
+      {
+        "word": "caranya!",
+        "start": 3.953543183946488,
+        "duration": 0.4431990100334442
+      }
+    ]
+  },
+  {
+    "text": "Tenang, mitos kalau bikin",
+    "start": 4.396742193979932,
+    "end": 7.146844409698996,
+    "words": [
+      {
+        "word": "Tenang,",
+        "start": 4.396742193979932,
+        "duration": 1.414358257525084
+      },
+      {
+        "word": "mitos",
+        "start": 5.811100451505016,
+        "duration": 0.7263453193979927
+      },
+      {
+        "word": "kalau",
+        "start": 6.537445770903009,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "bikin",
+        "start": 6.842145090301003,
+        "duration": 0.30469931939799366
+      }
+    ]
+  },
+  {
+    "text": "konten harus pamer muka",
+    "start": 7.146844409698996,
+    "end": 8.36564168729097,
+    "words": [
+      {
+        "word": "konten",
+        "start": 7.146844409698996,
+        "duration": 0.3323992575250827
+      },
+      {
+        "word": "harus",
+        "start": 7.479243667224079,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "pamer",
+        "start": 7.783942986622073,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "muka",
+        "start": 8.088642306020066,
+        "duration": 0.27699938127090284
+      }
+    ]
+  },
+  {
+    "text": "demi bisa dimonetisasi.",
+    "start": 8.36564168729097,
+    "end": 10.796784593645485,
+    "words": [
+      {
+        "word": "demi",
+        "start": 8.36564168729097,
+        "duration": 0.27699938127090284
+      },
+      {
+        "word": "bisa",
+        "start": 8.642641068561872,
+        "duration": 0.27699938127090284
+      },
+      {
+        "word": "dimonetisasi.",
+        "start": 8.919640449832775,
+        "duration": 1.8771441438127106
+      }
+    ]
+  },
+  {
+    "text": "Kamu cukup pakai formula",
+    "start": 10.796784593645485,
+    "end": 12.126381623745818,
+    "words": [
+      {
+        "word": "Kamu",
+        "start": 10.796784593645485,
+        "duration": 0.27699938127090284
+      },
+      {
+        "word": "cukup",
+        "start": 11.073783974916388,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "pakai",
+        "start": 11.378483294314382,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "formula",
+        "start": 11.683182613712376,
+        "duration": 0.4431990100334424
+      }
+    ]
+  },
+  {
+    "text": "3 langkah bikin video",
+    "start": 12.126381623745818,
+    "end": 13.20667921070234,
+    "words": [
+      {
+        "word": "3",
+        "start": 12.126381623745818,
+        "duration": 0.11079975250836327
+      },
+      {
+        "word": "langkah",
+        "start": 12.237181376254181,
+        "duration": 0.36009919565217174
+      },
+      {
+        "word": "bikin",
+        "start": 12.597280571906353,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "video",
+        "start": 12.901979891304347,
+        "duration": 0.30469931939799366
+      }
+    ]
+  },
+  {
+    "text": "faceless otomatis pakai AI dari HP.",
+    "start": 13.20667921070234,
+    "end": 15.090275003344484,
+    "words": [
+      {
+        "word": "faceless",
+        "start": 13.20667921070234,
+        "duration": 0.470898948160535
+      },
+      {
+        "word": "otomatis",
+        "start": 13.677578158862875,
+        "duration": 0.5539987625418057
+      },
+      {
+        "word": "pakai",
+        "start": 14.231576921404681,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "AI",
+        "start": 14.536276240802675,
+        "duration": 0.1384996906354523
+      },
+      {
+        "word": "dari",
+        "start": 14.674775931438127,
+        "duration": 0.2769993812709046
+      },
+      {
+        "word": "HP.",
+        "start": 14.951775312709032,
+        "duration": 0.1384996906354523
+      }
+    ]
+  },
+  {
+    "text": "Tinggal pilih kanal penarikan",
+    "start": 15.090275003344484,
+    "end": 17.68986753846154,
+    "words": [
+      {
+        "word": "Tinggal",
+        "start": 15.090275003344484,
+        "duration": 1.408495195652172
+      },
+      {
+        "word": "pilih",
+        "start": 16.498770198996656,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "kanal",
+        "start": 16.80346951839465,
+        "duration": 0.30469931939799366
+      },
+      {
+        "word": "penarikan",
+        "start": 17.108168837792643,
+        "duration": 0.5816987006688983
+      }
+    ]
+  },
+  {
+    "text": "cuan kreator faceless yang",
+    "start": 17.68986753846154,
+    "end": 18.908664816053513,
+    "words": [
+      {
+        "word": "cuan",
+        "start": 17.68986753846154,
+        "duration": 0.1938995668896304
+      },
+      {
+        "word": "kreator",
+        "start": 17.883767105351172,
+        "duration": 0.3600991956521753
+      },
+      {
+        "word": "faceless",
+        "start": 18.243866301003347,
+        "duration": 0.470898948160535
+      },
+      {
+        "word": "yang",
+        "start": 18.714765249163882,
+        "duration": 0.1938995668896304
+      }
+    ]
+  },
+  {
+    "text": "paling gampang diakses di",
+    "start": 18.908664816053513,
+    "end": 20.0997621555184,
+    "words": [
+      {
+        "word": "paling",
+        "start": 18.908664816053513,
+        "duration": 0.33239925752508626
+      },
+      {
+        "word": "gampang",
+        "start": 19.2410640735786,
+        "duration": 0.36009919565217174
+      },
+      {
+        "word": "diakses",
+        "start": 19.60116326923077,
+        "duration": 0.36009919565217174
+      },
+      {
+        "word": "di",
+        "start": 19.961262464882942,
+        "duration": 0.13849969063545586
+      }
+    ]
+  },
+  {
+    "text": "Indonesia. Follow buat part",
+    "start": 20.0997621555184,
+    "end": 22.49357524749164,
+    "words": [
+      {
+        "word": "Indonesia.",
+        "start": 20.0997621555184,
+        "duration": 1.6736147006688995
+      },
+      {
+        "word": "Follow",
+        "start": 21.773376856187298,
+        "duration": 0.3323992575250827
+      },
+      {
+        "word": "buat",
+        "start": 22.10577611371238,
+        "duration": 0.19389956688962684
+      },
+      {
+        "word": "part",
+        "start": 22.299675680602007,
+        "duration": 0.19389956688963395
+      }
+    ]
+  },
+  {
+    "text": "2.",
+    "start": 22.49357524749164,
+    "end": 23.093575247491643,
+    "words": [
+      {
+        "word": "2.",
+        "start": 22.49357524749164,
+        "duration": 0.11079975250835616
+      }
+    ]
+  }
+]
