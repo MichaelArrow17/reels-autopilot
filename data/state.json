@@ -26036,6 +26036,561 @@
       ],
       "scouted_at": "2026-12-17T06:02:23+08:00",
       "notified": false
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Negara Maju Ini Rilis AI Gratis buat Warga, Bisa Bantu Hemat Pajak",
+          "sumber": [
+            "cnn_tekno"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 92,
+          "hook": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
+          "angle": "Membandingkan kemajuan adopsi AI pemerintahan luar negeri dengan realita administrasi lokal yang ribet.",
+          "beats": [
+            "Negara maju mulai bagi-bagi akses AI resmi gratis untuk warganya.",
+            "Tujuannya bukan buat main-main, tapi bantu ngitung dan hemat pajak otomatis.",
+            "Kapan ya birokrasi lokal bisa se-simple ini pakai AI?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Negara mana yang dimaksud dalam artikel asli",
+            "Jenis AI apa yang dirilis dan bagaimana cara kerjanya"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+          "sumber": [
+            "cnn_tekno"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 86,
+          "hook": "Awas dompet jebol! Belanja akhir tahun sekarang disetir AI.",
+          "angle": "AI bukan cuma nulis teks, tapi sekarang jadi sales pribadi yang tahu persis barang apa yang bakal bikin kita kalap.",
+          "beats": [
+            "Menjelang liburan, tren belanja pakai asisten AI lagi naik drastis.",
+            "AI tahu barang impian kita bahkan sebelum kita sadar kita pengen beli.",
+            "Hati-hati, algoritma belanja bikin kita makin gampang impulsif."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Data lonjakan belanja berbasis AI jelang akhir tahun",
+            "Contoh fitur AI belanja yang populer dipakai"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Pakai AI, Hacker Bobol Sistem Departemen Kehakiman AS",
+          "sumber": [
+            "cnn_tekno"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 36,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 8,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 5,
+            "bisa_stickman": 10,
+            "safety": 9
+          },
+          "skor_total": 83,
+          "hook": "Sistem hukum AS jebol gara-gara hacker pakai AI canggih!",
+          "angle": "Sisi gelap kemajuan AI di mana penjahat siber menggunakannya untuk menembus pertahanan tingkat tinggi.",
+          "beats": [
+            "Departemen Kehakiman Amerika Serikat baru aja kena bobol hacker.",
+            "Senjata utamanya? Algoritma AI yang dipakai buat cari celah keamanan.",
+            "Kalau sistem negara aja bisa tembus, gimana data HP kita?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Detail kasus pembobolan sistem Departemen Kehakiman AS",
+            "Keterlibatan AI spesifik dalam serangan siber tersebut"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+          "sumber": [
+            "cnn_tekno"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 83,
+          "hook": "Kacamata AI ini bakal bikin HP di saku kamu pensiun?",
+          "angle": "Evolusi gadget dari layar sentuh ke kacamata pintar yang terintegrasi asisten AI langsung di depan mata.",
+          "beats": [
+            "Kacamata pintar Ray-Ban Meta generasi terbaru makin canggih kemampuannya.",
+            "Bisa nanya apa aja, foto, dan interaksi tanpa harus buka HP.",
+            "Apakah ini tanda era smartphone bakal segera digantikan?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fitur utama Ray-Ban Meta Gen 3",
+            "Respon reviewer terhadap fungsi AI di kacamata tersebut"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Apa Itu AnyDesk yang Dipakai Penipu Kuras Rekening Nasabah Asabri?",
+          "sumber": [
+            "cnn_tekno"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 82,
+          "hook": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes!",
+          "angle": "Edukasi ancaman modus penipuan siber baru menggunakan aplikasi remote desktop legal yang disalahgunakan.",
+          "beats": [
+            "Ramai kasus rekening terkuras gara-gara korban disuruh install AnyDesk.",
+            "Aplikasi ini aslinya buat teknisi komputer, tapi dipakai penipu buat kuasai HP.",
+            "Kenali modusnya biar orang tua dan kerabat terdekat gak jadi korban."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fungsi asli aplikasi AnyDesk",
+            "Modus operandi penipuan remote access yang dilaporkan"
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content creation for beginners",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Menkomdigi Sebut Hoaks Bisa Tersebar Hanya dalam Waktu 65 Detik",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "korupsi",
+          "alasan": "Masuk dalam kategori sensitif/politik dan berpotensi melanggar pedoman keamanan komunitas."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-18-s1-d7b389",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Negara Maju Ini Rilis AI Gratis buat Warga, Bisa Bantu Hemat Pajak",
+          "hook": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
+          "topic": {
+            "rank": 1,
+            "judul": "Negara Maju Ini Rilis AI Gratis buat Warga, Bisa Bantu Hemat Pajak",
+            "sumber": [
+              "cnn_tekno"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 92,
+            "hook": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
+            "angle": "Membandingkan kemajuan adopsi AI pemerintahan luar negeri dengan realita administrasi lokal yang ribet.",
+            "beats": [
+              "Negara maju mulai bagi-bagi akses AI resmi gratis untuk warganya.",
+              "Tujuannya bukan buat main-main, tapi bantu ngitung dan hemat pajak otomatis.",
+              "Kapan ya birokrasi lokal bisa se-simple ini pakai AI?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Negara mana yang dimaksud dalam artikel asli",
+              "Jenis AI apa yang dirilis dan bagaimana cara kerjanya"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-18T06:01:33+08:00"
+        },
+        {
+          "id": "2026-12-18-s2-53ccbf",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+          "hook": "Awas dompet jebol! Belanja akhir tahun sekarang disetir AI.",
+          "topic": {
+            "rank": 2,
+            "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+            "sumber": [
+              "cnn_tekno"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 86,
+            "hook": "Awas dompet jebol! Belanja akhir tahun sekarang disetir AI.",
+            "angle": "AI bukan cuma nulis teks, tapi sekarang jadi sales pribadi yang tahu persis barang apa yang bakal bikin kita kalap.",
+            "beats": [
+              "Menjelang liburan, tren belanja pakai asisten AI lagi naik drastis.",
+              "AI tahu barang impian kita bahkan sebelum kita sadar kita pengen beli.",
+              "Hati-hati, algoritma belanja bikin kita makin gampang impulsif."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Data lonjakan belanja berbasis AI jelang akhir tahun",
+              "Contoh fitur AI belanja yang populer dipakai"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-18T06:01:33+08:00"
+        },
+        {
+          "id": "2026-12-18-s3-af845d",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Pakai AI, Hacker Bobol Sistem Departemen Kehakiman AS",
+          "hook": "Sistem hukum AS jebol gara-gara hacker pakai AI canggih!",
+          "topic": {
+            "rank": 3,
+            "judul": "Pakai AI, Hacker Bobol Sistem Departemen Kehakiman AS",
+            "sumber": [
+              "cnn_tekno"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 36,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 8,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 5,
+              "bisa_stickman": 10,
+              "safety": 9
+            },
+            "skor_total": 83,
+            "hook": "Sistem hukum AS jebol gara-gara hacker pakai AI canggih!",
+            "angle": "Sisi gelap kemajuan AI di mana penjahat siber menggunakannya untuk menembus pertahanan tingkat tinggi.",
+            "beats": [
+              "Departemen Kehakiman Amerika Serikat baru aja kena bobol hacker.",
+              "Senjata utamanya? Algoritma AI yang dipakai buat cari celah keamanan.",
+              "Kalau sistem negara aja bisa tembus, gimana data HP kita?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Detail kasus pembobolan sistem Departemen Kehakiman AS",
+              "Keterlibatan AI spesifik dalam serangan siber tersebut"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-18T06:01:33+08:00"
+        },
+        {
+          "id": "2026-12-18-s4-45160c",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+          "hook": "Kacamata AI ini bakal bikin HP di saku kamu pensiun?",
+          "topic": {
+            "rank": 4,
+            "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+            "sumber": [
+              "cnn_tekno"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 83,
+            "hook": "Kacamata AI ini bakal bikin HP di saku kamu pensiun?",
+            "angle": "Evolusi gadget dari layar sentuh ke kacamata pintar yang terintegrasi asisten AI langsung di depan mata.",
+            "beats": [
+              "Kacamata pintar Ray-Ban Meta generasi terbaru makin canggih kemampuannya.",
+              "Bisa nanya apa aja, foto, dan interaksi tanpa harus buka HP.",
+              "Apakah ini tanda era smartphone bakal segera digantikan?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fitur utama Ray-Ban Meta Gen 3",
+              "Respon reviewer terhadap fungsi AI di kacamata tersebut"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-18T06:01:33+08:00"
+        },
+        {
+          "id": "2026-12-18-s5-2c4e5e",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Apa Itu AnyDesk yang Dipakai Penipu Kuras Rekening Nasabah Asabri?",
+          "hook": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes!",
+          "topic": {
+            "rank": 5,
+            "judul": "Apa Itu AnyDesk yang Dipakai Penipu Kuras Rekening Nasabah Asabri?",
+            "sumber": [
+              "cnn_tekno"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 82,
+            "hook": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes!",
+            "angle": "Edukasi ancaman modus penipuan siber baru menggunakan aplikasi remote desktop legal yang disalahgunakan.",
+            "beats": [
+              "Ramai kasus rekening terkuras gara-gara korban disuruh install AnyDesk.",
+              "Aplikasi ini aslinya buat teknisi komputer, tapi dipakai penipu buat kuasai HP.",
+              "Kenali modusnya biar orang tua dan kerabat terdekat gak jadi korban."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fungsi asli aplikasi AnyDesk",
+              "Modus operandi penipuan remote access yang dilaporkan"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-18T06:01:33+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-18T06:01:32+08:00",
+      "notified": false
     }
   },
   "telegram": {
