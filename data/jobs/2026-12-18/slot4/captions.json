@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah Ray-Ban Meta Gen 3 bakal bikin HP di saku kamu pensiun?",
+      "isi": "Generasi terbaru kacamata pintar ini memungkinkan kamu bertanya apa saja, mengambil foto, dan berinteraksi tanpa harus membuka HP sama sekali.",
+      "cta": "Follow akun Po Chai buat update teknologi terbaru.",
+      "pertanyaan": "Menurut kamu, apakah kacamata AI ini benar-benar bisa menggantikan fungsi smartphone di masa depan?",
+      "hashtag": [
+        "#RayBanMeta",
+        "#KacamataAI",
+        "#TeknologiTerbaru",
+        "#GadgetIndonesia",
+        "#AIwearables"
+      ]
+    },
+    {
+      "baris1": "Apakah era smartphone akan segera digantikan oleh kacamata AI?",
+      "isi": "Kacamata pintar dari Meta ini emang makin canggih kemampuannya untuk interaksi langsung, meski layar saku tetap punya fungsi yang berbeda.",
+      "cta": "Komentar jawaban kamu di bawah.",
+      "pertanyaan": "Pilih mana, tetap pakai smartphone atau beralih ke kacamata pintar?",
+      "hashtag": [
+        "#RayBanMetaGen3",
+        "#SmartGlasses",
+        "#InovasiTeknologi",
+        "#MasaDepanAI",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Bisa nggak sih Ray-Ban Meta Gen 3 gantikan fungsi smartphone?",
+      "isi": "Dengan kemampuan baru untuk tanya apa saja dan foto langsung dari kacamata, interaksi jadi lebih praktis tanpa buka HP.",
+      "cta": "Simpan video ini biar nggak lupa.",
+      "pertanyaan": "Fitur kacamata AI apa yang paling kamu tunggu kehadirannya?",
+      "hashtag": [
+        "#MetaAI",
+        "#GadgetCanggih",
+        "#EvolusiTeknologi",
+        "#TrendGadget",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Bisakah Ray-Ban Meta Gantikan HP?",
+  "komentar_pin": "Kacamata AI makin canggih, tapi kira-kira layar saku bakal tergantikan sepenuhnya nggak? Tulis pendapatmu di sini!",
+  "llm_provider": "gemini"
+}

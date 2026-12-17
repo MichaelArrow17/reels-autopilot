@@ -1,0 +1,227 @@
+{
+  "judul": "Negara Maju Rilis AI Gratis untuk Pajak",
+  "hook": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
+  "angle": "Membandingkan kemajuan adopsi AI pemerintahan luar negeri dengan realita administrasi lokal yang ribet.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak? Di luar negeri, pemerintah mulai bagi-bagi akses AI resmi buat warganya. Tujuannya bukan buat main-main, tapi bantu ngitung dan hemat pajak secara otomatis. Kamu tinggal duduk manis, sistem yang beresin semuanya. Kapan ya birokrasi lokal bisa sesimpel ini pakai AI? Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
+      "teks_layar": "AI Gratis Urus Pajak?",
+      "pose": "think",
+      "keyword": "AI gratis",
+      "latar": "kantor pajak",
+      "image_query": "confused stickman looking at tax documents"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Di luar negeri, pemerintah mulai bagi-bagi akses AI resmi buat warganya.",
+      "teks_layar": "AI Resmi dari Pemerintah",
+      "pose": "point",
+      "keyword": "luar negeri",
+      "latar": "peta dunia",
+      "image_query": "stickman pointing at a glowing government AI system"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Tujuannya bukan buat main-main, tapi bantu ngitung dan hemat pajak secara otomatis.",
+      "teks_layar": "Hemat Pajak Otomatis",
+      "pose": "typing",
+      "keyword": "otomatis",
+      "latar": "layar komputer",
+      "image_query": "stickman typing on laptop with calculation charts"
+    },
+    {
+      "id": 4,
+      "nama": "implikasi",
+      "narasi": "Kamu tinggal duduk manis, sistem yang beresin semuanya.",
+      "teks_layar": "Tinggal Duduk Manis",
+      "pose": "idle",
+      "keyword": "duduk manis",
+      "latar": "ruang santai",
+      "image_query": "relaxed stickman sitting on a chair"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Kapan ya birokrasi lokal bisa sesimpel ini pakai AI? Follow buat part dua.",
+      "teks_layar": "Birokrasi Sesimpel Ini?",
+      "pose": "cheer",
+      "keyword": "follow",
+      "latar": "studio po chai",
+      "image_query": "happy stickman cheering with follow button"
+    }
+  ],
+  "caption": "Kapan birokrasi lokal bisa pakai AI juga? Coba bayangkan kalau urusan pajak semudah ini. Simpan video ini dan tulis pendapatmu di komentar!",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#Pajak",
+    "#Teknologi",
+    "#Pemerintahan",
+    "#AI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Negara mana yang dimaksud dalam artikel asli",
+    "Jenis AI apa yang dirilis dan bagaimana cara kerjanya"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Gratis Buat Urus Pajak?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
+        "layout": "kinetic_title",
+        "judul_layar": "AI Gratis Pajak?",
+        "subjudul": "Negara maju sudah mulai",
+        "kata_kunci": [
+          {
+            "kata": "AI gratis",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Di luar negeri, pemerintah mulai bagi-bagi akses AI resmi buat warganya.",
+        "layout": "icons",
+        "judul_layar": "Akses Resmi",
+        "subjudul": "Dibagi gratis untuk warga",
+        "kata_kunci": [
+          {
+            "kata": "resmi",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Tujuannya bukan buat main-main, tapi bantu ngitung dan hemat pajak secara otomatis.",
+        "layout": "comparison",
+        "judul_layar": "Fungsi Utama",
+        "subjudul": "Hitung & hemat otomatis",
+        "kata_kunci": [
+          {
+            "kata": "otomatis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "chart"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "implikasi",
+        "narasi": "Kamu tinggal duduk manis, sistem yang beresin semuanya.",
+        "layout": "steps",
+        "judul_layar": "Praktis",
+        "subjudul": "Sistem yang beresin",
+        "kata_kunci": [
+          {
+            "kata": "duduk manis",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Buka sistem",
+          "AI bekerja",
+          "Selesai"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Kapan ya birokrasi lokal bisa sesimpel ini pakai AI? Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Kapan Lokal?",
+        "subjudul": "Follow buat part dua",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bell"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "chime"
+        ]
+      }
+    ]
+  }
+}

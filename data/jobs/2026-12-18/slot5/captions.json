@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa install aplikasi ini bikin saldo rekening ludes?",
+      "isi": "Aplikasi AnyDesk sebenarnya dibuat untuk teknisi komputer jarak jauh. Namun, penipu menyalahgunakannya untuk mengambil alih HP korban sepenuhnya.",
+      "cta": "Simpan video ini buat jaga-jaga!",
+      "pertanyaan": "Pernah dapat chat mencurigakan yang menyuruh install aplikasi tertentu?",
+      "hashtag": [
+        "#ModusPenipuan",
+        "#KeamananSiber",
+        "#EdukasiDigital",
+        "#AwasModus",
+        "#cybersecurity"
+      ]
+    },
+    {
+      "baris1": "Benarkah aplikasi remote ini bisa kuras rekening?",
+      "isi": "Kasus rekening terkuras ramai terjadi karena korban disuruh install AnyDesk. Padahal fungsi asli aplikasi ini adalah untuk akses teknisi jarak jauh.",
+      "cta": "Simpan video ini buat jaga-jaga!",
+      "pertanyaan": "Bagaimana cara kalian melindungi orang tua dari modus penipuan online?",
+      "hashtag": [
+        "#PenipuanOnline",
+        "#WaspadaKejahatan",
+        "#TipsKeamanan",
+        "#EdukasiFinansial",
+        "#fraudprevention"
+      ]
+    },
+    {
+      "baris1": "Bagaimana bisa aplikasi teknisi komputer dipakai kuras HP?",
+      "isi": "Penipu memanfaatkan AnyDesk untuk mengambil alih HP korban sepenuhnya. Kenali modusnya agar orang tua dan kerabat terdekat tidak jadi korban.",
+      "cta": "Simpan video ini buat jaga-jaga!",
+      "pertanyaan": "Apakah kerabat kalian sudah tahu bahaya aplikasi remote ini?",
+      "hashtag": [
+        "#KeamananDigital",
+        "#CegahPenipuan",
+        "#InfoPenting",
+        "#LindungiKeluarga",
+        "#scamalert"
+      ]
+    }
+  ],
+  "cover": "Awas Modus AnyDesk Kuras Rekening",
+  "komentar_pin": "Bagikan video ini ke grup keluarga kalian supaya makin banyak orang yang tahu dan waspada!",
+  "llm_provider": "gemini"
+}

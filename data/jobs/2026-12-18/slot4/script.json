@@ -1,0 +1,200 @@
+{
+  "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+  "hook": "Kacamata AI ini bakal bikin HP di saku kamu pensiun?",
+  "angle": "Evolusi gadget dari layar sentuh ke kacamata pintar yang terintegrasi asisten AI langsung di depan mata.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kacamata AI ini bakal bikin HP di saku kamu pensiun? Generasi terbaru Ray-Ban Meta bikin kamu bisa nanya apa aja, foto, dan interaksi tanpa harus buka HP. Apakah ini tanda era smartphone bakal segera digantikan? Coba pikirin lagi. Kacamata pintar ini emang makin canggih kemampuannya. Tapi layar saku masih punya fungsi beda. Follow akun Po Chai buat update teknologi terbaru.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kacamata AI ini bakal bikin HP di saku kamu pensiun?",
+      "teks_layar": "HP Pensiun?",
+      "pose": "idle",
+      "keyword": "pensiun",
+      "latar": "studio minimalis",
+      "image_query": "smart glasses futuristic minimal"
+    },
+    {
+      "id": 2,
+      "nama": "eksposisi",
+      "narasi": "Generasi terbaru Ray-Ban Meta bikin kamu bisa nanya apa aja, foto, dan interaksi tanpa harus buka HP.",
+      "teks_layar": "Tanpa Buka HP",
+      "pose": "point",
+      "keyword": "interaksi",
+      "latar": "studio minimalis",
+      "image_query": "person wearing smart glasses ai"
+    },
+    {
+      "id": 3,
+      "nama": "pertanyaan",
+      "narasi": "Apakah ini tanda era smartphone bakal segera digantikan?",
+      "teks_layar": "Ganti Smartphone?",
+      "pose": "think",
+      "keyword": "digantikan",
+      "latar": "studio minimalis",
+      "image_query": "smartphone vs smart glasses"
+    },
+    {
+      "id": 4,
+      "nama": "analisis",
+      "narasi": "Coba pikirin lagi. Kacamata pintar ini emang makin canggih kemampuannya. Tapi layar saku masih punya fungsi beda.",
+      "teks_layar": "Fungsi Beda",
+      "pose": "shrug",
+      "keyword": "canggih",
+      "latar": "studio minimalis",
+      "image_query": "futuristic gadgets comparison"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow akun Po Chai buat update teknologi terbaru.",
+      "teks_layar": "Follow Po Chai",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "follow symbol tech creator"
+    }
+  ],
+  "caption": "Kacamata AI makin canggih, tapi apakah beneran bisa gantiin smartphone kamu? Coba tulis pendapat kamu di komentar! #KreatorAI #TechTrends",
+  "cta": "Follow buat update teknologi terbaru.",
+  "hashtag": [
+    "#KreatorAI",
+    "#TechTrends",
+    "#RayBanMeta"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur utama Ray-Ban Meta Gen 3",
+    "Respon reviewer terhadap fungsi AI di kacamata tersebut"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Kacamata AI Gantiin HP?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kacamata AI ini bakal bikin HP di saku kamu pensiun?",
+        "layout": "kinetic_title",
+        "judul_layar": "HP Pensiun?",
+        "subjudul": "Kacamata AI ini bakal bikin HP di saku kamu pensiun?",
+        "kata_kunci": [
+          {
+            "kata": "pensiun",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "eksposisi",
+        "narasi": "Generasi terbaru Ray-Ban Meta bikin kamu bisa nanya apa aja, foto, dan interaksi tanpa harus buka HP.",
+        "layout": "bullets",
+        "judul_layar": "Tanpa Buka HP",
+        "subjudul": "Generasi terbaru Ray-Ban Meta bikin kamu bisa nanya apa aja, foto, dan interaksi tanpa har",
+        "kata_kunci": [
+          {
+            "kata": "interaksi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "pertanyaan",
+        "narasi": "Apakah ini tanda era smartphone bakal segera digantikan?",
+        "layout": "bullets",
+        "judul_layar": "Ganti Smartphone?",
+        "subjudul": "Apakah ini tanda era smartphone bakal segera digantikan?",
+        "kata_kunci": [
+          {
+            "kata": "digantikan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "analisis",
+        "narasi": "Coba pikirin lagi. Kacamata pintar ini emang makin canggih kemampuannya. Tapi layar saku masih punya fungsi beda.",
+        "layout": "bullets",
+        "judul_layar": "Fungsi Beda",
+        "subjudul": "Coba pikirin lagi. Kacamata pintar ini emang makin canggih kemampuannya. Tapi layar saku m",
+        "kata_kunci": [
+          {
+            "kata": "canggih",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow akun Po Chai buat update teknologi terbaru.",
+        "layout": "cta",
+        "judul_layar": "Follow Po Chai",
+        "subjudul": "Follow akun Po Chai buat update teknologi terbaru.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

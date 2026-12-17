@@ -989,6 +989,36 @@
       "tanggal": "2026-12-17",
       "angle": "Pelajaran dari langkah Korsel sediakan AI lokal gratis untuk warganya, kapan giliran kita?",
       "slot": 3
+    },
+    {
+      "judul": "Negara Maju Rilis AI Gratis untuk Pajak",
+      "tanggal": "2026-12-18",
+      "angle": "Membandingkan kemajuan adopsi AI pemerintahan luar negeri dengan realita administrasi lokal yang ribet.",
+      "slot": 1
+    },
+    {
+      "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+      "tanggal": "2026-12-18",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 2
+    },
+    {
+      "judul": "Hacker AI Bobol Sistem",
+      "tanggal": "2026-12-18",
+      "angle": "Sisi gelap kemajuan AI di mana penjahat siber menggunakannya untuk menembus pertahanan tingkat tinggi.",
+      "slot": 3
+    },
+    {
+      "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+      "tanggal": "2026-12-18",
+      "angle": "Evolusi gadget dari layar sentuh ke kacamata pintar yang terintegrasi asisten AI langsung di depan mata.",
+      "slot": 4
+    },
+    {
+      "judul": "Modus AnyDesk Pen Kuras Rekening",
+      "tanggal": "2026-12-18",
+      "angle": "Edukasi ancaman modus penipuan siber baru menggunakan aplikasi remote desktop legal yang disalahgunakan.",
+      "slot": 5
     }
   ],
   "days": {
@@ -26397,7 +26427,7 @@
           "id": "2026-12-18-s1-d7b389",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Negara Maju Ini Rilis AI Gratis buat Warga, Bisa Bantu Hemat Pajak",
+          "judul": "Negara Maju Rilis AI Gratis untuk Pajak",
           "hook": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
           "topic": {
             "rank": 1,
@@ -26429,8 +26459,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-18T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-18T06:01:33+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot1/script.json",
+          "caption": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?\nDi luar negeri, pemerintah mulai bagi-bagi akses AI resmi buat warganya untuk bantu ngitung dan hemat pajak secara otomatis tanpa ribet.\nFollow untuk part berikutnya.\nMenurutmu, kapan birokrasi pajak di Indonesia bisa semudah ini?\n#PajakOnline #TeknologiAI #BirokrasiIndonesia #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 24.633008,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-18-s2-53ccbf",
@@ -26468,14 +26512,30 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-18T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-18T06:01:33+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 62)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot2/script.json",
+          "caption": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong?\nKalau ada tanggal, gelar, atau jumlah, tanyakan dulu asal usul angkanya dan pastikan ada tautan resmi sebelum percaya.\nSimpan video ini.\nPernahkah kamu hampir percaya berita tanpa sumber yang jelas?\n#LiterasiDigital #CekFakta #AntiHoaks #AIEthics",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-18-s3-af845d",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Pakai AI, Hacker Bobol Sistem Departemen Kehakiman AS",
+          "judul": "Hacker AI Bobol Sistem",
           "hook": "Sistem hukum AS jebol gara-gara hacker pakai AI canggih!",
           "topic": {
             "rank": 3,
@@ -26507,8 +26567,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-18T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-18T06:01:33+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot3/script.json",
+          "caption": "Bagaimana bisa hacker AI membobol sistem?\nKecerdasan buatan kini mampu menganalisis celah keamanan dengan kecepatan yang jauh melampaui kemampuan manusia.\nSimpan video ini agar kamu tetap waspada.\nMenurutmu, apakah sistem keamanan digital kita sudah cukup siap?\n#KeamananSiber #KecerdasanBuatan #TeknologiMasaDepan #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.3,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-18-s4-45160c",
@@ -26546,14 +26621,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-18T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-18T06:01:33+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot4/script.json",
+          "caption": "Benarkah Ray-Ban Meta Gen 3 bakal bikin HP di saku kamu pensiun?\nGenerasi terbaru kacamata pintar ini memungkinkan kamu bertanya apa saja, mengambil foto, dan berinteraksi tanpa harus membuka HP sama sekali.\nFollow akun Po Chai buat update teknologi terbaru.\nMenurut kamu, apakah kacamata AI ini benar-benar bisa menggantikan fungsi smartphone di masa depan?\n#RayBanMeta #KacamataAI #TeknologiTerbaru #GadgetIndonesia #AIwearables",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 27.3,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-18-s5-2c4e5e",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Apa Itu AnyDesk yang Dipakai Penipu Kuras Rekening Nasabah Asabri?",
+          "judul": "Modus AnyDesk Pen Kuras Rekening",
           "hook": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes!",
           "topic": {
             "rank": 5,
@@ -26585,8 +26674,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-18T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-18T06:01:33+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-18/slot5/script.json",
+          "caption": "Kenapa install aplikasi ini bikin saldo rekening ludes?\nAplikasi AnyDesk sebenarnya dibuat untuk teknisi komputer jarak jauh. Namun, penipu menyalahgunakannya untuk mengambil alih HP korban sepenuhnya.\nSimpan video ini buat jaga-jaga!\nPernah dapat chat mencurigakan yang menyuruh install aplikasi tertentu?\n#ModusPenipuan #KeamananSiber #EdukasiDigital #AwasModus #cybersecurity",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.5,
+            "duration": 26.16,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-18T06:01:32+08:00",
@@ -26600,41 +26703,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-02",
-      "slot": 2,
-      "style": "kolase",
-      "judul": "Prompt ChatGPT untuk Skripsi dan Modul Ajar",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-12-02",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Claude AI Free vs Pro",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-02",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "Faceless Content Ideas 2026",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-02",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Bikin Video AI dari Foto",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-03",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Claude AI vs ChatGPT",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-03",
       "slot": 2,
@@ -27159,6 +27227,41 @@
       "style": "cerita",
       "judul": "Korea Selatan Luncurkan AI Buatan Lokal, Gratis untuk Seluruh Warga",
       "reason": "keragaman batch (dari penjelas, yakin 74)"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "Negara Maju Rilis AI Gratis untuk Pajak",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+      "reason": "keragaman batch (dari penjelas, yakin 62)"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Hacker AI Bobol Sistem",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Modus AnyDesk Pen Kuras Rekening",
+      "reason": "topik info"
     }
   ]
 }

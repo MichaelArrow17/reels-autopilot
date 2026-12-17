@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kapan negara kita bisa dapet AI gratis buat ngurus pajak?",
+      "isi": "Di luar negeri, pemerintah mulai bagi-bagi akses AI resmi buat warganya untuk bantu ngitung dan hemat pajak secara otomatis tanpa ribet.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, kapan birokrasi pajak di Indonesia bisa semudah ini?",
+      "hashtag": [
+        "#PajakOnline",
+        "#TeknologiAI",
+        "#BirokrasiIndonesia",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Pemerintah luar negeri bagi-bagi AI gratis buat warganya!",
+      "isi": "Sistem AI ini bukan buat main-main, tapi dirancang khusus untuk bantu ngitung dan hemat pajak secara otomatis sehingga warga tinggal duduk manis.",
+      "cta": "Komentar jawaban.",
+      "pertanyaan": "Siapkah sistem administrasi kita mengadopsi AI dalam waktu dekat?",
+      "hashtag": [
+        "#RegulasiPajak",
+        "#InovasiPemerintah",
+        "#MasaDepanAI",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Bisa ngitung dan hemat pajak secara otomatis pakai AI?",
+      "isi": "Faktanya, beberapa negara maju sudah mulai merilis akses AI resmi dari pemerintah agar warganya bisa mengurus perpajakan dengan sistem otomatis.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apa kendala utama birokrasi kita untuk bisa mengadopsi teknologi serupa?",
+      "hashtag": [
+        "#SistemPajak",
+        "#PemerintahanDigital",
+        "#EAI",
+        "#FutureOfWork"
+      ]
+    }
+  ],
+  "cover": "Negara Maju Rilis AI Pajak",
+  "komentar_pin": "Gimana menurut kalian kalau teknologi AI ini beneran diterapkan di Indonesia? Tulis pendapatmu di bawah ya!",
+  "llm_provider": "gemini"
+}

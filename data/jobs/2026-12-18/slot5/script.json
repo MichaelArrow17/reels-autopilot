@@ -1,0 +1,222 @@
+{
+  "judul": "Modus AnyDesk Pen Kuras Rekening",
+  "hook": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes!",
+  "angle": "Edukasi ancaman modus penipuan siber baru menggunakan aplikasi remote desktop legal yang disalahgunakan.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes! Ramai kasus rekening terkuras gara-gara korban disuruh install AnyDesk. Padahal, aplikasi ini aslinya buat teknisi komputer jarak jauh. Tapi penipu justru memakainya buat ambil alih HP kamu sepenuhnya. Makanya, kenali modusnya biar orang tua dan kerabat terdekat gak jadi korban. Simpan video ini buat jaga-jaga!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes!",
+      "teks_layar": "JANGAN INSTALL INI!",
+      "pose": "shrug",
+      "keyword": "saldo ludes",
+      "latar": "merah",
+      "image_query": "warning smartphone danger stickman"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Ramai kasus rekening terkuras gara-gara korban disuruh install AnyDesk.",
+      "teks_layar": "REKENING TERKURAS",
+      "pose": "point",
+      "keyword": "AnyDesk",
+      "latar": "abu",
+      "image_query": "bank account hacked stickman"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Padahal, aplikasi ini aslinya buat teknisi komputer jarak jauh.",
+      "teks_layar": "APLIKASI TEKNISI",
+      "pose": "think",
+      "keyword": "teknisi",
+      "latar": "biru",
+      "image_query": "computer remote control stickman"
+    },
+    {
+      "id": 4,
+      "nama": "bahaya",
+      "narasi": "Tapi penipu justru memakainya buat ambil alih HP kamu sepenuhnya.",
+      "teks_layar": "HP DIKUASAI",
+      "pose": "typing",
+      "keyword": "ambil alih",
+      "latar": "merah",
+      "image_query": "hacker control phone stickman"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Makanya, kenali modusnya biar orang tua dan kerabat terdekat gak jadi korban. Simpan video ini buat jaga-jaga!",
+      "teks_layar": "SIMPAN VIDEO INI",
+      "pose": "cheer",
+      "keyword": "Simpan video",
+      "latar": "hijau",
+      "image_query": "save bookmark phone stickman"
+    }
+  ],
+  "caption": "Jangan sampai kejebak modus baru pakai aplikasi remote ini ya! Share ke keluarga kamu.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#EdukasiSiber",
+    "#WaspadaPenipuan",
+    "#AnyDesk"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fungsi asli aplikasi AnyDesk",
+    "Modus operandi penipuan remote access yang dilaporkan"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AWAS MODUS ANYDESK KURAS REKENING!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Jangan pernah install aplikasi remote ini kalau gak mau saldo ludes!",
+        "layout": "kinetic_title",
+        "judul_layar": "JANGAN INSTALL!",
+        "subjudul": "Aplikasi berbahaya",
+        "kata_kunci": [
+          {
+            "kata": "saldo ludes",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "warning"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "beep"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Ramai kasus rekening terkuras gara-gara korban disuruh install AnyDesk.",
+        "layout": "card",
+        "judul_layar": "KASUS REKENING",
+        "subjudul": "Korban disuruh install AnyDesk",
+        "kata_kunci": [
+          {
+            "kata": "AnyDesk",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "smartphone"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Padahal, aplikasi ini aslinya buat teknisi komputer jarak jauh.",
+        "layout": "bullets",
+        "judul_layar": "FUNGSI ASLI",
+        "subjudul": "Buat teknisi komputer",
+        "kata_kunci": [
+          {
+            "kata": "teknisi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "laptop"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "bahaya",
+        "narasi": "Tapi penipu justru memakainya buat ambil alih HP kamu sepenuhnya.",
+        "layout": "comparison",
+        "judul_layar": "MODUS PENIPUAN",
+        "subjudul": "HP diambil alih",
+        "kata_kunci": [
+          {
+            "kata": "ambil alih",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "lock"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "alert"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Makanya, kenali modusnya biar orang tua dan kerabat terdekat gak jadi korban. Simpan video ini buat jaga-jaga!",
+        "layout": "cta",
+        "judul_layar": "JAGA KELUARGA",
+        "subjudul": "Lindungi orang terdekat",
+        "kata_kunci": [
+          {
+            "kata": "Simpan video",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+[
+  {
+    "text": "Kapan negara kita bisa",
+    "start": 0.0,
+    "end": 1.5141247545008183,
+    "words": [
+      {
+        "word": "Kapan",
+        "start": 0.238583,
+        "duration": 0.3050208543371522
+      },
+      {
+        "word": "negara",
+        "start": 0.5436038543371522,
+        "duration": 0.4159375286415712
+      },
+      {
+        "word": "kita",
+        "start": 0.9595413829787234,
+        "duration": 0.27729168576104746
+      },
+      {
+        "word": "bisa",
+        "start": 1.2368330687397708,
+        "duration": 0.27729168576104746
+      }
+    ]
+  },
+  {
+    "text": "dapet AI gratis buat",
+    "start": 1.5141247545008183,
+    "end": 2.484645654664485,
+    "words": [
+      {
+        "word": "dapet",
+        "start": 1.5141247545008183,
+        "duration": 0.3050208543371522
+      },
+      {
+        "word": "AI",
+        "start": 1.8191456088379705,
+        "duration": 0.13864584288052373
+      },
+      {
+        "word": "gratis",
+        "start": 1.9577914517184942,
+        "duration": 0.3327500229132567
+      },
+      {
+        "word": "buat",
+        "start": 2.290541474631751,
+        "duration": 0.1941041800327339
+      }
+    ]
+  },
+  {
+    "text": "ngurus pajak?",
+    "start": 2.484645654664485,
+    "end": 4.288228531914894,
+    "words": [
+      {
+        "word": "ngurus",
+        "start": 2.484645654664485,
+        "duration": 0.33275002291325695
+      },
+      {
+        "word": "pajak?",
+        "start": 2.817395677577742,
+        "duration": 1.4708328543371518
+      }
+    ]
+  },
+  {
+    "text": "Di luar negeri, pemerintah",
+    "start": 4.288228531914894,
+    "end": 6.101165792144026,
+    "words": [
+      {
+        "word": "Di",
+        "start": 4.288228531914894,
+        "duration": 0.13864584288052395
+      },
+      {
+        "word": "luar",
+        "start": 4.426874374795418,
+        "duration": 0.194104180032733
+      },
+      {
+        "word": "negeri,",
+        "start": 4.620978554828151,
+        "duration": 0.8701455286415705
+      },
+      {
+        "word": "pemerintah",
+        "start": 5.491124083469721,
+        "duration": 0.6100417086743049
+      }
+    ]
+  },
+  {
+    "text": "mulai bagi-bagi akses AI",
+    "start": 6.101165792144026,
+    "end": 7.404436715220949,
+    "words": [
+      {
+        "word": "mulai",
+        "start": 6.101165792144026,
+        "duration": 0.305020854337152
+      },
+      {
+        "word": "bagi-bagi",
+        "start": 6.406186646481178,
+        "duration": 0.5545833715220949
+      },
+      {
+        "word": "akses",
+        "start": 6.960770018003273,
+        "duration": 0.305020854337152
+      },
+      {
+        "word": "AI",
+        "start": 7.265790872340425,
+        "duration": 0.13864584288052395
+      }
+    ]
+  },
+  {
+    "text": "resmi buat warganya.",
+    "start": 7.404436715220949,
+    "end": 9.403332615384613,
+    "words": [
+      {
+        "word": "resmi",
+        "start": 7.404436715220949,
+        "duration": 0.305020854337152
+      },
+      {
+        "word": "buat",
+        "start": 7.709457569558101,
+        "duration": 0.194104180032733
+      },
+      {
+        "word": "warganya.",
+        "start": 7.903561749590834,
+        "duration": 1.4997708657937796
+      }
+    ]
+  },
+  {
+    "text": "Tujuannya bukan buat main-main,",
+    "start": 9.403332615384613,
+    "end": 11.183832044189849,
+    "words": [
+      {
+        "word": "Tujuannya",
+        "start": 9.403332615384613,
+        "duration": 0.49912503436988587
+      },
+      {
+        "word": "bukan",
+        "start": 9.9024576497545,
+        "duration": 0.3050208543371511
+      },
+      {
+        "word": "buat",
+        "start": 10.20747850409165,
+        "duration": 0.194104180032733
+      },
+      {
+        "word": "main-main,",
+        "start": 10.401582684124383,
+        "duration": 0.7822493600654656
+      }
+    ]
+  },
+  {
+    "text": "tapi bantu ngitung dan",
+    "start": 11.183832044189849,
+    "end": 12.29299878723404,
+    "words": [
+      {
+        "word": "tapi",
+        "start": 11.183832044189849,
+        "duration": 0.2772916857610497
+      },
+      {
+        "word": "bantu",
+        "start": 11.461123729950899,
+        "duration": 0.3050208543371511
+      },
+      {
+        "word": "ngitung",
+        "start": 11.76614458428805,
+        "duration": 0.36047919148936103
+      },
+      {
+        "word": "dan",
+        "start": 12.12662377577741,
+        "duration": 0.1663750114566298
+      }
+    ]
+  },
+  {
+    "text": "hemat pajak secara otomatis.",
+    "start": 12.29299878723404,
+    "end": 14.890686396072013,
+    "words": [
+      {
+        "word": "hemat",
+        "start": 12.29299878723404,
+        "duration": 0.3050208543371511
+      },
+      {
+        "word": "pajak",
+        "start": 12.598019641571192,
+        "duration": 0.30502085433715465
+      },
+      {
+        "word": "secara",
+        "start": 12.903040495908346,
+        "duration": 0.41593752864157096
+      },
+      {
+        "word": "otomatis.",
+        "start": 13.318978024549917,
+        "duration": 1.5717083715220959
+      }
+    ]
+  },
+  {
+    "text": "Kamu tinggal duduk manis,",
+    "start": 14.890686396072013,
+    "end": 16.468498981996728,
+    "words": [
+      {
+        "word": "Kamu",
+        "start": 14.890686396072013,
+        "duration": 0.2772916857610461
+      },
+      {
+        "word": "tinggal",
+        "start": 15.16797808183306,
+        "duration": 0.36047919148936103
+      },
+      {
+        "word": "duduk",
+        "start": 15.52845727332242,
+        "duration": 0.30502085433715287
+      },
+      {
+        "word": "manis,",
+        "start": 15.833478127659573,
+        "duration": 0.6350208543371547
+      }
+    ]
+  },
+  {
+    "text": "sistem yang beresin semuanya.",
+    "start": 16.468498981996728,
+    "end": 18.967103747954173,
+    "words": [
+      {
+        "word": "sistem",
+        "start": 16.468498981996728,
+        "duration": 0.33275002291325606
+      },
+      {
+        "word": "yang",
+        "start": 16.801249004909984,
+        "duration": 0.19410418003273122
+      },
+      {
+        "word": "beresin",
+        "start": 16.995353184942715,
+        "duration": 0.44366669721767593
+      },
+      {
+        "word": "semuanya.",
+        "start": 17.43901988216039,
+        "duration": 1.528083865793782
+      }
+    ]
+  },
+  {
+    "text": "Kapan ya birokrasi lokal",
+    "start": 18.967103747954173,
+    "end": 20.2981038396072,
+    "words": [
+      {
+        "word": "Kapan",
+        "start": 18.967103747954173,
+        "duration": 0.30502085433715465
+      },
+      {
+        "word": "ya",
+        "start": 19.272124602291328,
+        "duration": 0.1386458428805213
+      },
+      {
+        "word": "birokrasi",
+        "start": 19.41077044517185,
+        "duration": 0.5823125400982008
+      },
+      {
+        "word": "lokal",
+        "start": 19.99308298527005,
+        "duration": 0.3050208543371511
+      }
+    ]
+  },
+  {
+    "text": "bisa sesimpel ini pakai",
+    "start": 20.2981038396072,
+    "end": 22.707666762684127,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 20.2981038396072,
+        "duration": 0.2772916857610497
+      },
+      {
+        "word": "sesimpel",
+        "start": 20.57539552536825,
+        "duration": 0.4713958657937809
+      },
+      {
+        "word": "ini",
+        "start": 21.04679139116203,
+        "duration": 0.24956251718494116
+      },
+      {
+        "word": "pakai",
+        "start": 21.296353908346973,
+        "duration": 1.4113128543371545
+      }
+    ]
+  },
+  {
+    "text": "AI? Follow buat part",
+    "start": 22.707666762684127,
+    "end": 23.567270988543378,
+    "words": [
+      {
+        "word": "AI?",
+        "start": 22.707666762684127,
+        "duration": 0.13864584288052484
+      },
+      {
+        "word": "Follow",
+        "start": 22.846312605564652,
+        "duration": 0.33275002291325606
+      },
+      {
+        "word": "buat",
+        "start": 23.179062628477908,
+        "duration": 0.19410418003273477
+      },
+      {
+        "word": "part",
+        "start": 23.373166808510643,
+        "duration": 0.19410418003273477
+      }
+    ]
+  },
+  {
+    "text": "dua.",
+    "start": 23.567270988543378,
+    "end": 24.16727098854338,
+    "words": [
+      {
+        "word": "dua.",
+        "start": 23.567270988543378,
+        "duration": 0.1663750114566227
+      }
+    ]
+  }
+]

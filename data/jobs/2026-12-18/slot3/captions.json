@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana bisa hacker AI membobol sistem?",
+      "isi": "Kecerdasan buatan kini mampu menganalisis celah keamanan dengan kecepatan yang jauh melampaui kemampuan manusia.",
+      "cta": "Simpan video ini agar kamu tetap waspada.",
+      "pertanyaan": "Menurutmu, apakah sistem keamanan digital kita sudah cukup siap?",
+      "hashtag": [
+        "#KeamananSiber",
+        "#KecerdasanBuatan",
+        "#TeknologiMasaDepan",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Benarkah sistem bisa dibobol oleh AI?",
+      "isi": "Evolusi teknologi membuat sistem otomatis rentan terhadap eksploitasi kode yang dilakukan secara mandiri oleh mesin.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Apa ancaman AI yang paling kamu takuti saat ini?",
+      "hashtag": [
+        "#HackerAI",
+        "#EdukasiTeknologi",
+        "#CyberSecurity",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Ancaman nyata: saat AI mulai meretas.",
+      "isi": "Algoritma canggih memungkinkan program untuk menemukan celah tersembunyi tanpa campur tangan langsung pembuatnya.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Bagaimana cara terbaik melindungi data kita dari ancaman ini?",
+      "hashtag": [
+        "#TeknologiDigital",
+        "#KeamananData",
+        "#AIIndonesia",
+        "#TechNews"
+      ]
+    }
+  ],
+  "cover": "Hacker AI Bobol Sistem Keamanan",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar ya! Jangan lupa follow akun ini untuk update seputar teknologi.",
+  "llm_provider": "gemini"
+}

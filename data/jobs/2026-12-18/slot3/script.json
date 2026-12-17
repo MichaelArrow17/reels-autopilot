@@ -1,0 +1,205 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "SISTEM RENTAN",
+    "label_kanan": "AI BERBAHAYA",
+    "judul": "Hacker AI Bobol Sistem",
+    "hook": "Sistem hukum AS jebol gara-gara hacker pakai AI canggih!",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "sistem"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "hacker"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "a"
+          }
+        ],
+        "gelembung_a": "Sistem aman.",
+        "gelembung_b": "Cari celah...",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "click"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "look",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.65,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "a"
+          }
+        ],
+        "gelembung_a": "Eh, ada apa nih?",
+        "gelembung_b": "Pakai AI canggih.",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "beep"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 9.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "struggle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.6,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "a"
+          }
+        ],
+        "gelembung_a": "Pertahanan jebol!",
+        "gelembung_b": "Tembus tingkat tinggi.",
+        "efek": [
+          "break"
+        ],
+        "sfx": [
+          "crash"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "Sistem Jebol!"
+      },
+      {
+        "t": 14.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "fall",
+          "x": 0.3,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Gawat...",
+        "gelembung_b": "Berhasil bobol!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 19.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.3,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Data HP kita gimana?",
+        "gelembung_b": "Waspada selalu.",
+        "efek": [],
+        "sfx": [],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 9.0,
+      "jenis": "break_wall",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "Waspada, AI bisa jadi senjata berbahaya."
+  },
+  "judul": "Hacker AI Bobol Sistem",
+  "hook": "Sistem hukum AS jebol gara-gara hacker pakai AI canggih!",
+  "angle": "Sisi gelap kemajuan AI di mana penjahat siber menggunakannya untuk menembus pertahanan tingkat tinggi.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Sistem hukum AS jebol gara-gara hacker pakai AI canggih!\n\nWaspada, AI bisa jadi senjata berbahaya.\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Detail kasus pembobolan sistem Departemen Kehakiman AS",
+    "Keterlibatan AI spesifik dalam serangan siber tersebut"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI BERBAHAYA",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "Waspada, AI bisa jadi senjata berbahaya."
+}
