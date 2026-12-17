@@ -1,11 +1,11 @@
 {
   "style": "cerita",
-  "environment": "staircase",
+  "environment": "office",
   "durasi_detik": 24.0,
-  "label_kiri": "MENUMPANG",
-  "label_kanan": "MANDIRI",
-  "judul": "Kapan Indonesia Punya AI Lokal Gratis?",
-  "hook": "Kapan Indonesia bikin AI gratis kayak Korea Selatan?",
+  "label_kiri": "DIAM SAJA",
+  "label_kanan": "SIAP MAJU",
+  "judul": "Korea Selatan Luncurkan AI Buatan Lokal, Gratis untuk Seluruh Warga",
+  "hook": "Kapan Indonesia bikin AI gratis?",
   "karakter": [
     {
       "id": "a",
@@ -24,76 +24,71 @@
       "durasi": 4.0,
       "aksi_a": {
         "nama": "sit",
-        "x": 0.25,
-        "y": 0.75,
-        "hadap": "kanan"
-      },
-      "aksi_b": {
-        "nama": "climb",
-        "x": 0.65,
+        "x": 0.3,
         "y": 0.6,
         "hadap": "kanan"
       },
-      "properti": [
-        {
-          "jenis": "chain_ball",
-          "pada": "a"
-        }
-      ],
-      "gelembung_a": "Rumit bikin teknologi sendiri...",
-      "gelembung_b": "Korsel luncurkan AI buatan lokal!",
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Nunggu aja deh.",
+      "gelembung_b": "Negara lain sudah gerak!",
       "efek": [],
       "sfx": [
-        "step"
+        "click"
       ],
       "klimaks": false,
       "teks_klimaks": ""
     },
     {
       "t": 4.0,
-      "durasi": 4.5,
+      "durasi": 4.0,
       "aksi_a": {
-        "nama": "look",
-        "x": 0.25,
-        "y": 0.75,
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.6,
         "hadap": "kanan"
       },
       "aksi_b": {
-        "nama": "struggle",
+        "nama": "reach",
         "x": 0.7,
-        "y": 0.45,
+        "y": 0.5,
         "hadap": "kanan"
       },
       "properti": [
         {
-          "jenis": "chain_ball",
-          "pada": "a"
+          "jenis": "coin",
+          "pada": "b"
         }
       ],
-      "gelembung_a": "Mending pakai punya negara lain.",
-      "gelembung_b": "Gratis untuk seluruh warganya!",
+      "gelembung_a": "",
+      "gelembung_b": "AI lokal gratis untuk semua!",
       "efek": [
-        "dust"
+        "glow"
       ],
       "sfx": [
-        "grunt"
+        "ding"
       ],
       "klimaks": false,
       "teks_klimaks": ""
     },
     {
-      "t": 8.5,
-      "durasi": 4.5,
+      "t": 8.0,
+      "durasi": 4.0,
       "aksi_a": {
-        "nama": "kneel",
-        "x": 0.25,
-        "y": 0.75,
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
         "hadap": "kanan"
       },
       "aksi_b": {
         "nama": "push",
-        "x": 0.75,
-        "y": 0.35,
+        "x": 0.65,
+        "y": 0.6,
         "hadap": "kanan"
       },
       "properti": [
@@ -102,42 +97,10 @@
           "pada": "b"
         }
       ],
-      "gelembung_a": "",
-      "gelembung_b": "Demi kemandirian teknologi bangsa!",
+      "gelembung_a": "Bisa emangnya?",
+      "gelembung_b": "Wajib mandiri teknologi!",
       "efek": [
-        "sparks"
-      ],
-      "sfx": [
-        "impact"
-      ],
-      "klimaks": false,
-      "teks_klimaks": ""
-    },
-    {
-      "t": 13.0,
-      "durasi": 4.5,
-      "aksi_a": {
-        "nama": "stand",
-        "x": 0.3,
-        "y": 0.7,
-        "hadap": "kanan"
-      },
-      "aksi_b": {
-        "nama": "reach",
-        "x": 0.8,
-        "y": 0.25,
-        "hadap": "kanan"
-      },
-      "properti": [
-        {
-          "jenis": "ladder",
-          "pada": "b"
-        }
-      ],
-      "gelembung_a": "Harus mulai dari sekarang...",
-      "gelembung_b": "Puncak inovasi milik yang berusaha!",
-      "efek": [
-        "glow"
+        "dust"
       ],
       "sfx": [
         "whoosh"
@@ -146,67 +109,103 @@
       "teks_klimaks": ""
     },
     {
-      "t": 17.5,
-      "durasi": 3.5,
+      "t": 12.0,
+      "durasi": 4.0,
       "aksi_a": {
-        "nama": "look",
-        "x": 0.35,
-        "y": 0.65,
+        "nama": "fall",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.68,
+        "y": 0.4,
+        "hadap": ""
+      },
+      "properti": [
+        {
+          "jenis": "ladder",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Ketinggalan...",
+      "gelembung_b": "Terus berinovasi!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "pop"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.3,
+        "y": 0.6,
         "hadap": "kanan"
       },
       "aksi_b": {
         "nama": "celebrate",
-        "x": 0.85,
-        "y": 0.15,
-        "hadap": "kiri"
+        "x": 0.7,
+        "y": 0.3,
+        "hadap": "kanan"
       },
-      "properti": [],
-      "gelembung_a": "",
-      "gelembung_b": "Kapan giliran Indonesia?",
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Kapan giliran kita?",
+      "gelembung_b": "Siap adopsi AI lokal!",
       "efek": [
-        "break",
         "glow"
       ],
       "sfx": [
         "cheer"
       ],
       "klimaks": true,
-      "teks_klimaks": "KEMANDIRIAN TEKNOLOGI!"
+      "teks_klimaks": "Akses AI Lokal Gratis!"
     },
     {
-      "t": 21.0,
-      "durasi": 3.0,
+      "t": 20.0,
+      "durasi": 4.0,
       "aksi_a": {
-        "nama": "climb",
-        "x": 0.45,
-        "y": 0.55,
+        "nama": "stand",
+        "x": 0.3,
+        "y": 0.6,
         "hadap": "kanan"
       },
       "aksi_b": {
         "nama": "wave",
-        "x": 0.85,
-        "y": 0.15,
+        "x": 0.7,
+        "y": 0.3,
         "hadap": "kiri"
       },
       "properti": [],
-      "gelembung_a": "Kita pasti bisa!",
-      "gelembung_b": "",
+      "gelembung_a": "Yuk, mulai.",
+      "gelembung_b": "Masa depan di tangan kita!",
       "efek": [
-        "glow"
+        "sparks"
       ],
       "sfx": [
-        "sparkle"
+        "bell"
       ],
       "klimaks": false,
       "teks_klimaks": ""
     }
   ],
   "klimaks": {
-    "t": 17.5,
-    "jenis": "reach_peak",
+    "t": 16.0,
+    "jenis": "capai_puncak",
     "pemenang": "b"
   },
   "narasi_penuh": "",
   "pakai_vo": false,
-  "moral": "Kemandirian teknologi dimulai dari keberanian untuk mencoba."
+  "moral": "Mandiri teknologi kunci masa depan."
 }

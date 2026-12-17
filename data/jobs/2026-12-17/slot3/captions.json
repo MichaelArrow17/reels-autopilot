@@ -1,20 +1,43 @@
 {
   "varian": [
     {
-      "baris1": "Kapan Indonesia punya AI lokal gratis?",
-      "isi": "Pertanyaan ini sering muncul di tengah dominasi teknologi asing. Mari kita bedah kesiapan infrastruktur dan talenta digital kita.",
-      "cta": "Komentar jawaban",
-      "pertanyaan": "Menurutmu, apa tantangan terbesar pembuatan AI buatan Indonesia?",
+      "baris1": "Kenapa Korea Selatan meluncurkan AI buatan lokal yang gratis?",
+      "isi": "Korea Selatan baru saja meluncurkan AI buatan lokal yang bisa diakses secara gratis oleh seluruh warganya.",
+      "cta": "Simpan",
+      "pertanyaan": "Menurutmu, apakah Indonesia perlu membuat AI nasional yang gratis juga?",
       "hashtag": [
-        "#AILokal",
-        "#TeknologiIndonesia",
         "#KecerdasanBuatan",
-        "#KreatorAI",
-        "AITech"
+        "#TeknologiKorsel",
+        "#InovasiAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apa alasan Korsel sediakan AI gratis untuk warganya?",
+      "isi": "Pemerintah Korea Selatan resmi meluncurkan AI buatan lokal dan memberikannya secara gratis untuk seluruh warganya.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apa keunggulan utama jika AI dikembangkan langsung oleh negara?",
+      "hashtag": [
+        "#AIKorsel",
+        "#TeknologiMasaDepan",
+        "#BeritaAI",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara Korsel beri akses AI gratis ke warga?",
+      "isi": "Korea Selatan berinovasi dengan meluncurkan AI buatan lokal yang dapat dinikmati secara gratis oleh seluruh warga negaranya.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Siapa yang sudah tidak sabar mencoba teknologi AI gratis dari pemerintah?",
+      "hashtag": [
+        "#KabarTeknologi",
+        "#InovasiTeknologi",
+        "#AIupdate",
+        "#AI"
       ]
     }
   ],
-  "cover": "Kapan Indonesia Punya AI Lokal?",
-  "komentar_pin": "Bagikan pendapatmu di kolom komentar dan mari berdiskusi tentang masa depan teknologi lokal!",
+  "cover": "AI Lokal Gratis di Korsel",
+  "komentar_pin": "Setuju gak kalau Indonesia punya AI buatan lokal yang gratis untuk warga? Tulis di komentar ya!",
   "llm_provider": "gemini"
 }
