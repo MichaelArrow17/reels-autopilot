@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa banyak video profil terkenal tapi sumbernya kosong?",
+      "isi": "Kalau ada tanggal, gelar, atau jumlah, kita harus tanya dulu dari mana angkanya. Tanpa tautan resmi, jangan langsung percaya begitu saja.",
+      "cta": "Simpan video ini, dan kalau ada yang mau kamu cek, tulis di komentar.",
+      "pertanyaan": "Pernah gak percaya berita viral padahal zonk?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AntiHoax",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Yakin berita skandal atau kabar duka yang kamu baca itu benar?",
+      "isi": "Skandal, mundur jabatan, atau kabar duka tanpa sumber yang jelas tidak boleh langsung disebar.",
+      "cta": "Simpan video ini, dan kalau ada yang mau kamu cek, tulis di komentar.",
+      "pertanyaan": "Apa berita hoaks paling aneh yang pernah kamu temui?",
+      "hashtag": [
+        "#SaringSebelumSharing",
+        "#BijakMedsos",
+        "#Faktanya",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Bener gak sih video profil orang terkenal selalu pakai sumber valid?",
+      "isi": "Banyak video profil yang terdengar lancar padahal sumber aslinya kosong. Jangan mudah percaya kalau tidak ada tautan resmi.",
+      "cta": "Simpan video ini, dan kalau ada yang mau kamu cek, tulis di komentar.",
+      "pertanyaan": "Bagaimana caramu membedakan info valid dan hoaks?",
+      "hashtag": [
+        "#EdukasiAI",
+        "#LiterasiMedia",
+        "#WaspadaHoax",
+        "#CriticalThinking"
+      ]
+    }
+  ],
+  "cover": "Jangan Asal Percaya Video Viral",
+  "komentar_pin": "Tulis di sini kalau ada klaim atau video yang mau dibantu dicek faktanya!",
+  "llm_provider": "gemini"
+}

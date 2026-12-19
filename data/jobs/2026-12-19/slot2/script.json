@@ -1,0 +1,215 @@
+{
+  "judul": "AI Makin Jarang Halusinasi, Masih Percaya?",
+  "hook": "Masih berani percaya sama AI yang suka ngasal jawab?",
+  "angle": "Penyakit halusinasi AI Gemini Notebook ditekan Google hingga 93 persen, tapi kamu tetap harus waspada.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Masih berani percaya sama AI yang suka ngasal jawab? Google baru aja nurunin tingkat halusinasi Gemini Notebook sampai 93 persen. Jawabannya makin akurat dan jarang ngarang bebas. Tapi ingat, fitur canggih bukan berarti kamu bebas dari tanggung jawab ngecek ulang. Makanya, selalu verifikasi data sebelum dipakai buat karya. Simpan video ini biar gak lupa.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Masih berani percaya sama AI yang suka ngasal jawab?",
+      "teks_layar": "AI MASIH SUKA HALUSINASI?",
+      "pose": "think",
+      "keyword": "percaya",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at computer"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Google baru aja nurunin tingkat halusinasi Gemini Notebook sampai 93 persen.",
+      "teks_layar": "TURUN 93 PERSEN",
+      "pose": "point",
+      "keyword": "93 persen",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at a big ninety three percent sign"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Jawabannya makin akurat dan jarang ngarang bebas.",
+      "teks_layar": "MAKIN AKURAT",
+      "pose": "cheer",
+      "keyword": "akurat",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating with checkmark"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Tapi ingat, fitur canggih bukan berarti kamu bebas dari tanggung jawab ngecek ulang. Makanya, selalu verifikasi data sebelum dipakai buat karya.",
+      "teks_layar": "TETAP WAJIB CEK ULANG",
+      "pose": "typing",
+      "keyword": "verifikasi",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar gak lupa.",
+      "teks_layar": "SIMPAN VIDEO INI",
+      "pose": "point",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at save button"
+    }
+  ],
+  "caption": "Google baru aja pangkas halusinasi Gemini Notebook sampai 93 persen. Tapi sebagai kreator, kamu tetap harus teliti ya! Simpan video ini buat diingat.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#Gemini",
+    "#GoogleAI",
+    "#TipsAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Klaim pemangkasan halusinasi Gemini Notebook hingga 93 persen oleh Google."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI GEMINI DI-UPDATE! 93% BEBAS HALUSINASI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Masih berani percaya sama AI yang suka ngasal jawab?",
+        "layout": "kinetic_title",
+        "judul_layar": "AI HALUSINASI?",
+        "subjudul": "Masih berani percaya?",
+        "kata_kunci": [
+          {
+            "kata": "percaya",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Google baru aja nurunin tingkat halusinasi Gemini Notebook sampai 93 persen.",
+        "layout": "hero_number",
+        "judul_layar": "GEMINI NOTEBOOK",
+        "subjudul": "Halusinasi dipangkas",
+        "kata_kunci": [
+          {
+            "kata": "93 persen",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "trending_down"
+        ],
+        "perbandingan": null,
+        "counter": {
+          "dari": 0.0,
+          "ke": 93.0,
+          "label": "",
+          "awalan": ""
+        },
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Jawabannya makin akurat dan jarang ngarang bebas.",
+        "layout": "bullets",
+        "judul_layar": "MAKIN AKURAT",
+        "subjudul": "Lebih jarang ngarang bebas",
+        "kata_kunci": [
+          {
+            "kata": "akurat",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Tapi ingat, fitur canggih bukan berarti kamu bebas dari tanggung jawab ngecek ulang. Makanya, selalu verifikasi data sebelum dipakai buat karya.",
+        "layout": "steps",
+        "judul_layar": "TETAP CEK ULANG",
+        "subjudul": "Verifikasi data sebelum dipakai",
+        "kata_kunci": [
+          {
+            "kata": "verifikasi",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "search"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Cek data",
+          "Gunakan karya"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar gak lupa.",
+        "layout": "cta",
+        "judul_layar": "SIMPAN VIDEO",
+        "subjudul": "Biar gak lupa",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "chime"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Meta mau musnahkan jutaan buku demi melatih AI? Kok bisa?",
+      "isi": "Raksasa teknologi butuh data masif untuk melatih model agar makin pintar, tapi hak cipta penulis jadi taruhan besar.",
+      "cta": "Simpan video ini sebelum terlewat!",
+      "pertanyaan": "Menurutmu, apakah penggunaan buku fisik untuk AI ini adil bagi penulis?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#HakCipta",
+        "#PenulisIndonesia",
+        "#AIEthics"
+      ]
+    },
+    {
+      "baris1": "Bagaimana bisa buku fisik jadi bahan bakar kecerdasan buatan?",
+      "isi": "Meta butuh data masif dan hak cipta penulis menjadi taruhan besar dalam proses pelatihan model AI ini.",
+      "cta": "Simpan video ini sebelum terlewat!",
+      "pertanyaan": "Gimana nasib masa depan kreator kalau karya mereka dipakai tanpa izin?",
+      "hashtag": [
+        "#MetaAI",
+        "#MasaDepanKreator",
+        "#KaryaTulis",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kok bisa buku fisik dipakai untuk melatih model kecerdasan buatan?",
+      "isi": "Data masif dibutuhkan perusahaan teknologi, namun hal ini membuat hak cipta penulis berada di taruhan besar.",
+      "cta": "Simpan video ini sebelum terlewat!",
+      "pertanyaan": "Apa pendapatmu tentang langkah perusahaan teknologi besar ini?",
+      "hashtag": [
+        "#IsuAI",
+        "#PerlindunganKarya",
+        "#PenulisMuda",
+        "#TechNews"
+      ]
+    }
+  ],
+  "cover": "Meta Musnahkan Buku demi AI?",
+  "komentar_pin": "Gimana pendapatmu soal penggunaan buku untuk melatih AI? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

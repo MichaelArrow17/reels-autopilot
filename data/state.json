@@ -1019,6 +1019,36 @@
       "tanggal": "2026-12-18",
       "angle": "Edukasi ancaman modus penipuan siber baru menggunakan aplikasi remote desktop legal yang disalahgunakan.",
       "slot": 5
+    },
+    {
+      "judul": "Fresh Graduate Susah Dapat Kerja Gara-gara AI?",
+      "tanggal": "2026-12-19",
+      "angle": "Bukan cuma soal skill, pekerja junior sekarang harus balapan sama efisiensi robot yang gak pake minta cuti.",
+      "slot": 1
+    },
+    {
+      "judul": "AI Makin Jarang Halusinasi, Masih Percaya?",
+      "tanggal": "2026-12-19",
+      "angle": "Penyakit halusinasi AI Gemini Notebook ditekan Google hingga 93 persen, tapi kamu tetap harus waspada.",
+      "slot": 2
+    },
+    {
+      "judul": "Bisnis Pakai AI",
+      "tanggal": "2026-12-19",
+      "angle": "Pemilik usaha lokal kecil menengah di Indonesia sudah mulai melek AI, bukan cuma monopoli perusahaan raksasa.",
+      "slot": 3
+    },
+    {
+      "judul": "Usia 67 Tahun, Maman Taklukkan AI dan Raih Rekor Dunia",
+      "tanggal": "2026-12-19",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 4
+    },
+    {
+      "judul": "Meta Musnahkan Jutaan Buku demi AI?",
+      "tanggal": "2026-12-19",
+      "angle": "Sisi gelap di balik rakus data perusahaan AI besar yang bikin para penulis dan kreator ketar-ketir.",
+      "slot": 5
     }
   ],
   "days": {
@@ -27093,7 +27123,7 @@
           "id": "2026-12-19-s1-df9e4e",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "AI Mulai Gusur Pekerja Junior, Fresh Graduate Makin Sulit Cari Kerja",
+          "judul": "Fresh Graduate Susah Dapat Kerja Gara-gara AI?",
           "hook": "Fresh graduate makin susah kerja karena digantiin AI? Ini buktinya!",
           "topic": {
             "rank": 1,
@@ -27124,14 +27154,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-19T06:01:36+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-19T06:01:36+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot1/script.json",
+          "caption": "Fresh graduate makin susah kerja karena digantiin AI?\nTugas entry-level sekarang bisa selesai dalam hitungan detik lewat AI korporat. Daripada jadi buruh ketik yang gampang diganti, saatnya jadi pengendali AI.\nSimpan video ini.\nMenurutmu, skill apa yang paling harus dipelajari fresh graduate sekarang?\n#FreshGraduate #PencariKerja #KecerdasanBuatan #KarierImpian #AI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 22.992,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-19-s2-3be292",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Google Pangkas Halusinasi AI Gemini Notebook Hingga 93 Persen",
+          "judul": "AI Makin Jarang Halusinasi, Masih Percaya?",
           "hook": "AI Gemini baru diklaim makin jarang halusinasi. Masih berani percaya?",
           "topic": {
             "rank": 2,
@@ -27162,14 +27206,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-19T06:01:36+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-19T06:01:36+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot2/script.json",
+          "caption": "AI makin jarang halusinasi, masih percaya?\nGoogle baru saja menurunkan tingkat halusinasi Gemini Notebook sampai 93 persen, membuat jawabannya semakin akurat.\nSimpan video ini biar gak lupa.\nApakah kamu sudah merasakan perbedaan akurasi AI ini dalam pekerjaanmu?\n#ArtificialIntelligence #GeminiAI #PenulisAI #KreatorAI #TeknologiTerbaru",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 25.56,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-19-s3-9a0171",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "AWS Catat 40 Persen Bisnis Indonesia Mulai Gunakan AI",
+          "judul": "Bisnis Pakai AI",
           "hook": "40 persen bisnis di Indonesia sudah pakai AI. Kamu kapan?",
           "topic": {
             "rank": 3,
@@ -27200,8 +27258,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-19T06:01:36+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-19T06:01:36+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi (topik netral)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot3/script.json",
+          "caption": "Mau tahu cara mulai bisnis pakai AI yang efektif?\nPahami dasar teknologi AI dan bagaimana sistem otomatisasi bekerja untuk efisiensi operasional bisnis.\nKomentar jawaban\nApa tantangan terbesar kamu saat mulai menggunakan teknologi AI untuk bisnis?\n#BisnisAI #KecerdasanBuatan #AIuntukBisnis #Automation #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.2,
+            "peak": -1.3,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-19-s4-5c50c2",
@@ -27238,14 +27311,30 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-19T06:01:36+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-19T06:01:36+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi (topik netral)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot4/script.json",
+          "caption": "Banyak video profil terdengar lancar, padahal sumbernya kosong.\n\nKalau ada tanggal atau jumlah, tanya sumbernya. Klaim berat tanpa tautan resmi jangan disebar.\n\nKalau ada yang mau kamu cek, tulis di komentar.\n\n#KreatorAI #PoChai #CekSumber #ReelsIndonesia",
+          "tts_provider": "edge_tts",
+          "llm_provider": "template",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-19-s5-2895ac",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Meta Berencana Musnahkan Jutaan Buku demi Kecerdasan Buatan",
+          "judul": "Meta Musnahkan Jutaan Buku demi AI?",
           "hook": "Meta mau musnahkan jutaan buku demi melatih AI? Kok bisa?",
           "topic": {
             "rank": 5,
@@ -27276,8 +27365,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-19T06:01:36+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-19T06:01:36+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-19/slot5/script.json",
+          "caption": "Meta mau musnahkan jutaan buku demi melatih AI? Kok bisa?\nRaksasa teknologi butuh data masif untuk melatih model agar makin pintar, tapi hak cipta penulis jadi taruhan besar.\nSimpan video ini sebelum terlewat!\nMenurutmu, apakah penggunaan buku fisik untuk AI ini adil bagi penulis?\n#KecerdasanBuatan #HakCipta #PenulisIndonesia #AIEthics",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 27.733333,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-19T06:01:35+08:00",
@@ -27291,41 +27394,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-03",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Bikin Video AI Tanpa Modal",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-03",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Prompt ChatGPT yang Benar untuk Skripsi",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-03",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "faceless content ideas for tiktok",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
-    {
-      "date": "2026-12-03",
-      "slot": 5,
-      "style": "kolase",
-      "judul": "gemini google",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Google Gemini 4 Buka Fitur Suara Aksen Indonesia",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-04",
       "slot": 2,
@@ -27849,6 +27917,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Modus AnyDesk Pen Kuras Rekening",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "Fresh Graduate Susah Dapat Kerja Gara-gara AI?",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "AI Makin Jarang Halusinasi, Masih Percaya?",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Bisnis Pakai AI",
+      "reason": "rotasi (topik netral)"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": 4,
+      "style": "kolase",
+      "judul": "Usia 67 Tahun, Maman Taklukkan AI dan Raih Rekor Dunia",
+      "reason": "rotasi (topik netral)"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Meta Musnahkan Jutaan Buku demi AI?",
       "reason": "topik info"
     }
   ]

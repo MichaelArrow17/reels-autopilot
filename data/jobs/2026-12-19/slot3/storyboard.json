@@ -1,0 +1,180 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 24.0,
+  "label_kiri": "DIAM SAJA",
+  "label_kanan": "MULAI AI",
+  "judul": "Bisnis Pakai AI",
+  "hook": "40 persen bisnis di Indonesia sudah pakai AI. Kamu kapan?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Bingung mau mulai dari mana...",
+      "gelembung_b": "Coba AI gratisan yuk!",
+      "efek": [],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kiri"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Wah, saingan pada ngebut.",
+      "gelembung_b": "Bisnis makin efisien nih.",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "success"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 5.0,
+      "aksi_a": {
+        "nama": "struggle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.65,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "Repot kalau manual terus.",
+      "gelembung_b": "Data AWS: 40% bisnis pakai AI!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "whoosh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 13.0,
+      "durasi": 5.0,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.68,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "ladder",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Aku ketinggalan...",
+      "gelembung_b": "Usaha kecil juga bisa!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "ding"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 18.0,
+      "durasi": 6.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Harus ikutan belajar.",
+      "gelembung_b": "Bisnis melesat naik!",
+      "efek": [
+        "sparks",
+        "glow"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "Adopsi AI melonjak drastis!"
+    }
+  ],
+  "klimaks": {
+    "t": 18.0,
+    "jenis": "puncak",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Jangan tunggu sampai tertinggal jauh."
+}

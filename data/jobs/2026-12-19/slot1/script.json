@@ -1,0 +1,226 @@
+{
+  "judul": "Fresh Graduate Susah Dapat Kerja Gara-gara AI?",
+  "hook": "Fresh graduate makin susah kerja karena digantiin AI?",
+  "angle": "Bukan cuma soal skill, pekerja junior sekarang harus balapan sama efisiensi robot yang gak pake minta cuti.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Fresh graduate makin susah kerja karena digantiin AI? Bukan cuma soal skill, kamu sekarang harus balapan sama robot yang gak pake minta cuti. Tugas entry-level sekarang selesai dalam hitungan detik lewat AI korporat. Makanya, jangan jadi buruh ketik yang gampang diganti. Tapi jadilah pengendali AI-nya. Simpan video ini.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Fresh graduate makin susah kerja karena digantiin AI?",
+      "teks_layar": "Fresh Graduate Susah Kerja?",
+      "pose": "shrug",
+      "keyword": "AI",
+      "latar": "kantor sepi",
+      "image_query": "stickman confused holding cv"
+    },
+    {
+      "id": 2,
+      "nama": "problem",
+      "narasi": "Bukan cuma soal skill, kamu sekarang harus balapan sama robot yang gak pake minta cuti.",
+      "teks_layar": "Saingan Sama Robot",
+      "pose": "walk",
+      "keyword": "robot",
+      "latar": "kantor modern",
+      "image_query": "stickman walking past server"
+    },
+    {
+      "id": 3,
+      "nama": "explanation",
+      "narasi": "Tugas entry-level sekarang selesai dalam hitungan detik lewat AI korporat.",
+      "teks_layar": "Tugas Selesai Detik",
+      "pose": "typing",
+      "keyword": "detik",
+      "latar": "layar monitor",
+      "image_query": "stickman typing fast"
+    },
+    {
+      "id": 4,
+      "nama": "solution",
+      "narasi": "Makanya, jangan jadi buruh ketik yang gampang diganti. Tapi jadilah pengendali AI-nya.",
+      "teks_layar": "Jadi Pengendali AI",
+      "pose": "point",
+      "keyword": "pengendali",
+      "latar": "studio cerah",
+      "image_query": "stickman pointing at screen"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "latar interaktif",
+      "image_query": "stickman saving file"
+    }
+  ],
+  "caption": "Fresh graduate makin susah cari kerja? Bukan karena kurang pintar, tapi karena standar kerja udah berubah. Jangan mau kalah sama AI, pelajari cara jadi usernya! Simpan video ini biar gak lupa.",
+  "cta": "Simpan video ini.",
+  "hashtag": [
+    "#KreatorAI",
+    "#FreshGraduate",
+    "#DuniaKerja",
+    "#TipsKarier",
+    "#KecerdasanBuatan"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Laporan CNBC Indonesia tentang AI yang mulai mengusur pekerja junior."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Gantikan Fresh Graduate?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Fresh graduate makin susah kerja karena digantiin AI?",
+        "layout": "kinetic_title",
+        "judul_layar": "Fresh Graduate Susah Kerja?",
+        "subjudul": "Digantiin AI?",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert-triangle"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "problem",
+        "narasi": "Bukan cuma soal skill, kamu sekarang harus balapan sama robot yang gak pake minta cuti.",
+        "layout": "comparison",
+        "judul_layar": "Saingan Sama Robot",
+        "subjudul": "Tanpa cuti, kerja 24 jam",
+        "kata_kunci": [
+          {
+            "kata": "robot",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "explanation",
+        "narasi": "Tugas entry-level sekarang selesai dalam hitungan detik lewat AI korporat.",
+        "layout": "steps",
+        "judul_layar": "Tugas Selesai Detik",
+        "subjudul": "Hitungan detik",
+        "kata_kunci": [
+          {
+            "kata": "detik",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "clock"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Entry-level",
+          "Otomatis",
+          "Instan"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solution",
+        "narasi": "Makanya, jangan jadi buruh ketik yang gampang diganti. Tapi jadilah pengendali AI-nya.",
+        "layout": "card",
+        "judul_layar": "Jadi Pengendali AI",
+        "subjudul": "Jangan jadi buruh ketik",
+        "kata_kunci": [
+          {
+            "kata": "pengendali",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check-circle"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Biar gak ketinggalan",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

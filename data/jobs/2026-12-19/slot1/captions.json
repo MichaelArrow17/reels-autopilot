@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Fresh graduate makin susah kerja karena digantiin AI?",
+      "isi": "Tugas entry-level sekarang bisa selesai dalam hitungan detik lewat AI korporat. Daripada jadi buruh ketik yang gampang diganti, saatnya jadi pengendali AI.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Menurutmu, skill apa yang paling harus dipelajari fresh graduate sekarang?",
+      "hashtag": [
+        "#FreshGraduate",
+        "#PencariKerja",
+        "#KecerdasanBuatan",
+        "#KarierImpian",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Benarkah fresh graduate harus balapan sama robot?",
+      "isi": "Kamu sekarang harus bersaing dengan sistem yang tidak pakai minta cuti. Tugas-tugas dasar di kantor sudah bisa dikerjakan instan oleh AI korporat.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apa kamu sudah mulai belajar menggunakan AI untuk pekerjaanmu?",
+      "hashtag": [
+        "#DuniaKerja",
+        "#TipsKarier",
+        "#KecerdasanBuatan",
+        "#PengembanganDiri",
+        "#FutureOfWork"
+      ]
+    },
+    {
+      "baris1": "Kenapa fresh graduate makin susah dapat kerja?",
+      "isi": "Penyebabnya bukan cuma soal skill, tapi karena tugas entry-level sudah selesai dalam hitungan detik. Jangan mau jadi yang gampang diganti, jadilah pengendalinya.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Pernah merasa posisimu terancam oleh teknologi baru ini?",
+      "hashtag": [
+        "#PencariKerja",
+        "#FreshGraduate",
+        "#TipsKarier",
+        "#Teknologi",
+        "#CareerTips"
+      ]
+    }
+  ],
+  "cover": "Fresh Graduate Susah Dapat Kerja?",
+  "komentar_pin": "Tulis jawabanmu di komentar dan jangan lupa simpan videonya!",
+  "llm_provider": "gemini"
+}

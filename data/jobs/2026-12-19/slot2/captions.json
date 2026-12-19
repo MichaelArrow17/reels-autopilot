@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "AI makin jarang halusinasi, masih percaya?",
+      "isi": "Google baru saja menurunkan tingkat halusinasi Gemini Notebook sampai 93 persen, membuat jawabannya semakin akurat.",
+      "cta": "Simpan video ini biar gak lupa.",
+      "pertanyaan": "Apakah kamu sudah merasakan perbedaan akurasi AI ini dalam pekerjaanmu?",
+      "hashtag": [
+        "#ArtificialIntelligence",
+        "#GeminiAI",
+        "#PenulisAI",
+        "#KreatorAI",
+        "#TeknologiTerbaru"
+      ]
+    },
+    {
+      "baris1": "Benarkah AI sekarang sudah jarang ngasal jawab?",
+      "isi": "Tingkat halusinasi Gemini Notebook kini berhasil diturunkan Google hingga 93 persen dan makin jarang ngarang bebas.",
+      "cta": "Simpan video ini biar gak lupa.",
+      "pertanyaan": "Seberapa sering kamu masih menemukan AI memberikan jawaban yang keliru?",
+      "hashtag": [
+        "#AIUpdate",
+        "#GoogleGemini",
+        "#AIWriting",
+        "#ContentCreatorID",
+        "#TipsAI"
+      ]
+    },
+    {
+      "baris1": "Masih berani percaya sama AI yang suka ngasal jawab?",
+      "isi": "Google telah memangkas tingkat halusinasi Gemini Notebook hingga 93 persen, sehingga jawaban yang diberikan jauh lebih akurat.",
+      "cta": "Simpan video ini biar gak lupa.",
+      "pertanyaan": "Menurutmu, perlukah kita tetap melakukan verifikasi ulang setelah peningkatan ini?",
+      "hashtag": [
+        "#PintarAI",
+        "#GeminiNotebook",
+        "#PenulisIndonesia",
+        "#EdukasiAI",
+        "#FutureTech"
+      ]
+    }
+  ],
+  "cover": "AI Makin Jarang Halusinasi",
+  "komentar_pin": "Gimana menurutmu soal update Gemini Notebook ini? Tulis pendapatmu di bawah ya!",
+  "llm_provider": "gemini"
+}

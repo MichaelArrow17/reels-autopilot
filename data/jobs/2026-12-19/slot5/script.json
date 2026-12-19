@@ -1,0 +1,223 @@
+{
+  "judul": "Meta Musnahkan Jutaan Buku demi AI?",
+  "hook": "Meta mau musnahkan jutaan buku demi melatih AI? Kok bisa?",
+  "angle": "Sisi gelap di balik rakus data perusahaan AI besar yang bikin para penulis dan kreator ketar-ketir.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Meta mau musnahkan jutaan buku demi melatih AI? Kok bisa? Kamu pasti mikir, gimana caranya buku fisik jadi bahan bakar kecerdasan buatan. Raksasa teknologi butuh data masif untuk melatih model mereka agar makin pintar. Masalahnya, hak cipta penulis jadi taruhan besar di sini. Kalau karya kamu dipakai tanpa izin, gimana nasib masa depan kreator? Simpan video ini sebelum terlewat!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Meta mau musnahkan jutaan buku demi melatih AI? Kok bisa?",
+      "teks_layar": "Jutaan Buku Dimusnahkan Demi AI?",
+      "pose": "shrug",
+      "keyword": "Meta",
+      "latar": "studio gelap minimalis",
+      "image_query": "stickman confused with stack of books"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu pasti mikir, gimana caranya buku fisik jadi bahan bakar kecerdasan buatan.",
+      "teks_layar": "Buku Jadi Bahan Bakar AI",
+      "pose": "think",
+      "keyword": "kecerdasan buatan",
+      "latar": "studio gelap minimalis",
+      "image_query": "robot reading books"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Raksasa teknologi butuh data masif untuk melatih model mereka agar makin pintar.",
+      "teks_layar": "Data Masif Untuk AI",
+      "pose": "typing",
+      "keyword": "data",
+      "latar": "studio gelap minimalis",
+      "image_query": "servers and books"
+    },
+    {
+      "id": 4,
+      "nama": "dilema",
+      "narasi": "Masalahnya, hak cipta penulis jadi taruhan besar di sini. Kalau karya kamu dipakai tanpa izin, gimana nasib masa depan kreator?",
+      "teks_layar": "Hak Cipta Penulis Terancam",
+      "pose": "point",
+      "keyword": "hak cipta",
+      "latar": "studio gelap minimalis",
+      "image_query": "sad stickman writer"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum terlewat!",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio gelap minimalis",
+      "image_query": "stickman saving video"
+    }
+  ],
+  "caption": "Meta dikabarkan mau pakai jutaan buku buat latihan AI. Penulis dan kreator langsung ketar-ketir mikirin hak cipta. Menurut kamu gimana? Simpan video ini sebelum terlewat!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#Meta",
+    "#KecerdasanBuatan",
+    "#HakCipta",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Berita rencana Meta terkait pemanfaatan buku untuk pelatihan AI."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Meta Musnahkan Jutaan Buku Demi AI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Meta mau musnahkan jutaan buku demi melatih AI? Kok bisa?",
+        "layout": "kinetic_title",
+        "judul_layar": "Meta Musnahkan Buku?",
+        "subjudul": "Demi melatih AI",
+        "kata_kunci": [
+          {
+            "kata": "Meta",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "book",
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu pasti mikir, gimana caranya buku fisik jadi bahan bakar kecerdasan buatan.",
+        "layout": "card",
+        "judul_layar": "Bahan Bakar AI",
+        "subjudul": "Buku fisik dibaca sistem",
+        "kata_kunci": [
+          {
+            "kata": "kecerdasan buatan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Raksasa teknologi butuh data masif untuk melatih model mereka agar makin pintar.",
+        "layout": "bullets",
+        "judul_layar": "Butuh Data Masif",
+        "subjudul": "Agar AI makin pintar",
+        "kata_kunci": [
+          {
+            "kata": "data",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "database"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dilema",
+        "narasi": "Masalahnya, hak cipta penulis jadi taruhan besar di sini. Kalau karya kamu dipakai tanpa izin, gimana nasib masa depan kreator?",
+        "layout": "comparison",
+        "judul_layar": "Dilema Kreator",
+        "subjudul": "Karya tanpa izin",
+        "kata_kunci": [
+          {
+            "kata": "hak cipta",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "shield-alert"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum terlewat!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Jangan sampai lupa",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau tahu cara mulai bisnis pakai AI yang efektif?",
+      "isi": "Pahami dasar teknologi AI dan bagaimana sistem otomatisasi bekerja untuk efisiensi operasional bisnis.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apa tantangan terbesar kamu saat mulai menggunakan teknologi AI untuk bisnis?",
+      "hashtag": [
+        "#BisnisAI",
+        "#KecerdasanBuatan",
+        "#AIuntukBisnis",
+        "#Automation",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Mulai Bisnis Pakai AI",
+  "komentar_pin": "Yuk, share pendapatmu di kolom komentar dan diskusikan di sini!",
+  "llm_provider": "gemini"
+}
