@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "HP kamu sekarang bisa ngeliat apa yang kamu liat!",
+      "isi": "Cukup arahkan kamera ke meja yang berantakan, dan ChatGPT langsung memberikan komentar serta solusi lewat suara real-time. Rasanya seperti memiliki asisten pribadi di dunia nyata.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Udah coba fitur kamera ini di HP kamu belum?",
+      "hashtag": [
+        "#ChatGPTIndonesia",
+        "#KecerdasanBuatan",
+        "#TipsTeknologi",
+        "#AIUpdate",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Beneran, HP kamu sekarang bisa ngeliat apa yang kamu liat!",
+      "isi": "Arahkan saja kamera ke meja berantakan, lalu ChatGPT akan langsung memberikan komentar dan solusi lewat suara real-time.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Menurut kamu, fitur asisten suara real-time ini paling berguna buat apa?",
+      "hashtag": [
+        "#AIKeren",
+        "#OpenAIIndonesia",
+        "#TeknologiTerbaru",
+        "#InovasiAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Gak percaya kalau HP kamu sekarang bisa ngeliat apa yang kamu liat?",
+      "isi": "Coba arahin kamera ke meja yang berantakan, dan ChatGPT langsung ngasih komentar serta solusi lewat suara real-time.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Fitur AI mana lagi yang paling bikin kamu penasaran?",
+      "hashtag": [
+        "#TipsHP",
+        "#TeknologiMasaDepan",
+        "#BeritaAI",
+        "#AIAssistant",
+        "#FutureTech"
+      ]
+    }
+  ],
+  "cover": "ChatGPT Bisa Melihat Lewat Kamera",
+  "komentar_pin": "Udah pada cobain fitur suara real-time dari ChatGPT ini belum? Tulis pengalaman kamu di bawah ya!",
+  "llm_provider": "gemini"
+}

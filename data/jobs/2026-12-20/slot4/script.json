@@ -1,0 +1,209 @@
+{
+  "judul": "AI Ungkap Rahasia Tandukan Zidane",
+  "hook": "Misteri tandukan legendaris Zidane akhirnya dipecahkan sama AI!",
+  "angle": "Teknologi pembaca gerak bibir berbasis AI akhirnya bongkar obrolan asli yang bikin Zidane ngamuk di Piala Dunia.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Misteri tandukan legendaris Zidane akhirnya dipecahkan sama AI! Kamu pasti penasaran kan apa sebenarnya yang diucapin Materazzi? Rekaman lama Piala Dunia itu dibedah pakai teknologi pembaca gerak bibir otomatis. Hasilnya, AI nunjukin kalau hinaan itu beneran nyerang keluarganya. Makanya dia langsung ngamuk di lapangan hijau. Canggih banget kan teknologi sekarang. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Misteri tandukan legendaris Zidane akhirnya dipecahkan sama AI!",
+      "teks_layar": "Misteri Tandukan Zidane!",
+      "pose": "idle",
+      "keyword": "AI",
+      "latar": "Studio Minimalis",
+      "image_query": "stickman confused looking at soccer screen"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Kamu pasti penasaran kan apa sebenarnya yang diucapin Materazzi?",
+      "teks_layar": "Apa yang diucapin?",
+      "pose": "think",
+      "keyword": "Materazzi",
+      "latar": "Studio Minimalis",
+      "image_query": "stickman thinking query"
+    },
+    {
+      "id": 3,
+      "nama": "proses",
+      "narasi": "Rekaman lama Piala Dunia itu dibedah pakai teknologi pembaca gerak bibir otomatis.",
+      "teks_layar": "Bedah Gerak Bibir",
+      "pose": "typing",
+      "keyword": "teknologi",
+      "latar": "Studio Minimalis",
+      "image_query": "stickman typing computer AI analysis"
+    },
+    {
+      "id": 4,
+      "nama": "hasil",
+      "narasi": "Hasilnya, AI nunjukin kalau hinaan itu beneran nyerang keluarganya. Makanya dia langsung ngamuk di lapangan hijau.",
+      "teks_layar": "Hinaan Keluarga",
+      "pose": "point",
+      "keyword": "keluarganya",
+      "latar": "Studio Minimalis",
+      "image_query": "stickman pointing at result screen"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Canggih banget kan teknologi sekarang. Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "Studio Minimalis",
+      "image_query": "stickman cheering follow"
+    }
+  ],
+  "caption": "Ternyata begini rahasia di balik tandukan paling ikonik dalam sejarah sepak bola yang dibongkar pakai kecerdasan buatan.",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#Zidane",
+    "#Materazzi",
+    "#TeknologiAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Klaim penggunaan AI dalam analisis video lama Zidane"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Rahasia Tandukan Zidane Dibongkar AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Misteri tandukan legendaris Zidane akhirnya dipecahkan sama AI!",
+        "layout": "kinetic_title",
+        "judul_layar": "Misteri Tandukan Zidane",
+        "subjudul": "Dipecahkan AI",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "search"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Kamu pasti penasaran kan apa sebenarnya yang diucapin Materazzi?",
+        "layout": "card",
+        "judul_layar": "Kata Materazzi?",
+        "subjudul": "Teknologi Pembaca Bibir",
+        "kata_kunci": [
+          {
+            "kata": "Materazzi",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "proses",
+        "narasi": "Rekaman lama Piala Dunia itu dibedah pakai teknologi pembaca gerak bibir otomatis.",
+        "layout": "steps",
+        "judul_layar": "Analisis Video Lama",
+        "subjudul": "Otomatis",
+        "kata_kunci": [
+          {
+            "kata": "teknologi",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "settings"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Rekaman lama",
+          "Pembaca gerak bibir"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "hasil",
+        "narasi": "Hasilnya, AI nunjukin kalau hinaan itu beneran nyerang keluarganya. Makanya dia langsung ngamuk di lapangan hijau.",
+        "layout": "hero_number",
+        "judul_layar": "Hasil Analisis",
+        "subjudul": "Menyerang Keluarga",
+        "kata_kunci": [
+          {
+            "kata": "keluarganya",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Canggih banget kan teknologi sekarang. Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Canggih Banget",
+        "subjudul": "Follow buat part 2",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

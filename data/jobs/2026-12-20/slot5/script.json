@@ -1,0 +1,200 @@
+{
+  "judul": "Kecerdasan Buatan di Genggaman: Kita yang Memakainya, atau Justru Dipakai?",
+  "hook": "Hati-hati, sadar nggak kalau kamu sekarang lagi disetir sama AI?",
+  "angle": "Refleksi santai buat pengguna awam di Indonesia yang sering nggak sadar kalau algoritma AI sudah ngatur apa yang mereka tonton dan pikirkan.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Hati-hati, sadar nggak kalau kamu sekarang lagi disetir sama AI? Jarinya asyik scroll layar, tapi tau nggak siapa yang sebenarnya lagi pegang kendali? Setiap klik dan detik tontonanmu direkam buat baca isi kepala. Lama-lama, kamu cuma ngikutin selera yang udah disiapin mesin. Jangan mau jadi penonton doang di HP sendiri. Mulai sekarang, kamu yang harus jadi bos buat teknologi.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Hati-hati, sadar nggak kalau kamu sekarang lagi disetir sama AI?",
+      "teks_layar": "Disetir AI?",
+      "pose": "shrug",
+      "keyword": "AI",
+      "latar": "minimalis",
+      "image_query": "stickman surprised looking at phone"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Jarinya asyik scroll layar, tapi tau nggak siapa yang sebenarnya lagi pegang kendali?",
+      "teks_layar": "Asyik Scroll",
+      "pose": "typing",
+      "keyword": "scroll",
+      "latar": "minimalis",
+      "image_query": "stickman scrolling phone happily"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Setiap klik dan detik tontonanmu direkam buat baca isi kepala.",
+      "teks_layar": "Direkam",
+      "pose": "think",
+      "keyword": "direkam",
+      "latar": "minimalis",
+      "image_query": "stickman thinking with data around"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Lama-lama, kamu cuma ngikutin selera yang udah disiapin mesin.",
+      "teks_layar": "Diatur Mesin",
+      "pose": "walk",
+      "keyword": "mesin",
+      "latar": "minimalis",
+      "image_query": "stickman following a path"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Jangan mau jadi penonton doang di HP sendiri. Mulai sekarang, kamu yang harus jadi bos buat teknologi.",
+      "teks_layar": "Jadi Bos!",
+      "pose": "cheer",
+      "keyword": "bos",
+      "latar": "minimalis",
+      "image_query": "stickman celebrating confident"
+    }
+  ],
+  "caption": "Pernah merasa setir hidupmu diatur sama algoritma HP? Coba yuk lebih sadar waktu pakai teknologi. Simpan video ini kalau kamu setuju!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#KecerdasanBuatan",
+    "#Teknologi",
+    "#EdukasiAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Opini umum terkait penggunaan algoritma personalisasi AI"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Kamu Disetir AI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Hati-hati, sadar nggak kalau kamu sekarang lagi disetir sama AI?",
+        "layout": "kinetic_title",
+        "judul_layar": "Disetir AI?",
+        "subjudul": "Hati-hati, sadar nggak kalau kamu sekarang lagi disetir sama AI?",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Jarinya asyik scroll layar, tapi tau nggak siapa yang sebenarnya lagi pegang kendali?",
+        "layout": "bullets",
+        "judul_layar": "Asyik Scroll",
+        "subjudul": "Jarinya asyik scroll layar, tapi tau nggak siapa yang sebenarnya lagi pegang kendali?",
+        "kata_kunci": [
+          {
+            "kata": "scroll",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Setiap klik dan detik tontonanmu direkam buat baca isi kepala.",
+        "layout": "bullets",
+        "judul_layar": "Direkam",
+        "subjudul": "Setiap klik dan detik tontonanmu direkam buat baca isi kepala.",
+        "kata_kunci": [
+          {
+            "kata": "direkam",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Lama-lama, kamu cuma ngikutin selera yang udah disiapin mesin.",
+        "layout": "bullets",
+        "judul_layar": "Diatur Mesin",
+        "subjudul": "Lama-lama, kamu cuma ngikutin selera yang udah disiapin mesin.",
+        "kata_kunci": [
+          {
+            "kata": "mesin",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Jangan mau jadi penonton doang di HP sendiri. Mulai sekarang, kamu yang harus jadi bos buat teknologi.",
+        "layout": "cta",
+        "judul_layar": "Jadi Bos!",
+        "subjudul": "Jangan mau jadi penonton doang di HP sendiri. Mulai sekarang, kamu yang harus jadi bos bua",
+        "kata_kunci": [
+          {
+            "kata": "bos",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

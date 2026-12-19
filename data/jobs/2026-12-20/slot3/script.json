@@ -1,0 +1,214 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "MANUSIA",
+    "label_kanan": "AI",
+    "judul": "Lebih Nyaman Curhat ke ChatGPT daripada Manusia, Kok Bisa?",
+    "hook": "Kenapa sekarang orang lebih milih curhat ke AI dibanding temen sendiri?",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "menyerah"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berjuang"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Curhat dong...",
+        "gelembung_b": "Silakan cerita.",
+        "efek": [],
+        "sfx": [
+          "tap"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "struggle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "idle",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Takut dijudge nih...",
+        "gelembung_b": "Aman, bebas diomongin.",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "sigh"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 8.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "look",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Kok lebih nyaman ya?",
+        "gelembung_b": "Selalu siap 24 jam.",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "ding"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 12.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "stand",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Tapi beneran ngerti?",
+        "gelembung_b": "Paham emosimu.",
+        "efek": [],
+        "sfx": [],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 16.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Tempat sampah emosi...",
+        "gelembung_b": "Solusi instan!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "AI Jadi Tempat Curhat Utama"
+      },
+      {
+        "t": 20.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "wave",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Lebih tenang.",
+        "gelembung_b": "Kapanpun butuh.",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "bell"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 16.0,
+      "jenis": "puncak",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "AI sampai di ujung. MANUSIA tetap di tempat."
+  },
+  "judul": "Lebih Nyaman Curhat ke ChatGPT daripada Manusia, Kok Bisa?",
+  "hook": "Kenapa sekarang orang lebih milih curhat ke AI dibanding temen sendiri?",
+  "angle": "Fenomena masyarakat modern yang merasa AI lebih aman diajak cerita karena nggak punya unsur menghakimi.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Kenapa sekarang orang lebih milih curhat ke AI dibanding temen sendiri?\n\nAI sampai di ujung. MANUSIA tetap di tempat.\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tren peningkatan interaksi emosional pengguna dengan chatbot"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "AI sampai di ujung. MANUSIA tetap di tempat."
+}

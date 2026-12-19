@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Sadar nggak kalau kamu sekarang lagi disetir sama AI?",
+      "isi": "Setiap klik dan detik tontonanmu direkam untuk membaca isi kepala. Lama-lama, kamu cuma ngikutin selera yang udah disiapin mesin.",
+      "cta": "Simpan video ini supaya ingat.",
+      "pertanyaan": "Menurutmu, kita sudah jadi bos untuk teknologi atau malah sebaliknya?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#LiterasiDigital",
+        "#Teknologi",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Tau nggak siapa yang sebenarnya lagi pegang kendali di HP-mu?",
+      "isi": "Jarinya asyik scroll layar, padahal setiap klik dan detik tontonan direkam. Jangan mau cuma jadi penonton doang di HP sendiri.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Pernah merasa bosan tapi malah terus scroll layar?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#DuniaDigital",
+        "#AIIndonesia",
+        "#TechTalk"
+      ]
+    },
+    {
+      "baris1": "Jangan mau jadi penonton doang di HP sendiri!",
+      "isi": "Setiap klik dan detik tontonanmu direkam buat baca isi kepala. Saatnya mulai sekarang kamu yang harus jadi bos buat teknologi.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Bagaimana cara kalian membatasi waktu layar setiap hari?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#KesehatanMental",
+        "#KreatorAI",
+        "#FutureTech"
+      ]
+    }
+  ],
+  "cover": "Kamu yang dipakai AI?",
+  "komentar_pin": "Mulai sekarang, kita yang harus jadi bos buat teknologi. Tulis pendapatmu di bawah ya!",
+  "llm_provider": "gemini"
+}

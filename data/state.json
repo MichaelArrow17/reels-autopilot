@@ -1049,6 +1049,36 @@
       "tanggal": "2026-12-19",
       "angle": "Sisi gelap di balik rakus data perusahaan AI besar yang bikin para penulis dan kreator ketar-ketir.",
       "slot": 5
+    },
+    {
+      "judul": "ChatGPT Kini Bisa Melihat Lewat Kamera HP",
+      "tanggal": "2026-12-20",
+      "angle": "AI bukan cuma bisa diajak ngobrol teks, tapi sekarang saksi mata langsung apa yang ada di depan kamera HP kita.",
+      "slot": 1
+    },
+    {
+      "judul": "Google Rilis Gemini Helium, Coding Diklaim 2 Kali Lebih Cepat",
+      "tanggal": "2026-12-20",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 2
+    },
+    {
+      "judul": "Lebih Nyaman Curhat ke ChatGPT daripada Manusia, Kok Bisa?",
+      "tanggal": "2026-12-20",
+      "angle": "Fenomena masyarakat modern yang merasa AI lebih aman diajak cerita karena nggak punya unsur menghakimi.",
+      "slot": 3
+    },
+    {
+      "judul": "AI Ungkap Rahasia Tandukan Zidane",
+      "tanggal": "2026-12-20",
+      "angle": "Teknologi pembaca gerak bibir berbasis AI akhirnya bongkar obrolan asli yang bikin Zidane ngamuk di Piala Dunia.",
+      "slot": 4
+    },
+    {
+      "judul": "Kecerdasan Buatan di Genggaman: Kita yang Memakainya, atau Justru Dipakai?",
+      "tanggal": "2026-12-20",
+      "angle": "Refleksi santai buat pengguna awam di Indonesia yang sering nggak sadar kalau algoritma AI sudah ngatur apa yang mereka tonton dan pikirkan.",
+      "slot": 5
     }
   ],
   "days": {
@@ -27765,7 +27795,7 @@
           "id": "2026-12-20-s1-8bd789",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "ChatGPT Kini Bisa Melihat Lewat Kamera HP: OpenAI Rilis Fitur Video Langsung",
+          "judul": "ChatGPT Kini Bisa Melihat Lewat Kamera HP",
           "hook": "HP kamu sekarang bisa ngeliat apa yang kamu liat!",
           "topic": {
             "rank": 1,
@@ -27797,8 +27827,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-20T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-20T06:01:33+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot1/script.json",
+          "caption": "HP kamu sekarang bisa ngeliat apa yang kamu liat!\nCukup arahkan kamera ke meja yang berantakan, dan ChatGPT langsung memberikan komentar serta solusi lewat suara real-time. Rasanya seperti memiliki asisten pribadi di dunia nyata.\nFollow untuk part berikutnya.\nUdah coba fitur kamera ini di HP kamu belum?\n#ChatGPTIndonesia #KecerdasanBuatan #TipsTeknologi #AIUpdate #TechTrends",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 21.3,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-20-s2-14ec99",
@@ -27836,8 +27880,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-20T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-20T06:01:33+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 74)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot2/script.json",
+          "caption": "Kenapa banyak profil terkenal terdengar lancar tapi sumbernya kosong?\nBanyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Kalau ada tanggal, gelar, atau jumlah, pastikan tanyakan dulu asal angkanya.\nSimpan video ini\nPernah nggak kamu hampir percaya berita tanpa sumber resmi?\n#literasidigital #ceks fakta #aieducation #faktasunik #digitalliteracy",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-20-s3-5a6343",
@@ -27874,14 +27934,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-20T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-20T06:01:33+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot3/script.json",
+          "caption": "Lebih Nyaman Curhat ke ChatGPT daripada Manusia, Kok Bisa?\nManusia sering merasa lelah mendengarkan, sementara AI siap 24 jam tanpa menghakimi atau membocorkan rahasia kita.\nKomentar jawaban kamu.\nKamu tim curhat ke manusia atau AI?\n#curhat #aiindonesia #psikologi #chatgpt #mentalhealth",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-20-s4-dc94e6",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "Kecerdasan Buatan Ungkap Rahasia Tandukan Zidane: Apa yang Dikatakan Materazzi?",
+          "judul": "AI Ungkap Rahasia Tandukan Zidane",
           "hook": "Misteri tandukan legendaris Zidane akhirnya dipecahkan sama AI!",
           "topic": {
             "rank": 4,
@@ -27912,8 +27987,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-20T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-20T06:01:33+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot4/script.json",
+          "caption": "AI akhirnya pecahkan misteri tandukan legendaris Zidane?\nRekaman lama Piala Dunia dibedah pakai teknologi pembaca gerak bibir otomatis. Hasilnya, AI membuktikan kalau hinaan Materazzi beneran menyerang keluarga Zidane.\nFollow untuk part berikutnya\nMenurutmu, apakah reaksi Zidane sudah tepat saat itu?\n#ZinedineZidane #PialaDunia #KecerdasanBuatan #footballhistory #TeknologiAI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 27.192,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-20-s5-02f49d",
@@ -27950,8 +28039,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-20T06:01:33+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-20T06:01:33+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-20/slot5/script.json",
+          "caption": "Sadar nggak kalau kamu sekarang lagi disetir sama AI?\nSetiap klik dan detik tontonanmu direkam untuk membaca isi kepala. Lama-lama, kamu cuma ngikutin selera yang udah disiapin mesin.\nSimpan video ini supaya ingat.\nMenurutmu, kita sudah jadi bos untuk teknologi atau malah sebaliknya?\n#KecerdasanBuatan #LiterasiDigital #Teknologi #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 25.824,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-20T06:01:33+08:00",
@@ -27965,41 +28068,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-04",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Sebar Foto Buaya Palsu Buatan AI, Pria Dipenjara di Singapura",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": 3,
-      "style": "kolase",
-      "judul": "AI Mengubah Cara Konsumen Indonesia Mencari Produk",
-      "reason": "keragaman batch (dari penjelas, yakin 68)"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "Fitur Baru",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-12-04",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "AI Buka Peluang Kerja Baru",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-05",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "ChatGPT Bisa Kerja Sendiri!",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-05",
       "slot": 2,
@@ -28523,6 +28591,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Meta Musnahkan Jutaan Buku demi AI?",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "ChatGPT Kini Bisa Melihat Lewat Kamera HP",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Google Rilis Gemini Helium, Coding Diklaim 2 Kali Lebih Cepat",
+      "reason": "keragaman batch (dari penjelas, yakin 74)"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Lebih Nyaman Curhat ke ChatGPT daripada Manusia, Kok Bisa?",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "AI Ungkap Rahasia Tandukan Zidane",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Kecerdasan Buatan di Genggaman: Kita yang Memakainya, atau Justru Dipakai?",
       "reason": "topik info"
     }
   ]

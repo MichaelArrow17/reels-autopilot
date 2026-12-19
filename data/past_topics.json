@@ -1048,5 +1048,35 @@
     "tanggal": "2026-12-19",
     "angle": "Sisi gelap di balik rakus data perusahaan AI besar yang bikin para penulis dan kreator ketar-ketir.",
     "slot": 5
+  },
+  {
+    "judul": "ChatGPT Kini Bisa Melihat Lewat Kamera HP",
+    "tanggal": "2026-12-20",
+    "angle": "AI bukan cuma bisa diajak ngobrol teks, tapi sekarang saksi mata langsung apa yang ada di depan kamera HP kita.",
+    "slot": 1
+  },
+  {
+    "judul": "Google Rilis Gemini Helium, Coding Diklaim 2 Kali Lebih Cepat",
+    "tanggal": "2026-12-20",
+    "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+    "slot": 2
+  },
+  {
+    "judul": "Lebih Nyaman Curhat ke ChatGPT daripada Manusia, Kok Bisa?",
+    "tanggal": "2026-12-20",
+    "angle": "Fenomena masyarakat modern yang merasa AI lebih aman diajak cerita karena nggak punya unsur menghakimi.",
+    "slot": 3
+  },
+  {
+    "judul": "AI Ungkap Rahasia Tandukan Zidane",
+    "tanggal": "2026-12-20",
+    "angle": "Teknologi pembaca gerak bibir berbasis AI akhirnya bongkar obrolan asli yang bikin Zidane ngamuk di Piala Dunia.",
+    "slot": 4
+  },
+  {
+    "judul": "Kecerdasan Buatan di Genggaman: Kita yang Memakainya, atau Justru Dipakai?",
+    "tanggal": "2026-12-20",
+    "angle": "Refleksi santai buat pengguna awam di Indonesia yang sering nggak sadar kalau algoritma AI sudah ngatur apa yang mereka tonton dan pikirkan.",
+    "slot": 5
   }
 ]
