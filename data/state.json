@@ -28059,6 +28059,570 @@
       ],
       "scouted_at": "2026-12-20T06:01:33+08:00",
       "notified": false
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "ChatGPT Resmi Hadir di Apple Watch, Bisa Dipakai Tanpa Bawa iPhone",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 86.5,
+          "hook": "ChatGPT sekarang ada di pergelangan tanganmu, tanpa perlu HP!",
+          "angle": "Anak gadget Indonesia pasti penasaran gimana rasanya ngobrol sama AI langsung dari jam tangan saat di jalan.",
+          "beats": [
+            "Ilustrasi stickman pamer jam tangan pintar di tengah jalan raya yang macet.",
+            "Klarifikasi fitur baru: ChatGPT kini bisa diakses langsung di Apple Watch tanpa repot buka iPhone.",
+            "Payoff: Bakal jadi mata-mata masa depan atau malah bikin boros baterai jam?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Apakah benar ChatGPT rilis resmi di Apple Watch tanpa koneksi iPhone pada Desember 2026?"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Bill Gates Sebut AI Bakal Guncang Dunia Kerja selama 20 Tahun",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 88.5,
+          "hook": "Bill Gates jujur soal nasib kerjaan kita 20 tahun ke depan!",
+          "angle": "Pekerja kantoran di Indonesia harus tahu sektor apa saja yang paling rawan digantikan AI dalam dua dekade ini.",
+          "beats": [
+            "Stickman kerja di depan laptop sambil keringetan mikirin deadline.",
+            "Prediksi Bill Gates bahwa disrupsi AI di dunia kerja bakal butuh waktu hingga 20 tahun ke depan.",
+            "Payoff: Persiapan skill apa yang wajib dikuasai dari sekarang biar gak kelindes zaman."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kutipan atau laporan asli pernyataan Bill Gates mengenai durasi guncangan AI di dunia kerja."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Keluarga Gunakan Avatar AI untuk Menggantikan Putra yang Meninggal",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 10,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 7
+          },
+          "skor_total": 82.0,
+          "hook": "Bikin AI dari orang yang sudah tiada, teknologi atau justru horor?",
+          "angle": "Fenomena emosional di mana teknologi AI dipakai untuk menciptakan replika digital orang terkasih yang telah meninggal.",
+          "beats": [
+            "Stickman sedih melihat layar HP yang menampilkan animasi bergerak.",
+            "Kasus nyata keluarga yang membuat avatar AI untuk mengobati rasa rindu.",
+            "Payoff: Batas etika antara mengenang dengan menolak kenyataan."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Berita utama mengenai keluarga yang menggunakan avatar AI untuk menggantikan kerabat."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Riset Ungkap Celah Keamanan ChatGPT bagi Pengguna Remaja",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 72,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 9,
+            "safety": 9
+          },
+          "skor_total": 83.0,
+          "hook": "Hati-hati, riset sebut ChatGPT punya celah berbahaya buat remaja!",
+          "angle": "Orang tua di Indonesia wajib tahu sisi gelap interaksi anak remaja dengan chatbot AI tanpa pengawasan.",
+          "beats": [
+            "Stickman anak muda asyik ngobrol sama robot di HP di kamar gelap.",
+            "Hasil riset terbaru tentang potensi celah keamanan dan manipulasi jawaban AI bagi anak di bawah umur.",
+            "Payoff: Pentingnya kontrol orang tua sebelum anak kecanduan 'teman' virtual."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Detail riset keamanan ChatGPT untuk pengguna remaja yang dipublikasikan baru-baru ini."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "faceless content monetization",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 93.0,
+          "hook": "Cara rahasia dapet cuan dari sosmed tanpa harus tunjuk muka!",
+          "angle": "Bongkar formula konten tanpa wajah (faceless) yang paling gampang dimonetisasi kreator Indonesia tahun ini.",
+          "beats": [
+            "Stickman pakai topeng tersenyum lebar di samping tumpukan koin emas.",
+            "Strategi produksi video otomatis pakai AI agar konsisten upload tiap hari.",
+            "Payoff: Mulai sekarang atau bakal ketinggalan tren kreator tanpa modal muka."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Tidak ada klaim angka spesifik pendapatan, fokus pada metode pembuatan konten."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt untuk membuat modul ajar deep learning",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content creation for beginners",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Hoaks di Era Kecerdasan Buatan: Ketika Warga Negara Digital Di uji Tanggung - Kompasiana.com",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Menkomdigi Sebut Hoaks Bisa Tersebar Hanya dalam Waktu 65 Detik",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "kylian mbappé",
+          "alasan": "Diluar niche AI/teknologi/kreator Po Chai (berita olahraga umum)."
+        },
+        {
+          "judul": "Demi Jaga Keunggulan Teknologi Amerika, Trump Tolak Regulasi AI Global",
+          "alasan": "Mengandung unsur politik internasional/kebijakan negara yang sensitif."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-21-s1-081b79",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "ChatGPT Resmi Hadir di Apple Watch, Bisa Dipakai Tanpa Bawa iPhone",
+          "hook": "ChatGPT sekarang ada di pergelangan tanganmu, tanpa perlu HP!",
+          "topic": {
+            "rank": 1,
+            "judul": "ChatGPT Resmi Hadir di Apple Watch, Bisa Dipakai Tanpa Bawa iPhone",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 86.5,
+            "hook": "ChatGPT sekarang ada di pergelangan tanganmu, tanpa perlu HP!",
+            "angle": "Anak gadget Indonesia pasti penasaran gimana rasanya ngobrol sama AI langsung dari jam tangan saat di jalan.",
+            "beats": [
+              "Ilustrasi stickman pamer jam tangan pintar di tengah jalan raya yang macet.",
+              "Klarifikasi fitur baru: ChatGPT kini bisa diakses langsung di Apple Watch tanpa repot buka iPhone.",
+              "Payoff: Bakal jadi mata-mata masa depan atau malah bikin boros baterai jam?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Apakah benar ChatGPT rilis resmi di Apple Watch tanpa koneksi iPhone pada Desember 2026?"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-21T06:02:18+08:00"
+        },
+        {
+          "id": "2026-12-21-s2-995695",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Bill Gates Sebut AI Bakal Guncang Dunia Kerja selama 20 Tahun",
+          "hook": "Bill Gates jujur soal nasib kerjaan kita 20 tahun ke depan!",
+          "topic": {
+            "rank": 2,
+            "judul": "Bill Gates Sebut AI Bakal Guncang Dunia Kerja selama 20 Tahun",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 88.5,
+            "hook": "Bill Gates jujur soal nasib kerjaan kita 20 tahun ke depan!",
+            "angle": "Pekerja kantoran di Indonesia harus tahu sektor apa saja yang paling rawan digantikan AI dalam dua dekade ini.",
+            "beats": [
+              "Stickman kerja di depan laptop sambil keringetan mikirin deadline.",
+              "Prediksi Bill Gates bahwa disrupsi AI di dunia kerja bakal butuh waktu hingga 20 tahun ke depan.",
+              "Payoff: Persiapan skill apa yang wajib dikuasai dari sekarang biar gak kelindes zaman."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kutipan atau laporan asli pernyataan Bill Gates mengenai durasi guncangan AI di dunia kerja."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-21T06:02:18+08:00"
+        },
+        {
+          "id": "2026-12-21-s3-c161af",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Keluarga Gunakan Avatar AI untuk Menggantikan Putra yang Meninggal",
+          "hook": "Bikin AI dari orang yang sudah tiada, teknologi atau justru horor?",
+          "topic": {
+            "rank": 3,
+            "judul": "Keluarga Gunakan Avatar AI untuk Menggantikan Putra yang Meninggal",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 10,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 7
+            },
+            "skor_total": 82.0,
+            "hook": "Bikin AI dari orang yang sudah tiada, teknologi atau justru horor?",
+            "angle": "Fenomena emosional di mana teknologi AI dipakai untuk menciptakan replika digital orang terkasih yang telah meninggal.",
+            "beats": [
+              "Stickman sedih melihat layar HP yang menampilkan animasi bergerak.",
+              "Kasus nyata keluarga yang membuat avatar AI untuk mengobati rasa rindu.",
+              "Payoff: Batas etika antara mengenang dengan menolak kenyataan."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Berita utama mengenai keluarga yang menggunakan avatar AI untuk menggantikan kerabat."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-21T06:02:18+08:00"
+        },
+        {
+          "id": "2026-12-21-s4-6dd903",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Riset Ungkap Celah Keamanan ChatGPT bagi Pengguna Remaja",
+          "hook": "Hati-hati, riset sebut ChatGPT punya celah berbahaya buat remaja!",
+          "topic": {
+            "rank": 4,
+            "judul": "Riset Ungkap Celah Keamanan ChatGPT bagi Pengguna Remaja",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 72,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 9,
+              "safety": 9
+            },
+            "skor_total": 83.0,
+            "hook": "Hati-hati, riset sebut ChatGPT punya celah berbahaya buat remaja!",
+            "angle": "Orang tua di Indonesia wajib tahu sisi gelap interaksi anak remaja dengan chatbot AI tanpa pengawasan.",
+            "beats": [
+              "Stickman anak muda asyik ngobrol sama robot di HP di kamar gelap.",
+              "Hasil riset terbaru tentang potensi celah keamanan dan manipulasi jawaban AI bagi anak di bawah umur.",
+              "Payoff: Pentingnya kontrol orang tua sebelum anak kecanduan 'teman' virtual."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Detail riset keamanan ChatGPT untuk pengguna remaja yang dipublikasikan baru-baru ini."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-21T06:02:18+08:00"
+        },
+        {
+          "id": "2026-12-21-s5-c4a1b1",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "faceless content monetization",
+          "hook": "Cara rahasia dapet cuan dari sosmed tanpa harus tunjuk muka!",
+          "topic": {
+            "rank": 5,
+            "judul": "faceless content monetization",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 93.0,
+            "hook": "Cara rahasia dapet cuan dari sosmed tanpa harus tunjuk muka!",
+            "angle": "Bongkar formula konten tanpa wajah (faceless) yang paling gampang dimonetisasi kreator Indonesia tahun ini.",
+            "beats": [
+              "Stickman pakai topeng tersenyum lebar di samping tumpukan koin emas.",
+              "Strategi produksi video otomatis pakai AI agar konsisten upload tiap hari.",
+              "Payoff: Mulai sekarang atau bakal ketinggalan tren kreator tanpa modal muka."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Tidak ada klaim angka spesifik pendapatan, fokus pada metode pembuatan konten."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-21T06:02:18+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-21T06:02:17+08:00",
+      "notified": false
     }
   },
   "telegram": {
