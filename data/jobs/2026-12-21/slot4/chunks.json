@@ -1,0 +1,397 @@
+[
+  {
+    "text": "Hati-hati, riset sebut ChatGPT",
+    "start": 0.0,
+    "end": 2.0722551731843573,
+    "words": [
+      {
+        "word": "Hati-hati,",
+        "start": 0.226875,
+        "duration": 0.5378223743016759
+      },
+      {
+        "word": "riset",
+        "start": 0.7646973743016758,
+        "duration": 0.7428443058659218
+      },
+      {
+        "word": "sebut",
+        "start": 1.5075416801675976,
+        "duration": 0.2958023058659216
+      },
+      {
+        "word": "ChatGPT",
+        "start": 1.8033439860335192,
+        "duration": 0.26891118715083806
+      }
+    ]
+  },
+  {
+    "text": "punya celah berbahaya buat",
+    "start": 2.0722551731843573,
+    "end": 3.4168111089385462,
+    "words": [
+      {
+        "word": "punya",
+        "start": 2.0722551731843573,
+        "duration": 0.2958023058659216
+      },
+      {
+        "word": "celah",
+        "start": 2.368057479050279,
+        "duration": 0.2958023058659216
+      },
+      {
+        "word": "berbahaya",
+        "start": 2.6638597849162005,
+        "duration": 0.5647134930167597
+      },
+      {
+        "word": "buat",
+        "start": 3.22857327793296,
+        "duration": 0.1882378310055861
+      }
+    ]
+  },
+  {
+    "text": "remaja! Kamu tahu kan",
+    "start": 3.4168111089385462,
+    "end": 5.572992976256983,
+    "words": [
+      {
+        "word": "remaja!",
+        "start": 3.4168111089385462,
+        "duration": 0.4033667807262571
+      },
+      {
+        "word": "Kamu",
+        "start": 3.8201778896648033,
+        "duration": 0.26891118715083806
+      },
+      {
+        "word": "tahu",
+        "start": 4.089089076815641,
+        "duration": 1.3225571871508386
+      },
+      {
+        "word": "kan",
+        "start": 5.41164626396648,
+        "duration": 0.161346712290503
+      }
+    ]
+  },
+  {
+    "text": "kalau anak muda sekarang",
+    "start": 5.572992976256983,
+    "end": 6.863766674581004,
+    "words": [
+      {
+        "word": "kalau",
+        "start": 5.572992976256983,
+        "duration": 0.29580230586592116
+      },
+      {
+        "word": "anak",
+        "start": 5.868795282122904,
+        "duration": 0.26891118715083806
+      },
+      {
+        "word": "muda",
+        "start": 6.137706469273742,
+        "duration": 0.26891118715083806
+      },
+      {
+        "word": "sekarang",
+        "start": 6.40661765642458,
+        "duration": 0.45714901815642417
+      }
+    ]
+  },
+  {
+    "text": "suka curhat sama robot?",
+    "start": 6.863766674581004,
+    "end": 8.020084779329608,
+    "words": [
+      {
+        "word": "suka",
+        "start": 6.863766674581004,
+        "duration": 0.26891118715083806
+      },
+      {
+        "word": "curhat",
+        "start": 7.1326778617318425,
+        "duration": 0.32269342458100514
+      },
+      {
+        "word": "sama",
+        "start": 7.455371286312848,
+        "duration": 0.26891118715083806
+      },
+      {
+        "word": "robot?",
+        "start": 7.724282473463686,
+        "duration": 0.29580230586592204
+      }
+    ]
+  },
+  {
+    "text": "Riset terbaru menemukan celah",
+    "start": 8.020084779329608,
+    "end": 10.80974378351955,
+    "words": [
+      {
+        "word": "Riset",
+        "start": 8.020084779329608,
+        "duration": 1.4988853058659224
+      },
+      {
+        "word": "terbaru",
+        "start": 9.51897008519553,
+        "duration": 0.4302578994413402
+      },
+      {
+        "word": "menemukan",
+        "start": 9.94922798463687,
+        "duration": 0.5647134930167592
+      },
+      {
+        "word": "celah",
+        "start": 10.51394147765363,
+        "duration": 0.29580230586592116
+      }
+    ]
+  },
+  {
+    "text": "keamanan yang bikin AI",
+    "start": 10.80974378351955,
+    "end": 11.885388532122903,
+    "words": [
+      {
+        "word": "keamanan",
+        "start": 10.80974378351955,
+        "duration": 0.45714901815642506
+      },
+      {
+        "word": "yang",
+        "start": 11.266892801675976,
+        "duration": 0.188237831005587
+      },
+      {
+        "word": "bikin",
+        "start": 11.455130632681563,
+        "duration": 0.29580230586592293
+      },
+      {
+        "word": "AI",
+        "start": 11.750932938547486,
+        "duration": 0.13445559357541725
+      }
+    ]
+  },
+  {
+    "text": "gampang memanipulasi jawaban untuk",
+    "start": 11.885388532122903,
+    "end": 13.76776684217877,
+    "words": [
+      {
+        "word": "gampang",
+        "start": 11.885388532122903,
+        "duration": 0.3495845432960891
+      },
+      {
+        "word": "memanipulasi",
+        "start": 12.234973075418992,
+        "duration": 0.8067335614525142
+      },
+      {
+        "word": "jawaban",
+        "start": 13.041706636871506,
+        "duration": 0.4302578994413402
+      },
+      {
+        "word": "untuk",
+        "start": 13.471964536312846,
+        "duration": 0.29580230586592293
+      }
+    ]
+  },
+  {
+    "text": "anak di bawah umur.",
+    "start": 13.76776684217877,
+    "end": 15.740972115921787,
+    "words": [
+      {
+        "word": "anak",
+        "start": 13.76776684217877,
+        "duration": 0.26891118715083806
+      },
+      {
+        "word": "di",
+        "start": 14.036678029329607,
+        "duration": 0.13445559357541725
+      },
+      {
+        "word": "bawah",
+        "start": 14.171133622905025,
+        "duration": 0.29580230586592293
+      },
+      {
+        "word": "umur.",
+        "start": 14.466935928770948,
+        "duration": 1.2740361871508394
+      }
+    ]
+  },
+  {
+    "text": "Kalau dibiarkan tanpa pengawasan,",
+    "start": 15.740972115921787,
+    "end": 17.824492476256978,
+    "words": [
+      {
+        "word": "Kalau",
+        "start": 15.740972115921787,
+        "duration": 0.2958023058659176
+      },
+      {
+        "word": "dibiarkan",
+        "start": 16.036774421787705,
+        "duration": 0.4840401368715135
+      },
+      {
+        "word": "tanpa",
+        "start": 16.520814558659218,
+        "duration": 0.2958023058659194
+      },
+      {
+        "word": "pengawasan,",
+        "start": 16.816616864525137,
+        "duration": 1.0078756117318406
+      }
+    ]
+  },
+  {
+    "text": "bahaya banget buat mental",
+    "start": 17.824492476256978,
+    "end": 19.061483937150832,
+    "words": [
+      {
+        "word": "bahaya",
+        "start": 17.824492476256978,
+        "duration": 0.40336678072625887
+      },
+      {
+        "word": "banget",
+        "start": 18.227859256983237,
+        "duration": 0.32269342458100425
+      },
+      {
+        "word": "buat",
+        "start": 18.55055268156424,
+        "duration": 0.188237831005587
+      },
+      {
+        "word": "mental",
+        "start": 18.738790512569828,
+        "duration": 0.32269342458100425
+      }
+    ]
+  },
+  {
+    "text": "mereka. Makanya, penting banget",
+    "start": 19.061483937150832,
+    "end": 22.062616585195528,
+    "words": [
+      {
+        "word": "mereka.",
+        "start": 19.061483937150832,
+        "duration": 1.4391797807262634
+      },
+      {
+        "word": "Makanya,",
+        "start": 20.500663717877096,
+        "duration": 0.43025789944133663
+      },
+      {
+        "word": "penting",
+        "start": 20.930921617318432,
+        "duration": 0.8090015432960911
+      },
+      {
+        "word": "banget",
+        "start": 21.739923160614524,
+        "duration": 0.32269342458100425
+      }
+    ]
+  },
+  {
+    "text": "jaga interaksi anak sama",
+    "start": 22.062616585195528,
+    "end": 23.434063639664807,
+    "words": [
+      {
+        "word": "jaga",
+        "start": 22.062616585195528,
+        "duration": 0.2689111871508416
+      },
+      {
+        "word": "interaksi",
+        "start": 22.33152777234637,
+        "duration": 0.564713493016761
+      },
+      {
+        "word": "anak",
+        "start": 22.89624126536313,
+        "duration": 0.2689111871508345
+      },
+      {
+        "word": "sama",
+        "start": 23.165152452513965,
+        "duration": 0.2689111871508416
+      }
+    ]
+  },
+  {
+    "text": "teman virtualnya.",
+    "start": 23.434063639664807,
+    "end": 25.34502620111732,
+    "words": [
+      {
+        "word": "teman",
+        "start": 23.434063639664807,
+        "duration": 0.2958023058659194
+      },
+      {
+        "word": "virtualnya.",
+        "start": 23.729865945530726,
+        "duration": 1.615160255586595
+      }
+    ]
+  },
+  {
+    "text": "Follow buat part dua.",
+    "start": 25.34502620111732,
+    "end": 26.205542,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 25.34502620111732,
+        "duration": 0.32269342458100425
+      },
+      {
+        "word": "buat",
+        "start": 25.667719625698325,
+        "duration": 0.188237831005587
+      },
+      {
+        "word": "part",
+        "start": 25.855957456703912,
+        "duration": 0.188237831005587
+      },
+      {
+        "word": "dua.",
+        "start": 26.0441952877095,
+        "duration": 0.16134671229050213
+      }
+    ]
+  }
+]

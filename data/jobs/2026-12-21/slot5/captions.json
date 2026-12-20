@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau dapet cuan dari sosmed tapi males nunjuk muka?",
+      "isi": "Kamu bisa pakai strategi konten tanpa wajah yang lagi viral menggunakan AI untuk bikin video otomatis setiap hari tanpa ribet syuting.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Siapa nih yang mau mulai bikin konten tanpa wajah hari ini?",
+      "hashtag": [
+        "#kontentanpawajah",
+        "#cuanmedsos",
+        "#aigeneration",
+        "#contentcreator",
+        "#tipsdigital"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya dapet cuan sosmed tanpa perlu nunjuk muka?",
+      "isi": "Cukup pakai AI untuk bikin video otomatis setiap hari tanpa perlu ribet syuting dan jaga konsistensi agar akunmu cepat berkembang.",
+      "cta": "Simpan",
+      "pertanyaan": "Apa kendala terbesar kamu saat mau mulai bikin konten?",
+      "hashtag": [
+        "#videotomatis",
+        "#kreatorai",
+        "#caracuan",
+        "#pasanganpemula",
+        "#facelesschannel"
+      ]
+    },
+    {
+      "baris1": "Penasaran cara bikin konten sosmed tanpa harus nunjuk muka?",
+      "isi": "Manfaatkan AI untuk membuat video secara otomatis setiap hari tanpa ribet syuting dan mulai sekarang sebelum ketinggalan tren.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Lebih suka bikin video pakai suara sendiri atau pakai AI?",
+      "hashtag": [
+        "#strategisosmed",
+        "#idekonten",
+        "#tekno",
+        "#aibasics",
+        "#socialmediatips"
+      ]
+    }
+  ],
+  "cover": "Cuan Sosmed Tanpa Nunjuk Muka",
+  "komentar_pin": "Tulis di komentar: Siapa di sini yang mau coba bikin video pakai AI?",
+  "llm_provider": "gemini"
+}

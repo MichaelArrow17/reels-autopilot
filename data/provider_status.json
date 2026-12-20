@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:02:17.261176+00:00",
+  "updated_at": "2026-12-20T22:34:33.587310+00:00",
   "providers": {
     "llm:gemini": {
       "category": "llm",
@@ -7,11 +7,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": "2026-11-23T22:31:19.043565+00:00",
-      "last_success_at": "2026-12-20T22:02:17.261100+00:00",
+      "last_success_at": "2026-12-20T22:34:22.627217+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 378,
+      "success_count": 388,
       "failure_count": 2
     },
     "tts:edge_tts": {
@@ -20,11 +20,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-19T22:36:10.497458+00:00",
+      "last_success_at": "2026-12-20T22:34:32.805034+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 149,
+      "success_count": 153,
       "failure_count": 0
     },
     "images:openverse": {
@@ -32,26 +32,26 @@
       "provider_id": "openverse",
       "consecutive_failures": 1,
       "last_error": "RuntimeError: openverse: tidak ada hasil berlisensi komersial",
-      "last_error_at": "2026-12-19T22:36:11.616206+00:00",
+      "last_error_at": "2026-12-20T22:31:03.280288+00:00",
       "last_success_at": "2026-12-15T16:29:21.547469+00:00",
-      "cooldown_until": "2026-12-19T22:41:11.616225+00:00",
+      "cooldown_until": "2026-12-20T22:36:03.280312+00:00",
       "quota_exhausted": false,
       "quota_reset_at": null,
       "success_count": 1,
-      "failure_count": 50
+      "failure_count": 51
     },
     "images:wikimedia": {
       "category": "images",
       "provider_id": "wikimedia",
       "consecutive_failures": 1,
       "last_error": "RuntimeError: wikimedia: tidak ada berkas berlisensi komersial yang cocok",
-      "last_error_at": "2026-12-19T22:31:11.879196+00:00",
+      "last_error_at": "2026-12-20T22:31:03.550791+00:00",
       "last_success_at": "2026-11-29T22:32:41.553440+00:00",
-      "cooldown_until": "2026-12-19T22:36:11.879214+00:00",
+      "cooldown_until": "2026-12-20T22:36:03.550811+00:00",
       "quota_exhausted": false,
       "quota_reset_at": null,
       "success_count": 1,
-      "failure_count": 49
+      "failure_count": 50
     },
     "images:local": {
       "category": "images",
@@ -59,11 +59,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-19T22:36:11.651831+00:00",
+      "last_success_at": "2026-12-20T22:34:33.587255+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 112,
+      "success_count": 115,
       "failure_count": 0
     },
     "llm:github_models": {

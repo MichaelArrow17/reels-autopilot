@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "ChatGPT resmi hadir di Apple Watch, bikin hidup makin praktis?",
+      "isi": "Sekarang kamu bisa ngobrol sama AI langsung dari jam tangan tanpa perlu repot keluarin iPhone dari saku.\nTinggal angkat tangan buat nulis pesan atau nanya resep praktis kapan saja.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu fitur ini bikin hidup makin praktis atau malah bikin baterai cepat habis?",
+      "hashtag": [
+        "#AppleWatch",
+        "#ChatGPT",
+        "#TipsGadget",
+        "#TechNews",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Bisa ngobrol sama AI langsung dari jam tangan tanpa HP!",
+      "isi": "ChatGPT resmi mendarat di pergelangan tangan untuk bantu urusanmu tanpa harus keluarin iPhone.\nMulai dari nulis pesan sampai nanya resep bisa dilakukan hanya dengan mengangkat tangan.",
+      "cta": "Simpan",
+      "pertanyaan": "Kira-kira kamu bakal sering pakai fitur AI di jam tangan ini nggak?",
+      "hashtag": [
+        "#AppleWatchIndonesia",
+        "#ChatGPTUpdate",
+        "#GadgetTerbaru",
+        "#Teknologi",
+        "#Smartwatch"
+      ]
+    },
+    {
+      "baris1": "Mau nulis pesan atau nanya resep, tinggal angkat tangan.",
+      "isi": "Kehadiran ChatGPT di Apple Watch memungkinkan kamu akses AI langsung dari pergelangan tangan.\nSemua bisa dilakukan tanpa harus repot mengeluarkan iPhone dari saku celana.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Apa hal pertama yang akan kamu tanyakan ke ChatGPT di jam tangan?",
+      "hashtag": [
+        "#TeknologiTerbaru",
+        "#AppleWatchTips",
+        "#AIIndonesia",
+        "#GadgetLife",
+        "#Innovation"
+      ]
+    }
+  ],
+  "cover": "ChatGPT Resmi di Apple Watch!",
+  "komentar_pin": "Bikin hidup makin praktis atau malah bikin baterai cepat habis? Tulis jawabanmu di komentar ya!",
+  "llm_provider": "gemini"
+}

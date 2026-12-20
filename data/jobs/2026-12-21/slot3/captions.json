@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana jika anak yang tiada hidup kembali lewat AI?",
+      "isi": "Sebuah keluarga memilih menciptakan avatar AI untuk menggantikan putra mereka yang telah meninggal dunia. Teknologi kini menghadirkan cara baru menghadapi kedukaan yang mendalam.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apakah menurutmu cara ini membantu menyembuhkan luka atau justru memperpanjang kesedihan?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#EtikaAI",
+        "#TeknologiMasaKini",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Bisakah teknologi AI mengobati rasa rindu pada yang tiada?",
+      "isi": "Keluarga ini menggunakan teknologi avatar berbasis kecerdasan buatan untuk menggantikan kehadiran putra mereka yang telah tiada. Sebuah fenomena nyata di era digital saat ini.",
+      "cta": "Simpan",
+      "pertanyaan": "Di mana batas wajar kita menggunakan teknologi untuk mengenang orang tercinta?",
+      "hashtag": [
+        "#AIKeluarga",
+        "#DuniaDigital",
+        "#TeknologiEmosi",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Apakah avatar AI bisa menggantikan kehadiran fisik seseorang?",
+      "isi": "Kisah nyata sebuah keluarga yang memanfaatkan teknologi avatar AI sebagai pengganti putra mereka yang sudah meninggal. Sebuah dilema antara teknologi dan emosi manusia.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Bagaimana tanggapanmu tentang penggunaan AI untuk mengatasi kehilangan?",
+      "hashtag": [
+        "#KisahNyata",
+        "#InovasiAI",
+        "#TeknologiMasaDepan",
+        "#AICommunity"
+      ]
+    }
+  ],
+  "cover": "Avatar AI Gantikan Anak yang Meninggal",
+  "komentar_pin": "Bagaimana pendapatmu tentang penggunaan teknologi AI dalam menghadapi kedukaan? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

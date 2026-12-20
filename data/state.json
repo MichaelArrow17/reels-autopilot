@@ -1079,6 +1079,36 @@
       "tanggal": "2026-12-20",
       "angle": "Refleksi santai buat pengguna awam di Indonesia yang sering nggak sadar kalau algoritma AI sudah ngatur apa yang mereka tonton dan pikirkan.",
       "slot": 5
+    },
+    {
+      "judul": "ChatGPT Resmi Hadir di Apple Watch",
+      "tanggal": "2026-12-21",
+      "angle": "Anak gadget Indonesia pasti penasaran gimana rasanya pakai ChatGPT di pergelangan tangan.",
+      "slot": 1
+    },
+    {
+      "judul": "Bill Gates Sebut AI Bakal Guncang Dunia Kerja selama 20 Tahun",
+      "tanggal": "2026-12-21",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 2
+    },
+    {
+      "judul": "Keluarga Gunakan Avatar AI untuk Menggantikan Putra yang Meninggal",
+      "tanggal": "2026-12-21",
+      "angle": "Fenomena emosional di mana teknologi AI dipakai untuk menciptakan replika digital orang terkasih yang telah meninggal.",
+      "slot": 3
+    },
+    {
+      "judul": "Celah Keamanan ChatGPT untuk Remaja",
+      "tanggal": "2026-12-21",
+      "angle": "Orang tua di Indonesia wajib tahu sisi gelap interaksi anak remaja dengan chatbot AI tanpa pengawasan.",
+      "slot": 4
+    },
+    {
+      "judul": "Rahasia Cuan Sosmed Tanpa Tunjuk Muka",
+      "tanggal": "2026-12-21",
+      "angle": "Bongkar formula konten tanpa wajah (faceless) yang paling gampang dimonetisasi kreator Indonesia tahun ini.",
+      "slot": 5
     }
   ],
   "days": {
@@ -28434,7 +28464,7 @@
           "id": "2026-12-21-s1-081b79",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "ChatGPT Resmi Hadir di Apple Watch, Bisa Dipakai Tanpa Bawa iPhone",
+          "judul": "ChatGPT Resmi Hadir di Apple Watch",
           "hook": "ChatGPT sekarang ada di pergelangan tanganmu, tanpa perlu HP!",
           "topic": {
             "rank": 1,
@@ -28465,8 +28495,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-21T06:02:18+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-21T06:02:18+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot1/script.json",
+          "caption": "ChatGPT resmi hadir di Apple Watch, bikin hidup makin praktis?\nSekarang kamu bisa ngobrol sama AI langsung dari jam tangan tanpa perlu repot keluarin iPhone dari saku.\nTinggal angkat tangan buat nulis pesan atau nanya resep praktis kapan saja.\nKomentar jawaban\nMenurutmu fitur ini bikin hidup makin praktis atau malah bikin baterai cepat habis?\n#AppleWatch #ChatGPT #TipsGadget #TechNews #AI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.784,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-21-s2-995695",
@@ -28503,8 +28547,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-21T06:02:18+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-21T06:02:18+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot2/script.json",
+          "caption": "Banyak video profil terdengar lancar, padahal sumbernya kosong.\n\nKalau ada tanggal atau jumlah, tanya sumbernya. Klaim berat tanpa tautan resmi jangan disebar.\n\nKalau ada yang mau kamu cek, tulis di komentar.\n\n#KreatorAI #PoChai #CekSumber #ReelsIndonesia",
+          "tts_provider": "edge_tts",
+          "llm_provider": "template",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-21-s3-c161af",
@@ -28541,14 +28601,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-21T06:02:18+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-21T06:02:18+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot3/script.json",
+          "caption": "Bagaimana jika anak yang tiada hidup kembali lewat AI?\nSebuah keluarga memilih menciptakan avatar AI untuk menggantikan putra mereka yang telah meninggal dunia. Teknologi kini menghadirkan cara baru menghadapi kedukaan yang mendalam.\nKomentar jawaban\nApakah menurutmu cara ini membantu menyembuhkan luka atau justru memperpanjang kesedihan?\n#KecerdasanBuatan #EtikaAI #TeknologiMasaKini #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-21-s4-6dd903",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "Riset Ungkap Celah Keamanan ChatGPT bagi Pengguna Remaja",
+          "judul": "Celah Keamanan ChatGPT untuk Remaja",
           "hook": "Hati-hati, riset sebut ChatGPT punya celah berbahaya buat remaja!",
           "topic": {
             "rank": 4,
@@ -28579,14 +28654,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-21T06:02:18+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-21T06:02:18+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot4/script.json",
+          "caption": "Benarkah ChatGPT punya celah keamanan yang berbahaya untuk remaja?\nRiset terbaru menemukan adanya celah keamanan yang membuat AI gampang memanipulasi jawaban untuk anak di bawah umur.\nKondisi ini sangat berbahaya bagi mental mereka jika dibiarkan tanpa pengawasan yang tepat.\nFollow untuk part berikutnya.\nMenurutmu, perlukah ada batasan umur yang lebih ketat untuk mengakses AI?\n#CelahKeamananAI #ChatGPTRemaja #KesehatanMental #Teknologi #AIEthics",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 27.12,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-21-s5-c4a1b1",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "faceless content monetization",
+          "judul": "Rahasia Cuan Sosmed Tanpa Tunjuk Muka",
           "hook": "Cara rahasia dapet cuan dari sosmed tanpa harus tunjuk muka!",
           "topic": {
             "rank": 5,
@@ -28617,8 +28706,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-21T06:02:18+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-21T06:02:18+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-21/slot5/script.json",
+          "caption": "Mau dapet cuan dari sosmed tapi males nunjuk muka?\nKamu bisa pakai strategi konten tanpa wajah yang lagi viral menggunakan AI untuk bikin video otomatis setiap hari tanpa ribet syuting.\nFollow untuk part berikutnya.\nSiapa nih yang mau mulai bikin konten tanpa wajah hari ini?\n#kontentanpawajah #cuanmedsos #aigeneration #contentcreator #tipsdigital",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.3,
+            "duration": 25.333008,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-21T06:02:17+08:00",
@@ -28632,41 +28735,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-05",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Pencipta ChatGPT Ketakutan Masa Depan Manusia, Kondisinya Sudah Parah",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-05",
-      "slot": 3,
-      "style": "kolase",
-      "judul": "AI Ubah Dunia Kerja, Profesi Apa yang Paling Terdampak?",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-12-05",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "claude ai",
-      "reason": "keragaman batch (dari penjelas, yakin 86)"
-    },
-    {
-      "date": "2026-12-05",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Bikin Video AI Gratis",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-06",
-      "slot": 1,
-      "style": "cerita",
-      "judul": "Royalti YouTube AI",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
     {
       "date": "2026-12-06",
       "slot": 2,
@@ -29190,6 +29258,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Kecerdasan Buatan di Genggaman: Kita yang Memakainya, atau Justru Dipakai?",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "ChatGPT Resmi Hadir di Apple Watch",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Bill Gates Sebut AI Bakal Guncang Dunia Kerja selama 20 Tahun",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Keluarga Gunakan Avatar AI untuk Menggantikan Putra yang Meninggal",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Celah Keamanan ChatGPT untuk Remaja",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Rahasia Cuan Sosmed Tanpa Tunjuk Muka",
       "reason": "topik info"
     }
   ]

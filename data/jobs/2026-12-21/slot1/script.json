@@ -1,0 +1,200 @@
+{
+  "judul": "ChatGPT Resmi Hadir di Apple Watch",
+  "hook": "Bisa ngobrol sama AI langsung dari jam tangan tanpa HP!",
+  "angle": "Anak gadget Indonesia pasti penasaran gimana rasanya pakai ChatGPT di pergelangan tangan.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bisa ngobrol sama AI langsung dari jam tangan tanpa HP! Sekarang ChatGPT resmi mendarat di pergelangan tanganmu. Hebatnya, kamu bisa pakai langsung di Apple Watch tanpa harus repot keluarin iPhone dari saku. Mau nulis pesan atau nanya resep, tinggal angkat tangan. Pertanyaannya, bikin hidup makin praktis atau malah bikin baterai cepat habis? Coba komen di bawah, dan follow buat info gadget terbaru.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bisa ngobrol sama AI langsung dari jam tangan tanpa HP!",
+      "teks_layar": "ChatGPT di Apple Watch!",
+      "pose": "point",
+      "keyword": "jam tangan",
+      "latar": "jalan raya",
+      "image_query": "stickman looking at smart watch"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Sekarang ChatGPT resmi mendarat di pergelangan tanganmu.",
+      "teks_layar": "Resmi Hadir!",
+      "pose": "cheer",
+      "keyword": "resmi",
+      "latar": "minimalis",
+      "image_query": "stickman happy smartwatch"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Hebatnya, kamu bisa pakai langsung di Apple Watch tanpa harus repot keluarin iPhone dari saku.",
+      "teks_layar": "Tanpa iPhone",
+      "pose": "typing",
+      "keyword": "tanpa iPhone",
+      "latar": "minimalis",
+      "image_query": "stickman typing on watch"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Mau nulis pesan atau nanya resep, tinggal angkat tangan. Pertanyaannya, bikin hidup makin praktis atau malah bikin baterai cepat habis?",
+      "teks_layar": "Praktis atau Boros?",
+      "pose": "think",
+      "keyword": "baterai",
+      "latar": "minimalis",
+      "image_query": "stickman confused"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Coba komen di bawah, dan follow buat info gadget terbaru.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "follow",
+      "latar": "minimalis",
+      "image_query": "stickman pointing to follow"
+    }
+  ],
+  "caption": "ChatGPT sekarang ada di pergelangan tanganmu! Tanpa perlu buka iPhone, kamu bisa akses AI langsung dari Apple Watch. Bakal praktis atau justru bikin boros baterai? Coba tulis pendapatmu di komentar!",
+  "cta": "Follow buat info gadget terbaru",
+  "hashtag": [
+    "#KreatorAI",
+    "#AppleWatch",
+    "#ChatGPT",
+    "#GadgetIndonesia"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Apakah benar ChatGPT rilis resmi di Apple Watch tanpa koneksi iPhone?"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "ChatGPT di Apple Watch Tanpa HP!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bisa ngobrol sama AI langsung dari jam tangan tanpa HP!",
+        "layout": "kinetic_title",
+        "judul_layar": "ChatGPT di Apple Watch!",
+        "subjudul": "Bisa ngobrol sama AI langsung dari jam tangan tanpa HP!",
+        "kata_kunci": [
+          {
+            "kata": "jam tangan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Sekarang ChatGPT resmi mendarat di pergelangan tanganmu.",
+        "layout": "bullets",
+        "judul_layar": "Resmi Hadir!",
+        "subjudul": "Sekarang ChatGPT resmi mendarat di pergelangan tanganmu.",
+        "kata_kunci": [
+          {
+            "kata": "resmi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Hebatnya, kamu bisa pakai langsung di Apple Watch tanpa harus repot keluarin iPhone dari saku.",
+        "layout": "bullets",
+        "judul_layar": "Tanpa iPhone",
+        "subjudul": "Hebatnya, kamu bisa pakai langsung di Apple Watch tanpa harus repot keluarin iPhone dari s",
+        "kata_kunci": [
+          {
+            "kata": "tanpa iPhone",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Mau nulis pesan atau nanya resep, tinggal angkat tangan. Pertanyaannya, bikin hidup makin praktis atau malah bikin baterai cepat habis?",
+        "layout": "bullets",
+        "judul_layar": "Praktis atau Boros?",
+        "subjudul": "Mau nulis pesan atau nanya resep, tinggal angkat tangan. Pertanyaannya, bikin hidup makin ",
+        "kata_kunci": [
+          {
+            "kata": "baterai",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Coba komen di bawah, dan follow buat info gadget terbaru.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Coba komen di bawah, dan follow buat info gadget terbaru.",
+        "kata_kunci": [
+          {
+            "kata": "follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

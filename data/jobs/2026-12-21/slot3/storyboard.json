@@ -1,0 +1,204 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 24.0,
+  "label_kiri": "TERJEBAK",
+  "label_kanan": "MENERIMA",
+  "judul": "Keluarga Gunakan Avatar AI untuk Menggantikan Putra yang Meninggal",
+  "hook": "Bikin AI dari yang tiada, obat rindu atau menolak nyata?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "sit",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "none"
+        }
+      ],
+      "gelembung_a": "Andai bisa kembali...",
+      "gelembung_b": "Berat, tapi harus ikhlas.",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "sigh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "reach",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [
+        {
+          "jenis": "rope",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "Hanya tiruan digital...",
+      "gelembung_b": "Waktunya melangkah.",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "beep"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "struggle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "walk",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "Aku tak mau lepas.",
+      "gelembung_b": "",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "walk",
+        "x": 0.85,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Terlalu sakit...",
+      "gelembung_b": "",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "wind"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.9,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Menolak kenyataan.",
+      "gelembung_b": "Damai dalam memori.",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "success"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "Batas etika: mengenang vs menolak nyata."
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.9,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "",
+      "gelembung_b": "",
+      "efek": [],
+      "sfx": [],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "capai_puncak",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Kenanglah dengan ikhlas, bukan menahan bayang."
+}

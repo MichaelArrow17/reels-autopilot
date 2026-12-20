@@ -1,0 +1,200 @@
+{
+  "judul": "Rahasia Cuan Sosmed Tanpa Tunjuk Muka",
+  "hook": "Mau dapet cuan dari sosmed tapi males nunjuk muka?",
+  "angle": "Bongkar formula konten tanpa wajah (faceless) yang paling gampang dimonetisasi kreator Indonesia tahun ini.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau dapet cuan dari sosmed tapi males nunjuk muka? Tenang, kamu bisa pakai strategi konten tanpa wajah yang lagi viral. Caranya gampang banget, cukup pakai AI buat bikin video otomatis setiap hari tanpa perlu ribet syuting. Konsistensi ini yang bikin tokomu atau akunmu cepet berkembang. Mulai sekarang atau bakal ketinggalan tren kreator tanpa modal muka. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau dapet cuan dari sosmed tapi males nunjuk muka?",
+      "teks_layar": "CUAN TANPA MUKA?",
+      "pose": "shrug",
+      "keyword": "tunjuk muka",
+      "latar": "studio minimalis",
+      "image_query": "stickman shrug mask"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Tenang, kamu bisa pakai strategi konten tanpa wajah yang lagi viral.",
+      "teks_layar": "STRATEGI FACELESS",
+      "pose": "point",
+      "keyword": "tanpa wajah",
+      "latar": "studio minimalis",
+      "image_query": "stickman point screen"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Caranya gampang banget, cukup pakai AI buat bikin video otomatis setiap hari tanpa perlu ribet syuting.",
+      "teks_layar": "OTOMATIS PAKAI AI",
+      "pose": "typing",
+      "keyword": "video otomatis",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing laptop"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Konsistensi ini yang bikin tokomu atau akunmu cepet berkembang.",
+      "teks_layar": "KONSISTEN UPLOAD",
+      "pose": "cheer",
+      "keyword": "berkembang",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheer success"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Mulai sekarang atau bakal ketinggalan tren kreator tanpa modal muka. Follow buat part 2.",
+      "teks_layar": "FOLLOW BUAT PART 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman point cta"
+    }
+  ],
+  "caption": "Mau bikin konten tapi males keliatan kamera? Tenang, pakai cara faceless ini aja! Simpan video ini dan mulai bikin kontenmu sekarang.",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#FacelessContent",
+    "#TipsSosmed",
+    "#BelajarAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tidak ada klaim angka spesifik pendapatan, fokus pada metode pembuatan konten."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "CUAN TANPA TUNJUK MUKA!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau dapet cuan dari sosmed tapi males nunjuk muka?",
+        "layout": "kinetic_title",
+        "judul_layar": "CUAN TANPA MUKA?",
+        "subjudul": "Mau dapet cuan dari sosmed tapi males nunjuk muka?",
+        "kata_kunci": [
+          {
+            "kata": "tunjuk muka",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Tenang, kamu bisa pakai strategi konten tanpa wajah yang lagi viral.",
+        "layout": "bullets",
+        "judul_layar": "STRATEGI FACELESS",
+        "subjudul": "Tenang, kamu bisa pakai strategi konten tanpa wajah yang lagi viral.",
+        "kata_kunci": [
+          {
+            "kata": "tanpa wajah",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Caranya gampang banget, cukup pakai AI buat bikin video otomatis setiap hari tanpa perlu ribet syuting.",
+        "layout": "bullets",
+        "judul_layar": "OTOMATIS PAKAI AI",
+        "subjudul": "Caranya gampang banget, cukup pakai AI buat bikin video otomatis setiap hari tanpa perlu r",
+        "kata_kunci": [
+          {
+            "kata": "video otomatis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Konsistensi ini yang bikin tokomu atau akunmu cepet berkembang.",
+        "layout": "bullets",
+        "judul_layar": "KONSISTEN UPLOAD",
+        "subjudul": "Konsistensi ini yang bikin tokomu atau akunmu cepet berkembang.",
+        "kata_kunci": [
+          {
+            "kata": "berkembang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Mulai sekarang atau bakal ketinggalan tren kreator tanpa modal muka. Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "FOLLOW BUAT PART 2",
+        "subjudul": "Mulai sekarang atau bakal ketinggalan tren kreator tanpa modal muka. Follow buat part 2.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}
