@@ -1,0 +1,68 @@
+[
+  {
+    "text": "RUANG SIDANG DOKUMEN HUKUM",
+    "start": 0.0,
+    "end": 1.5676936761904765,
+    "words": [
+      {
+        "word": "RUANG",
+        "start": 0.244,
+        "duration": 0.22530956190476192
+      },
+      {
+        "word": "SIDANG",
+        "start": 0.4693095619047619,
+        "duration": 0.33796434285714294
+      },
+      {
+        "word": "DOKUMEN",
+        "start": 0.8072739047619049,
+        "duration": 0.45061912380952385
+      },
+      {
+        "word": "HUKUM",
+        "start": 1.2578930285714287,
+        "duration": 0.3098006476190478
+      }
+    ]
+  },
+  {
+    "text": "BATAS ETIKA TULIS DI",
+    "start": 1.5676936761904765,
+    "end": 2.722405180952382,
+    "words": [
+      {
+        "word": "BATAS",
+        "start": 1.5676936761904765,
+        "duration": 0.3098006476190478
+      },
+      {
+        "word": "ETIKA",
+        "start": 1.8774943238095243,
+        "duration": 0.3942917333333338
+      },
+      {
+        "word": "TULIS",
+        "start": 2.271786057142858,
+        "duration": 0.30980064761904735
+      },
+      {
+        "word": "DI",
+        "start": 2.5815867047619054,
+        "duration": 0.14081847619047672
+      }
+    ]
+  },
+  {
+    "text": "KOMENTAR",
+    "start": 2.722405180952382,
+    "end": 3.3224051809523822,
+    "words": [
+      {
+        "word": "KOMENTAR",
+        "start": 2.722405180952382,
+        "duration": 0.478782819047618
+      }
+    ]
+  }
+]

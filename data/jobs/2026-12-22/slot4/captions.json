@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah bos Microsoft sebut pembuat AI ciptakan ancaman lalu jual penangkalnya?",
+      "isi": "Ada ironi besar saat industri teknologi sengaja meniupkan ketakutan soal AI demi meraup keuntungan dari produk keamanan yang mereka tawarkan sendiri.",
+      "cta": "Simpan",
+      "pertanyaan": "Bagaimana menurutmu tentang strategi bisnis para pengembang AI ini?",
+      "hashtag": [
+        "#AIEthics",
+        "#Teknologi",
+        "#Microsoft",
+        "#KecerdasanBuatan",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa bos Microsoft kritik tajam pengembang AI yang bikin ancaman lalu jual penangkal?",
+      "isi": "Fenomena ini menunjukkan bagaimana narasi bahaya AI sering kali dimanfaatkan sebagai celah bisnis baru untuk menjual solusi keamanan.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apakah kamu merasa terancam dengan perkembangan AI saat ini?",
+      "hashtag": [
+        "#BeritaTekno",
+        "#AIIndonesia",
+        "#MasaDepanAI",
+        "#Inovasi",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Apakah benar industri AI sengaja jualan ketakutan lalu tawarkan penangkalnya?",
+      "isi": "Kritik pedas ini menyoroti pola industri yang kerap membesar-besarkan risiko AI demi memasarkan produk penangkal buatannya.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Siapa yang sebenarnya diuntungkan dari ketakutan akan AI?",
+      "hashtag": [
+        "#OpiniTekno",
+        "#AIUpdate",
+        "#DuniaDigital",
+        "#TrendTeknologi",
+        "#TechEthics"
+      ]
+    }
+  ],
+  "cover": "Bos Microsoft Sindir Pengembang AI",
+  "komentar_pin": "Gimana pendapat kalian soal sindiran bos Microsoft ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

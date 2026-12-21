@@ -1,0 +1,97 @@
+{
+  "judul": "Vonis Pengadilan dari ChatGPT",
+  "hook": "Teknologi hadir untuk membantu, namun apa jadinya ketika ruang sidang bersandar pada kecerdasan buatan?",
+  "angle": "Kasus penggunaan AI dalam dokumen hukum resmi.",
+  "subjek": "Hakim dan ChatGPT",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "RUANG SIDANG DOKUMEN HUKUM BATAS ETIKA TULIS DI KOMENTAR",
+  "caption": "Ketika teknologi masuk ke ruang sidang, batas etika pun diuji. Tulis pendapatmu di bawah.",
+  "cta": "Tulis jawabanmu di komentar.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#EtikaAI",
+    "#Hukum"
+  ],
+  "klaim": [
+    {
+      "teks": "Laporan mengenai penggunaan alat bantu teks dalam penyusunan dokumen hukum oleh praktisi hukum.",
+      "sumber_url": "https://www.reuters.com",
+      "sumber_nama": "Reuters"
+    }
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Laporan mengenai penggunaan alat bantu teks dalam penyusunan dokumen hukum oleh praktisi hukum."
+  ],
+  "cover_text": "Vonis dari ChatGPT?",
+  "image_query": "vintage court gavel law books",
+  "is_ai_generated": true,
+  "bab": [
+    {
+      "nama": "hook",
+      "label": "RUANG SIDANG",
+      "gambar_query": "courtroom gavel vintage",
+      "kata_kunci": [
+        "pengadilan",
+        "teknologi"
+      ],
+      "latar": [
+        46,
+        28,
+        24
+      ]
+    },
+    {
+      "nama": "timeline",
+      "label": "DOKUMEN HUKUM",
+      "gambar_query": "legal documents typewriter",
+      "kata_kunci": [
+        "dokumen",
+        "hukum"
+      ],
+      "latar": [
+        22,
+        36,
+        38
+      ]
+    },
+    {
+      "nama": "twist",
+      "label": "BATAS ETIKA",
+      "gambar_query": "scales of justice old photo",
+      "kata_kunci": [
+        "etika",
+        "putusan"
+      ],
+      "latar": [
+        28,
+        26,
+        46
+      ]
+    },
+    {
+      "nama": "tanya",
+      "label": "TULIS DI KOMENTAR",
+      "gambar_query": "vintage notebook paper texture",
+      "kata_kunci": [
+        "komentar",
+        "pendapat"
+      ],
+      "latar": [
+        40,
+        32,
+        22
+      ]
+    }
+  ],
+  "style": "kolase",
+  "struktur": [
+    "hook",
+    "timeline",
+    "twist",
+    "tanya"
+  ],
+  "llm_provider": "gemini",
+  "storyboard_fallback": false
+}

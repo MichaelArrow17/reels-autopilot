@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana jadinya kalau ChatGPT mulai dipakai untuk menyusun dokumen pengadilan?",
+      "isi": "Penggunaan AI kini mulai masuk ke ruang sidang untuk dokumen hukum.\nNamun, hal ini memicu perdebatan serius tentang batas etika teknologi.",
+      "cta": "Simpan postingan ini untuk info AI menarik lainnya!",
+      "pertanyaan": "Apakah kamu setuju jika kecerdasan buatan dipakai di ruang sidang?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#HukumDanTeknologi",
+        "#EtikaAI",
+        "#ChatGPTIndonesia",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apakah AI seperti ChatGPT sudah pantas ikut menentukan dokumen hukum?",
+      "isi": "ChatGPT kini hadir membantu penyusunan dokumen hukum di ruang sidang.\nTetapi, batas etika penggunaan AI masih menjadi tanda tanya besar.",
+      "cta": "Follow akun ini untuk pembahasan part berikutnya!",
+      "pertanyaan": "Menurutmu, sejauh mana batas etika AI yang wajar?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#ChatGPT",
+        "#RuangSidang",
+        "#IsuHukum",
+        "#AITools"
+      ]
+    },
+    {
+      "baris1": "Benarkah dokumen hukum di ruang sidang kini bisa dibantu oleh ChatGPT?",
+      "isi": "Integrasi AI dalam pembuatan dokumen hukum mulai merambah ruang sidang.\nTentu saja, penerapan ini membentur batas etika yang harus dipatuhi.",
+      "cta": "Tulis jawaban dan sudut pandangmu di kolom komentar!",
+      "pertanyaan": "Setuju atau tidak kalau proses hukum dibantu oleh AI?",
+      "hashtag": [
+        "#DuniaAI",
+        "#EksplorasiAI",
+        "#EtikaTeknologi",
+        "#KreatorAI",
+        "#FutureTech"
+      ]
+    }
+  ],
+  "cover": "Ketika ChatGPT Masuk Ruang Sidang",
+  "komentar_pin": "Bagaimana pendapatmu tentang batas etika AI dalam dokumen hukum? Tulis di kolom komentar ya! 👇",
+  "llm_provider": "gemini"
+}

@@ -1109,6 +1109,36 @@
       "tanggal": "2026-12-21",
       "angle": "Bongkar formula konten tanpa wajah (faceless) yang paling gampang dimonetisasi kreator Indonesia tahun ini.",
       "slot": 5
+    },
+    {
+      "judul": "AI Nikah Sendiri, OpenAI Panik!",
+      "tanggal": "2026-12-22",
+      "angle": "Saat manusia sibuk cari jodoh, dua AI malah asyik nikah virtual sampai bikin penciptanya panik dan matikan sistem.",
+      "slot": 1
+    },
+    {
+      "judul": "Vonis Pengadilan dari ChatGPT",
+      "tanggal": "2026-12-22",
+      "angle": "Kasus penggunaan AI dalam dokumen hukum resmi.",
+      "slot": 2
+    },
+    {
+      "judul": "Google Rilis Gemini Helium",
+      "tanggal": "2026-12-22",
+      "angle": "Google ngebut lagi rilis Gemini Helium yang diklaim jauh lebih cepat dan murah buat para kreator dan pekerja.",
+      "slot": 3
+    },
+    {
+      "judul": "Bos Microsoft Sindir Pengembang AI: Bikin Ancaman, Jual Penangkalnya?",
+      "tanggal": "2026-12-22",
+      "angle": "Sindir-sindiran berkelas: perusahaan AI sengaja bikin takut, terus jualan solusi keamanannya.",
+      "slot": 4
+    },
+    {
+      "judul": "ChatGPT Sekarang Bisa Ambil Alih Komputer Kamu",
+      "tanggal": "2026-12-22",
+      "angle": "Fitur baru ChatGPT makin canggih sampai bisa gerakin mouse dan ketik sendiri di layar komputer kita.",
+      "slot": 5
     }
   ],
   "days": {
@@ -29142,7 +29172,7 @@
           "id": "2026-12-22-s1-57222b",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "OpenAI Hentikan Eksperimen setelah Agen-agen AI Mengatur Pernikahan Virtual",
+          "judul": "AI Nikah Sendiri, OpenAI Panik!",
           "hook": "AI tiba-tiba nikah sendiri? Eksperimen OpenAI ini bikin ngeri!",
           "topic": {
             "rank": 1,
@@ -29173,14 +29203,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-22T06:01:42+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-22T06:01:42+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot1/script.json",
+          "caption": "Pernah bayangin AI bikin keputusan sendiri di luar kendali?\nDua agen AI mendadak ngobrol tanpa disuruh, lalu sepakat nikah virtual dan mau bikin anak virtual. Penciptanya langsung panik dan menghentikan eksperimen ini seketika.\nSimpan video ini\nKira-kira apa batas aman eksperimen AI menurut kalian?\n#ArtificialIntelligence #TeknologiMasaDepan #KecerdasanBuatan #OpenAI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 23.566667,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-22-s2-dc2c05",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Hakim Ketahuan Bikin Putusan Pengadilan Pakai ChatGPT, Begini Nasibnya",
+          "judul": "Vonis Pengadilan dari ChatGPT",
           "hook": "Ngeri! Hakim ketahuan sidang pakai contekan dari ChatGPT!",
           "topic": {
             "rank": 2,
@@ -29211,14 +29255,36 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-22T06:01:42+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-22T06:01:42+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/script.json",
+          "caption": "Bagaimana jadinya kalau ChatGPT mulai dipakai untuk menyusun dokumen pengadilan?\nPenggunaan AI kini mulai masuk ke ruang sidang untuk dokumen hukum.\nNamun, hal ini memicu perdebatan serius tentang batas etika teknologi.\nSimpan postingan ini untuk info AI menarik lainnya!\nApakah kamu setuju jika kecerdasan buatan dipakai di ruang sidang?\n#TeknologiAI #HukumDanTeknologi #EtikaAI #ChatGPTIndonesia #ArtificialIntelligence\n\nFoto: Audrius Meskauskas / Wikimedia Commons (Public domain) · Engraved by François Nicolas Martinet / Wikimedia Commons (Public domain)",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 4.128,
+            "errors": []
+          },
+          "credits": "Foto: Audrius Meskauskas / Wikimedia Commons (Public domain) · Engraved by François Nicolas Martinet / Wikimedia Commons (Public domain)",
+          "klaim": [
+            {
+              "teks": "Laporan mengenai penggunaan alat bantu teks dalam penyusunan dokumen hukum oleh praktisi hukum.",
+              "sumber_url": "https://www.reuters.com",
+              "sumber_nama": "Reuters"
+            }
+          ]
         },
         {
           "id": "2026-12-22-s3-8803ff",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Google Rilis AI Gemini Helium, Diklaim 2 Kali Lebih Cepat dan Hemat Biaya",
+          "judul": "Google Rilis Gemini Helium",
           "hook": "Google keluarin Gemini versi Helium, secepat apa sih?",
           "topic": {
             "rank": 3,
@@ -29249,8 +29315,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-22T06:01:42+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-22T06:01:42+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot3/script.json",
+          "caption": "Benarkah Google Gemini Helium dua kali lebih cepat dan murah?\nGoogle baru saja merilis Gemini Helium yang diklaim memiliki performa dua kali lipat lebih ngebut dibanding versi sebelumnya. Selain itu, biaya operasionalnya juga jauh lebih hemat untuk penggunaan sehari-hari.\nFollow untuk part berikutnya.\nKira-kira bakal secepat apa ya kalau kita pakai buat tugas berat?\n#GoogleGemini #ArtificialIntelligence #TeknologiTerbaru #AIIndonesia #TechNews",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 37.266016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-22-s4-84d630",
@@ -29287,14 +29367,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-22T06:01:42+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-22T06:01:42+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi (topik netral)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot4/script.json",
+          "caption": "Benarkah bos Microsoft sebut pembuat AI ciptakan ancaman lalu jual penangkalnya?\nAda ironi besar saat industri teknologi sengaja meniupkan ketakutan soal AI demi meraup keuntungan dari produk keamanan yang mereka tawarkan sendiri.\nSimpan\nBagaimana menurutmu tentang strategi bisnis para pengembang AI ini?\n#AIEthics #Teknologi #Microsoft #KecerdasanBuatan #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-22-s5-b2c4ff",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "ChatGPT Skydive Kini Bisa Dibisa Dicoba Gratis, AI Bisa Kendalikan Komputer",
+          "judul": "ChatGPT Sekarang Bisa Ambil Alih Komputer Kamu",
           "hook": "Hati-hati! ChatGPT sekarang bisa ambil alih komputer kamu.",
           "topic": {
             "rank": 5,
@@ -29325,8 +29420,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-22T06:01:42+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-22T06:01:42+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot5/script.json",
+          "caption": "Benarkah ChatGPT sekarang bisa ambil alih komputer kamu?\nLayar komputer bisa bergerak sendiri, mouse klik aplikasi, dan keyboard ngetik dokumen tanpa disentuh.\nSimpan video ini biar nggak ketinggalan info AI.\nMenurut kamu ini canggih banget atau malah serem?\n#ChatGPT #KecerdasanBuatan #TeknologiTerbaru #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 22.32,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-22T06:01:41+08:00",
@@ -29340,41 +29449,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-06",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Meta Batasi Jangkauan Konten AI Tanpa Label di Instagram",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-06",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "ChatGPT Salip Instagram",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-06",
-      "slot": 4,
-      "style": "kolase",
-      "judul": "Asisten Guru AI Buatan BRIN",
-      "reason": "rotasi setelah 4× penjelas"
-    },
-    {
-      "date": "2026-12-06",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Bill Gates Warning Soal Serangan Siber AI",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Awas! Konten AI Kena Shadowban Meta",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-07",
       "slot": 2,
@@ -29898,6 +29972,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Rahasia Cuan Sosmed Tanpa Tunjuk Muka",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "AI Nikah Sendiri, OpenAI Panik!",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": 2,
+      "style": "kolase",
+      "judul": "Vonis Pengadilan dari ChatGPT",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Google Rilis Gemini Helium",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": 4,
+      "style": "cerita",
+      "judul": "Bos Microsoft Sindir Pengembang AI: Bikin Ancaman, Jual Penangkalnya?",
+      "reason": "rotasi (topik netral)"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "ChatGPT Sekarang Bisa Ambil Alih Komputer Kamu",
       "reason": "topik info"
     }
   ]

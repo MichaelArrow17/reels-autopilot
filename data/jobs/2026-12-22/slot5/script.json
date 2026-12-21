@@ -1,0 +1,201 @@
+{
+  "judul": "ChatGPT Sekarang Bisa Ambil Alih Komputer Kamu",
+  "hook": "Hati-hati! ChatGPT sekarang bisa ambil alih komputer kamu.",
+  "angle": "Fitur baru ChatGPT makin canggih sampai bisa gerakin mouse dan ketik sendiri di layar komputer kita.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Hati-hati! ChatGPT sekarang bisa ambil alih komputer kamu. Bayangin, layar komputer kamu tiba-tiba gerak sendiri. Mouse ngeklik aplikasi, keyboard ngetik dokumen tanpa kamu sentuh. Antara canggih atau serem, komputer kita sekarang dikendalikan bot. Simpan video ini biar nggak ketinggalan info AI.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Hati-hati! ChatGPT sekarang bisa ambil alih komputer kamu.",
+      "teks_layar": "ChatGPT Ambil Alih Komputer?",
+      "pose": "shrug",
+      "keyword": "ChatGPT",
+      "latar": "kantor minimalis",
+      "image_query": "stickman shocked looking at computer screen"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan_1",
+      "narasi": "Bayangin, layar komputer kamu tiba-tiba gerak sendiri.",
+      "teks_layar": "Gerak Sendiri",
+      "pose": "point",
+      "keyword": "gerak",
+      "latar": "kantor minimalis",
+      "image_query": "mouse moving automatically on screen"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan_2",
+      "narasi": "Mouse ngeklik aplikasi, keyboard ngetik dokumen tanpa kamu sentuh.",
+      "teks_layar": "Tanpa Disentuh",
+      "pose": "typing",
+      "keyword": "ketik",
+      "latar": "kantor minimalis",
+      "image_query": "keyboard typing by itself"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan_3",
+      "narasi": "Antara canggih atau serem, komputer kita sekarang dikendalikan bot.",
+      "teks_layar": "Canggih atau Serem?",
+      "pose": "think",
+      "keyword": "bot",
+      "latar": "kantor minimalis",
+      "image_query": "stickman thinking with robot icon"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar nggak ketinggalan info AI.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "kantor minimalis",
+      "image_query": "stickman smiling holding save icon"
+    }
+  ],
+  "caption": "Hati-hati! ChatGPT sekarang bisa ambil alih komputer kamu. Antara canggih atau serem ya? Simpan video ini biar nggak ketinggalan info AI terbaru.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#Teknologi",
+    "#ArtificialIntelligence",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur kontrol komputer pada pembaruan ChatGPT terbaru."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "ChatGPT Ambil Alih Komputer Kamu?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Hati-hati! ChatGPT sekarang bisa ambil alih komputer kamu.",
+        "layout": "kinetic_title",
+        "judul_layar": "ChatGPT Ambil Alih Komputer?",
+        "subjudul": "Hati-hati! ChatGPT sekarang bisa ambil alih komputer kamu.",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan_1",
+        "narasi": "Bayangin, layar komputer kamu tiba-tiba gerak sendiri.",
+        "layout": "bullets",
+        "judul_layar": "Gerak Sendiri",
+        "subjudul": "Bayangin, layar komputer kamu tiba-tiba gerak sendiri.",
+        "kata_kunci": [
+          {
+            "kata": "gerak",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan_2",
+        "narasi": "Mouse ngeklik aplikasi, keyboard ngetik dokumen tanpa kamu sentuh.",
+        "layout": "bullets",
+        "judul_layar": "Tanpa Disentuh",
+        "subjudul": "Mouse ngeklik aplikasi, keyboard ngetik dokumen tanpa kamu sentuh.",
+        "kata_kunci": [
+          {
+            "kata": "ketik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan_3",
+        "narasi": "Antara canggih atau serem, komputer kita sekarang dikendalikan bot.",
+        "layout": "bullets",
+        "judul_layar": "Canggih atau Serem?",
+        "subjudul": "Antara canggih atau serem, komputer kita sekarang dikendalikan bot.",
+        "kata_kunci": [
+          {
+            "kata": "bot",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar nggak ketinggalan info AI.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini biar nggak ketinggalan info AI.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

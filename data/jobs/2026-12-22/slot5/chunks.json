@@ -1,0 +1,284 @@
+[
+  {
+    "text": "Hati-hati! ChatGPT sekarang bisa",
+    "start": 0.0,
+    "end": 2.8599111843575415,
+    "words": [
+      {
+        "word": "Hati-hati!",
+        "start": 0.283583,
+        "duration": 0.5367744506517691
+      },
+      {
+        "word": "ChatGPT",
+        "start": 0.820357450651769,
+        "duration": 1.3149082253258844
+      },
+      {
+        "word": "sekarang",
+        "start": 2.1352656759776534,
+        "duration": 0.45625828305400384
+      },
+      {
+        "word": "bisa",
+        "start": 2.591523959031657,
+        "duration": 0.2683872253258843
+      }
+    ]
+  },
+  {
+    "text": "ambil alih komputer kamu.",
+    "start": 2.8599111843575415,
+    "end": 4.148169865921787,
+    "words": [
+      {
+        "word": "ambil",
+        "start": 2.8599111843575415,
+        "duration": 0.2952259478584729
+      },
+      {
+        "word": "alih",
+        "start": 3.1551371322160144,
+        "duration": 0.2683872253258843
+      },
+      {
+        "word": "komputer",
+        "start": 3.4235243575418988,
+        "duration": 0.45625828305400384
+      },
+      {
+        "word": "kamu.",
+        "start": 3.8797826405959026,
+        "duration": 0.2683872253258843
+      }
+    ]
+  },
+  {
+    "text": "Bayangin, layar komputer kamu",
+    "start": 4.148169865921787,
+    "end": 7.114550605214152,
+    "words": [
+      {
+        "word": "Bayangin,",
+        "start": 4.148169865921787,
+        "duration": 1.5111752830540048
+      },
+      {
+        "word": "layar",
+        "start": 5.659345148975792,
+        "duration": 0.2952259478584729
+      },
+      {
+        "word": "komputer",
+        "start": 5.954571096834265,
+        "duration": 0.8915922830540026
+      },
+      {
+        "word": "kamu",
+        "start": 6.846163379888267,
+        "duration": 0.26838722532588477
+      }
+    ]
+  },
+  {
+    "text": "tiba-tiba gerak sendiri.",
+    "start": 7.114550605214152,
+    "end": 8.375970564245808,
+    "words": [
+      {
+        "word": "tiba-tiba",
+        "start": 7.114550605214152,
+        "duration": 0.5367744506517687
+      },
+      {
+        "word": "gerak",
+        "start": 7.651325055865921,
+        "duration": 0.2952259478584729
+      },
+      {
+        "word": "sendiri.",
+        "start": 7.946551003724394,
+        "duration": 0.4294195605214144
+      }
+    ]
+  },
+  {
+    "text": "Mouse ngeklik aplikasi, keyboard",
+    "start": 8.375970564245808,
+    "end": 10.988012471135939,
+    "words": [
+      {
+        "word": "Mouse",
+        "start": 8.375970564245808,
+        "duration": 0.2952259478584729
+      },
+      {
+        "word": "ngeklik",
+        "start": 8.67119651210428,
+        "duration": 1.404299392923651
+      },
+      {
+        "word": "aplikasi,",
+        "start": 10.075495905027932,
+        "duration": 0.5367744506517695
+      },
+      {
+        "word": "keyboard",
+        "start": 10.612270355679701,
+        "duration": 0.37574211545623726
+      }
+    ]
+  },
+  {
+    "text": "ngetik dokumen tanpa kamu",
+    "start": 10.988012471135939,
+    "end": 12.751171875232775,
+    "words": [
+      {
+        "word": "ngetik",
+        "start": 10.988012471135939,
+        "duration": 0.7701266703910612
+      },
+      {
+        "word": "dokumen",
+        "start": 11.758139141527,
+        "duration": 0.42941956052141705
+      },
+      {
+        "word": "tanpa",
+        "start": 12.187558702048417,
+        "duration": 0.2952259478584729
+      },
+      {
+        "word": "kamu",
+        "start": 12.48278464990689,
+        "duration": 0.26838722532588477
+      }
+    ]
+  },
+  {
+    "text": "sentuh. Antara canggih atau",
+    "start": 12.751171875232775,
+    "end": 15.195046001862195,
+    "words": [
+      {
+        "word": "sentuh.",
+        "start": 12.751171875232775,
+        "duration": 0.322064670391061
+      },
+      {
+        "word": "Antara",
+        "start": 13.073236545623836,
+        "duration": 1.504518837988826
+      },
+      {
+        "word": "canggih",
+        "start": 14.577755383612661,
+        "duration": 0.34890339292364914
+      },
+      {
+        "word": "atau",
+        "start": 14.92665877653631,
+        "duration": 0.26838722532588477
+      }
+    ]
+  },
+  {
+    "text": "serem, komputer kita sekarang",
+    "start": 15.195046001862195,
+    "end": 17.08109274115456,
+    "words": [
+      {
+        "word": "serem,",
+        "start": 15.195046001862195,
+        "duration": 0.2952259478584729
+      },
+      {
+        "word": "komputer",
+        "start": 15.490271949720668,
+        "duration": 0.8661752830540053
+      },
+      {
+        "word": "kita",
+        "start": 16.356447232774673,
+        "duration": 0.26838722532588477
+      },
+      {
+        "word": "sekarang",
+        "start": 16.62483445810056,
+        "duration": 0.4562582830540016
+      }
+    ]
+  },
+  {
+    "text": "dikendalikan bot.",
+    "start": 17.08109274115456,
+    "end": 19.10531258472998,
+    "words": [
+      {
+        "word": "dikendalikan",
+        "start": 17.08109274115456,
+        "duration": 1.863187508379891
+      },
+      {
+        "word": "bot.",
+        "start": 18.94428024953445,
+        "duration": 0.16103233519552873
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini biar",
+    "start": 19.10531258472998,
+    "end": 20.15202276350093,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 19.10531258472998,
+        "duration": 0.32206467039106457
+      },
+      {
+        "word": "video",
+        "start": 19.427377255121044,
+        "duration": 0.29522594785846934
+      },
+      {
+        "word": "ini",
+        "start": 19.722603202979514,
+        "duration": 0.2415485027933002
+      },
+      {
+        "word": "biar",
+        "start": 19.964151705772814,
+        "duration": 0.18787105772811685
+      }
+    ]
+  },
+  {
+    "text": "nggak ketinggalan info AI.",
+    "start": 20.15202276350093,
+    "end": 21.386604,
+    "words": [
+      {
+        "word": "nggak",
+        "start": 20.15202276350093,
+        "duration": 0.21470978026070497
+      },
+      {
+        "word": "ketinggalan",
+        "start": 20.366732543761636,
+        "duration": 0.6172906182495339
+      },
+      {
+        "word": "info",
+        "start": 20.98402316201117,
+        "duration": 0.2683872253258883
+      },
+      {
+        "word": "AI.",
+        "start": 21.252410387337058,
+        "duration": 0.1341936126629406
+      }
+    ]
+  }
+]

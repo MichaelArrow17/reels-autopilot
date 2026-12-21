@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah ChatGPT sekarang bisa ambil alih komputer kamu?",
+      "isi": "Layar komputer bisa bergerak sendiri, mouse klik aplikasi, dan keyboard ngetik dokumen tanpa disentuh.",
+      "cta": "Simpan video ini biar nggak ketinggalan info AI.",
+      "pertanyaan": "Menurut kamu ini canggih banget atau malah serem?",
+      "hashtag": [
+        "#ChatGPT",
+        "#KecerdasanBuatan",
+        "#TeknologiTerbaru",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Komputer kamu tiba-tiba dikendalikan bot AI?",
+      "isi": "Bayangin layar komputer gerak sendiri, mouse ngeklik aplikasi, dan ngetik dokumen tanpa disentuh sama sekali.",
+      "cta": "Simpan video ini biar nggak ketinggalan info AI.",
+      "pertanyaan": "Kamu bakal coba fitur ini atau takut komputermu diambil alih?",
+      "hashtag": [
+        "#OpenAI",
+        "#TeknologiAI",
+        "#Inovasi",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Antara canggih atau serem, komputer dikendalikan bot?",
+      "isi": "ChatGPT sekarang bisa bikin layar komputer gerak sendiri, mouse ngeklik aplikasi, dan ngetik dokumen tanpa disentuh.",
+      "cta": "Simpan video ini biar nggak ketinggalan info AI.",
+      "pertanyaan": "Siap nggak komputer kamu diambil alih sama AI?",
+      "hashtag": [
+        "#AIUpdate",
+        "#DuniaTeknologi",
+        "#ChatGPTIndonesia",
+        "#FutureTech"
+      ]
+    }
+  ],
+  "cover": "ChatGPT Ambil Alih Komputer?",
+  "komentar_pin": "Simpan videonya dulu sebelum lupa, terus tulis pendapat kamu di komentar ya!",
+  "llm_provider": "gemini"
+}

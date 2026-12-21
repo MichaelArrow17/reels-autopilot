@@ -1,0 +1,42 @@
+[
+  {
+    "query": "courtroom gavel vintage",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_1_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_1_cut.png"
+  },
+  {
+    "query": "legal documents typewriter",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_2.jpg",
+    "license": "Public domain",
+    "author": "Audrius Meskauskas",
+    "source_url": "File:TypewriterHermes.jpg",
+    "attribution": "Audrius Meskauskas / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_2_cut.png"
+  },
+  {
+    "query": "scales of justice old photo",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_3.jpg",
+    "license": "Public domain",
+    "author": "Engraved by François Nicolas Martinet",
+    "source_url": "File:Bound Print, Plan du Lit de Justice (Plan of the Bed of Justice), 1756 (CH 18221203).jpg",
+    "attribution": "Engraved by François Nicolas Martinet / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_3_cut.png"
+  },
+  {
+    "query": "vintage notebook paper texture",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_4_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-22/slot2/cutout_4_cut.png"
+  }
+]

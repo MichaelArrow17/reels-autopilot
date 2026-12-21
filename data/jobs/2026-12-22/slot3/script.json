@@ -1,0 +1,201 @@
+{
+  "judul": "Google Rilis Gemini Helium",
+  "hook": "Google baru aja rilis Gemini Helium, katanya dua kali lebih cepat dan murah!",
+  "angle": "Google ngebut lagi rilis Gemini Helium yang diklaim jauh lebih cepat dan murah buat para kreator dan pekerja.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Google baru aja rilis Gemini Helium, katanya dua kali lebih cepat dan murah! Bayangin, proses yang biasanya lemot sekarang bisa selesai dalam sekejap. Google ngeklaim performanya dua kali lipat lebih ngebut dibanding versi sebelumnya. Gak cuma itu, biaya operasionalnya juga jauh lebih hemat. Buat kamu yang tiap hari pakai AI buat kerja atau bikin konten, ini kabar bagus banget. Jadi, pekerjaan makin efisien dan dompet tetap aman. Kira-kira bakal secepat apa ya kalau kita pakai buat tugas berat? Follow buat part dua kalau mau tahu update AI lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Google baru aja rilis Gemini Helium, katanya dua kali lebih cepat dan murah!",
+      "teks_layar": "Gemini Helium Rilis!",
+      "pose": "idle",
+      "keyword": "Gemini Helium",
+      "latar": "putih",
+      "image_query": "google logo minimalist"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan_kecepatan",
+      "narasi": "Bayangin, proses yang biasanya lemot sekarang bisa selesai dalam sekejap. Google ngeklaim performanya dua kali lipat lebih ngebut dibanding versi sebelumnya.",
+      "teks_layar": "2 Kali Lebih Cepat",
+      "pose": "walk",
+      "keyword": "dua kali lipat",
+      "latar": "putih",
+      "image_query": "fast motion stickman"
+    },
+    {
+      "id": 3,
+      "nama": "efisiensi_biaya",
+      "narasi": "Gak cuma itu, biaya operasionalnya juga jauh lebih hemat.",
+      "teks_layar": "Lebih Hemat Biaya",
+      "pose": "think",
+      "keyword": "hemat",
+      "latar": "putih",
+      "image_query": "money saving icon"
+    },
+    {
+      "id": 4,
+      "nama": "manfaat_pengguna",
+      "narasi": "Buat kamu yang tiap hari pakai AI buat kerja atau bikin konten, ini kabar bagus banget. Jadi, pekerjaan makin efisien dan dompet tetap aman.",
+      "teks_layar": "Kerja Makin Efisien",
+      "pose": "cheer",
+      "keyword": "efisien",
+      "latar": "putih",
+      "image_query": "happy stickman working"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Kira-kira bakal secepat apa ya kalau kita pakai buat tugas berat? Follow buat part dua kalau mau tahu update AI lainnya.",
+      "teks_layar": "Follow buat update AI!",
+      "pose": "typing",
+      "keyword": "Follow",
+      "latar": "putih",
+      "image_query": "social media follow button"
+    }
+  ],
+  "caption": "Google baru aja rilis Gemini Helium! Katanya 2 kali lebih cepat dan lebih hemat biaya. Cocok banget nih buat kita yang tiap hari pakai AI buat kerja. Gimana menurut kamu? #KreatorAI #GeminiHelium #GoogleAI #Teknologi",
+  "cta": "Follow buat part dua",
+  "hashtag": [
+    "#KreatorAI",
+    "#GeminiHelium",
+    "#GoogleAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Spesifikasi dan klaim performa Gemini Helium dari Google."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Gemini Helium: 2x Lebih Cepat!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Google baru aja rilis Gemini Helium, katanya dua kali lebih cepat dan murah!",
+        "layout": "kinetic_title",
+        "judul_layar": "Gemini Helium",
+        "subjudul": "Update Terbaru Google",
+        "kata_kunci": [
+          {
+            "kata": "Gemini Helium",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "rocket"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan_kecepatan",
+        "narasi": "Bayangin, proses yang biasanya lemot sekarang bisa selesai dalam sekejap. Google ngeklaim performanya dua kali lipat lebih ngebut dibanding versi sebelumnya.",
+        "layout": "bullets",
+        "judul_layar": "2 Kali Lebih Cepat",
+        "subjudul": "Bayangin, proses yang biasanya lemot sekarang bisa selesai dalam sekejap. Google ngeklaim ",
+        "kata_kunci": [
+          {
+            "kata": "dua kali lipat",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "efisiensi_biaya",
+        "narasi": "Gak cuma itu, biaya operasionalnya juga jauh lebih hemat.",
+        "layout": "bullets",
+        "judul_layar": "Lebih Hemat Biaya",
+        "subjudul": "Gak cuma itu, biaya operasionalnya juga jauh lebih hemat.",
+        "kata_kunci": [
+          {
+            "kata": "hemat",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "manfaat_pengguna",
+        "narasi": "Buat kamu yang tiap hari pakai AI buat kerja atau bikin konten, ini kabar bagus banget. Jadi, pekerjaan makin efisien dan dompet tetap aman.",
+        "layout": "bullets",
+        "judul_layar": "Kerja Makin Efisien",
+        "subjudul": "Buat kamu yang tiap hari pakai AI buat kerja atau bikin konten, ini kabar bagus banget. Ja",
+        "kata_kunci": [
+          {
+            "kata": "efisien",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Kira-kira bakal secepat apa ya kalau kita pakai buat tugas berat? Follow buat part dua kalau mau tahu update AI lainnya.",
+        "layout": "cta",
+        "judul_layar": "Follow buat update AI!",
+        "subjudul": "Kira-kira bakal secepat apa ya kalau kita pakai buat tugas berat? Follow buat part dua kal",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

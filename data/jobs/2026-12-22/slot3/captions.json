@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah Google Gemini Helium dua kali lebih cepat dan murah?",
+      "isi": "Google baru saja merilis Gemini Helium yang diklaim memiliki performa dua kali lipat lebih ngebut dibanding versi sebelumnya. Selain itu, biaya operasionalnya juga jauh lebih hemat untuk penggunaan sehari-hari.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Kira-kira bakal secepat apa ya kalau kita pakai buat tugas berat?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#ArtificialIntelligence",
+        "#TeknologiTerbaru",
+        "#AIIndonesia",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Kenapa Google Gemini Helium dibilang dua kali lebih cepat?",
+      "isi": "Google resmi meluncurkan Gemini Helium dengan klaim performa dua kali lebih ngebut dan biaya operasional yang jauh lebih hemat. Kabar baik ini bikin proses kerja atau bikin konten jadi makin efisien.",
+      "cta": "Simpan video ini untuk nanti.",
+      "pertanyaan": "Seberapa sering kamu pakai AI untuk membantu pekerjaan harianmu?",
+      "hashtag": [
+        "#GeminiHelium",
+        "#GoogleAI",
+        "#Produktivitas",
+        "#KecerdasanBuatan",
+        "#FutureTech"
+      ]
+    },
+    {
+      "baris1": "Apa kehebatan Gemini Helium yang baru dirilis Google?",
+      "isi": "Model AI terbaru dari Google ini hadir dengan proses yang jauh lebih cepat dan biaya operasional yang lebih hemat. Pekerjaan jadi makin efisien dan dompet tetap aman buat yang tiap hari pakai AI.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Apakah fitur baru ini bakal mengubah cara kerjamu dengan AI?",
+      "hashtag": [
+        "#UpdateAI",
+        "#GeminiGoogle",
+        "#InovasiTeknologi",
+        "#AIHelper",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Google Rilis Gemini Helium!",
+  "komentar_pin": "Tulis pendapatmu di bawah, seberapa butuh kamu sama AI yang lebih cepat dan murah?",
+  "llm_provider": "gemini"
+}
