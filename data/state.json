@@ -29440,6 +29440,553 @@
       ],
       "scouted_at": "2026-12-22T06:01:41+08:00",
       "notified": false
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "70 Persen WNI Percaya Berita AI, Bagaimana Nasib Konten Buatan Manusia?",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 91,
+          "hook": "70% orang Indonesia ketipu berita buatan AI! Kamu termasuk?",
+          "angle": "Masyarakat Indonesia terlalu gampang percaya konten AI, jadi peluang besar buat kreator manusia yang jujur.",
+          "beats": [
+            "Visual stickman bingung baca berita viral yang ternyata hasil AI.",
+            "Data riset menunjukkan 70% WNI gak bisa bedain fakta asli dan halusinasi mesin.",
+            "Pesan ke kreator: Bikin konten autentik karena penonton mulai haus sentuhan manusia."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Validitas riset 70% WNI percaya berita AI."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "OpenAI Siapkan Perintah Hey ChatGPT untuk Ponsel Galaxy",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 5,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 82,
+          "hook": "HP Samsung kamu bakal di-update fitur 'Hey ChatGPT' sebentar lagi!",
+          "angle": "Integrasi AI asisten langsung ke HP bikin hidup makin praktis tanpa perlu buka aplikasi.",
+          "beats": [
+            "Stickman pamer HP Samsung-nya yang bakal kedatangan fitur baru.",
+            "Bocoran fitur perintah suara 'Hey ChatGPT' pengganti asisten bawaan.",
+            "Dampak praktis buat produktivitas harian pengguna Android di Indonesia."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kabar pengembangan fitur 'Hey ChatGPT' untuk Samsung Galaxy."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Bahaya Tersembunyi di Balik ChatGPT for Teens, Awasi Anak Pakai AI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 81,
+          "hook": "Anak-anak makin kecanduan ChatGPT, orang tua wajib tahu bahaya ini!",
+          "angle": "Orang tua di Indonesia harus melek teknologi karena anak-anak makin bergantung sama AI buat ngerjain PR.",
+          "beats": [
+            "Stickman anak nyantai, sementara stickman orang tua pusing liat nilai sekolah.",
+            "Sisi gelap AI buat remaja: dari malas berpikir kritis sampai ketergantungan emosional.",
+            "Tips bijak batasi dan dampingi anak pakai AI di rumah."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Isu terkait fitur dan kebijakan ChatGPT untuk remaja."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Meta Kembangkan Agen AI, Bisa Atur Jadwal hingga Perjalanan",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 80,
+          "hook": "Asisten pribadi Meta bakal atur liburanmu otomatis lewat chat!",
+          "angle": "Fitur agen AI Meta bikin jadwal harian dan liburan jadi segampang ngobrol sama teman.",
+          "beats": [
+            "Stickman stres ngurusin jadwal liburan akhir tahun yang ribet.",
+            "Meta ngeluarin agen AI baru yang bisa urus jadwal dan booking perjalanan.",
+            "Prediksi kapan fitur ini bisa dinikmati kreator dan pengguna umum di Indonesia."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pengembangan agen AI terbaru oleh Meta."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 9
+          },
+          "skor_total": 78,
+          "hook": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+          "angle": "Regulasi AI di Indonesia mendesak agar kreator dan pengguna terlindungi dari risiko hukum digital.",
+          "beats": [
+            "Stickman kaget denger berita hukum teknologi di Indonesia.",
+            "Alasan DPR mendesak pembuatan UU AI demi lindungi data dan hak cipta lokal.",
+            "Apa dampaknya aturan ini buat kreator konten AI di masa depan?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pernyataan Komisi I DPR RI terkait urgensi UU Kecerdasan Buatan."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "cara pakai ai capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Menkomdigi Sebut Hoaks Bisa Tersebar Hanya dalam Waktu 65 Detik",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Di Era Meme Dan Kecerdasan Buatan, MUI Masih Memperdebatkan Ucapan Selamat Hari Raya",
+          "alasan": "Melanggar gerbang safety: berpotensi menyentuh isu SARA dan perdebatan identitas keagamaan."
+        },
+        {
+          "judul": "Israel Menandatangani Kesepakatan Enam Tahun dengan Nebius untuk Akses ke GPU Nvidia Canggih",
+          "alasan": "Kurang relate dengan audiens awam Indonesia dan berpotensi memicu isu geopolitik sensitif."
+        },
+        {
+          "judul": "Reaksi Jepang dan China Atas Pembatasan Chip Amerika",
+          "alasan": "Masuk ranah geopolitik internasional yang kurang pas untuk format edukasi kreator santai Po Chai."
+        },
+        {
+          "judul": "Ibu Gugat Google atas Dampak Chatbot Gemini",
+          "alasan": "Melibatkan kasus sensitif/tragedi hukum personal yang memerlukan verifikasi fakta mendalam."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-23-s1-65bec9",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "70 Persen WNI Percaya Berita AI, Bagaimana Nasib Konten Buatan Manusia?",
+          "hook": "70% orang Indonesia ketipu berita buatan AI! Kamu termasuk?",
+          "topic": {
+            "rank": 1,
+            "judul": "70 Persen WNI Percaya Berita AI, Bagaimana Nasib Konten Buatan Manusia?",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 91,
+            "hook": "70% orang Indonesia ketipu berita buatan AI! Kamu termasuk?",
+            "angle": "Masyarakat Indonesia terlalu gampang percaya konten AI, jadi peluang besar buat kreator manusia yang jujur.",
+            "beats": [
+              "Visual stickman bingung baca berita viral yang ternyata hasil AI.",
+              "Data riset menunjukkan 70% WNI gak bisa bedain fakta asli dan halusinasi mesin.",
+              "Pesan ke kreator: Bikin konten autentik karena penonton mulai haus sentuhan manusia."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Validitas riset 70% WNI percaya berita AI."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-23T06:14:58+08:00"
+        },
+        {
+          "id": "2026-12-23-s2-8982b8",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "OpenAI Siapkan Perintah Hey ChatGPT untuk Ponsel Galaxy",
+          "hook": "HP Samsung kamu bakal di-update fitur 'Hey ChatGPT' sebentar lagi!",
+          "topic": {
+            "rank": 2,
+            "judul": "OpenAI Siapkan Perintah Hey ChatGPT untuk Ponsel Galaxy",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 5,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 82,
+            "hook": "HP Samsung kamu bakal di-update fitur 'Hey ChatGPT' sebentar lagi!",
+            "angle": "Integrasi AI asisten langsung ke HP bikin hidup makin praktis tanpa perlu buka aplikasi.",
+            "beats": [
+              "Stickman pamer HP Samsung-nya yang bakal kedatangan fitur baru.",
+              "Bocoran fitur perintah suara 'Hey ChatGPT' pengganti asisten bawaan.",
+              "Dampak praktis buat produktivitas harian pengguna Android di Indonesia."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kabar pengembangan fitur 'Hey ChatGPT' untuk Samsung Galaxy."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-23T06:14:58+08:00"
+        },
+        {
+          "id": "2026-12-23-s3-b5d1b9",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Bahaya Tersembunyi di Balik ChatGPT for Teens, Awasi Anak Pakai AI",
+          "hook": "Anak-anak makin kecanduan ChatGPT, orang tua wajib tahu bahaya ini!",
+          "topic": {
+            "rank": 3,
+            "judul": "Bahaya Tersembunyi di Balik ChatGPT for Teens, Awasi Anak Pakai AI",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 81,
+            "hook": "Anak-anak makin kecanduan ChatGPT, orang tua wajib tahu bahaya ini!",
+            "angle": "Orang tua di Indonesia harus melek teknologi karena anak-anak makin bergantung sama AI buat ngerjain PR.",
+            "beats": [
+              "Stickman anak nyantai, sementara stickman orang tua pusing liat nilai sekolah.",
+              "Sisi gelap AI buat remaja: dari malas berpikir kritis sampai ketergantungan emosional.",
+              "Tips bijak batasi dan dampingi anak pakai AI di rumah."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Isu terkait fitur dan kebijakan ChatGPT untuk remaja."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-23T06:14:58+08:00"
+        },
+        {
+          "id": "2026-12-23-s4-d6d955",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Meta Kembangkan Agen AI, Bisa Atur Jadwal hingga Perjalanan",
+          "hook": "Asisten pribadi Meta bakal atur liburanmu otomatis lewat chat!",
+          "topic": {
+            "rank": 4,
+            "judul": "Meta Kembangkan Agen AI, Bisa Atur Jadwal hingga Perjalanan",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 80,
+            "hook": "Asisten pribadi Meta bakal atur liburanmu otomatis lewat chat!",
+            "angle": "Fitur agen AI Meta bikin jadwal harian dan liburan jadi segampang ngobrol sama teman.",
+            "beats": [
+              "Stickman stres ngurusin jadwal liburan akhir tahun yang ribet.",
+              "Meta ngeluarin agen AI baru yang bisa urus jadwal dan booking perjalanan.",
+              "Prediksi kapan fitur ini bisa dinikmati kreator dan pengguna umum di Indonesia."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pengembangan agen AI terbaru oleh Meta."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-23T06:14:58+08:00"
+        },
+        {
+          "id": "2026-12-23-s5-af2ad3",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
+          "hook": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+          "topic": {
+            "rank": 5,
+            "judul": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 9
+            },
+            "skor_total": 78,
+            "hook": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+            "angle": "Regulasi AI di Indonesia mendesak agar kreator dan pengguna terlindungi dari risiko hukum digital.",
+            "beats": [
+              "Stickman kaget denger berita hukum teknologi di Indonesia.",
+              "Alasan DPR mendesak pembuatan UU AI demi lindungi data dan hak cipta lokal.",
+              "Apa dampaknya aturan ini buat kreator konten AI di masa depan?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pernyataan Komisi I DPR RI terkait urgensi UU Kecerdasan Buatan."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-23T06:14:58+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-23T06:14:57+08:00",
+      "notified": false
     }
   },
   "telegram": {
