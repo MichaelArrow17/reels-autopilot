@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah sentuhan manusia tak pernah bisa dikalahkan?",
+      "isi": "Kreativitas dan emosi murni yang lahir dari manusia selalu memiliki tempat tersendiri di hati pembaca.",
+      "cta": "Simpan",
+      "pertanyaan": "Bagaimana caramu menjaga keaslian tulisanmu di era AI ini?",
+      "hashtag": [
+        "#penulismuda",
+        "#kreatorai",
+        "#sentuhankemanusiaan",
+        "#menuliskreatif",
+        "#AIwriting"
+      ]
+    },
+    {
+      "baris1": "Mengapa sentuhan manusia selalu menang atas teknologi?",
+      "isi": "Karya yang digerakkan oleh perasaan dan pengalaman nyata membawa kedalaman yang sulit ditiru mesin.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apa hal paling manusiawi dari sebuah tulisan?",
+      "hashtag": [
+        "#duniamenulis",
+        "#senimenulis",
+        "#AIvsmanusia",
+        "#refleksidiri",
+        "#storytelling"
+      ]
+    },
+    {
+      "baris1": "Apakah AI benar-benar bisa menggantikan rasa dalam tulisan?",
+      "isi": "Naskah terbaik lahir dari proses berpikir dan penghayatan yang hanya dimiliki oleh manusia.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Setuju nggak kalau AI cuma alat bantu, bukan pengganti?",
+      "hashtag": [
+        "#penulisindonesia",
+        "#etikaai",
+        "#catatanpenulis",
+        "#proseskreatif",
+        "#contentwriter"
+      ]
+    }
+  ],
+  "cover": "Sentuhan Manusia Tak Pernah Kalah",
+  "komentar_pin": "Tulis jawabanmu di komentar ya, dan jangan lupa simpan video ini supaya nggak lupa!",
+  "llm_provider": "gemini"
+}

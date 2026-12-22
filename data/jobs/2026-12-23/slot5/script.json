@@ -1,0 +1,200 @@
+{
+  "judul": "Indonesia Darurat Aturan AI?",
+  "hook": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+  "angle": "Regulasi AI di Indonesia mendesak agar kreator dan pengguna terlindungi dari risiko hukum digital.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI? Komisi I DPR bilang kita butuh regulasi secepatnya. Biar data kamu dan hak cipta kreator lokal aman dari penyalahgunaan. Kalau aturan ini ketok palu, kreator AI bakal punya kepastian hukum. Biar karya kamu makin tenang tanpa takut dicuri. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+      "teks_layar": "Darurat UU AI?",
+      "pose": "shrug",
+      "keyword": "Undang-Undang",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused with question mark"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Komisi I DPR bilang kita butuh regulasi secepatnya.",
+      "teks_layar": "Komisi I DPR Desak Regulasi",
+      "pose": "point",
+      "keyword": "regulasi",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at law document"
+    },
+    {
+      "id": 3,
+      "nama": "alasan",
+      "narasi": "Biar data kamu dan hak cipta kreator lokal aman dari penyalahgunaan.",
+      "teks_layar": "Lindungi Data & Hak Cipta",
+      "pose": "think",
+      "keyword": "hak cipta",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking about security shield"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Kalau aturan ini ketok palu, kreator AI bakal punya kepastian hukum. Biar karya kamu makin tenang tanpa takut dicuri.",
+      "teks_layar": "Kreator AI Lebih Tenang",
+      "pose": "cheer",
+      "keyword": "kepastian hukum",
+      "latar": "studio minimalis",
+      "image_query": "stickman celebrating success"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part dua.",
+      "teks_layar": "Follow buat Part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing to follow button"
+    }
+  ],
+  "caption": "Indonesia akhirnya mau bikin Undang-Undang khusus AI? Simak pembahasannya di sini!",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#UndangUndangAI",
+    "#RegulasiAI",
+    "#TeknologiIndonesia"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan Komisi I DPR RI terkait urgensi UU Kecerdasan Buatan."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Indonesia Mau Bikin UU AI?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+        "layout": "kinetic_title",
+        "judul_layar": "Darurat UU AI?",
+        "subjudul": "Darurat! Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+        "kata_kunci": [
+          {
+            "kata": "Undang-Undang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Komisi I DPR bilang kita butuh regulasi secepatnya.",
+        "layout": "bullets",
+        "judul_layar": "Komisi I DPR Desak Regulasi",
+        "subjudul": "Komisi I DPR bilang kita butuh regulasi secepatnya.",
+        "kata_kunci": [
+          {
+            "kata": "regulasi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "alasan",
+        "narasi": "Biar data kamu dan hak cipta kreator lokal aman dari penyalahgunaan.",
+        "layout": "bullets",
+        "judul_layar": "Lindungi Data & Hak Cipta",
+        "subjudul": "Biar data kamu dan hak cipta kreator lokal aman dari penyalahgunaan.",
+        "kata_kunci": [
+          {
+            "kata": "hak cipta",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Kalau aturan ini ketok palu, kreator AI bakal punya kepastian hukum. Biar karya kamu makin tenang tanpa takut dicuri.",
+        "layout": "bullets",
+        "judul_layar": "Kreator AI Lebih Tenang",
+        "subjudul": "Kalau aturan ini ketok palu, kreator AI bakal punya kepastian hukum. Biar karya kamu makin",
+        "kata_kunci": [
+          {
+            "kata": "kepastian hukum",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Follow buat Part 2",
+        "subjudul": "Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

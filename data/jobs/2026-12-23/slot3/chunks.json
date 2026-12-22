@@ -1,0 +1,453 @@
+[
+  {
+    "text": "Anak kamu makin sering",
+    "start": 0.0,
+    "end": 1.462868822622108,
+    "words": [
+      {
+        "word": "Anak",
+        "start": 0.247375,
+        "duration": 0.28267298200514146
+      },
+      {
+        "word": "kamu",
+        "start": 0.5300479820051415,
+        "duration": 0.28267298200514146
+      },
+      {
+        "word": "makin",
+        "start": 0.8127209640102829,
+        "duration": 0.31094028020565545
+      },
+      {
+        "word": "sering",
+        "start": 1.1236612442159384,
+        "duration": 0.33920757840616966
+      }
+    ]
+  },
+  {
+    "text": "pakai ChatGPT buat ngerjain",
+    "start": 1.462868822622108,
+    "end": 2.650095347043702,
+    "words": [
+      {
+        "word": "pakai",
+        "start": 1.462868822622108,
+        "duration": 0.31094028020565556
+      },
+      {
+        "word": "ChatGPT",
+        "start": 1.7738091028277636,
+        "duration": 0.28267298200514146
+      },
+      {
+        "word": "buat",
+        "start": 2.056482084832905,
+        "duration": 0.19787108740359916
+      },
+      {
+        "word": "ngerjain",
+        "start": 2.254353172236504,
+        "duration": 0.39574217480719787
+      }
+    ]
+  },
+  {
+    "text": "PR? Hati-hati, ada sisi",
+    "start": 2.650095347043702,
+    "end": 5.426357467866325,
+    "words": [
+      {
+        "word": "PR?",
+        "start": 2.650095347043702,
+        "duration": 0.1413364910025705
+      },
+      {
+        "word": "Hati-hati,",
+        "start": 2.7914318380462726,
+        "duration": 1.6587009640102828
+      },
+      {
+        "word": "ada",
+        "start": 4.450132802056555,
+        "duration": 0.25440568380462736
+      },
+      {
+        "word": "sisi",
+        "start": 4.704538485861183,
+        "duration": 0.7218189820051419
+      }
+    ]
+  },
+  {
+    "text": "gelap AI yang jarang",
+    "start": 5.426357467866325,
+    "end": 6.41571290488432,
+    "words": [
+      {
+        "word": "gelap",
+        "start": 5.426357467866325,
+        "duration": 0.3109402802056547
+      },
+      {
+        "word": "AI",
+        "start": 5.737297748071979,
+        "duration": 0.14133649100257095
+      },
+      {
+        "word": "yang",
+        "start": 5.87863423907455,
+        "duration": 0.19787108740359916
+      },
+      {
+        "word": "jarang",
+        "start": 6.0765053264781494,
+        "duration": 0.3392075784061701
+      }
+    ]
+  },
+  {
+    "text": "disadari orang tua.",
+    "start": 6.41571290488432,
+    "end": 7.461602938303343,
+    "words": [
+      {
+        "word": "disadari",
+        "start": 6.41571290488432,
+        "duration": 0.5653459640102829
+      },
+      {
+        "word": "orang",
+        "start": 6.9810588688946025,
+        "duration": 0.31094028020565556
+      },
+      {
+        "word": "tua.",
+        "start": 7.291999149100258,
+        "duration": 0.1696037892030846
+      }
+    ]
+  },
+  {
+    "text": "Pertama, anak jadi malas",
+    "start": 7.461602938303343,
+    "end": 10.276832953727508,
+    "words": [
+      {
+        "word": "Pertama,",
+        "start": 7.461602938303343,
+        "duration": 1.465922771208228
+      },
+      {
+        "word": "anak",
+        "start": 8.92752570951157,
+        "duration": 0.2826729820051419
+      },
+      {
+        "word": "jadi",
+        "start": 9.210198691516712,
+        "duration": 0.7556939820051412
+      },
+      {
+        "word": "malas",
+        "start": 9.965892673521854,
+        "duration": 0.3109402802056547
+      }
+    ]
+  },
+  {
+    "text": "berpikir kritis karena semua",
+    "start": 10.276832953727508,
+    "end": 11.831534354755785,
+    "words": [
+      {
+        "word": "berpikir",
+        "start": 10.276832953727508,
+        "duration": 0.48054406940874017
+      },
+      {
+        "word": "kritis",
+        "start": 10.757377023136248,
+        "duration": 0.3392075784061692
+      },
+      {
+        "word": "karena",
+        "start": 11.096584601542418,
+        "duration": 0.42400947300771463
+      },
+      {
+        "word": "semua",
+        "start": 11.520594074550132,
+        "duration": 0.3109402802056529
+      }
+    ]
+  },
+  {
+    "text": "jawaban instan tersedia.",
+    "start": 11.831534354755785,
+    "end": 13.103562773778922,
+    "words": [
+      {
+        "word": "jawaban",
+        "start": 11.831534354755785,
+        "duration": 0.4522767712082256
+      },
+      {
+        "word": "instan",
+        "start": 12.28381112596401,
+        "duration": 0.339207578406171
+      },
+      {
+        "word": "tersedia.",
+        "start": 12.623018704370182,
+        "duration": 0.48054406940874017
+      }
+    ]
+  },
+  {
+    "text": "Kedua, muncul risiko ketergantungan",
+    "start": 13.103562773778922,
+    "end": 16.453804753213365,
+    "words": [
+      {
+        "word": "Kedua,",
+        "start": 13.103562773778922,
+        "duration": 1.316502280205654
+      },
+      {
+        "word": "muncul",
+        "start": 14.420065053984576,
+        "duration": 0.789978578406167
+      },
+      {
+        "word": "risiko",
+        "start": 15.210043632390743,
+        "duration": 0.42400947300771463
+      },
+      {
+        "word": "ketergantungan",
+        "start": 15.634053105398458,
+        "duration": 0.8197516478149076
+      }
+    ]
+  },
+  {
+    "text": "emosional yang bikin mereka",
+    "start": 16.453804753213365,
+    "end": 17.98023885604113,
+    "words": [
+      {
+        "word": "emosional",
+        "start": 16.453804753213365,
+        "duration": 0.5936132622107984
+      },
+      {
+        "word": "yang",
+        "start": 17.047418015424164,
+        "duration": 0.19787108740359827
+      },
+      {
+        "word": "bikin",
+        "start": 17.245289102827762,
+        "duration": 0.31094028020565645
+      },
+      {
+        "word": "mereka",
+        "start": 17.55622938303342,
+        "duration": 0.4240094730077111
+      }
+    ]
+  },
+  {
+    "text": "makin jarang ngobrol di",
+    "start": 17.98023885604113,
+    "end": 19.139198082262208,
+    "words": [
+      {
+        "word": "makin",
+        "start": 17.98023885604113,
+        "duration": 0.31094028020565645
+      },
+      {
+        "word": "jarang",
+        "start": 18.291179136246786,
+        "duration": 0.33920757840616744
+      },
+      {
+        "word": "ngobrol",
+        "start": 18.630386714652953,
+        "duration": 0.36747487660668554
+      },
+      {
+        "word": "di",
+        "start": 18.99786159125964,
+        "duration": 0.14133649100256918
+      }
+    ]
+  },
+  {
+    "text": "dunia nyata.",
+    "start": 19.139198082262208,
+    "end": 20.80053664267352,
+    "words": [
+      {
+        "word": "dunia",
+        "start": 19.139198082262208,
+        "duration": 0.31094028020565645
+      },
+      {
+        "word": "nyata.",
+        "start": 19.450138362467865,
+        "duration": 1.3503982802056562
+      }
+    ]
+  },
+  {
+    "text": "Makanya, mulai sekarang batasi",
+    "start": 20.80053664267352,
+    "end": 22.923307236503852,
+    "words": [
+      {
+        "word": "Makanya,",
+        "start": 20.80053664267352,
+        "duration": 0.9072767712082239
+      },
+      {
+        "word": "mulai",
+        "start": 21.707813413881745,
+        "duration": 0.31094028020565645
+      },
+      {
+        "word": "sekarang",
+        "start": 22.0187536940874,
+        "duration": 0.48054406940874017
+      },
+      {
+        "word": "batasi",
+        "start": 22.49929776349614,
+        "duration": 0.4240094730077111
+      }
+    ]
+  },
+  {
+    "text": "waktu layar dan dampingi",
+    "start": 22.923307236503852,
+    "end": 24.19533565552699,
+    "words": [
+      {
+        "word": "waktu",
+        "start": 22.923307236503852,
+        "duration": 0.31094028020565645
+      },
+      {
+        "word": "layar",
+        "start": 23.23424751670951,
+        "duration": 0.31094028020565645
+      },
+      {
+        "word": "dan",
+        "start": 23.545187796915165,
+        "duration": 0.16960378920308372
+      },
+      {
+        "word": "dampingi",
+        "start": 23.71479158611825,
+        "duration": 0.48054406940874017
+      }
+    ]
+  },
+  {
+    "text": "mereka saat eksplorasi teknologi.",
+    "start": 24.19533565552699,
+    "end": 27.118835038560412,
+    "words": [
+      {
+        "word": "mereka",
+        "start": 24.19533565552699,
+        "duration": 0.4240094730077111
+      },
+      {
+        "word": "saat",
+        "start": 24.6193451285347,
+        "duration": 0.19787108740359827
+      },
+      {
+        "word": "eksplorasi",
+        "start": 24.8172162159383,
+        "duration": 0.6218805604113129
+      },
+      {
+        "word": "teknologi.",
+        "start": 25.43909677634961,
+        "duration": 1.679738262210801
+      }
+    ]
+  },
+  {
+    "text": "Follow akun Po Chai",
+    "start": 27.118835038560412,
+    "end": 28.079923177377893,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 27.118835038560412,
+        "duration": 0.33920757840616744
+      },
+      {
+        "word": "akun",
+        "start": 27.45804261696658,
+        "duration": 0.28267298200514546
+      },
+      {
+        "word": "Po",
+        "start": 27.740715598971725,
+        "duration": 0.14133649100256918
+      },
+      {
+        "word": "Chai",
+        "start": 27.882052089974295,
+        "duration": 0.19787108740359827
+      }
+    ]
+  },
+  {
+    "text": "buat tips bijak AI",
+    "start": 28.079923177377893,
+    "end": 28.927942123393315,
+    "words": [
+      {
+        "word": "buat",
+        "start": 28.079923177377893,
+        "duration": 0.19787108740359827
+      },
+      {
+        "word": "tips",
+        "start": 28.27779426478149,
+        "duration": 0.19787108740359827
+      },
+      {
+        "word": "bijak",
+        "start": 28.47566535218509,
+        "duration": 0.31094028020565645
+      },
+      {
+        "word": "AI",
+        "start": 28.786605632390746,
+        "duration": 0.14133649100256918
+      }
+    ]
+  },
+  {
+    "text": "lainnya.",
+    "start": 28.927942123393315,
+    "end": 29.527942123393316,
+    "words": [
+      {
+        "word": "lainnya.",
+        "start": 28.927942123393315,
+        "duration": 0.36747487660668554
+      }
+    ]
+  }
+]

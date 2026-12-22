@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Indonesia akhirnya mau bikin Undang-Undang khusus AI?",
+      "isi": "Komisi I DPR menyatakan Indonesia butuh regulasi secepatnya agar data dan hak cipta kreator lokal aman dari penyalahgunaan. Aturan ini akan memberi kepastian hukum bagi kreator AI.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Menurut kamu, seberapa mendesak aturan AI ini harus disahkan?",
+      "hashtag": [
+        "#UndangUndangAI",
+        "#KreatorLokal",
+        "#RegulasiAI",
+        "#AIIndonesia",
+        "#ContentCreator"
+      ]
+    },
+    {
+      "baris1": "Benarkah Indonesia darurat aturan AI sekarang?",
+      "isi": "Komisi I DPR mendesak pembuatan regulasi khusus AI secepatnya untuk melindungi data pengguna dan hak cipta kreator lokal dari penyalahgunaan. Ini memberikan kepastian hukum bagi karya kreator AI.",
+      "cta": "Simpan",
+      "pertanyaan": "Apa hal paling penting yang harus diatur dalam undang-undang AI nanti?",
+      "hashtag": [
+        "#HukumAI",
+        "#PerlindunganKreator",
+        "#KebijakanAI",
+        "#DataPribadi",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apakah karya kreator AI di Indonesia segera dilindungi hukum?",
+      "isi": "Komisi I DPR bilang kita butuh regulasi secepatnya agar data masyarakat dan hak cipta kreator lokal aman dari penyalahgunaan serta memberi kepastian hukum.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Bagaimana pengalaman kamu melindungi karya digital selama ini?",
+      "hashtag": [
+        "#AturanAI",
+        "#HakCipta",
+        "#DPRRI",
+        "#KreatorIndonesia",
+        "#AIEthics"
+      ]
+    }
+  ],
+  "cover": "Indonesia Darurat Aturan AI?",
+  "komentar_pin": "Gimana pendapat kamu soal rencana regulasi AI ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

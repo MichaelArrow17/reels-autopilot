@@ -1,0 +1,209 @@
+{
+  "judul": "Bahaya Tersembunyi di Balik ChatGPT untuk Remaja",
+  "hook": "Anak-anak makin kecanduan ChatGPT, orang tua wajib tahu bahaya ini!",
+  "angle": "Orang tua di Indonesia harus melek teknologi karena anak-anak makin bergantung sama AI buat ngerjain PR.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Anak kamu makin sering pakai ChatGPT buat ngerjain PR? Hati-hati, ada sisi gelap AI yang jarang disadari orang tua. Pertama, anak jadi malas berpikir kritis karena semua jawaban instan tersedia. Kedua, muncul risiko ketergantungan emosional yang bikin mereka makin jarang ngobrol di dunia nyata. Makanya, mulai sekarang batasi waktu layar dan dampingi mereka saat eksplorasi teknologi. Follow akun Po Chai buat tips bijak AI lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Anak kamu makin sering pakai ChatGPT buat ngerjain PR?",
+      "teks_layar": "Anak Pakai ChatGPT?",
+      "pose": "idle",
+      "keyword": "ChatGPT",
+      "latar": "kamar anak",
+      "image_query": "stickman confused parent looking at phone screen"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Hati-hati, ada sisi gelap AI yang jarang disadari orang tua.",
+      "teks_layar": "Sisi Gelap AI",
+      "pose": "think",
+      "keyword": "sisi gelap",
+      "latar": "ruang tamu",
+      "image_query": "stickman warning sign computer"
+    },
+    {
+      "id": 3,
+      "nama": "poin_satu",
+      "narasi": "Pertama, anak jadi malas berpikir kritis karena semua jawaban instan tersedia.",
+      "teks_layar": "Malas Berpikir Kritis",
+      "pose": "point",
+      "keyword": "malas berpikir",
+      "latar": "meja belajar",
+      "image_query": "stickman lazy studying"
+    },
+    {
+      "id": 4,
+      "nama": "poin_dua",
+      "narasi": "Kedua, muncul risiko ketergantungan emosional yang bikin mereka makin jarang ngobrol di dunia nyata.",
+      "teks_layar": "Ketergantungan Emosional",
+      "pose": "shrug",
+      "keyword": "ketergantungan",
+      "latar": "ruang keluarga",
+      "image_query": "stickman lonely phone"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Makanya, mulai sekarang batasi waktu layar dan dampingi mereka saat eksplorasi teknologi. Follow akun Po Chai buat tips bijak AI lainnya.",
+      "teks_layar": "Follow Po Chai",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio po chai",
+      "image_query": "stickman happy follow button"
+    }
+  ],
+  "caption": "Orang tua wajib tahu bahaya tersembunyi ChatGPT untuk remaja. Jangan biarkan anak malas berpikir kritis dan ketergantungan emosional sama AI. Simpan video ini dan follow Po Chai untuk tips seputar AI!",
+  "cta": "Follow akun Po Chai buat tips bijak AI lainnya.",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPTForTeens",
+    "#ParentingDigital",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Isu terkait fitur dan kebijakan ChatGPT untuk remaja."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "BAHAYA CHATGPT UNTUK ANAK",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Anak kamu makin sering pakai ChatGPT buat ngerjain PR?",
+        "layout": "kinetic_title",
+        "judul_layar": "Anak Pakai ChatGPT?",
+        "subjudul": "Waspada Orang Tua",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "smartphone"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Hati-hati, ada sisi gelap AI yang jarang disadari orang tua.",
+        "layout": "icons",
+        "judul_layar": "Sisi Gelap AI",
+        "subjudul": "Ancaman untuk Remaja",
+        "kata_kunci": [
+          {
+            "kata": "sisi gelap",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "poin_satu",
+        "narasi": "Pertama, anak jadi malas berpikir kritis karena semua jawaban instan tersedia.",
+        "layout": "steps",
+        "judul_layar": "Dampak Negatif",
+        "subjudul": "Bahaya Nyata",
+        "kata_kunci": [
+          {
+            "kata": "malas berpikir",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "brain"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Malas berpikir kritis",
+          "Ketergantungan emosional"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "poin_dua",
+        "narasi": "Kedua, muncul risiko ketergantungan emosional yang bikin mereka makin jarang ngobrol di dunia nyata.",
+        "layout": "bullets",
+        "judul_layar": "Solusi Orang Tua",
+        "subjudul": "Batasi & Dampingi",
+        "kata_kunci": [
+          {
+            "kata": "dampingi",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Makanya, mulai sekarang batasi waktu layar dan dampingi mereka saat eksplorasi teknologi. Follow akun Po Chai buat tips bijak AI lainnya.",
+        "layout": "cta",
+        "judul_layar": "Follow Po Chai",
+        "subjudul": "Tips Bijak AI",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "heart"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "chime"
+        ]
+      }
+    ]
+  }
+}

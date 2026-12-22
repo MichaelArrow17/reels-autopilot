@@ -1,0 +1,240 @@
+{
+  "style": "cerita",
+  "environment": "staircase",
+  "durasi_detik": 24.0,
+  "label_kiri": "JALAN PINTAS",
+  "label_kanan": "KARYA NYATA",
+  "judul": "Sentuhan Manusia Tak Pernah Kalah",
+  "hook": "Saat semua serba tiruan, yang asli yang bertahan.",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "climb",
+        "x": 0.35,
+        "y": 0.75,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.65,
+        "y": 0.75,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        },
+        {
+          "jenis": "chain_ball",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Bikin tiruan lebih gampang...",
+      "gelembung_b": "Karya asli butuh jiwa!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "step"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "struggle",
+        "x": 0.35,
+        "y": 0.68,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.65,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        },
+        {
+          "jenis": "chain_ball",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Berat banget kalau jujur...",
+      "gelembung_b": "Tetap jalan selangkah demi selangkah.",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "grunt"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.35,
+        "y": 0.68,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "struggle",
+        "x": 0.65,
+        "y": 0.48,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        },
+        {
+          "jenis": "chain_ball",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Aku pasrah aja di sini...",
+      "gelembung_b": "Sedikit lagi sampai puncak!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "fall"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.35,
+        "y": 0.68,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.65,
+        "y": 0.38,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        },
+        {
+          "jenis": "chain_ball",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Gak ada yang peduli...",
+      "gelembung_b": "Nilai aslimu bakal kelihatan!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "chain"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.35,
+        "y": 0.68,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.65,
+        "y": 0.3,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "",
+      "gelembung_b": "",
+      "efek": [
+        "break",
+        "sparks"
+      ],
+      "sfx": [
+        "crack"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "OTENTIK TAK TERGANTIKAN!"
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "look",
+        "x": 0.35,
+        "y": 0.68,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.22,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "",
+      "gelembung_b": "Karya tulus selalu abadi!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "break_chain",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Kejujuran dan proses otentik akan selalu menemukan jalannya."
+}

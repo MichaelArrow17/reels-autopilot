@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa banyak video profil orang terkenal terdengar lancar padahal sumbernya kosong?",
+      "isi": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong dan tanpa tautan resmi.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Pernahkah kamu menemukan video tanpa sumber yang hampir kamu percaya?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AIHoax",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara menyikapi informasi tentang skandal atau kabar duka tanpa sumber resmi?",
+      "isi": "Skandal, mundur jabatan, atau kabar duka sebaiknya jangan langsung disebar jika tidak ada tautan resmi.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Menurutmu, apa alasan utama orang mudah percaya kabar duka tanpa sumber?",
+      "hashtag": [
+        "#SaringSebelumSharing",
+        "#AntiHoax",
+        "#LiterasiMedia",
+        "#DigitalLiteracy"
+      ]
+    },
+    {
+      "baris1": "Dari mana asal angka dan gelar dalam video profil yang sering kita tonton?",
+      "isi": "Kalau ada tanggal, gelar, atau jumlah dalam video, kita harus tanya dulu dari mana asalnya.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Apa hal pertama yang kamu cek saat melihat video klaim tokoh terkenal?",
+      "hashtag": [
+        "#BijakBermedsos",
+        "#VerifikasiData",
+        "#PikirDulu",
+        "#CriticalThinking"
+      ]
+    }
+  ],
+  "cover": "Cek Fakta Video Profil",
+  "komentar_pin": "Tulis di komentar kalau ada informasi atau video yang mau kamu bantu cek kebenarannya!",
+  "llm_provider": "gemini"
+}

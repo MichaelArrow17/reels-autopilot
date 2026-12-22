@@ -1,0 +1,201 @@
+{
+  "judul": "OpenAI Siapkan Perintah Hey ChatGPT untuk Ponsel Galaxy",
+  "hook": "HP Samsung kamu bakal di-update fitur Hey ChatGPT sebentar lagi!",
+  "angle": "Integrasi AI asisten langsung ke HP bikin hidup makin praktis tanpa perlu buka aplikasi.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "HP Samsung kamu bakal di-update fitur Hey ChatGPT sebentar lagi! Nggak perlu lagi repot buka aplikasi buat nanya sesuatu. Cukup panggil suaranya, asisten AI langsung siap bantu tugas kamu. Hidup makin praktis dan urusan harian jadi cepat selesai. Coba bayangkan betapa gampangnya itu. Follow buat part 2!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "HP Samsung kamu bakal di-update fitur Hey ChatGPT sebentar lagi!",
+      "teks_layar": "Hey ChatGPT di HP Samsung?",
+      "pose": "idle",
+      "keyword": "Samsung",
+      "latar": "studio polos",
+      "image_query": "stickman looking at smartphone"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Nggak perlu lagi repot buka aplikasi buat nanya sesuatu.",
+      "teks_layar": "Tanpa Buka Aplikasi",
+      "pose": "shrug",
+      "keyword": "repot",
+      "latar": "studio polos",
+      "image_query": "stickman confused with phone"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Cukup panggil suaranya, asisten AI langsung siap bantu tugas kamu.",
+      "teks_layar": "Perintah Suara",
+      "pose": "point",
+      "keyword": "suara",
+      "latar": "studio polos",
+      "image_query": "stickman speaking to phone"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Hidup makin praktis dan urusan harian jadi cepat selesai.",
+      "teks_layar": "Lebih Praktis",
+      "pose": "cheer",
+      "keyword": "praktis",
+      "latar": "studio polos",
+      "image_query": "happy stickman celebrating"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Coba bayangkan betapa gampangnya itu. Follow buat part 2!",
+      "teks_layar": "Follow buat part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio polos",
+      "image_query": "stickman pointing to follow button"
+    }
+  ],
+  "caption": "HP Samsung kamu bakal kedatangan fitur Hey ChatGPT sebentar lagi! Bikin urusan makin praktis. Simpan video ini dan follow buat info AI terbaru.",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#SamsungGalaxy",
+    "#Teknologi",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Kabar pengembangan fitur 'Hey ChatGPT' untuk Samsung Galaxy."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Hey ChatGPT di HP Samsung!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "HP Samsung kamu bakal di-update fitur Hey ChatGPT sebentar lagi!",
+        "layout": "kinetic_title",
+        "judul_layar": "Hey ChatGPT di HP Samsung?",
+        "subjudul": "HP Samsung kamu bakal di-update fitur Hey ChatGPT sebentar lagi!",
+        "kata_kunci": [
+          {
+            "kata": "Samsung",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Nggak perlu lagi repot buka aplikasi buat nanya sesuatu.",
+        "layout": "bullets",
+        "judul_layar": "Tanpa Buka Aplikasi",
+        "subjudul": "Nggak perlu lagi repot buka aplikasi buat nanya sesuatu.",
+        "kata_kunci": [
+          {
+            "kata": "repot",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Cukup panggil suaranya, asisten AI langsung siap bantu tugas kamu.",
+        "layout": "bullets",
+        "judul_layar": "Perintah Suara",
+        "subjudul": "Cukup panggil suaranya, asisten AI langsung siap bantu tugas kamu.",
+        "kata_kunci": [
+          {
+            "kata": "suara",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Hidup makin praktis dan urusan harian jadi cepat selesai.",
+        "layout": "bullets",
+        "judul_layar": "Lebih Praktis",
+        "subjudul": "Hidup makin praktis dan urusan harian jadi cepat selesai.",
+        "kata_kunci": [
+          {
+            "kata": "praktis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Coba bayangkan betapa gampangnya itu. Follow buat part 2!",
+        "layout": "cta",
+        "judul_layar": "Follow buat part 2",
+        "subjudul": "Coba bayangkan betapa gampangnya itu. Follow buat part 2!",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}
