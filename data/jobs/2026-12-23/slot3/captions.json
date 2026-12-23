@@ -1,46 +1,19 @@
 {
   "varian": [
     {
-      "baris1": "Ada sisi gelap AI yang jarang disadari orang tua saat anak pakai ChatGPT.",
-      "isi": "Jawaban instan dari ChatGPT bikin anak malas berpikir kritis dan memicu risiko ketergantungan emosional hingga jarang ngobrol di dunia nyata.",
-      "cta": "Follow akun Po Chai buat tips bijak AI lainnya.",
-      "pertanyaan": "Seberapa sering anak Anda menggunakan ChatGPT untuk mengerjakan PR?",
+      "baris1": "Anak kecanduan ChatGPT buat ngerjain PR, orang tua wajib tahu bahaya tersembunyi ini.",
+      "isi": "Sisi gelap AI buat remaja bikin mereka malas berpikir kritis dan berisiko ketergantungan emosional. Ada tiga cara bijak batasi dan dampingi anak pakai AI di rumah.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, apa batasan umur yang tepat buat anak mulai kenal AI?",
       "hashtag": [
-        "#BijakAI",
-        "#OrangTuaBijak",
-        "#ChatGPTRemaja",
         "#ParentingDigital",
+        "#BahayaAI",
+        "#RemajaDanTeknologi",
         "#AIEducation"
-      ]
-    },
-    {
-      "baris1": "Kenapa anak makin sering pakai ChatGPT buat ngerjain PR bisa berbahaya?",
-      "isi": "Penggunaan AI yang berlebihan membuat anak jadi malas berpikir kritis karena semua jawaban sudah tersedia secara instan.",
-      "cta": "Follow akun Po Chai buat tips bijak AI lainnya.",
-      "pertanyaan": "Apakah Anda sudah mulai membatasi waktu layar anak di rumah?",
-      "hashtag": [
-        "#SisiGelapAI",
-        "#TipsParenting",
-        "#PenggunaanAI",
-        "#AnakDanTeknologi",
-        "#TechWisdom"
-      ]
-    },
-    {
-      "baris1": "Hati-hati, ada bahaya tersembunyi di balik penggunaan ChatGPT untuk remaja.",
-      "isi": "Selain malas berpikir kritis, anak juga berisiko mengalami ketergantungan emosional yang membuat mereka jarang berinteraksi di dunia nyata.",
-      "cta": "Follow akun Po Chai buat tips bijak AI lainnya.",
-      "pertanyaan": "Bagaimana cara Anda mendampingi anak saat mereka eksplorasi teknologi?",
-      "hashtag": [
-        "#BahayaChatGPT",
-        "#EdukasiAI",
-        "#WaktuLayar",
-        "#PengasuhanAnak",
-        "#DigitalParenting"
       ]
     }
   ],
-  "cover": "Bahaya Tersembunyi ChatGPT untuk Remaja",
-  "komentar_pin": "Yuk, mulai dampingi anak saat eksplorasi teknologi dan batasi waktu layarnya. Tulis pengalaman Anda di kolom komentar ya!",
+  "cover": "Bahaya ChatGPT untuk Remaja",
+  "komentar_pin": "Tulis jawabanmu di kolom komentar ya! Jangan lupa follow akun ini untuk tips parenting digital selanjutnya.",
   "llm_provider": "gemini"
 }

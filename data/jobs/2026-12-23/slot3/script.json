@@ -1,68 +1,69 @@
 {
-  "judul": "Bahaya Tersembunyi di Balik ChatGPT untuk Remaja",
-  "hook": "Anak-anak makin kecanduan ChatGPT, orang tua wajib tahu bahaya ini!",
+  "judul": "Bahaya Tersembunyi di Balik ChatGPT for Teens, Awasi Anak Pakai AI",
+  "hook": "Anak kecanduan ChatGPT buat ngerjain PR, orang tua wajib tahu bahaya tersembunyi ini.",
   "angle": "Orang tua di Indonesia harus melek teknologi karena anak-anak makin bergantung sama AI buat ngerjain PR.",
   "bahasa": "id",
   "durasi_target_detik": 35,
-  "narasi_penuh": "Anak kamu makin sering pakai ChatGPT buat ngerjain PR? Hati-hati, ada sisi gelap AI yang jarang disadari orang tua. Pertama, anak jadi malas berpikir kritis karena semua jawaban instan tersedia. Kedua, muncul risiko ketergantungan emosional yang bikin mereka makin jarang ngobrol di dunia nyata. Makanya, mulai sekarang batasi waktu layar dan dampingi mereka saat eksplorasi teknologi. Follow akun Po Chai buat tips bijak AI lainnya.",
+  "narasi_penuh": "Anak kecanduan ChatGPT buat ngerjain PR, orang tua wajib tahu bahaya tersembunyi ini. Kamu sadar nggak, anak-anak makin gampang nyerah mikir sendiri? Sisi gelap AI buat remaja bikin mereka malas berpikir kritis, bahkan berisiko ketergantungan emosional. Tenang, ada tiga cara bijak batasi dan dampingi anak pakai AI di rumah. Mulai atur waktu, ajak diskusi hasil jawaban AI, dan pastikan mereka tetap sosialisasi di dunia nyata. Follow buat part dua.",
   "adegan": [
     {
       "id": 1,
       "nama": "hook",
-      "narasi": "Anak kamu makin sering pakai ChatGPT buat ngerjain PR?",
-      "teks_layar": "Anak Pakai ChatGPT?",
-      "pose": "idle",
-      "keyword": "ChatGPT",
+      "narasi": "Anak kecanduan ChatGPT buat ngerjain PR, orang tua wajib tahu bahaya tersembunyi ini.",
+      "teks_layar": "Anak Kecanduan ChatGPT!",
+      "pose": "shrug",
+      "keyword": "bahaya",
       "latar": "kamar anak",
-      "image_query": "stickman confused parent looking at phone screen"
+      "image_query": "stickman confused parent looking at phone"
     },
     {
       "id": 2,
       "nama": "masalah",
-      "narasi": "Hati-hati, ada sisi gelap AI yang jarang disadari orang tua.",
-      "teks_layar": "Sisi Gelap AI",
+      "narasi": "Kamu sadar nggak, anak-anak makin gampang nyerah mikir sendiri?",
+      "teks_layar": "Makin Gampang Nyerah",
       "pose": "think",
-      "keyword": "sisi gelap",
-      "latar": "ruang tamu",
-      "image_query": "stickman warning sign computer"
+      "keyword": "mikir",
+      "latar": "meja belajar",
+      "image_query": "stickman thinking in front of screen"
     },
     {
       "id": 3,
-      "nama": "poin_satu",
-      "narasi": "Pertama, anak jadi malas berpikir kritis karena semua jawaban instan tersedia.",
+      "nama": "dampak",
+      "narasi": "Sisi gelap AI buat remaja bikin mereka malas berpikir kritis, bahkan berisiko ketergantungan emosional.",
       "teks_layar": "Malas Berpikir Kritis",
       "pose": "point",
-      "keyword": "malas berpikir",
-      "latar": "meja belajar",
-      "image_query": "stickman lazy studying"
+      "keyword": "ketergantungan",
+      "latar": "ruang keluarga",
+      "image_query": "stickman warning screen"
     },
     {
       "id": 4,
-      "nama": "poin_dua",
-      "narasi": "Kedua, muncul risiko ketergantungan emosional yang bikin mereka makin jarang ngobrol di dunia nyata.",
-      "teks_layar": "Ketergantungan Emosional",
-      "pose": "shrug",
-      "keyword": "ketergantungan",
-      "latar": "ruang keluarga",
-      "image_query": "stickman lonely phone"
+      "nama": "solusi",
+      "narasi": "Tenang, ada tiga cara bijak batasi dan dampingi anak pakai AI di rumah. Mulai atur waktu, ajak diskusi hasil jawaban AI, dan pastikan mereka tetap sosialisasi di dunia nyata.",
+      "teks_layar": "3 Cara Bijak Dampingi Anak",
+      "pose": "typing",
+      "keyword": "tiga cara",
+      "latar": "rumah",
+      "image_query": "stickman explaining three steps"
     },
     {
       "id": 5,
       "nama": "cta",
-      "narasi": "Makanya, mulai sekarang batasi waktu layar dan dampingi mereka saat eksplorasi teknologi. Follow akun Po Chai buat tips bijak AI lainnya.",
-      "teks_layar": "Follow Po Chai",
+      "narasi": "Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
       "pose": "cheer",
-      "keyword": "Follow",
-      "latar": "studio po chai",
-      "image_query": "stickman happy follow button"
+      "keyword": "follow",
+      "latar": "studio",
+      "image_query": "stickman smiling waving"
     }
   ],
-  "caption": "Orang tua wajib tahu bahaya tersembunyi ChatGPT untuk remaja. Jangan biarkan anak malas berpikir kritis dan ketergantungan emosional sama AI. Simpan video ini dan follow Po Chai untuk tips seputar AI!",
-  "cta": "Follow akun Po Chai buat tips bijak AI lainnya.",
+  "caption": "Orang tua wajib waspada! Jangan biarkan anak terlalu bergantung pada AI tanpa pengawasan. Simpan video ini dan bagikan ke grup keluarga kamu.",
+  "cta": "Follow buat part 2",
   "hashtag": [
     "#KreatorAI",
     "#ChatGPTForTeens",
     "#ParentingDigital",
+    "#AnakDanTeknologi",
     "#PoChai"
   ],
   "fakta_yang_wajib_dicek": [
@@ -80,19 +81,17 @@
         "id": 1,
         "label": "01/05",
         "nama": "hook",
-        "narasi": "Anak kamu makin sering pakai ChatGPT buat ngerjain PR?",
+        "narasi": "Anak kecanduan ChatGPT buat ngerjain PR, orang tua wajib tahu bahaya tersembunyi ini.",
         "layout": "kinetic_title",
-        "judul_layar": "Anak Pakai ChatGPT?",
-        "subjudul": "Waspada Orang Tua",
+        "judul_layar": "Anak Kecanduan ChatGPT!",
+        "subjudul": "Anak kecanduan ChatGPT buat ngerjain PR, orang tua wajib tahu bahaya tersembunyi ini.",
         "kata_kunci": [
           {
-            "kata": "ChatGPT",
-            "warna": "merah"
+            "kata": "bahaya",
+            "warna": "aksen"
           }
         ],
-        "ikon": [
-          "smartphone"
-        ],
+        "ikon": [],
         "perbandingan": null,
         "counter": null,
         "langkah": [],
@@ -105,77 +104,71 @@
         "id": 2,
         "label": "02/05",
         "nama": "masalah",
-        "narasi": "Hati-hati, ada sisi gelap AI yang jarang disadari orang tua.",
-        "layout": "icons",
-        "judul_layar": "Sisi Gelap AI",
-        "subjudul": "Ancaman untuk Remaja",
+        "narasi": "Kamu sadar nggak, anak-anak makin gampang nyerah mikir sendiri?",
+        "layout": "bullets",
+        "judul_layar": "Makin Gampang Nyerah",
+        "subjudul": "Kamu sadar nggak, anak-anak makin gampang nyerah mikir sendiri?",
         "kata_kunci": [
           {
-            "kata": "sisi gelap",
-            "warna": "merah"
+            "kata": "mikir",
+            "warna": "aksen"
           }
         ],
-        "ikon": [
-          "alert"
-        ],
+        "ikon": [],
         "perbandingan": null,
         "counter": null,
         "langkah": [],
         "progress_poin": [],
         "sfx": [
-          "whoosh"
+          "whoosh",
+          "pop"
         ]
       },
       {
         "id": 3,
         "label": "03/05",
-        "nama": "poin_satu",
-        "narasi": "Pertama, anak jadi malas berpikir kritis karena semua jawaban instan tersedia.",
-        "layout": "steps",
-        "judul_layar": "Dampak Negatif",
-        "subjudul": "Bahaya Nyata",
-        "kata_kunci": [
-          {
-            "kata": "malas berpikir",
-            "warna": "merah"
-          }
-        ],
-        "ikon": [
-          "brain"
-        ],
-        "perbandingan": null,
-        "counter": null,
-        "langkah": [
-          "Malas berpikir kritis",
-          "Ketergantungan emosional"
-        ],
-        "progress_poin": [],
-        "sfx": [
-          "ding"
-        ]
-      },
-      {
-        "id": 4,
-        "label": "04/05",
-        "nama": "poin_dua",
-        "narasi": "Kedua, muncul risiko ketergantungan emosional yang bikin mereka makin jarang ngobrol di dunia nyata.",
+        "nama": "dampak",
+        "narasi": "Sisi gelap AI buat remaja bikin mereka malas berpikir kritis, bahkan berisiko ketergantungan emosional.",
         "layout": "bullets",
-        "judul_layar": "Solusi Orang Tua",
-        "subjudul": "Batasi & Dampingi",
+        "judul_layar": "Malas Berpikir Kritis",
+        "subjudul": "Sisi gelap AI buat remaja bikin mereka malas berpikir kritis, bahkan berisiko ketergantung",
         "kata_kunci": [
           {
-            "kata": "dampingi",
-            "warna": "hijau"
+            "kata": "ketergantungan",
+            "warna": "aksen"
           }
         ],
-        "ikon": [
-          "check"
-        ],
+        "ikon": [],
         "perbandingan": null,
         "counter": null,
         "langkah": [],
         "progress_poin": [],
         "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Tenang, ada tiga cara bijak batasi dan dampingi anak pakai AI di rumah. Mulai atur waktu, ajak diskusi hasil jawaban AI, dan pastikan mereka tetap sosialisasi di dunia nyata.",
+        "layout": "bullets",
+        "judul_layar": "3 Cara Bijak Dampingi Anak",
+        "subjudul": "Tenang, ada tiga cara bijak batasi dan dampingi anak pakai AI di rumah. Mulai atur waktu, ",
+        "kata_kunci": [
+          {
+            "kata": "tiga cara",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
           "pop"
         ]
       },
@@ -183,25 +176,24 @@
         "id": 5,
         "label": "05/05",
         "nama": "cta",
-        "narasi": "Makanya, mulai sekarang batasi waktu layar dan dampingi mereka saat eksplorasi teknologi. Follow akun Po Chai buat tips bijak AI lainnya.",
+        "narasi": "Follow buat part dua.",
         "layout": "cta",
-        "judul_layar": "Follow Po Chai",
-        "subjudul": "Tips Bijak AI",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Follow buat part dua.",
         "kata_kunci": [
           {
-            "kata": "Follow",
-            "warna": "emas"
+            "kata": "follow",
+            "warna": "aksen"
           }
         ],
-        "ikon": [
-          "heart"
-        ],
+        "ikon": [],
         "perbandingan": null,
         "counter": null,
         "langkah": [],
         "progress_poin": [],
         "sfx": [
-          "chime"
+          "whoosh",
+          "pop"
         ]
       }
     ]
