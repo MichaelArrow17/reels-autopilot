@@ -1,0 +1,201 @@
+{
+  "judul": "OpenAI Siapkan Perintah Suara ChatGPT untuk Samsung Galaxy",
+  "hook": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT!",
+  "angle": "Integrasi suara tingkat lanjut bikin interaksi dengan HP makin mirip asisten pribadi di film sci-fi.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT! Selama ini asisten suara di HP rasanya kaku banget pas diajak tanya-tanya. Tenang, sebentar lagi update baru bakal nempel fitur suara ChatGPT langsung di perangkat Samsung Galaxy kamu. Jawabannya bakal makin natural, rasanya mirip banget kayak lagi ngobrol sama teman sendiri. Penasaran kapan fiturnya rilis? Simpan video ini dan follow buat part 2!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT!",
+      "teks_layar": "Suara ChatGPT di Samsung!",
+      "pose": "shrug",
+      "keyword": "ChatGPT",
+      "latar": "studio minimalis",
+      "image_query": "stickman smartphone samsung"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Selama ini asisten suara di HP rasanya kaku banget pas diajak tanya-tanya.",
+      "teks_layar": "Asisten Lama Kaku",
+      "pose": "think",
+      "keyword": "kaku",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused phone"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Tenang, sebentar lagi update baru bakal nempel fitur suara ChatGPT langsung di perangkat Samsung Galaxy kamu.",
+      "teks_layar": "Update Samsung Galaxy",
+      "pose": "typing",
+      "keyword": "Samsung Galaxy",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing update"
+    },
+    {
+      "id": 4,
+      "nama": "dampak",
+      "narasi": "Jawabannya bakal makin natural, rasanya mirip banget kayak lagi ngobrol sama teman sendiri.",
+      "teks_layar": "Natural Kayak Teman",
+      "pose": "cheer",
+      "keyword": "natural",
+      "latar": "studio minimalis",
+      "image_query": "stickman happy talking"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Penasaran kapan fiturnya rilis? Simpan video ini dan follow buat part 2!",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "point",
+      "keyword": "Simpan video",
+      "latar": "studio minimalis",
+      "image_query": "stickman point screen"
+    }
+  ],
+  "caption": "HP Samsung kamu bakal makin pintar! Sebentar lagi perintah suara ChatGPT siap nempel di perangkat Samsung Galaxy. Bikin interaksi makin natural kayak ngobrol sama teman.",
+  "cta": "Simpan video ini dan follow buat part 2!",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#SamsungGalaxy",
+    "#Teknologi",
+    "#AIIndonesia"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Ketersediaan fitur perintah suara ChatGPT khusus perangkat Samsung Galaxy."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Suara ChatGPT Masuk Samsung!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT!",
+        "layout": "kinetic_title",
+        "judul_layar": "Suara ChatGPT di Samsung!",
+        "subjudul": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT!",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Selama ini asisten suara di HP rasanya kaku banget pas diajak tanya-tanya.",
+        "layout": "bullets",
+        "judul_layar": "Asisten Lama Kaku",
+        "subjudul": "Selama ini asisten suara di HP rasanya kaku banget pas diajak tanya-tanya.",
+        "kata_kunci": [
+          {
+            "kata": "kaku",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Tenang, sebentar lagi update baru bakal nempel fitur suara ChatGPT langsung di perangkat Samsung Galaxy kamu.",
+        "layout": "bullets",
+        "judul_layar": "Update Samsung Galaxy",
+        "subjudul": "Tenang, sebentar lagi update baru bakal nempel fitur suara ChatGPT langsung di perangkat S",
+        "kata_kunci": [
+          {
+            "kata": "Samsung Galaxy",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dampak",
+        "narasi": "Jawabannya bakal makin natural, rasanya mirip banget kayak lagi ngobrol sama teman sendiri.",
+        "layout": "bullets",
+        "judul_layar": "Natural Kayak Teman",
+        "subjudul": "Jawabannya bakal makin natural, rasanya mirip banget kayak lagi ngobrol sama teman sendiri",
+        "kata_kunci": [
+          {
+            "kata": "natural",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Penasaran kapan fiturnya rilis? Simpan video ini dan follow buat part 2!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Penasaran kapan fiturnya rilis? Simpan video ini dan follow buat part 2!",
+        "kata_kunci": [
+          {
+            "kata": "Simpan video",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

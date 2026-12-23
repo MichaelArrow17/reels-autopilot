@@ -1175,6 +1175,36 @@
       "tanggal": "2026-12-23",
       "angle": "Orang tua di Indonesia harus melek teknologi karena anak-anak makin bergantung sama AI buat ngerjain PR.",
       "slot": 3
+    },
+    {
+      "judul": "Anthropic memprediksi bahwa AI dapat melakukan perbaikan diri sebelum musim panas 2027",
+      "tanggal": "2026-12-24",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 1
+    },
+    {
+      "judul": "OpenAI Siapkan Perintah Suara ChatGPT untuk Samsung Galaxy",
+      "tanggal": "2026-12-24",
+      "angle": "Integrasi suara tingkat lanjut bikin interaksi dengan HP makin mirip asisten pribadi di film sci-fi.",
+      "slot": 2
+    },
+    {
+      "judul": "Kerja Cerdas",
+      "tanggal": "2026-12-24",
+      "angle": "Konsep 'Agentic AI' di mana banyak AI bekerja sama tanpa disuruh satu-satu oleh manusia.",
+      "slot": 3
+    },
+    {
+      "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai",
+      "tanggal": "2026-12-24",
+      "angle": "Teknologi kesehatan preventif makin dekat ke genggaman tangan masyarakat awam.",
+      "slot": 4
+    },
+    {
+      "judul": "Hewan Absurd Buatan AI",
+      "tanggal": "2026-12-24",
+      "angle": "Fenomena FYP penuh gambar hewan unik hasil generatif AI yang bikin candu.",
+      "slot": 5
     }
   ],
   "days": {
@@ -30515,8 +30545,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-24T06:01:41+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-24T06:01:41+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 62)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot1/script.json",
+          "caption": "Banyak video profil terdengar lancar, padahal sumbernya kosong.\n\nKalau ada tanggal atau jumlah, tanya sumbernya. Klaim berat tanpa tautan resmi jangan disebar.\n\nKalau ada yang mau kamu cek, tulis di komentar.\n\n#KreatorAI #PoChai #CekSumber #ReelsIndonesia",
+          "tts_provider": "edge_tts",
+          "llm_provider": "template",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-24-s2-e52c4c",
@@ -30553,14 +30599,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-24T06:01:41+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-24T06:01:41+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot2/script.json",
+          "caption": "HP Samsung kamu sebentar lagi bisa ngobrol pakai suara ChatGPT?\nAsisten suara HP yang biasa kaku bakal diganti fitur suara ChatGPT di perangkat Samsung Galaxy. Jawabannya diklaim jauh lebih natural, rasanya mirip banget kayak lagi ngobrol sama teman sendiri.\nSimpan video ini dan follow untuk update part 2!\nKamu tipe yang sering pakai asisten suara di HP atau jarang?\n#ChatGPT #SamsungGalaxy #TeknologiAI #FiturAI #AITechnology",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 27.633333,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-24-s3-a7a940",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Accenture Perluas Penerapan Agentic AI, 22 Agen Kecerdasan Buatan Dongkrak Produktivitas",
+          "judul": "Kerja Cerdas",
           "hook": "Bukan cuma satu, perusahaan besar sekarang pakai 22 AI sekaligus!",
           "topic": {
             "rank": 3,
@@ -30591,14 +30651,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-24T06:01:41+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-24T06:01:41+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot3/script.json",
+          "caption": "Kenapa kerja keras saja tidak cukup tanpa strategi cerdas?\nSeringkali kita terjebak dalam kesibukan tanpa hasil nyata yang sebanding dengan usaha yang dikeluarkan.\nSimpan\nApa hal pertama yang akan kamu ubah dalam cara kerjamu hari ini?\n#KerjaCerdas #ProduktivitasKerja #TipsKarier #SmartWork",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-24-s4-e68f5b",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai: Terobosan DiAnalyze Berbasis Kecerdasan Buatan",
+          "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai",
           "hook": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
           "topic": {
             "rank": 4,
@@ -30629,14 +30704,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-24T06:01:41+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-24T06:01:41+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot4/script.json",
+          "caption": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?\nTeknologi AI sekarang mampu membaca pola kebiasaan harianmu langsung dari gawai. Aplikasi ini menganalisis data kesehatanmu secara berkala untuk memberikan peringatan dini.\nFollow buat part dua.\nPernahkah kamu cek kesehatan lewat aplikasi di HP?\n#KesehatanAI #DiabetesAwareness #TeknologiKesehatan #TipsSehat #HealthTech",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.4,
+            "duration": 26.352,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-24-s5-3e6502",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Tren AI yang menampilkan beragam spesies hewan sedang ramai di media sosial",
+          "judul": "Hewan Absurd Buatan AI",
           "hook": "Kenalan sama hewan-hewan absurd hasil ciptaan tren AI terbaru!",
           "topic": {
             "rank": 5,
@@ -30667,8 +30756,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-24T06:01:41+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-24T06:01:41+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-24/slot5/script.json",
+          "caption": "Pernah scroll reels ketemu hewan-hewan absurd yang gak masuk akal?\nSpesies hewan halu kini ramai di beranda berkat kecerdasan buatan. Cukup ketik prompt spesifik di generator gambar untuk membuat makhluk imut versimu.\nFollow akun Po Chai buat tahu tren AI lainnya.\nHewan absurd apa yang paling sering muncul di beranda kamu?\n#KecerdasanBuatan #GeneratorGambar #TrenAI #AIGenerator",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 25.333008,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-24T06:01:41+08:00",
@@ -30682,41 +30785,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-08",
-      "slot": 3,
-      "style": "kolase",
-      "judul": "GM Sean Winshand Cuhendi Hadirkan CoachSean.AI, Terobosan Latihan Catur Berbasis Kecerdasan Buatan",
-      "reason": "rotasi setelah 4× penjelas"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "Gara-gara AI, Harga Gadget Naik Drastis?",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "AI sebagai Teman Curhat: Peluang dan Tantangan",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-09",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "AI Mengolah Arsip 17 Tahun Korea Selatan",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-09",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Sergey Brin Kembali ke Google, Mengapa Memilih Gemini?",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-09",
       "slot": 3,
@@ -31240,6 +31308,41 @@
       "slot": 3,
       "style": "penjelas",
       "judul": "Bahaya Tersembunyi di Balik ChatGPT for Teens, Awasi Anak Pakai AI",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 1,
+      "style": "kolase",
+      "judul": "Anthropic memprediksi bahwa AI dapat melakukan perbaikan diri sebelum musim panas 2027",
+      "reason": "keragaman batch (dari penjelas, yakin 62)"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "OpenAI Siapkan Perintah Suara ChatGPT untuk Samsung Galaxy",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 3,
+      "style": "cerita",
+      "judul": "Kerja Cerdas",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Hewan Absurd Buatan AI",
       "reason": "topik info"
     }
   ]

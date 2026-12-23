@@ -1,0 +1,200 @@
+{
+  "judul": "Hewan Absurd Buatan AI",
+  "hook": "Pernah scroll reels terus ketemu hewan-hewan absurd yang gak masuk akal?",
+  "angle": "Fenomena FYP penuh gambar hewan unik hasil generatif AI yang bikin candu.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah scroll reels terus ketemu hewan-hewan absurd yang gak masuk akal? Beranda kamu sekarang pasti lagi rame sama spesies hewan halu ciptaan kecerdasan buatan. Mau ikutan bikin juga tapi bingung caranya? Tinggal ketik prompt yang spesifik di aplikasi generator gambar favorit kamu. Hasilnya langsung jadi makhluk imut yang bikin penasaran banyak orang. Follow akun Po Chai buat tahu tren AI lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah scroll reels terus ketemu hewan-hewan absurd yang gak masuk akal?",
+      "teks_layar": "HEWAN AI ABSURD?",
+      "pose": "shrug",
+      "keyword": "absurd",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at phone"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "Beranda kamu sekarang pasti lagi rame sama spesies hewan halu ciptaan kecerdasan buatan.",
+      "teks_layar": "FYP PENUH HEWAN HALU",
+      "pose": "point",
+      "keyword": "kecerdasan buatan",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at viral feed"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Mau ikutan bikin juga tapi bingung caranya?",
+      "teks_layar": "MAU BIKIN JUGA?",
+      "pose": "think",
+      "keyword": "bingung",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking with question mark"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Tinggal ketik prompt yang spesifik di aplikasi generator gambar favorit kamu. Hasilnya langsung jadi makhluk imut yang bikin penasaran banyak orang.",
+      "teks_layar": "KETIK PROMPT AI",
+      "pose": "typing",
+      "keyword": "prompt",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on glowing keyboard"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow akun Po Chai buat tahu tren AI lainnya.",
+      "teks_layar": "FOLLOW PO CHAI",
+      "pose": "cheer",
+      "keyword": "Po Chai",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering with follow button"
+    }
+  ],
+  "caption": "Pernah nggak sih FYP kamu tiba-tiba diserang sama hewan-hewan aneh hasil AI? Ternyata bikinnya gampang banget lho! Cukup pakai prompt yang pas, jadi deh makhluk halu yang bikin gemes. Coba komen hewan apa yang pengen kamu buat! Simpan video ini dan follow Po Chai buat update tren AI berikutnya.",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#TrenAI",
+    "#AIGenerated",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Popularitas tren visual hewan AI di platform media sosial Indonesia."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "HEWAN AI PALING ABSURD!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah scroll reels terus ketemu hewan-hewan absurd yang gak masuk akal?",
+        "layout": "kinetic_title",
+        "judul_layar": "HEWAN AI ABSURD?",
+        "subjudul": "Pernah scroll reels terus ketemu hewan-hewan absurd yang gak masuk akal?",
+        "kata_kunci": [
+          {
+            "kata": "absurd",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "Beranda kamu sekarang pasti lagi rame sama spesies hewan halu ciptaan kecerdasan buatan.",
+        "layout": "bullets",
+        "judul_layar": "FYP PENUH HEWAN HALU",
+        "subjudul": "Beranda kamu sekarang pasti lagi rame sama spesies hewan halu ciptaan kecerdasan buatan.",
+        "kata_kunci": [
+          {
+            "kata": "kecerdasan buatan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Mau ikutan bikin juga tapi bingung caranya?",
+        "layout": "bullets",
+        "judul_layar": "MAU BIKIN JUGA?",
+        "subjudul": "Mau ikutan bikin juga tapi bingung caranya?",
+        "kata_kunci": [
+          {
+            "kata": "bingung",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Tinggal ketik prompt yang spesifik di aplikasi generator gambar favorit kamu. Hasilnya langsung jadi makhluk imut yang bikin penasaran banyak orang.",
+        "layout": "bullets",
+        "judul_layar": "KETIK PROMPT AI",
+        "subjudul": "Tinggal ketik prompt yang spesifik di aplikasi generator gambar favorit kamu. Hasilnya lan",
+        "kata_kunci": [
+          {
+            "kata": "prompt",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow akun Po Chai buat tahu tren AI lainnya.",
+        "layout": "cta",
+        "judul_layar": "FOLLOW PO CHAI",
+        "subjudul": "Follow akun Po Chai buat tahu tren AI lainnya.",
+        "kata_kunci": [
+          {
+            "kata": "Po Chai",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

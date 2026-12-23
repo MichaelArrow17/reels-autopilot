@@ -1,0 +1,429 @@
+[
+  {
+    "text": "HP Samsung kamu bakal",
+    "start": 0.0,
+    "end": 1.3367891263586957,
+    "words": [
+      {
+        "word": "HP",
+        "start": 0.2575,
+        "duration": 0.1383704008152174
+      },
+      {
+        "word": "Samsung",
+        "start": 0.3958704008152174,
+        "duration": 0.3597630421195652
+      },
+      {
+        "word": "kamu",
+        "start": 0.7556334429347826,
+        "duration": 0.2767408016304349
+      },
+      {
+        "word": "bakal",
+        "start": 1.0323742445652175,
+        "duration": 0.3044148817934782
+      }
+    ]
+  },
+  {
+    "text": "bisa ngobrol langsung pakai suara ChatGPT!",
+    "start": 1.3367891263586957,
+    "end": 3.2463006576086957,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 1.3367891263586957,
+        "duration": 0.2767408016304349
+      },
+      {
+        "word": "ngobrol",
+        "start": 1.6135299279891306,
+        "duration": 0.3597630421195652
+      },
+      {
+        "word": "langsung",
+        "start": 1.9732929701086959,
+        "duration": 0.38743712228260874
+      },
+      {
+        "word": "pakai",
+        "start": 2.3607300923913046,
+        "duration": 0.3044148817934782
+      },
+      {
+        "word": "suara",
+        "start": 2.665144974184783,
+        "duration": 0.3044148817934782
+      },
+      {
+        "word": "ChatGPT!",
+        "start": 2.969559855978261,
+        "duration": 0.2767408016304347
+      }
+    ]
+  },
+  {
+    "text": "Selama ini asisten suara",
+    "start": 3.2463006576086957,
+    "end": 5.727220745923913,
+    "words": [
+      {
+        "word": "Selama",
+        "start": 3.2463006576086957,
+        "duration": 1.4846532024456516
+      },
+      {
+        "word": "ini",
+        "start": 4.730953860054347,
+        "duration": 0.24906672146739162
+      },
+      {
+        "word": "asisten",
+        "start": 4.980020581521739,
+        "duration": 0.4427852826086953
+      },
+      {
+        "word": "suara",
+        "start": 5.422805864130434,
+        "duration": 0.30441488179347864
+      }
+    ]
+  },
+  {
+    "text": "di HP rasanya kaku",
+    "start": 5.727220745923913,
+    "end": 6.723487631793478,
+    "words": [
+      {
+        "word": "di",
+        "start": 5.727220745923913,
+        "duration": 0.13837040081521756
+      },
+      {
+        "word": "HP",
+        "start": 5.86559114673913,
+        "duration": 0.13837040081521756
+      },
+      {
+        "word": "rasanya",
+        "start": 6.003961547554348,
+        "duration": 0.4427852826086953
+      },
+      {
+        "word": "kaku",
+        "start": 6.446746830163043,
+        "duration": 0.27674080163043513
+      }
+    ]
+  },
+  {
+    "text": "banget pas diajak tanya-tanya.",
+    "start": 6.723487631793478,
+    "end": 8.162539800271741,
+    "words": [
+      {
+        "word": "banget",
+        "start": 6.723487631793478,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "pas",
+        "start": 7.055576593750001,
+        "duration": 0.16604448097826108
+      },
+      {
+        "word": "diajak",
+        "start": 7.221621074728262,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "tanya-tanya.",
+        "start": 7.553710036684784,
+        "duration": 0.6088297635869573
+      }
+    ]
+  },
+  {
+    "text": "Tenang, sebentar lagi update",
+    "start": 8.162539800271741,
+    "end": 11.127420129076086,
+    "words": [
+      {
+        "word": "Tenang,",
+        "start": 8.162539800271741,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "sebentar",
+        "start": 8.494628762228263,
+        "duration": 1.9409393627717364
+      },
+      {
+        "word": "lagi",
+        "start": 10.435568125,
+        "duration": 0.27674080163043513
+      },
+      {
+        "word": "update",
+        "start": 10.712308926630435,
+        "duration": 0.4151112024456509
+      }
+    ]
+  },
+  {
+    "text": "baru bakal nempel fitur",
+    "start": 11.127420129076086,
+    "end": 12.34507965625,
+    "words": [
+      {
+        "word": "baru",
+        "start": 11.127420129076086,
+        "duration": 0.27674080163043513
+      },
+      {
+        "word": "bakal",
+        "start": 11.40416093070652,
+        "duration": 0.3044148817934804
+      },
+      {
+        "word": "nempel",
+        "start": 11.708575812500001,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "fitur",
+        "start": 12.040664774456523,
+        "duration": 0.30441488179347687
+      }
+    ]
+  },
+  {
+    "text": "suara ChatGPT langsung di",
+    "start": 12.34507965625,
+    "end": 13.45204286277174,
+    "words": [
+      {
+        "word": "suara",
+        "start": 12.34507965625,
+        "duration": 0.3044148817934804
+      },
+      {
+        "word": "ChatGPT",
+        "start": 12.64949453804348,
+        "duration": 0.27674080163043513
+      },
+      {
+        "word": "langsung",
+        "start": 12.926235339673916,
+        "duration": 0.3874371222826092
+      },
+      {
+        "word": "di",
+        "start": 13.313672461956525,
+        "duration": 0.1383704008152158
+      }
+    ]
+  },
+  {
+    "text": "perangkat Samsung Galaxy kamu.",
+    "start": 13.45204286277174,
+    "end": 14.918769111413049,
+    "words": [
+      {
+        "word": "perangkat",
+        "start": 13.45204286277174,
+        "duration": 0.49813344293478323
+      },
+      {
+        "word": "Samsung",
+        "start": 13.950176305706524,
+        "duration": 0.35976304211956744
+      },
+      {
+        "word": "Galaxy",
+        "start": 14.309939347826091,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "kamu.",
+        "start": 14.642028309782614,
+        "duration": 0.27674080163043513
+      }
+    ]
+  },
+  {
+    "text": "Jawabannya bakal makin natural,",
+    "start": 14.918769111413049,
+    "end": 17.59327692119566,
+    "words": [
+      {
+        "word": "Jawabannya",
+        "start": 14.918769111413049,
+        "duration": 1.6228927635869574
+      },
+      {
+        "word": "bakal",
+        "start": 16.541661875000006,
+        "duration": 0.30441488179347687
+      },
+      {
+        "word": "makin",
+        "start": 16.846076756793483,
+        "duration": 0.3044148817934804
+      },
+      {
+        "word": "natural,",
+        "start": 17.150491638586963,
+        "duration": 0.4427852826086962
+      }
+    ]
+  },
+  {
+    "text": "rasanya mirip banget kayak",
+    "start": 17.59327692119566,
+    "end": 19.407709929347835,
+    "words": [
+      {
+        "word": "rasanya",
+        "start": 17.59327692119566,
+        "duration": 0.8735142826086957
+      },
+      {
+        "word": "mirip",
+        "start": 18.466791203804355,
+        "duration": 0.30441488179347687
+      },
+      {
+        "word": "banget",
+        "start": 18.771206085597832,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "kayak",
+        "start": 19.103295047554354,
+        "duration": 0.3044148817934804
+      }
+    ]
+  },
+  {
+    "text": "lagi ngobrol sama teman",
+    "start": 19.407709929347835,
+    "end": 20.625369456521746,
+    "words": [
+      {
+        "word": "lagi",
+        "start": 19.407709929347835,
+        "duration": 0.27674080163043513
+      },
+      {
+        "word": "ngobrol",
+        "start": 19.68445073097827,
+        "duration": 0.35976304211956744
+      },
+      {
+        "word": "sama",
+        "start": 20.044213773097837,
+        "duration": 0.2767408016304316
+      },
+      {
+        "word": "teman",
+        "start": 20.32095457472827,
+        "duration": 0.30441488179347687
+      }
+    ]
+  },
+  {
+    "text": "sendiri. Penasaran kapan fiturnya",
+    "start": 20.625369456521746,
+    "end": 23.475892667119567,
+    "words": [
+      {
+        "word": "sendiri.",
+        "start": 20.625369456521746,
+        "duration": 1.494493282608694
+      },
+      {
+        "word": "Penasaran",
+        "start": 22.11986273913044,
+        "duration": 0.5811556834239155
+      },
+      {
+        "word": "kapan",
+        "start": 22.701018422554355,
+        "duration": 0.30441488179347687
+      },
+      {
+        "word": "fiturnya",
+        "start": 23.005433304347832,
+        "duration": 0.4704593627717344
+      }
+    ]
+  },
+  {
+    "text": "rilis? Simpan video ini",
+    "start": 23.475892667119567,
+    "end": 25.708816114130435,
+    "words": [
+      {
+        "word": "rilis?",
+        "start": 23.475892667119567,
+        "duration": 1.3473528817934763
+      },
+      {
+        "word": "Simpan",
+        "start": 24.823245548913043,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "video",
+        "start": 25.155334510869565,
+        "duration": 0.30441488179347687
+      },
+      {
+        "word": "ini",
+        "start": 25.459749392663042,
+        "duration": 0.2490667214673934
+      }
+    ]
+  },
+  {
+    "text": "dan follow buat part",
+    "start": 25.708816114130435,
+    "end": 26.59438667934782,
+    "words": [
+      {
+        "word": "dan",
+        "start": 25.708816114130435,
+        "duration": 0.16604448097825752
+      },
+      {
+        "word": "follow",
+        "start": 25.874860595108693,
+        "duration": 0.33208896195652216
+      },
+      {
+        "word": "buat",
+        "start": 26.206949557065215,
+        "duration": 0.19371856114130281
+      },
+      {
+        "word": "part",
+        "start": 26.400668118206518,
+        "duration": 0.19371856114130281
+      }
+    ]
+  },
+  {
+    "text": "2!",
+    "start": 26.59438667934782,
+    "end": 27.194386679347822,
+    "words": [
+      {
+        "word": "2!",
+        "start": 26.59438667934782,
+        "duration": 0.11069632065217405
+      }
+    ]
+  }
+]

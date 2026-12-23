@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah scroll reels ketemu hewan-hewan absurd yang gak masuk akal?",
+      "isi": "Spesies hewan halu kini ramai di beranda berkat kecerdasan buatan. Cukup ketik prompt spesifik di generator gambar untuk membuat makhluk imut versimu.",
+      "cta": "Follow akun Po Chai buat tahu tren AI lainnya.",
+      "pertanyaan": "Hewan absurd apa yang paling sering muncul di beranda kamu?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#GeneratorGambar",
+        "#TrenAI",
+        "#AIGenerator"
+      ]
+    },
+    {
+      "baris1": "Pernah scroll reels ketemu hewan-hewan absurd yang gak masuk akal?",
+      "isi": "Beranda media sosial sedang dipenuhi oleh spesies hewan halu buatan AI. Kamu bisa membuatnya sendiri hanya dengan mengetik prompt spesifik di aplikasi generator gambar.",
+      "cta": "Follow akun Po Chai buat tahu tren AI lainnya.",
+      "pertanyaan": "Udah pernah coba bikin gambar pakai AI belum?",
+      "hashtag": [
+        "#HewanAI",
+        "#PromptAI",
+        "#KreatorAI",
+        "#AIArt"
+      ]
+    },
+    {
+      "baris1": "Pernah scroll reels ketemu hewan-hewan absurd yang gak masuk akal?",
+      "isi": "Beranda kamu pasti lagi rame sama hewan halu ciptaan AI. Cukup ketik prompt spesifik di aplikasi generator gambar untuk menghasilkan makhluk imut yang bikin penasaran.",
+      "cta": "Follow akun Po Chai buat tahu tren AI lainnya.",
+      "pertanyaan": "Kira-kira hewan apa yang mau kamu bikin jadi versi AI?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#IdeKonten",
+        "#AITutorial",
+        "#DigitalArt"
+      ]
+    }
+  ],
+  "cover": "Hewan Absurd Buatan AI",
+  "komentar_pin": "Paling penasaran sama hewan halu bentuk apa nih? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

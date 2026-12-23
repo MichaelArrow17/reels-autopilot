@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+      "isi": "Teknologi AI sekarang mampu membaca pola kebiasaan harianmu langsung dari gawai. Aplikasi ini menganalisis data kesehatanmu secara berkala untuk memberikan peringatan dini.",
+      "cta": "Follow buat part dua.",
+      "pertanyaan": "Pernahkah kamu cek kesehatan lewat aplikasi di HP?",
+      "hashtag": [
+        "#KesehatanAI",
+        "#DiabetesAwareness",
+        "#TeknologiKesehatan",
+        "#TipsSehat",
+        "#HealthTech"
+      ]
+    },
+    {
+      "baris1": "Bisakah layar gawai mendeteksi risiko diabetes?",
+      "isi": "AI dapat menganalisis data kesehatanmu secara berkala untuk mendeteksi kebiasaan harian. Peringatan dini ini muncul sebelum tubuh benar-benar tumbang.",
+      "cta": "Follow buat part dua.",
+      "pertanyaan": "Seberapa sering kamu begadang sambil ngemil malam hari?",
+      "hashtag": [
+        "#CekDiabetes",
+        "#KecerdasanBuatan",
+        "#InfoSehat",
+        "#PolaHidupSehat",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "AI tahu kebiasaan harianmu langsung dari HP?",
+      "isi": "Aplikasi kesehatan menganalisis pola kebiasaarmu secara berkala lewat gawai. Hal ini memberikan peringatan dini sebelum tubuh jatuh sakit.",
+      "cta": "Follow buat part dua.",
+      "pertanyaan": "Menurutmu, apakah teknologi AI ini akurat untuk deteksi dini?",
+      "hashtag": [
+        "#RisikoDiabetes",
+        "#AplikasiKesehatan",
+        "#GayaHidupSehat",
+        "#EdukasiKesehatan",
+        "#HealthEducation"
+      ]
+    }
+  ],
+  "cover": "AI Deteksi Risiko Penyakit dari HP",
+  "komentar_pin": "Tulis di komentar: apa kebiasaan harianmu yang paling sering bikin begadang?",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,201 @@
+{
+  "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai",
+  "hook": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+  "angle": "Teknologi kesehatan preventif makin dekat ke genggaman tangan masyarakat awam.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis? Kamu mungkin sering begadang sambil ngemil gorengan tengah malam. Tenang, teknologi AI sekarang bisa membaca pola kebiasaan harianmu langsung dari gawai. Aplikasi ini menganalisis data kesehatanmu secara berkala. Jadi, peringatan dini bisa muncul sebelum tubuh benar-benar tumbang. Yuk, follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+      "teks_layar": "TEBAK RISIKO DIABETES DARI HP?",
+      "pose": "shrug",
+      "keyword": "risiko",
+      "latar": "kamar gelap",
+      "image_query": "stickman looking at smartphone screen in dark room"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu mungkin sering begadang sambil ngemil gorengan tengah malam.",
+      "teks_layar": "BEGADANG & GORENGAN",
+      "pose": "sit",
+      "keyword": "begadang",
+      "latar": "kamar malam hari",
+      "image_query": "stickman eating fried food late at night"
+    },
+    {
+      "id": 3,
+      "nama": "solusi_ai",
+      "narasi": "Tenang, teknologi AI sekarang bisa membaca pola kebiasaan harianmu langsung dari gawai.",
+      "teks_layar": "AI BACA KEBIASAAN",
+      "pose": "typing",
+      "keyword": "AI",
+      "latar": "layar gawai",
+      "image_query": "stickman using smartphone with ai data"
+    },
+    {
+      "id": 4,
+      "nama": "analisis",
+      "narasi": "Aplikasi ini menganalisis data kesehatanmu secara berkala.",
+      "teks_layar": "ANALISIS DATA KESEHATAN",
+      "pose": "think",
+      "keyword": "analisis",
+      "latar": "grafik data",
+      "image_query": "stickman thinking with health charts around"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Jadi, peringatan dini bisa muncul sebelum tubuh benar-benar tumbang. Yuk, follow buat part dua.",
+      "teks_layar": "PERINGATAN DINI SEBELUM TUMBANG",
+      "pose": "cheer",
+      "keyword": "peringatan dini",
+      "latar": "hijau",
+      "image_query": "stickman smiling next to a warning shield"
+    }
+  ],
+  "caption": "Teknologi kesehatan makin canggih! Cuma lewat gawai, AI bisa bantu deteksi risiko kesehatan sejak dini. Gimana menurutmu?",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#Kesehatan",
+    "#TeknologiAI",
+    "#Diabetes",
+    "#Edukasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Validitas klinis aplikasi DiAnalyze atau teknologi serupa dalam mendeteksi risiko."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Cek Risiko Diabetes Lewat HP?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+        "layout": "kinetic_title",
+        "judul_layar": "TEBAK RISIKO DIABETES DARI HP?",
+        "subjudul": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+        "kata_kunci": [
+          {
+            "kata": "risiko",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu mungkin sering begadang sambil ngemil gorengan tengah malam.",
+        "layout": "bullets",
+        "judul_layar": "BEGADANG & GORENGAN",
+        "subjudul": "Kamu mungkin sering begadang sambil ngemil gorengan tengah malam.",
+        "kata_kunci": [
+          {
+            "kata": "begadang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi_ai",
+        "narasi": "Tenang, teknologi AI sekarang bisa membaca pola kebiasaan harianmu langsung dari gawai.",
+        "layout": "bullets",
+        "judul_layar": "AI BACA KEBIASAAN",
+        "subjudul": "Tenang, teknologi AI sekarang bisa membaca pola kebiasaan harianmu langsung dari gawai.",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "analisis",
+        "narasi": "Aplikasi ini menganalisis data kesehatanmu secara berkala.",
+        "layout": "bullets",
+        "judul_layar": "ANALISIS DATA KESEHATAN",
+        "subjudul": "Aplikasi ini menganalisis data kesehatanmu secara berkala.",
+        "kata_kunci": [
+          {
+            "kata": "analisis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Jadi, peringatan dini bisa muncul sebelum tubuh benar-benar tumbang. Yuk, follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "PERINGATAN DINI SEBELUM TUMBANG",
+        "subjudul": "Jadi, peringatan dini bisa muncul sebelum tubuh benar-benar tumbang. Yuk, follow buat part",
+        "kata_kunci": [
+          {
+            "kata": "peringatan dini",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}
