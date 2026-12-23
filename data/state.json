@@ -30097,6 +30097,582 @@
       ],
       "scouted_at": "2026-12-23T06:14:57+08:00",
       "notified": false
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Anthropic memprediksi bahwa AI dapat melakukan perbaikan diri sebelum musim panas 2027",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9.5,
+            "niche_fit": 9.0,
+            "trend_velocity": 8.5,
+            "evergreen_vs_viral": 7.0,
+            "bisa_stickman": 8.0,
+            "safety": 9.0
+          },
+          "skor_total": 85.5,
+          "hook": "Bakal separah apa kalau AI mulai ngoding dirinya sendiri?",
+          "angle": "Kepanikan fiksi ilmiah jadi nyata saat AI bisa upgrade kodenya tanpa bantuan manusia.",
+          "beats": [
+            "Stickman lagi nyantai ngopi nunggu AI kerjain tugas.",
+            "Tiba-tiba layar monitor nge-glitch sendiri dan AI nulis kodenya lebih cepat dari manusia.",
+            "Kesimpulan: Manusia bakal jadi penonton atau malah disuruh pensiun dini?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pernyataan resmi dari petinggi Anthropic mengenai timeline perbaikan diri AI."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "OpenAI Siapkan Perintah Suara ChatGPT untuk Samsung Galaxy",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 24,
+          "skor": {
+            "curiosity_gap": 9.0,
+            "niche_fit": 8.5,
+            "trend_velocity": 9.0,
+            "evergreen_vs_viral": 6.5,
+            "bisa_stickman": 8.5,
+            "safety": 9.0
+          },
+          "skor_total": 83.0,
+          "hook": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT!",
+          "angle": "Integrasi suara tingkat lanjut bikin interaksi dengan HP makin mirip asisten pribadi di film sci-fi.",
+          "beats": [
+            "Stickman ngobrol kaku sama Google Assistant biasa.",
+            "Update masuk, fitur suara ChatGPT langsung nempel di HP Samsung.",
+            "Stickman kaget karena jawabannya makin natural kayak ngobrol sama teman."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Ketersediaan fitur perintah suara ChatGPT khusus perangkat Samsung Galaxy."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Accenture Perluas Penerapan Agentic AI, 22 Agen Kecerdasan Buatan Dongkrak Produktivitas",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8.5,
+            "niche_fit": 9.0,
+            "trend_velocity": 7.5,
+            "evergreen_vs_viral": 8.5,
+            "bisa_stickman": 8.0,
+            "safety": 9.0
+          },
+          "skor_total": 83.5,
+          "hook": "Bukan cuma satu, perusahaan besar sekarang pakai 22 AI sekaligus!",
+          "angle": "Konsep 'Agentic AI' di mana banyak AI bekerja sama tanpa disuruh satu-satu oleh manusia.",
+          "beats": [
+            "Stickman keteteran nyuruh satu AI buat beresin tugas kantor.",
+            "Perusahaan besar mulai pakai 'Agentic AI' yang keroyokan bikin project sendiri.",
+            "Ilustrasi stickman rebahan sementara tim AI-nya sibuk meeting sesama mereka."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Definisi dan implementasi Agentic AI oleh Accenture."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai: Terobosan DiAnalyze Berbasis Kecerdasan Buatan",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9.0,
+            "niche_fit": 8.0,
+            "trend_velocity": 7.0,
+            "evergreen_vs_viral": 8.5,
+            "bisa_stickman": 8.5,
+            "safety": 8.0
+          },
+          "skor_total": 82.5,
+          "hook": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+          "angle": "Teknologi kesehatan preventif makin dekat ke genggaman tangan masyarakat awam.",
+          "beats": [
+            "Stickman ngecek layar HP sambil makan gorengan tengah malam.",
+            "Aplikasi AI menganalisis pola kebiasaan dan data kesehatan dari gawai.",
+            "Peringatan dini muncul sebelum tubuh benar-benar tumbang."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Validitas klinis aplikasi DiAnalyze atau teknologi serupa dalam mendeteksi risiko."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Tren AI yang menampilkan beragam spesies hewan sedang ramai di media sosial",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 24,
+          "skor": {
+            "curiosity_gap": 8.0,
+            "niche_fit": 7.5,
+            "trend_velocity": 9.5,
+            "evergreen_vs_viral": 6.0,
+            "bisa_stickman": 9.0,
+            "safety": 9.5
+          },
+          "skor_total": 81.0,
+          "hook": "Kenalan sama hewan-hewan absurd hasil ciptaan tren AI terbaru!",
+          "angle": "Fenomena FYP penuh gambar hewan unik hasil generatif AI yang bikin candu.",
+          "beats": [
+            "Stickman scroll reels dan kaget lihat hewan-hewan aneh seliweran.",
+            "Ikutan bikin pakai prompt rahasia di aplikasi AI.",
+            "Hasilnya malah makhluk imut tapi gak masuk akal."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Popularitas tren visual hewan AI di platform media sosial Indonesia."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 6,
+          "judul": "Ini Dia... 7 Pekerjaan Bergaji Tinggi yang Banyak Dibutuhkan di Era AI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8.5,
+            "niche_fit": 9.0,
+            "trend_velocity": 7.0,
+            "evergreen_vs_viral": 9.0,
+            "bisa_stickman": 8.0,
+            "safety": 9.0
+          },
+          "skor_total": 83.5,
+          "hook": "Jangan ganti karier dulu sebelum tahu 7 profesi incaran era AI!",
+          "angle": "Alih-alih menggantikan, AI justru melahirkan profesi baru dengan bayaran menggiurkan.",
+          "beats": [
+            "Stickman panik mikir pekerjaannya bakal direbut robot.",
+            "Muncul daftar pekerjaan baru yang justru butuh keahlian dampingan AI.",
+            "Stickman semangat belajar skill baru biar dompet aman."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kesesuaian daftar pekerjaan tren masa kini dengan laporan industri."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "BPS Luruskan Polemik Garis Miskin Rp 22 Ribu, Video Hoaks Buatan AI - jabarekspres.com",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Jajal Langsung Ray-Ban Meta Gen 3, Bisakah Gantikan Smartphone?",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Menkomdigi Sebut Hoaks Bisa Tersebar Hanya dalam Waktu 65 Detik",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "jadwal salat",
+          "alasan": "Diluar niche AI/teknologi/kreator, masuk kategori religi ibadah harian."
+        },
+        {
+          "judul": "niat puasa ayyamul bidh",
+          "alasan": "Diluar niche utama kreator (AI & produktivitas)."
+        },
+        {
+          "judul": "Komisi I DPR Desak Undang-Undang Kecerdasan Buatan Segera Dibahas",
+          "alasan": "Mengandung unsur kebijakan politik/pemerintahan yang sensitif."
+        },
+        {
+          "judul": "Ketahanan Nasional di Era Kecerdasan Buatan: Siapa yang Sebenarnya Mengendalikan Keputusan Negara?",
+          "alasan": "Topik terlalu luas dan masuk ranah geopolitik/keamanan negara."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-24-s1-89cd6c",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Anthropic memprediksi bahwa AI dapat melakukan perbaikan diri sebelum musim panas 2027",
+          "hook": "Bakal separah apa kalau AI mulai ngoding dirinya sendiri?",
+          "topic": {
+            "rank": 1,
+            "judul": "Anthropic memprediksi bahwa AI dapat melakukan perbaikan diri sebelum musim panas 2027",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9.5,
+              "niche_fit": 9.0,
+              "trend_velocity": 8.5,
+              "evergreen_vs_viral": 7.0,
+              "bisa_stickman": 8.0,
+              "safety": 9.0
+            },
+            "skor_total": 85.5,
+            "hook": "Bakal separah apa kalau AI mulai ngoding dirinya sendiri?",
+            "angle": "Kepanikan fiksi ilmiah jadi nyata saat AI bisa upgrade kodenya tanpa bantuan manusia.",
+            "beats": [
+              "Stickman lagi nyantai ngopi nunggu AI kerjain tugas.",
+              "Tiba-tiba layar monitor nge-glitch sendiri dan AI nulis kodenya lebih cepat dari manusia.",
+              "Kesimpulan: Manusia bakal jadi penonton atau malah disuruh pensiun dini?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pernyataan resmi dari petinggi Anthropic mengenai timeline perbaikan diri AI."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-24T06:01:41+08:00"
+        },
+        {
+          "id": "2026-12-24-s2-e52c4c",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "OpenAI Siapkan Perintah Suara ChatGPT untuk Samsung Galaxy",
+          "hook": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT!",
+          "topic": {
+            "rank": 2,
+            "judul": "OpenAI Siapkan Perintah Suara ChatGPT untuk Samsung Galaxy",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 24,
+            "skor": {
+              "curiosity_gap": 9.0,
+              "niche_fit": 8.5,
+              "trend_velocity": 9.0,
+              "evergreen_vs_viral": 6.5,
+              "bisa_stickman": 8.5,
+              "safety": 9.0
+            },
+            "skor_total": 83.0,
+            "hook": "HP Samsung kamu bakal bisa ngobrol langsung pakai suara ChatGPT!",
+            "angle": "Integrasi suara tingkat lanjut bikin interaksi dengan HP makin mirip asisten pribadi di film sci-fi.",
+            "beats": [
+              "Stickman ngobrol kaku sama Google Assistant biasa.",
+              "Update masuk, fitur suara ChatGPT langsung nempel di HP Samsung.",
+              "Stickman kaget karena jawabannya makin natural kayak ngobrol sama teman."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Ketersediaan fitur perintah suara ChatGPT khusus perangkat Samsung Galaxy."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-24T06:01:41+08:00"
+        },
+        {
+          "id": "2026-12-24-s3-a7a940",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Accenture Perluas Penerapan Agentic AI, 22 Agen Kecerdasan Buatan Dongkrak Produktivitas",
+          "hook": "Bukan cuma satu, perusahaan besar sekarang pakai 22 AI sekaligus!",
+          "topic": {
+            "rank": 3,
+            "judul": "Accenture Perluas Penerapan Agentic AI, 22 Agen Kecerdasan Buatan Dongkrak Produktivitas",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8.5,
+              "niche_fit": 9.0,
+              "trend_velocity": 7.5,
+              "evergreen_vs_viral": 8.5,
+              "bisa_stickman": 8.0,
+              "safety": 9.0
+            },
+            "skor_total": 83.5,
+            "hook": "Bukan cuma satu, perusahaan besar sekarang pakai 22 AI sekaligus!",
+            "angle": "Konsep 'Agentic AI' di mana banyak AI bekerja sama tanpa disuruh satu-satu oleh manusia.",
+            "beats": [
+              "Stickman keteteran nyuruh satu AI buat beresin tugas kantor.",
+              "Perusahaan besar mulai pakai 'Agentic AI' yang keroyokan bikin project sendiri.",
+              "Ilustrasi stickman rebahan sementara tim AI-nya sibuk meeting sesama mereka."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Definisi dan implementasi Agentic AI oleh Accenture."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-24T06:01:41+08:00"
+        },
+        {
+          "id": "2026-12-24-s4-e68f5b",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai: Terobosan DiAnalyze Berbasis Kecerdasan Buatan",
+          "hook": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+          "topic": {
+            "rank": 4,
+            "judul": "Mendeteksi Risiko Diabetes dari Layar Gawai: Terobosan DiAnalyze Berbasis Kecerdasan Buatan",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9.0,
+              "niche_fit": 8.0,
+              "trend_velocity": 7.0,
+              "evergreen_vs_viral": 8.5,
+              "bisa_stickman": 8.5,
+              "safety": 8.0
+            },
+            "skor_total": 82.5,
+            "hook": "Cuma lewat layar HP, AI bisa tebak risiko penyakit kronis?",
+            "angle": "Teknologi kesehatan preventif makin dekat ke genggaman tangan masyarakat awam.",
+            "beats": [
+              "Stickman ngecek layar HP sambil makan gorengan tengah malam.",
+              "Aplikasi AI menganalisis pola kebiasaan dan data kesehatan dari gawai.",
+              "Peringatan dini muncul sebelum tubuh benar-benar tumbang."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Validitas klinis aplikasi DiAnalyze atau teknologi serupa dalam mendeteksi risiko."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-24T06:01:41+08:00"
+        },
+        {
+          "id": "2026-12-24-s5-3e6502",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Tren AI yang menampilkan beragam spesies hewan sedang ramai di media sosial",
+          "hook": "Kenalan sama hewan-hewan absurd hasil ciptaan tren AI terbaru!",
+          "topic": {
+            "rank": 5,
+            "judul": "Tren AI yang menampilkan beragam spesies hewan sedang ramai di media sosial",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 24,
+            "skor": {
+              "curiosity_gap": 8.0,
+              "niche_fit": 7.5,
+              "trend_velocity": 9.5,
+              "evergreen_vs_viral": 6.0,
+              "bisa_stickman": 9.0,
+              "safety": 9.5
+            },
+            "skor_total": 81.0,
+            "hook": "Kenalan sama hewan-hewan absurd hasil ciptaan tren AI terbaru!",
+            "angle": "Fenomena FYP penuh gambar hewan unik hasil generatif AI yang bikin candu.",
+            "beats": [
+              "Stickman scroll reels dan kaget lihat hewan-hewan aneh seliweran.",
+              "Ikutan bikin pakai prompt rahasia di aplikasi AI.",
+              "Hasilnya malah makhluk imut tapi gak masuk akal."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Popularitas tren visual hewan AI di platform media sosial Indonesia."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-24T06:01:41+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-24T06:01:41+08:00",
+      "notified": false
     }
   },
   "telegram": {
