@@ -30776,6 +30776,554 @@
       ],
       "scouted_at": "2026-12-24T06:01:41+08:00",
       "notified": false
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Bos OpenAI Sebut AI Makin Pintar, Usul Kecerdasannya Dibatasi",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 92,
+          "hook": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
+          "angle": "Kenapa kreator harus panik sekaligus takjub pas bos OpenAI ngaku AI udah mulai ngalahin otak manusia?",
+          "beats": [
+            "Stickman ngerasa bangga bikin konten pakai AI yang makin canggih tiap hari.",
+            "Tiba-tiba muncul berita bos OpenAI panik karena AI sudah mulai mengungguli manusia dan minta regulasi.",
+            "Refleksi buat kreator: Apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pernyataan resmi Sam Altman terkait kekhawatiran model AI yang melampaui kemampuan manusia."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "AI Agen: Ketika Kecerdasan Buatan Tidak Lagi Sekadar Menjawab",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 90,
+          "hook": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.",
+          "angle": "Bedanya pakai AI biasa buat ngetik doang vs AI Agent yang bisa beresin kerjaan dari A sampai Z tanpa disuruh lagi.",
+          "beats": [
+            "Stickman capek ngetik prompt panjang tiap mau bikin video atau artikel.",
+            "Kenalan sama AI Agent yang bisa mikir, merencanakan, dan eksekusi tugas sendiri secara otomatis.",
+            "Cara kreator Indonesia mulai manfaatkan AI Agent biar bisa rebahan tapi konten tetap jalan."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Definisi dan cara kerja AI Agent di tahun 2026 yang sudah mulai diimplementasikan dalam bisnis."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "YouTube Batasi Monetisasi Musik Buatan AI, Ini Aturan dan Dampaknya bagi Kreator",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 72,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 88,
+          "hook": "Awas! Bikin lagu pakai AI di YouTube sekarang bisa bikin duit melayang.",
+          "angle": "Aturan baru YouTube soal musik AI bikin kreator musik instan ketar-ketir, masih aman kah buat backsound?",
+          "beats": [
+            "Stickman pamer bikin lagu hits cuma pakai prompt AI dalam 10 detik.",
+            "Kabar buruk: YouTube resmi memperketat bahkan membatasi monetisasi konten dari musik buatan AI.",
+            "Solusi aman buat kreator faceless agar tidak kena banned atau zonk pas gajian."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kebijakan resmi YouTube terkait batasan monetisasi dan hak cipta untuk konten audio/musik buatan AI."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "UMKM Kini Didorong Manfaatkan AI untuk Kembangkan Bisnis",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 86,
+          "hook": "Modal HP dan AI, jualan online langsung diserbu pembeli!",
+          "angle": "Kenapa pelaku UMKM lokal wajib berhenti pakai cara jadul dan mulai biarkan AI yang urus promosi toko.",
+          "beats": [
+            "Pemilik toko kecil kewalahan bikin konten jualan dan balas chat pembeli tiap malam.",
+            "Pemerintah dan industri dorong UMKM adopsi AI untuk efisiensi bisnis.",
+            "Tips praktis buat UMKM pakai AI gratisan buat bikin foto produk dan teks promosi."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Dorongan pemanfaatan AI bagi UMKM di Indonesia berdasarkan pemberitaan media nasional terkini."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "faceless content monetization",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 10,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 10,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 85,
+          "hook": "Nggak perlu tunjuk muka, akun faceless tetap bisa gajian tiap bulan.",
+          "angle": "Bongkar rahasia kenapa channel tanpa wajah makin gampang dimonetisasi asalkan tahu celah algoritmanya.",
+          "beats": [
+            "Banyak orang mau bikin konten tapi malu kelihatan muka di kamera.",
+            "Strategi bangun aset digital faceless pakai bantuan AI dari nol sampai tembus syarat monetisasi.",
+            "Pentingnya konsistensi dan niche yang tepat buat kreator pemula."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Tren pencarian seputar monetisasi konten faceless di kalangan kreator pemula Indonesia."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt k12",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Melawan Hoaks Buatan AI dengan FAKTA+ - Inilah.com",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Hoaks Kian Merusak, Platform FAKTA+ Mampu Deteksi Manipulasi Informasi Berbasis AI - InvestorTrust",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "5 Film Horor Indonesia Tayang Januari 2027, Angkat Teror Arwah Sampai Teknologi AI - HARIAN DISWAY",
+          "alasan": "tragedi / berita duka — gerbang safety",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "listyo sigit prabowo",
+          "alasan": "Masuk kategori tokoh politik/pemerintahan, tidak sesuai dengan niche teknologi/AI/kreator."
+        },
+        {
+          "judul": "beşiktaş vs eskişehirspor",
+          "alasan": "Topik olahraga/sepak bola harian, di luar fokus niche AI dan produktivitas kreator."
+        },
+        {
+          "judul": "China sedang mempertimbangkan pembalasan terhadap AS terkait kecerdasan buatan",
+          "alasan": "Mengandung unsur geopolitik sensitif yang melanggar gerbang safety topik politik/internasional."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-25-s1-9f8f99",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Bos OpenAI Sebut AI Makin Pintar, Usul Kecerdasannya Dibatasi",
+          "hook": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
+          "topic": {
+            "rank": 1,
+            "judul": "Bos OpenAI Sebut AI Makin Pintar, Usul Kecerdasannya Dibatasi",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 92,
+            "hook": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
+            "angle": "Kenapa kreator harus panik sekaligus takjub pas bos OpenAI ngaku AI udah mulai ngalahin otak manusia?",
+            "beats": [
+              "Stickman ngerasa bangga bikin konten pakai AI yang makin canggih tiap hari.",
+              "Tiba-tiba muncul berita bos OpenAI panik karena AI sudah mulai mengungguli manusia dan minta regulasi.",
+              "Refleksi buat kreator: Apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pernyataan resmi Sam Altman terkait kekhawatiran model AI yang melampaui kemampuan manusia."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-25T06:01:51+08:00"
+        },
+        {
+          "id": "2026-12-25-s2-ffe9e9",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "AI Agen: Ketika Kecerdasan Buatan Tidak Lagi Sekadar Menjawab",
+          "hook": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.",
+          "topic": {
+            "rank": 2,
+            "judul": "AI Agen: Ketika Kecerdasan Buatan Tidak Lagi Sekadar Menjawab",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 90,
+            "hook": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.",
+            "angle": "Bedanya pakai AI biasa buat ngetik doang vs AI Agent yang bisa beresin kerjaan dari A sampai Z tanpa disuruh lagi.",
+            "beats": [
+              "Stickman capek ngetik prompt panjang tiap mau bikin video atau artikel.",
+              "Kenalan sama AI Agent yang bisa mikir, merencanakan, dan eksekusi tugas sendiri secara otomatis.",
+              "Cara kreator Indonesia mulai manfaatkan AI Agent biar bisa rebahan tapi konten tetap jalan."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Definisi dan cara kerja AI Agent di tahun 2026 yang sudah mulai diimplementasikan dalam bisnis."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-25T06:01:51+08:00"
+        },
+        {
+          "id": "2026-12-25-s3-580417",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "YouTube Batasi Monetisasi Musik Buatan AI, Ini Aturan dan Dampaknya bagi Kreator",
+          "hook": "Awas! Bikin lagu pakai AI di YouTube sekarang bisa bikin duit melayang.",
+          "topic": {
+            "rank": 3,
+            "judul": "YouTube Batasi Monetisasi Musik Buatan AI, Ini Aturan dan Dampaknya bagi Kreator",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 72,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 88,
+            "hook": "Awas! Bikin lagu pakai AI di YouTube sekarang bisa bikin duit melayang.",
+            "angle": "Aturan baru YouTube soal musik AI bikin kreator musik instan ketar-ketir, masih aman kah buat backsound?",
+            "beats": [
+              "Stickman pamer bikin lagu hits cuma pakai prompt AI dalam 10 detik.",
+              "Kabar buruk: YouTube resmi memperketat bahkan membatasi monetisasi konten dari musik buatan AI.",
+              "Solusi aman buat kreator faceless agar tidak kena banned atau zonk pas gajian."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kebijakan resmi YouTube terkait batasan monetisasi dan hak cipta untuk konten audio/musik buatan AI."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-25T06:01:51+08:00"
+        },
+        {
+          "id": "2026-12-25-s4-0ddc18",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "UMKM Kini Didorong Manfaatkan AI untuk Kembangkan Bisnis",
+          "hook": "Modal HP dan AI, jualan online langsung diserbu pembeli!",
+          "topic": {
+            "rank": 4,
+            "judul": "UMKM Kini Didorong Manfaatkan AI untuk Kembangkan Bisnis",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 86,
+            "hook": "Modal HP dan AI, jualan online langsung diserbu pembeli!",
+            "angle": "Kenapa pelaku UMKM lokal wajib berhenti pakai cara jadul dan mulai biarkan AI yang urus promosi toko.",
+            "beats": [
+              "Pemilik toko kecil kewalahan bikin konten jualan dan balas chat pembeli tiap malam.",
+              "Pemerintah dan industri dorong UMKM adopsi AI untuk efisiensi bisnis.",
+              "Tips praktis buat UMKM pakai AI gratisan buat bikin foto produk dan teks promosi."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Dorongan pemanfaatan AI bagi UMKM di Indonesia berdasarkan pemberitaan media nasional terkini."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-25T06:01:51+08:00"
+        },
+        {
+          "id": "2026-12-25-s5-b7b075",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "faceless content monetization",
+          "hook": "Nggak perlu tunjuk muka, akun faceless tetap bisa gajian tiap bulan.",
+          "topic": {
+            "rank": 5,
+            "judul": "faceless content monetization",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 10,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 10,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 85,
+            "hook": "Nggak perlu tunjuk muka, akun faceless tetap bisa gajian tiap bulan.",
+            "angle": "Bongkar rahasia kenapa channel tanpa wajah makin gampang dimonetisasi asalkan tahu celah algoritmanya.",
+            "beats": [
+              "Banyak orang mau bikin konten tapi malu kelihatan muka di kamera.",
+              "Strategi bangun aset digital faceless pakai bantuan AI dari nol sampai tembus syarat monetisasi.",
+              "Pentingnya konsistensi dan niche yang tepat buat kreator pemula."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Tren pencarian seputar monetisasi konten faceless di kalangan kreator pemula Indonesia."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-25T06:01:51+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-25T06:01:50+08:00",
+      "notified": false
     }
   },
   "telegram": {
