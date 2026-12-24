@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.",
+      "isi": "AI Agent bisa mikir, merencanakan, dan eksekusi tugas sendiri dari awal sampai selesai tanpa disuruh lagi.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Udah pernah coba pakai teknologi AI Agent buat kerjaan kamu belum?",
+      "hashtag": [
+        "#AIAgent",
+        "#KreatorAI",
+        "#OtomatisasiKonten",
+        "#KecerdasanBuatan",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Capek kan bolak-balik ngetik prompt panjang tiap mau bikin konten?",
+      "isi": "Berbeda dari AI biasa, teknologi AI Agent dirancang untuk merencanakan dan mengeksekusi tugas secara mandiri.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Tugas apa nih yang paling pengen kamu serahin ke AI?",
+      "hashtag": [
+        "#TipsAI",
+        "#AIProductivity",
+        "#PenulisKonten",
+        "#TeknologiTerbaru",
+        "#AITools"
+      ]
+    },
+    {
+      "baris1": "Kenapa kreator cerdas sekarang mulai beralih pakai AI Agent?",
+      "isi": "Karena teknologi baru ini bisa menyelesaikan tugas harian dari awal sampai selesai secara otomatis.",
+      "cta": "Komentar jawaban kamu.",
+      "pertanyaan": "Menurut kamu,AI Agent bakal gantiin peran manusia nggak?",
+      "hashtag": [
+        "#MasaDepanAI",
+        "#KerjaOtomatis",
+        "#InovasiDigital",
+        "#AIIndonesia",
+        "#FutureOfWork"
+      ]
+    }
+  ],
+  "cover": "Stop Tanya AI, Biar AI yang Kerja!",
+  "komentar_pin": "Tulis di komentar: Tugas apa yang paling bikin kamu capek tiap hari?",
+  "llm_provider": "gemini"
+}

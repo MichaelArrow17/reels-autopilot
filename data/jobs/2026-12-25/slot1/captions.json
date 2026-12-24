@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita?",
+      "isi": "Bos OpenAI sendiri mendadak minta regulasi ketat karena AI sudah mulai mengungguli manusia. Fenomena ini bikin kita harus mikir ulang soal masa depan konten kreator.",
+      "cta": "Simpan video ini sebelum kamu ketinggalan.",
+      "pertanyaan": "Menurutmu, apakah AI cepat atau lambat bakal sepenuhnya menggantikan penulis?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#OpenAI",
+        "#MasaDepanKerja",
+        "#AIIndonesia",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Bos OpenAI minta AI dibatasi karena sudah mulai mengungguli manusia!",
+      "isi": "Di saat kita bangga bikin konten pakai AI yang makin canggih, justru penciptanya sendiri yang mulai panik. Ketergantungan ini bikin pertanyaan besar soal batasan teknologi.",
+      "cta": "Simpan video ini sebelum kamu ketinggalan.",
+      "pertanyaan": "Kamu lebih pro, AI dibatasi atau dibiarkan berkembang bebas?",
+      "hashtag": [
+        "#OpenAI",
+        "#DampakAI",
+        "#PenulisAI",
+        "#KreatorKonten",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Kenapa bos OpenAI malah minta AI dibatasi padahal makin canggih?",
+      "isi": "Perkembangan AI yang kian pintar membuat penciptanya sendiri khawatir akan posisinya. Ini jadi alarm buat kita yang tiap hari bergantung sama teknologi.",
+      "cta": "Simpan video ini sebelum kamu ketinggalan.",
+      "pertanyaan": "Kira-kira apa batasan yang harus diterapkan pemerintah untuk AI?",
+      "hashtag": [
+        "#RegulasiAI",
+        "#AIUpdate",
+        "#OpiniPublik",
+        "#KecerdasanBuatan",
+        "#FutureOfWork"
+      ]
+    }
+  ],
+  "cover": "Bos OpenAI Panik, AI Dibatasi?",
+  "komentar_pin": "Menurutmu, seberapa cepat AI bakal mengubah industri kreatif di Indonesia? Tulis pendapatmu di bawah!",
+  "llm_provider": "gemini"
+}

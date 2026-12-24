@@ -1,0 +1,225 @@
+{
+  "judul": "AI Agen: Ketika Kecerdasan Buatan Tidak Lagi Sekadar Menjawab",
+  "hook": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.",
+  "angle": "Bedanya pakai AI biasa buat ngetik doang vs AI Agent yang bisa beresin kerjaan dari A sampai Z tanpa disuruh lagi.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu. Capek kan bolak-balik ngetik prompt panjang tiap mau bikin konten? Padahal ada teknologi baru yang namanya AI Agent. Beda sama AI biasa, agen ini bisa mikir, merencanakan, dan eksekusi tugas sendiri dari awal sampai selesai tanpa kamu suruh lagi. Kreator cerdas sekarang mulai pakai ini buat otomatisasi kerjaan harian. Mau coba juga? Simpan video ini dan follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.",
+      "teks_layar": "STOP CUMA TANYA AI!",
+      "pose": "shrug",
+      "keyword": "AI",
+      "latar": "Studio minimalis",
+      "image_query": "stickman confused typing on laptop"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Capek kan bolak-balik ngetik prompt panjang tiap mau bikin konten?",
+      "teks_layar": "Capek Ngetik Prompt Terus?",
+      "pose": "think",
+      "keyword": "prompt",
+      "latar": "Studio minimalis",
+      "image_query": "stickman tired of long text"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Padahal ada teknologi baru yang namanya AI Agent.",
+      "teks_layar": "Kenalan sama AI Agent",
+      "pose": "point",
+      "keyword": "AI Agent",
+      "latar": "Studio minimalis",
+      "image_query": "stickman pointing at glowing AI text"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan",
+      "narasi": "Beda sama AI biasa, agen ini bisa mikir, merencanakan, dan eksekusi tugas sendiri dari awal sampai selesai tanpa kamu suruh lagi.",
+      "teks_layar": "Kerja Otomatis dari A sampai Z",
+      "pose": "typing",
+      "keyword": "otomatis",
+      "latar": "Studio minimalis",
+      "image_query": "stickman working automatically"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Kreator cerdas sekarang mulai pakai ini buat otomatisasi kerjaan harian. Mau coba juga? Simpan video ini dan follow buat part dua.",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "Studio minimalis",
+      "image_query": "stickman cheering happy"
+    }
+  ],
+  "caption": "Stop cuma ngetik prompt manual! Saatnya beralih ke AI Agent yang bisa beresin tugas dari A sampai Z otomatis. Simpan video ini dan follow buat tips AI selanjutnya!",
+  "cta": "Simpan video ini dan follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#AIAgent",
+    "#TipsKreator",
+    "#KecerdasanBuatan",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Definisi dan cara kerja AI Agent di tahun 2026 yang sudah mulai diimplementasikan dalam bisnis."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "STOP TANYA AI! Pakai AI Agent Ini",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.",
+        "layout": "kinetic_title",
+        "judul_layar": "STOP CUMA TANYA AI",
+        "subjudul": "AI yang kerja buat kamu",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Capek kan bolak-balik ngetik prompt panjang tiap mau bikin konten?",
+        "layout": "comparison",
+        "judul_layar": "AI Biasa vs AI Agent",
+        "subjudul": "Bedanya cara kerja",
+        "kata_kunci": [
+          {
+            "kata": "Agent",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Padahal ada teknologi baru yang namanya AI Agent.",
+        "layout": "steps",
+        "judul_layar": "Cara Kerja AI Agent",
+        "subjudul": "Dari awal sampai selesai",
+        "kata_kunci": [
+          {
+            "kata": "otomatis",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "gear"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Mikir",
+          "Rencana",
+          "Eksekusi"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan",
+        "narasi": "Beda sama AI biasa, agen ini bisa mikir, merencanakan, dan eksekusi tugas sendiri dari awal sampai selesai tanpa kamu suruh lagi.",
+        "layout": "cta",
+        "judul_layar": "Mulai Sekarang",
+        "subjudul": "Biar bisa rebahan",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Kreator cerdas sekarang mulai pakai ini buat otomatisasi kerjaan harian. Mau coba juga? Simpan video ini dan follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Kreator cerdas sekarang mulai pakai ini buat otomatisasi kerjaan harian. Mau coba juga? Si",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

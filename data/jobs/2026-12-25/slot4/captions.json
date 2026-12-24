@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Capek begadang balesin chat pembeli dan pusing mikirin ide konten jualan?",
+      "isi": "Pelaku UMKM sekarang didorong memanfaatkan AI untuk menulis deskripsi produk otomatis dan mengubah foto jualan jadi profesional hanya pakai HP.",
+      "cta": "Follow akun ini buat rekomendasi tools AI gratisannya!",
+      "pertanyaan": "Apa bagian paling melelahkan saat jualan online menurutmu?",
+      "hashtag": [
+        "#UMKMDigital",
+        "#KecerdasanBuatan",
+        "#BisnisOnline",
+        "#AIBisnis",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Masih pakai cara manual sampai waktu dan energi habis sebelum bisnis berkembang?",
+      "isi": "Dengan AI, urusan tulis deskripsi produk dan bikin foto jualan jadi profesional bisa beres lebih cepat pakai HP saja.",
+      "cta": "Follow akun ini buat rekomendasi tools AI gratisannya!",
+      "pertanyaan": "Sudah pernah coba pakai AI untuk urusan toko online belum?",
+      "hashtag": [
+        "#TipsUMKM",
+        "#TeknologiAI",
+        "#JualanOnline",
+        "#ProduktifBisnis",
+        "#TechTips"
+      ]
+    },
+    {
+      "baris1": "Mau kerjaan beres lebih cepat dan jualan makin efisien tanpa begadang?",
+      "isi": "AI hadir membantu UMKM menulis deskripsi produk otomatis dan menyulap foto biasa jadi kelihatan profesional.",
+      "cta": "Follow akun ini buat rekomendasi tools AI gratisannya!",
+      "pertanyaan": "Kendala apa yang paling sering kamu hadapi saat bikin konten jualan?",
+      "hashtag": [
+        "#PengusahaMuda",
+        "#PemasaranDigital",
+        "#AlatAI",
+        "#BisnisEfektif",
+        "#AIForBusiness"
+      ]
+    }
+  ],
+  "cover": "UMKM Wajib Pakai AI Biar Efisien",
+  "komentar_pin": "Tulis di komentar, apa kendala jualan online yang paling bikin kamu pusing?",
+  "llm_provider": "gemini"
+}

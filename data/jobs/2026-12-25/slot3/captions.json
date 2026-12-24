@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Video profil orang terkenal lancar tapi sumbernya kosong?",
+      "isi": "Banyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Tanpa tautan resmi, jangan langsung percaya kabar skandal atau duka.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Mana informasi tanpa sumber yang paling sering kamu temui di medsos?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AntiHoaks",
+        "#KreatorAI",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Ada tanggal, gelar, atau jumlah? Tanya dulu sumbernya!",
+      "isi": "Kalau ada tanggal, gelar, atau jumlah, selalu tanyakan dari mana asalnya. Skandal dan kabar duka tanpa sumber jelas sebaiknya jangan disebar.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Pernah hampir percaya berita AI yang ternyata hoaks?",
+      "hashtag": [
+        "#EdukasiAI",
+        "#LiterasiDigital",
+        "#WaspadaHoaks",
+        "#PenulisAI",
+        "#AIethics"
+      ]
+    },
+    {
+      "baris1": "Tanpa tautan resmi, jangan langsung percaya!",
+      "isi": "Skandal, mundur jabatan, atau kabar duka tanpa sumber resmi jangan pernah disebar. Selalu pastikan kebenarannya sebelum percaya.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Bagaimana caramu membedakan konten AI asli dan palsu?",
+      "hashtag": [
+        "#AIKreator",
+        "#LiterasiDigital",
+        "#BijakMedsos",
+        "#CekFakta",
+        "#DigitalLiteracy"
+      ]
+    }
+  ],
+  "cover": "Hati-hati Video AI Tanpa Sumber!",
+  "komentar_pin": "Tulis di komentar, informasi apa hari ini yang mau kita cek faktanya bersama?",
+  "llm_provider": "gemini"
+}

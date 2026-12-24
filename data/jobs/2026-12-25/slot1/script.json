@@ -1,0 +1,201 @@
+{
+  "judul": "Bos OpenAI Minta AI Dibatasi",
+  "hook": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
+  "angle": "Kenapa kreator harus panik sekaligus takjub pas bos OpenAI ngaku AI udah mulai ngalahin otak manusia?",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi! Kamu mungkin ngerasa bangga tiap hari bikin konten pakai AI yang makin canggih. Tiba-tiba muncul berita bos OpenAI panik karena AI sudah mulai mengungguli manusia dan minta regulasi ketat. Pertanyaannya, apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita? Simpan video ini sebelum kamu ketinggalan.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
+      "teks_layar": "AI KELEWAT PINTAR?",
+      "pose": "shrug",
+      "keyword": "pintar",
+      "latar": "studio minimalis",
+      "image_query": "confused stickman looking at glowing screen"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Kamu mungkin ngerasa bangga tiap hari bikin konten pakai AI yang makin canggih.",
+      "teks_layar": "MAKIN CANGGIH",
+      "pose": "typing",
+      "keyword": "canggih",
+      "latar": "studio minimalis",
+      "image_query": "happy stickman typing on laptop"
+    },
+    {
+      "id": 3,
+      "nama": "masalah",
+      "narasi": "Tiba-tiba muncul berita bos OpenAI panik karena AI sudah mulai mengungguli manusia dan minta regulasi ketat.",
+      "teks_layar": "BOS OPENAI PANIK",
+      "pose": "point",
+      "keyword": "panik",
+      "latar": "studio minimalis",
+      "image_query": "shocked stickman pointing at news headline"
+    },
+    {
+      "id": 4,
+      "nama": "refleksi",
+      "narasi": "Pertanyaannya, apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita?",
+      "teks_layar": "AMBIL ALIH PROFESI?",
+      "pose": "think",
+      "keyword": "monster",
+      "latar": "studio minimalis",
+      "image_query": "thinking stickman with question marks"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini sebelum kamu ketinggalan.",
+      "teks_layar": "SIMPAN VIDEO INI",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "excited stickman holding bookmark icon"
+    }
+  ],
+  "caption": "Bos OpenAI aja takut sama ciptaannya sendiri. Gimana nasib kreator ke depan?",
+  "cta": "Simpan video ini sebelum kamu ketinggalan.",
+  "hashtag": [
+    "#KreatorAI",
+    "#OpenAI",
+    "#TeknologiAI",
+    "#MasaDepanAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan resmi Sam Altman terkait kekhawatiran model AI yang melampaui kemampuan manusia."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI KETAHUAN TERLALU PINTAR?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
+        "layout": "kinetic_title",
+        "judul_layar": "AI KELEWAT PINTAR?",
+        "subjudul": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
+        "kata_kunci": [
+          {
+            "kata": "pintar",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Kamu mungkin ngerasa bangga tiap hari bikin konten pakai AI yang makin canggih.",
+        "layout": "bullets",
+        "judul_layar": "MAKIN CANGGIH",
+        "subjudul": "Kamu mungkin ngerasa bangga tiap hari bikin konten pakai AI yang makin canggih.",
+        "kata_kunci": [
+          {
+            "kata": "canggih",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "masalah",
+        "narasi": "Tiba-tiba muncul berita bos OpenAI panik karena AI sudah mulai mengungguli manusia dan minta regulasi ketat.",
+        "layout": "bullets",
+        "judul_layar": "BOS OPENAI PANIK",
+        "subjudul": "Tiba-tiba muncul berita bos OpenAI panik karena AI sudah mulai mengungguli manusia dan min",
+        "kata_kunci": [
+          {
+            "kata": "panik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "refleksi",
+        "narasi": "Pertanyaannya, apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita?",
+        "layout": "bullets",
+        "judul_layar": "AMBIL ALIH PROFESI?",
+        "subjudul": "Pertanyaannya, apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita?",
+        "kata_kunci": [
+          {
+            "kata": "monster",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini sebelum kamu ketinggalan.",
+        "layout": "cta",
+        "judul_layar": "SIMPAN VIDEO INI",
+        "subjudul": "Simpan video ini sebelum kamu ketinggalan.",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

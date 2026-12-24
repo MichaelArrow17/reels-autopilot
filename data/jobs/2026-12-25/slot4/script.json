@@ -1,0 +1,239 @@
+{
+  "judul": "UMKM Kini Didorong Manfaatkan AI untuk Kembangkan Bisnis",
+  "hook": "Masih sering begadang tiap malam cuma buat balesin chat pembeli dan pusing mikirin ide konten jualan?",
+  "angle": "Kenapa pelaku UMKM lokal wajib berhenti pakai cara jadul dan mulai biarkan AI yang urus promosi toko.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Masih sering begadang tiap malam cuma buat balesin chat pembeli dan pusing mikirin ide konten jualan? Jujur, cara manual seperti ini bikin waktu dan energi kamu habis duluan sebelum bisnis sempat berkembang. Makanya, pelaku UMKM sekarang didorong banget buat mulai memanfaatkan kecanggihan AI. Cuma modal HP, AI bisa bantu tulis deskripsi produk secara otomatis, sekaligus ubah foto jualan biasa jadi kelihatan profesional. Bikin kerjaan beres lebih cepat dan jualan makin efisien. Follow akun ini buat rekomendasi tools AI gratisannya!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Masih sering begadang tiap malam cuma buat balesin chat pembeli dan pusing mikirin ide konten jualan?",
+      "teks_layar": "Pusing Mikirin Konten & Chat?",
+      "pose": "sit",
+      "keyword": "begadang balas chat",
+      "latar": "kamar malam hari",
+      "image_query": "exhausted shop owner late night on phone"
+    },
+    {
+      "id": 2,
+      "nama": "masalah_cara_lama",
+      "narasi": "Jujur, cara manual seperti ini bikin waktu dan energi kamu habis duluan sebelum bisnis sempat berkembang.",
+      "teks_layar": "Cara Manual = Kurang Efisien",
+      "pose": "shrug",
+      "keyword": "cara manual habis energi",
+      "latar": "ruang kerja berantakan",
+      "image_query": "tired small business owner overwhelmed"
+    },
+    {
+      "id": 3,
+      "nama": "dorongan_ai",
+      "narasi": "Makanya, pelaku UMKM sekarang didorong banget buat mulai memanfaatkan kecanggihan AI.",
+      "teks_layar": "Saatnya UMKM Pakai AI!",
+      "pose": "point",
+      "keyword": "UMKM pakai AI",
+      "latar": "studio modern clean",
+      "image_query": "small business digital growth concept"
+    },
+    {
+      "id": 4,
+      "nama": "solusi_dan_manfaat",
+      "narasi": "Cuma modal HP, AI bisa bantu tulis deskripsi produk secara otomatis, sekaligus ubah foto jualan biasa jadi kelihatan profesional.",
+      "teks_layar": "Modal HP: Teks & Foto Otomatis",
+      "pose": "typing",
+      "keyword": "AI promosi produk",
+      "latar": "meja kerja dengan smartphone",
+      "image_query": "smartphone AI product photoshoot and writing"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Bikin kerjaan beres lebih cepat dan jualan makin efisien. Follow akun ini buat rekomendasi tools AI gratisannya!",
+      "teks_layar": "Follow buat Part 2!",
+      "pose": "cheer",
+      "keyword": "follow rekomendasi AI",
+      "latar": "latar terang minimalis",
+      "image_query": "happy seller holding smartphone success"
+    }
+  ],
+  "caption": "Masih ngelakuin semuanya sendiri secara manual? 🤯\n\nSaatnya UMKM naik kelas pakai AI! Mulai dari bikin ide konten, nulis deskripsi produk, sampai bikin foto kelihatan profesional—semua bisa kelar hitungan detik modal HP doang.\n\nHemat waktu, jualan makin lancar! ✨\n\nSimpan video ini dan follow akun Po Chai buat dapetin rekomendasi tools AI gratisan di part berikutnya! 🚀",
+  "cta": "Follow akun ini buat rekomendasi tools AI gratisannya!",
+  "hashtag": [
+    "#KreatorAI",
+    "#UMKMGoDigital",
+    "#SolusiUMKM",
+    "#TipsBisnis",
+    "#AIBisnis"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Dorongan pemanfaatan AI bagi UMKM di Indonesia berdasarkan pemberitaan media nasional terkini."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "UMKM Wajib Pakai AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Masih sering begadang tiap malam cuma buat balesin chat pembeli dan pusing mikirin ide konten jualan?",
+        "layout": "kinetic_title",
+        "judul_layar": "Begadang Balas Chat?",
+        "subjudul": "Pusing mikirin ide konten jualan",
+        "kata_kunci": [
+          {
+            "kata": "Begadang",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "moon",
+          "chat"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah_cara_lama",
+        "narasi": "Jujur, cara manual seperti ini bikin waktu dan energi kamu habis duluan sebelum bisnis sempat berkembang.",
+        "layout": "comparison",
+        "judul_layar": "Cara Mana Yang Kamu Pakai?",
+        "subjudul": "Efisiensi bisnis UMKM",
+        "kata_kunci": [
+          {
+            "kata": "Manual",
+            "warna": "merah"
+          },
+          {
+            "kata": "Pakai AI",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "clock",
+          "flash"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "dorongan_ai",
+        "narasi": "Makanya, pelaku UMKM sekarang didorong banget buat mulai memanfaatkan kecanggihan AI.",
+        "layout": "kinetic_title",
+        "judul_layar": "UMKM Wajib Go AI",
+        "subjudul": "Didorong pemerintah & industri",
+        "kata_kunci": [
+          {
+            "kata": "Go AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "rocket"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi_dan_manfaat",
+        "narasi": "Cuma modal HP, AI bisa bantu tulis deskripsi produk secara otomatis, sekaligus ubah foto jualan biasa jadi kelihatan profesional.",
+        "layout": "bullets",
+        "judul_layar": "Bantuan AI Modal HP",
+        "subjudul": "Otomatisasi bisnis harian",
+        "kata_kunci": [
+          {
+            "kata": "Modal HP",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "phone",
+          "camera",
+          "edit"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [
+          {
+            "label": "Bikin Teks Deskripsi Oto",
+            "nilai": 0.0
+          },
+          {
+            "label": "Ubah Foto Produk Lebih P",
+            "nilai": 0.0
+          }
+        ],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Bikin kerjaan beres lebih cepat dan jualan makin efisien. Follow akun ini buat rekomendasi tools AI gratisannya!",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2!",
+        "subjudul": "Rekomendasi Tools AI Gratisan",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "cheer"
+        ]
+      }
+    ]
+  }
+}

@@ -1205,6 +1205,36 @@
       "tanggal": "2026-12-24",
       "angle": "Fenomena FYP penuh gambar hewan unik hasil generatif AI yang bikin candu.",
       "slot": 5
+    },
+    {
+      "judul": "Bos OpenAI Minta AI Dibatasi",
+      "tanggal": "2026-12-25",
+      "angle": "Kenapa kreator harus panik sekaligus takjub pas bos OpenAI ngaku AI udah mulai ngalahin otak manusia?",
+      "slot": 1
+    },
+    {
+      "judul": "AI Agen: Ketika Kecerdasan Buatan Tidak Lagi Sekadar Menjawab",
+      "tanggal": "2026-12-25",
+      "angle": "Bedanya pakai AI biasa buat ngetik doang vs AI Agent yang bisa beresin kerjaan dari A sampai Z tanpa disuruh lagi.",
+      "slot": 2
+    },
+    {
+      "judul": "YouTube Batasi Monetisasi Musik Buatan AI, Ini Aturan dan Dampaknya bagi Kreator",
+      "tanggal": "2026-12-25",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 3
+    },
+    {
+      "judul": "UMKM Kini Didorong Manfaatkan AI untuk Kembangkan Bisnis",
+      "tanggal": "2026-12-25",
+      "angle": "Kenapa pelaku UMKM lokal wajib berhenti pakai cara jadul dan mulai biarkan AI yang urus promosi toko.",
+      "slot": 4
+    },
+    {
+      "judul": "faceless content monetization",
+      "tanggal": "2026-12-25",
+      "angle": "Bongkar rahasia kenapa channel tanpa wajah makin gampang dimonetisasi asalkan tahu celah algoritmanya.",
+      "slot": 5
     }
   ],
   "days": {
@@ -31135,7 +31165,7 @@
           "id": "2026-12-25-s1-9f8f99",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Bos OpenAI Sebut AI Makin Pintar, Usul Kecerdasannya Dibatasi",
+          "judul": "Bos OpenAI Minta AI Dibatasi",
           "hook": "AI udah kelewat pintar, bosnya sendiri malah minta dibatasi!",
           "topic": {
             "rank": 1,
@@ -31166,8 +31196,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-25T06:01:51+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-25T06:01:51+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot1/script.json",
+          "caption": "Apakah kita sedang memelihara monster yang bakal ngambil alih profesi kita?\nBos OpenAI sendiri mendadak minta regulasi ketat karena AI sudah mulai mengungguli manusia. Fenomena ini bikin kita harus mikir ulang soal masa depan konten kreator.\nSimpan video ini sebelum kamu ketinggalan.\nMenurutmu, apakah AI cepat atau lambat bakal sepenuhnya menggantikan penulis?\n#KecerdasanBuatan #OpenAI #MasaDepanKerja #AIIndonesia #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.024,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-25-s2-ffe9e9",
@@ -31204,8 +31248,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-25T06:01:51+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-25T06:01:51+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot2/script.json",
+          "caption": "Stop cuma tanya AI! Sekarang zamannya AI yang kerja buat kamu.\nAI Agent bisa mikir, merencanakan, dan eksekusi tugas sendiri dari awal sampai selesai tanpa disuruh lagi.\nSimpan video ini.\nUdah pernah coba pakai teknologi AI Agent buat kerjaan kamu belum?\n#AIAgent #KreatorAI #OtomatisasiKonten #KecerdasanBuatan #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.4,
+            "duration": 32.088,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-25-s3-580417",
@@ -31242,8 +31300,24 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-25T06:01:51+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-25T06:01:51+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 4× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot3/script.json",
+          "caption": "Video profil orang terkenal lancar tapi sumbernya kosong?\nBanyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Tanpa tautan resmi, jangan langsung percaya kabar skandal atau duka.\nSimpan video ini\nMana informasi tanpa sumber yang paling sering kamu temui di medsos?\n#LiterasiDigital #CekFakta #AntiHoaks #KreatorAI #FactCheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-25-s4-0ddc18",
@@ -31280,8 +31354,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-25T06:01:51+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-25T06:01:51+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot4/script.json",
+          "caption": "Capek begadang balesin chat pembeli dan pusing mikirin ide konten jualan?\nPelaku UMKM sekarang didorong memanfaatkan AI untuk menulis deskripsi produk otomatis dan mengubah foto jualan jadi profesional hanya pakai HP.\nFollow akun ini buat rekomendasi tools AI gratisannya!\nApa bagian paling melelahkan saat jualan online menurutmu?\n#UMKMDigital #KecerdasanBuatan #BisnisOnline #AIBisnis #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 34.8,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-25-s5-b7b075",
@@ -31318,8 +31406,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-25T06:01:51+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-25T06:01:51+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi (topik netral)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-25/slot5/script.json",
+          "caption": "Gimana cara monetisasi konten tanpa harus tunjuk muka?\nBikin konten tanpa wajah kini jadi strategi yang banyak dipakai kreator untuk membangun aset digital dan menghasilkan cuan.\nSimpan video ini biar nggak lupa.\nSiapa di sini yang lagi merintis akun faceless?\n#facelesscontent #monetisasikonten #tipsbuatkonten #kreatorai #contentcreator",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.2,
+            "peak": -1.3,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         }
       ],
       "scouted_at": "2026-12-25T06:01:50+08:00",
@@ -31333,41 +31436,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-09",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "AI Deteksi Dokumen Palsu dan Cegah Mesin Rusak",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-09",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "Keterbukaan Membawa Kejelasan",
-      "reason": "rotasi setelah 5× penjelas"
-    },
-    {
-      "date": "2026-12-09",
-      "slot": 5,
-      "style": "kolase",
-      "judul": "Cara Buat YouTube Recap 2026, Cek Tontonan dan Channel Favorit Setahun",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": 1,
-      "style": "kolase",
-      "judul": "Teman di Balik Layar: Mengapa Kita Merasa Nyaman Bercerita kepada AI?",
-      "reason": "keragaman batch (dari penjelas, yakin 30)"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Trik Claude AI untuk Kerja Cepat",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-10",
       "slot": 3,
@@ -31892,6 +31960,41 @@
       "style": "penjelas",
       "judul": "Hewan Absurd Buatan AI",
       "reason": "topik info"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "Bos OpenAI Minta AI Dibatasi",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "AI Agen: Ketika Kecerdasan Buatan Tidak Lagi Sekadar Menjawab",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": 3,
+      "style": "kolase",
+      "judul": "YouTube Batasi Monetisasi Musik Buatan AI, Ini Aturan dan Dampaknya bagi Kreator",
+      "reason": "rotasi setelah 4× penjelas"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "UMKM Kini Didorong Manfaatkan AI untuk Kembangkan Bisnis",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": 5,
+      "style": "cerita",
+      "judul": "faceless content monetization",
+      "reason": "rotasi (topik netral)"
     }
   ]
 }

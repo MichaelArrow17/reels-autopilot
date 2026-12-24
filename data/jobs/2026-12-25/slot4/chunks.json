@@ -1,0 +1,544 @@
+[
+  {
+    "text": "Masih sering begadang tiap",
+    "start": 0.0,
+    "end": 1.516010108606557,
+    "words": [
+      {
+        "word": "Masih",
+        "start": 0.233396,
+        "duration": 0.30018628073770487
+      },
+      {
+        "word": "sering",
+        "start": 0.5335822807377049,
+        "duration": 0.32747594262295054
+      },
+      {
+        "word": "begadang",
+        "start": 0.8610582233606554,
+        "duration": 0.4639242520491802
+      },
+      {
+        "word": "tiap",
+        "start": 1.3249824754098356,
+        "duration": 0.19102763319672134
+      }
+    ]
+  },
+  {
+    "text": "malam cuma buat balesin",
+    "start": 1.516010108606557,
+    "end": 2.7167552315573764,
+    "words": [
+      {
+        "word": "malam",
+        "start": 1.516010108606557,
+        "duration": 0.3001862807377049
+      },
+      {
+        "word": "cuma",
+        "start": 1.8161963893442619,
+        "duration": 0.27289661885245886
+      },
+      {
+        "word": "buat",
+        "start": 2.0890930081967207,
+        "duration": 0.19102763319672134
+      },
+      {
+        "word": "balesin",
+        "start": 2.280120641393442,
+        "duration": 0.43663459016393436
+      }
+    ]
+  },
+  {
+    "text": "chat pembeli dan pusing",
+    "start": 2.7167552315573764,
+    "end": 3.835631368852458,
+    "words": [
+      {
+        "word": "chat",
+        "start": 2.7167552315573764,
+        "duration": 0.19102763319672134
+      },
+      {
+        "word": "pembeli",
+        "start": 2.9077828647540978,
+        "duration": 0.43663459016393436
+      },
+      {
+        "word": "dan",
+        "start": 3.344417454918032,
+        "duration": 0.1637379713114755
+      },
+      {
+        "word": "pusing",
+        "start": 3.5081554262295076,
+        "duration": 0.32747594262295054
+      }
+    ]
+  },
+  {
+    "text": "mikirin ide konten jualan?",
+    "start": 3.835631368852458,
+    "end": 6.206907801229507,
+    "words": [
+      {
+        "word": "mikirin",
+        "start": 3.835631368852458,
+        "duration": 0.43663459016393436
+      },
+      {
+        "word": "ide",
+        "start": 4.2722659590163925,
+        "duration": 0.24560695696721258
+      },
+      {
+        "word": "konten",
+        "start": 4.517872915983605,
+        "duration": 1.3615589426229509
+      },
+      {
+        "word": "jualan?",
+        "start": 5.879431858606556,
+        "duration": 0.327475942622951
+      }
+    ]
+  },
+  {
+    "text": "Jujur, cara manual seperti",
+    "start": 6.206907801229507,
+    "end": 8.011601233606557,
+    "words": [
+      {
+        "word": "Jujur,",
+        "start": 6.206907801229507,
+        "duration": 0.7676862807377054
+      },
+      {
+        "word": "cara",
+        "start": 6.974594081967212,
+        "duration": 0.2728966188524593
+      },
+      {
+        "word": "manual",
+        "start": 7.247490700819672,
+        "duration": 0.327475942622951
+      },
+      {
+        "word": "seperti",
+        "start": 7.574966643442623,
+        "duration": 0.43663459016393436
+      }
+    ]
+  },
+  {
+    "text": "ini bikin waktu dan",
+    "start": 8.011601233606557,
+    "end": 9.021318723360654,
+    "words": [
+      {
+        "word": "ini",
+        "start": 8.011601233606557,
+        "duration": 0.24560695696721346
+      },
+      {
+        "word": "bikin",
+        "start": 8.25720819057377,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "waktu",
+        "start": 8.557394471311476,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "dan",
+        "start": 8.85758075204918,
+        "duration": 0.16373797131147327
+      }
+    ]
+  },
+  {
+    "text": "energi kamu habis duluan",
+    "start": 9.021318723360654,
+    "end": 10.331222493852458,
+    "words": [
+      {
+        "word": "energi",
+        "start": 9.021318723360654,
+        "duration": 0.4093449282786885
+      },
+      {
+        "word": "kamu",
+        "start": 9.430663651639343,
+        "duration": 0.2728966188524602
+      },
+      {
+        "word": "habis",
+        "start": 9.703560270491803,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "duluan",
+        "start": 10.003746551229508,
+        "duration": 0.3274759426229501
+      }
+    ]
+  },
+  {
+    "text": "sebelum bisnis sempat berkembang.",
+    "start": 10.331222493852458,
+    "end": 12.985145545081963,
+    "words": [
+      {
+        "word": "sebelum",
+        "start": 10.331222493852458,
+        "duration": 0.43663459016393347
+      },
+      {
+        "word": "bisnis",
+        "start": 10.767857084016391,
+        "duration": 0.3274759426229501
+      },
+      {
+        "word": "sempat",
+        "start": 11.095333026639342,
+        "duration": 0.3274759426229501
+      },
+      {
+        "word": "berkembang.",
+        "start": 11.422808969262292,
+        "duration": 1.5623365758196712
+      }
+    ]
+  },
+  {
+    "text": "Makanya, pelaku UMKM sekarang",
+    "start": 12.985145545081963,
+    "end": 14.96097294877049,
+    "words": [
+      {
+        "word": "Makanya,",
+        "start": 12.985145545081963,
+        "duration": 0.9115305901639346
+      },
+      {
+        "word": "pelaku",
+        "start": 13.896676135245897,
+        "duration": 0.4093449282786885
+      },
+      {
+        "word": "UMKM",
+        "start": 14.306021063524586,
+        "duration": 0.19102763319672178
+      },
+      {
+        "word": "sekarang",
+        "start": 14.497048696721308,
+        "duration": 0.463924252049182
+      }
+    ]
+  },
+  {
+    "text": "didorong banget buat mulai",
+    "start": 14.96097294877049,
+    "end": 16.243587057377045,
+    "words": [
+      {
+        "word": "didorong",
+        "start": 14.96097294877049,
+        "duration": 0.4639242520491784
+      },
+      {
+        "word": "banget",
+        "start": 15.424897200819668,
+        "duration": 0.3274759426229501
+      },
+      {
+        "word": "buat",
+        "start": 15.752373143442618,
+        "duration": 0.19102763319672178
+      },
+      {
+        "word": "mulai",
+        "start": 15.94340077663934,
+        "duration": 0.30018628073770515
+      }
+    ]
+  },
+  {
+    "text": "memanfaatkan kecanggihan AI.",
+    "start": 16.243587057377045,
+    "end": 18.69158647540983,
+    "words": [
+      {
+        "word": "memanfaatkan",
+        "start": 16.243587057377045,
+        "duration": 0.6549518852459038
+      },
+      {
+        "word": "kecanggihan",
+        "start": 16.89853894262295,
+        "duration": 1.6565992233606543
+      },
+      {
+        "word": "AI.",
+        "start": 18.555138165983603,
+        "duration": 0.13644830942622832
+      }
+    ]
+  },
+  {
+    "text": "Cuma modal HP, AI",
+    "start": 18.69158647540983,
+    "end": 20.00912799385246,
+    "words": [
+      {
+        "word": "Cuma",
+        "start": 18.69158647540983,
+        "duration": 0.2728966188524602
+      },
+      {
+        "word": "modal",
+        "start": 18.96448309426229,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "HP,",
+        "start": 19.264669374999997,
+        "duration": 0.13644830942622832
+      },
+      {
+        "word": "AI",
+        "start": 19.401117684426225,
+        "duration": 0.6080103094262341
+      }
+    ]
+  },
+  {
+    "text": "bisa bantu tulis deskripsi",
+    "start": 20.00912799385246,
+    "end": 21.373611088114753,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 20.00912799385246,
+        "duration": 0.27289661885245664
+      },
+      {
+        "word": "bantu",
+        "start": 20.282024612704916,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "tulis",
+        "start": 20.58221089344262,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "deskripsi",
+        "start": 20.882397174180326,
+        "duration": 0.4912139139344269
+      }
+    ]
+  },
+  {
+    "text": "produk secara otomatis, sekaligus",
+    "start": 21.373611088114753,
+    "end": 23.60322409631147,
+    "words": [
+      {
+        "word": "produk",
+        "start": 21.373611088114753,
+        "duration": 0.3274759426229501
+      },
+      {
+        "word": "secara",
+        "start": 21.701087030737703,
+        "duration": 0.4093449282786885
+      },
+      {
+        "word": "otomatis,",
+        "start": 22.110431959016392,
+        "duration": 0.9197092377049181
+      },
+      {
+        "word": "sekaligus",
+        "start": 23.03014119672131,
+        "duration": 0.5730828995901618
+      }
+    ]
+  },
+  {
+    "text": "ubah foto jualan biasa",
+    "start": 23.60322409631147,
+    "end": 24.77667955737705,
+    "words": [
+      {
+        "word": "ubah",
+        "start": 23.60322409631147,
+        "duration": 0.27289661885246375
+      },
+      {
+        "word": "foto",
+        "start": 23.876120715163935,
+        "duration": 0.27289661885245664
+      },
+      {
+        "word": "jualan",
+        "start": 24.149017334016392,
+        "duration": 0.32747594262295365
+      },
+      {
+        "word": "biasa",
+        "start": 24.476493276639346,
+        "duration": 0.30018628073770515
+      }
+    ]
+  },
+  {
+    "text": "jadi kelihatan profesional.",
+    "start": 24.77667955737705,
+    "end": 27.286592299180327,
+    "words": [
+      {
+        "word": "jadi",
+        "start": 24.77667955737705,
+        "duration": 0.27289661885245664
+      },
+      {
+        "word": "kelihatan",
+        "start": 25.049576176229507,
+        "duration": 0.5730828995901689
+      },
+      {
+        "word": "profesional.",
+        "start": 25.622659075819676,
+        "duration": 1.663933223360651
+      }
+    ]
+  },
+  {
+    "text": "Bikin kerjaan beres lebih",
+    "start": 27.286592299180327,
+    "end": 28.541916745901638,
+    "words": [
+      {
+        "word": "Bikin",
+        "start": 27.286592299180327,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "kerjaan",
+        "start": 27.586778579918033,
+        "duration": 0.35476560450819505
+      },
+      {
+        "word": "beres",
+        "start": 27.941544184426228,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "lebih",
+        "start": 28.241730465163933,
+        "duration": 0.30018628073770515
+      }
+    ]
+  },
+  {
+    "text": "cepat dan jualan makin",
+    "start": 28.541916745901638,
+    "end": 29.63350322131147,
+    "words": [
+      {
+        "word": "cepat",
+        "start": 28.541916745901638,
+        "duration": 0.30018628073770515
+      },
+      {
+        "word": "dan",
+        "start": 28.842103026639343,
+        "duration": 0.16373797131147683
+      },
+      {
+        "word": "jualan",
+        "start": 29.00584099795082,
+        "duration": 0.32747594262294655
+      },
+      {
+        "word": "makin",
+        "start": 29.333316940573766,
+        "duration": 0.30018628073770515
+      }
+    ]
+  },
+  {
+    "text": "efisien. Follow akun ini",
+    "start": 29.63350322131147,
+    "end": 31.983492329918036,
+    "words": [
+      {
+        "word": "efisien.",
+        "start": 29.63350322131147,
+        "duration": 1.504009590163939
+      },
+      {
+        "word": "Follow",
+        "start": 31.13751281147541,
+        "duration": 0.32747594262295365
+      },
+      {
+        "word": "akun",
+        "start": 31.464988754098364,
+        "duration": 0.27289661885245664
+      },
+      {
+        "word": "ini",
+        "start": 31.73788537295082,
+        "duration": 0.24560695696721524
+      }
+    ]
+  },
+  {
+    "text": "buat rekomendasi tools AI",
+    "start": 31.983492329918036,
+    "end": 33.23881677663935,
+    "words": [
+      {
+        "word": "buat",
+        "start": 31.983492329918036,
+        "duration": 0.19102763319671823
+      },
+      {
+        "word": "rekomendasi",
+        "start": 32.174519963114754,
+        "duration": 0.7095312090163972
+      },
+      {
+        "word": "tools",
+        "start": 32.88405117213115,
+        "duration": 0.21831729508196673
+      },
+      {
+        "word": "AI",
+        "start": 33.10236846721312,
+        "duration": 0.13644830942622832
+      }
+    ]
+  },
+  {
+    "text": "gratisannya!",
+    "start": 33.23881677663935,
+    "end": 33.866479,
+    "words": [
+      {
+        "word": "gratisannya!",
+        "start": 33.23881677663935,
+        "duration": 0.6276622233606517
+      }
+    ]
+  }
+]
