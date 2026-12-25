@@ -1235,6 +1235,36 @@
       "tanggal": "2026-12-25",
       "angle": "Bongkar rahasia kenapa channel tanpa wajah makin gampang dimonetisasi asalkan tahu celah algoritmanya.",
       "slot": 5
+    },
+    {
+      "judul": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id",
+      "tanggal": "2026-12-26",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 1
+    },
+    {
+      "judul": "Cara Bikin Overlay Natal CapCut Pakai ChatGPT",
+      "tanggal": "2026-12-26",
+      "angle": "Sudut kreator Indonesia: Cara Membuat Overlay Natal di CapCut dengan ChatGPT",
+      "slot": 2
+    },
+    {
+      "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi",
+      "tanggal": "2026-12-26",
+      "angle": "Sudut kreator Indonesia: Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi",
+      "slot": 3
+    },
+    {
+      "judul": "Enam Tren Teknologi K3 Berbasis AI",
+      "tanggal": "2026-12-26",
+      "angle": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja",
+      "slot": 4
+    },
+    {
+      "judul": "AI Awasi Rumah Subsidi",
+      "tanggal": "2026-12-26",
+      "angle": "Sudut kreator Indonesia: AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
+      "slot": 5
     }
   ],
   "days": {
@@ -31950,14 +31980,30 @@
             "sinyal": null,
             "rank": 1
           },
-          "status": "pending",
-          "created_at": "2026-12-26T06:02:00+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-26T06:02:00+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 98)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot1/script.json",
+          "caption": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong.\nKalau ada tanggal, gelar, atau jumlah, pastikan tanyakan dulu asal angkanya sebelum percaya. Jangan langsung sebar informasi tanpa tautan resmi dan verifikasi yang jelas.\nSimpan video ini.\nInformasi apa yang paling sering bikin kamu ragu akhir-akhir ini?\n#LiterasiDigital #CekFakta #AIIndonesia #FactCheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-26-s2-9cb6b7",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id",
+          "judul": "Cara Bikin Overlay Natal CapCut Pakai ChatGPT",
           "hook": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id?",
           "topic": {
             "judul": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id",
@@ -31989,14 +32035,28 @@
             "sinyal": null,
             "rank": 2
           },
-          "status": "pending",
-          "created_at": "2026-12-26T06:02:00+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-26T06:02:00+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot2/script.json",
+          "caption": "Bingung bikin video Natal yang estetik tanpa ribet?\nKamu bisa minta ide konsep visual ke ChatGPT duluan, lalu cari elemen salju atau lampu di CapCut sebagai overlay agar video langsung keren dalam hitungan menit.\nSimpan video ini dan coba nanti ya.\nBiasanya kamu edit video Natal pakai aplikasi apa?\n#CapCutTutorial #EditVideoNatal #AIuntukKreator #TipsContentCreator",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 24.166016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-26-s3-adf7b4",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com",
+          "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi",
           "hook": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com?",
           "topic": {
             "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com",
@@ -32028,14 +32088,28 @@
             "sinyal": null,
             "rank": 3
           },
-          "status": "pending",
-          "created_at": "2026-12-26T06:02:00+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-26T06:02:00+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot3/script.json",
+          "caption": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?\nBukan karena asal bakar uang buat proyek coba-coba, melainkan berkat disiplin keuangan yang super ketat.\nSimpan video ini buat dipelajari nanti.\nSeberapa ketat kamu mengatur anggaran keuanganmu bulan ini?\n#KeuanganPintar #DisiplinFinansial #AturKeuangan #PersonalFinance #FinancialFreedom",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 18.696,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-26-s4-5ada85",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja - Isafety Magazine",
+          "judul": "Enam Tren Teknologi K3 Berbasis AI",
           "hook": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi?",
           "topic": {
             "judul": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja - Isafety Magazine",
@@ -32067,14 +32141,28 @@
             "sinyal": null,
             "rank": 4
           },
-          "status": "pending",
-          "created_at": "2026-12-26T06:02:00+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-26T06:02:00+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot4/script.json",
+          "caption": "Kamu pikir keselamatan kerja cuma soal helm dan rompi?\nTeknologi K3 berbasis AI sekarang mulai mendeteksi bahaya sebelum terjadi. Dari analisis postur tubuh sampai sensor pintar di lapangan untuk cegah kecelakaan.\nSimpan video ini\nMenurutmu, teknologi K3 mana yang paling penting diterapkan di tempat kerja?\n#Teknologiai #KesehatanKerja #KeselamatanKerja #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 28.4,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-26-s5-0086ce",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
+          "judul": "AI Awasi Rumah Subsidi",
           "hook": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom?",
           "topic": {
             "judul": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
@@ -32106,8 +32194,23 @@
             "sinyal": null,
             "rank": 5
           },
-          "status": "pending",
-          "created_at": "2026-12-26T06:02:00+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-26T06:02:00+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-26/slot5/script.json",
+          "caption": "Bagaimana AI bisa mengawasi pembangunan rumah subsidi?\nTeknologi kecerdasan buatan kini mulai diterapkan untuk memantau proses dan standar kualitas pembangunan rumah subsidi.\nSimpan\nMenurutmu, apakah teknologi ini efektif untuk mencegah kecurangan di lapangan?\n#RumahSubsidi #TeknologiAI #PropertiIndonesia #KecerdasanBuatan #AI",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         }
       ],
       "scouted_at": "2026-12-26T06:01:59+08:00",
@@ -32121,41 +32224,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-10",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Prompt ChatGPT Bikin Modul Ajar 1 Menit",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": 4,
-      "style": "cerita",
-      "judul": "AI vs Manusia",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-12-10",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Bikin Video AI Durasi Panjang",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Satu Prompt ChatGPT Setara Nonton TV 2 Menit",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "Gemini Minis: Agen AI Otomatis",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-11",
       "slot": 3,
@@ -32680,6 +32748,41 @@
       "style": "cerita",
       "judul": "faceless content monetization",
       "reason": "rotasi (topik netral)"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 1,
+      "style": "kolase",
+      "judul": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id",
+      "reason": "keragaman batch (dari penjelas, yakin 98)"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Cara Bikin Overlay Natal CapCut Pakai ChatGPT",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Enam Tren Teknologi K3 Berbasis AI",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 5,
+      "style": "cerita",
+      "judul": "AI Awasi Rumah Subsidi",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
     }
   ]
 }

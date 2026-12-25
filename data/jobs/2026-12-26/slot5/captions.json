@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana AI bisa mengawasi pembangunan rumah subsidi?",
+      "isi": "Teknologi kecerdasan buatan kini mulai diterapkan untuk memantau proses dan standar kualitas pembangunan rumah subsidi.",
+      "cta": "Simpan",
+      "pertanyaan": "Menurutmu, apakah teknologi ini efektif untuk mencegah kecurangan di lapangan?",
+      "hashtag": [
+        "#RumahSubsidi",
+        "#TeknologiAI",
+        "#PropertiIndonesia",
+        "#KecerdasanBuatan",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Benarkah pengawasan rumah subsidi sekarang pakai AI?",
+      "isi": "Penerapan sistem AI dirancang untuk membantu transparansi serta ketepatan progres pembangunan rumah bagi masyarakat.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apa tantangan terbesar dalam penerapan AI di sektor perumahan ini?",
+      "hashtag": [
+        "#RumahSubsidi",
+        "#InovasiProperti",
+        "#PengawasanAI",
+        "#MasaDepan",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Seberapa akurat AI dalam memantau proyek rumah subsidi?",
+      "isi": "Sistem otomatisasi berbasis AI hadir untuk memberikan laporan data pembangunan yang lebih cepat dan terstruktur.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Seberapa penting kehadiran teknologi ini untuk pembangunan masa depan?",
+      "hashtag": [
+        "#RumahSubsidi",
+        "#AIIndonesia",
+        "#SistemAI",
+        "#Pembangunan",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "AI Awasi Rumah Subsidi",
+  "komentar_pin": "Tulis pendapatmu di komentar ya, mari berdiskusi sehat!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,201 @@
+{
+  "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi",
+  "hook": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?",
+  "angle": "Sudut kreator Indonesia: Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kenapa Apple bisa terus ungguli raksasa teknologi lain? Bukan karena asal bakar uang buat proyek coba-coba. Rahasianya ada di disiplin keuangan yang super ketat. Mulai sekarang, atur anggaran seketat itu juga di hidup kamu. Simpan video ini buat dipelajari nanti.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?",
+      "teks_layar": "RAHASIA APPLE UNGGUL?",
+      "pose": "shrug",
+      "keyword": "Apple",
+      "latar": "studio minimalis",
+      "image_query": "apple logo minimalist tech"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Bukan karena asal bakar uang buat proyek coba-coba.",
+      "teks_layar": "Bukan Asal Bakar Uang",
+      "pose": "think",
+      "keyword": "uang",
+      "latar": "studio minimalis",
+      "image_query": "money burn concept"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Rahasianya ada di disiplin keuangan yang super ketat.",
+      "teks_layar": "Disiplin Keuangan Ketat",
+      "pose": "point",
+      "keyword": "disiplin",
+      "latar": "studio minimalis",
+      "image_query": "financial discipline graph"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Mulai sekarang, atur anggaran seketat itu juga di hidup kamu.",
+      "teks_layar": "Atur Anggaran Kamu",
+      "pose": "typing",
+      "keyword": "anggaran",
+      "latar": "studio minimalis",
+      "image_query": "budgeting planning minimalist"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini buat dipelajari nanti.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "save bookmark icon"
+    }
+  ],
+  "caption": "Disiplin keuangan jadi kunci utama Apple ungguli raksasa teknologi. Terapkan juga di keuangan kamu!",
+  "cta": "Simpan video ini buat dipelajari nanti.",
+  "hashtag": [
+    "#KreatorAI",
+    "#DisiplinKeuangan",
+    "#TipsBisnis",
+    "#BelajarKeuangan",
+    "#Apple"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Jangan mengarang angka; cek klaim sebelum naskah final."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Rahasia Keuangan Apple",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?",
+        "layout": "kinetic_title",
+        "judul_layar": "RAHASIA APPLE UNGGUL?",
+        "subjudul": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?",
+        "kata_kunci": [
+          {
+            "kata": "Apple",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Bukan karena asal bakar uang buat proyek coba-coba.",
+        "layout": "bullets",
+        "judul_layar": "Bukan Asal Bakar Uang",
+        "subjudul": "Bukan karena asal bakar uang buat proyek coba-coba.",
+        "kata_kunci": [
+          {
+            "kata": "uang",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Rahasianya ada di disiplin keuangan yang super ketat.",
+        "layout": "bullets",
+        "judul_layar": "Disiplin Keuangan Ketat",
+        "subjudul": "Rahasianya ada di disiplin keuangan yang super ketat.",
+        "kata_kunci": [
+          {
+            "kata": "disiplin",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Mulai sekarang, atur anggaran seketat itu juga di hidup kamu.",
+        "layout": "bullets",
+        "judul_layar": "Atur Anggaran Kamu",
+        "subjudul": "Mulai sekarang, atur anggaran seketat itu juga di hidup kamu.",
+        "kata_kunci": [
+          {
+            "kata": "anggaran",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini buat dipelajari nanti.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini buat dipelajari nanti.",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kamu pikir keselamatan kerja cuma soal helm dan rompi?",
+      "isi": "Teknologi K3 berbasis AI sekarang mulai mendeteksi bahaya sebelum terjadi. Dari analisis postur tubuh sampai sensor pintar di lapangan untuk cegah kecelakaan.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Menurutmu, teknologi K3 mana yang paling penting diterapkan di tempat kerja?",
+      "hashtag": [
+        "#Teknologiai",
+        "#KesehatanKerja",
+        "#KeselamatanKerja",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Bagaimana AI mengubah cara perusahaan lindungi pekerja?",
+      "isi": "Enam teknologi K3 berbasis AI mendeteksi potensi bahaya sebelum terjadi melalui analisis postur tubuh dan sensor pintar di lapangan.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Apa perusahaanmu sudah mulai menggunakan teknologi pintar seperti ini?",
+      "hashtag": [
+        "#K3",
+        "#TrenTeknologi",
+        "#PekerjaIndonesia",
+        "#AIInnovation"
+      ]
+    },
+    {
+      "baris1": "Pernah tahu bagaimana sensor pintar mendeteksi bahaya kerja?",
+      "isi": "Teknologi K3 berbasis AI kini membantu perusahaan mencegah kecelakaan kerja lebih cepat lewat analisis postur dan sensor lapangan.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Bagaimana kesiapan industri kita menghadapi tren teknologi K3 ini?",
+      "hashtag": [
+        "#KeselamatanKerja",
+        "#TeknologiTerbaru",
+        "#InovasiAI",
+        "#WorkplaceSafety"
+      ]
+    }
+  ],
+  "cover": "Tren Teknologi K3 Berbasis AI",
+  "komentar_pin": "Tulis pendapatmu di komentar dan simpan videonya supaya tidak ketinggalan part dua!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,201 @@
+{
+  "judul": "Cara Bikin Overlay Natal CapCut Pakai ChatGPT",
+  "hook": "Bingung bikin video Natal yang estetik tanpa ribet?",
+  "angle": "Sudut kreator Indonesia: Cara Membuat Overlay Natal di CapCut dengan ChatGPT",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bingung bikin video Natal yang estetik tanpa ribet? Biasanya kamu ngedit manual dari nol dan malah kehabisan waktu. Padahal, kamu bisa minta ide konsep visual ke ChatGPT duluan. Setelah itu, tinggal cari elemen salju atau lampu di CapCut dan tempel sebagai overlay. Video langsung keren dalam hitungan menit. Simpan video ini dan coba nanti ya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bingung bikin video Natal yang estetik tanpa ribet?",
+      "teks_layar": "Overlay Natal di CapCut?",
+      "pose": "shrug",
+      "keyword": "Natal",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused holiday video"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Biasanya kamu ngedit manual dari nol dan malah kehabisan waktu.",
+      "teks_layar": "Ngedit Manual Ribet!",
+      "pose": "think",
+      "keyword": "manual",
+      "latar": "studio minimalis",
+      "image_query": "stickman stressed editing"
+    },
+    {
+      "id": 3,
+      "nama": "solusi_satu",
+      "narasi": "Padahal, kamu bisa minta ide konsep visual ke ChatGPT duluan.",
+      "teks_layar": "Tanya ChatGPT",
+      "pose": "typing",
+      "keyword": "ChatGPT",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing ai"
+    },
+    {
+      "id": 4,
+      "nama": "solusi_dua",
+      "narasi": "Setelah itu, tinggal cari elemen salju atau lampu di CapCut dan tempel sebagai overlay. Video langsung keren dalam hitungan menit.",
+      "teks_layar": "Pasang di CapCut",
+      "pose": "point",
+      "keyword": "CapCut",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing to screen"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini dan coba nanti ya.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman happy celebrating"
+    }
+  ],
+  "caption": "Mau bikin video nuansa Natal tapi bingung mulai dari mana? Gampang banget, cukup gabungkan ide dari ChatGPT dan pasang overlay keren langsung di CapCut. Tonton sampai habis buat tahu caranya!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#CapCutIndonesia",
+    "#EditVideo",
+    "#TipsEditing",
+    "#KontenNatal"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Jangan mengarang angka; cek klaim sebelum naskah final."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Overlay Natal CapCut + ChatGPT",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bingung bikin video Natal yang estetik tanpa ribet?",
+        "layout": "kinetic_title",
+        "judul_layar": "Overlay Natal di CapCut?",
+        "subjudul": "Bingung bikin video Natal yang estetik tanpa ribet?",
+        "kata_kunci": [
+          {
+            "kata": "Natal",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Biasanya kamu ngedit manual dari nol dan malah kehabisan waktu.",
+        "layout": "bullets",
+        "judul_layar": "Ngedit Manual Ribet!",
+        "subjudul": "Biasanya kamu ngedit manual dari nol dan malah kehabisan waktu.",
+        "kata_kunci": [
+          {
+            "kata": "manual",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi_satu",
+        "narasi": "Padahal, kamu bisa minta ide konsep visual ke ChatGPT duluan.",
+        "layout": "bullets",
+        "judul_layar": "Tanya ChatGPT",
+        "subjudul": "Padahal, kamu bisa minta ide konsep visual ke ChatGPT duluan.",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi_dua",
+        "narasi": "Setelah itu, tinggal cari elemen salju atau lampu di CapCut dan tempel sebagai overlay. Video langsung keren dalam hitungan menit.",
+        "layout": "bullets",
+        "judul_layar": "Pasang di CapCut",
+        "subjudul": "Setelah itu, tinggal cari elemen salju atau lampu di CapCut dan tempel sebagai overlay. Vi",
+        "kata_kunci": [
+          {
+            "kata": "CapCut",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini dan coba nanti ya.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini dan coba nanti ya.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

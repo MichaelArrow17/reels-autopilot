@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong.",
+      "isi": "Kalau ada tanggal, gelar, atau jumlah, pastikan tanyakan dulu asal angkanya sebelum percaya. Jangan langsung sebar informasi tanpa tautan resmi dan verifikasi yang jelas.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Informasi apa yang paling sering bikin kamu ragu akhir-akhir ini?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AIIndonesia",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Kenapa banyak video profil orang terkenal terdengar lancar tapi sumbernya kosong?",
+      "isi": "Tanpa adanya tautan resmi, kita harus lebih berhati-hati dengan tanggal, gelar, atau jumlah yang disebutkan. Khususnya untuk kabar duka atau skandal, jangan mudah disebarkan.",
+      "cta": "Komentar jawaban.",
+      "pertanyaan": "Pernahkah kamu hampir percaya video AI tanpa sumber?",
+      "hashtag": [
+        "#KreatorAI",
+        "#Penulis",
+        "#AntiHoax",
+        "#DigitalLiteracy"
+      ]
+    },
+    {
+      "baris1": "Benarkah video profil orang terkenal yang lancar itu bisa tanpa sumber?",
+      "isi": "Pastikan selalu cek kejelasan tanggal, gelar, dan jumlah. Jangan langsung percaya dan menyebarkan kabar skandal atau mundur jabatan tanpa sumber resmi.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Bagaimana cara biasanya kamu mengecek kebenaran sebuah video?",
+      "hashtag": [
+        "#EdukasiAI",
+        "#VerifikasiFakta",
+        "#SaringSebelumSharing",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "Cek Fakta Video AI Tanpa Sumber",
+  "komentar_pin": "Tulis di komentar kalau ada video atau klaim yang mau kamu bantu cek faktanya ya!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,201 @@
+{
+  "judul": "Enam Tren Teknologi K3 Berbasis AI",
+  "hook": "Enam tren AI ini ubah cara perusahaan lindungi pekerja.",
+  "angle": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Enam tren AI ini ubah cara perusahaan lindungi pekerja. Kamu mungkin mikir keselamatan kerja cuma soal helm dan rompi. Padahal, enam teknologi K3 berbasis AI sekarang mulai mendeteksi bahaya sebelum terjadi. Dari analisis postur tubuh sampai sensor pintar di lapangan. Perusahaan makin cepat cegah kecelakaan kerja tanpa ribet. Penasaran apa aja trennya? Simpan video ini dan follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Enam tren AI ini ubah cara perusahaan lindungi pekerja.",
+      "teks_layar": "6 Tren AI Lindungi Pekerja!",
+      "pose": "idle",
+      "keyword": "Tren AI",
+      "latar": "studio",
+      "image_query": "AI safety technology stickman"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Kamu mungkin mikir keselamatan kerja cuma soal helm dan rompi.",
+      "teks_layar": "Cuma Helm & Rompi?",
+      "pose": "think",
+      "keyword": "helm",
+      "latar": "studio",
+      "image_query": "hard hat safety gear"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Padahal, enam teknologi K3 berbasis AI sekarang mulai mendeteksi bahaya sebelum terjadi.",
+      "teks_layar": "Deteksi Dini Bahaya",
+      "pose": "point",
+      "keyword": "enam",
+      "latar": "studio",
+      "image_query": "AI detection monitor"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Dari analisis postur tubuh sampai sensor pintar di lapangan. Perusahaan makin cepat cegah kecelakaan kerja tanpa ribet.",
+      "teks_layar": "Cegah Kecelakaan Cepat",
+      "pose": "typing",
+      "keyword": "sensor",
+      "latar": "studio",
+      "image_query": "smart sensor workplace"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Penasaran apa aja trennya? Simpan video ini dan follow buat part dua.",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio",
+      "image_query": "save button icon"
+    }
+  ],
+  "caption": "Enam teknologi K3 berbasis AI bikin lingkungan kerja makin aman. Simpan video ini buat dipelajari nanti!",
+  "cta": "Simpan video ini dan follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#K3",
+    "#TeknologiAI",
+    "#KeselamatanKerja",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Enam Tren Teknologi K3 Berbasis AI"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "6 Tren AI K3",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Enam tren AI ini ubah cara perusahaan lindungi pekerja.",
+        "layout": "kinetic_title",
+        "judul_layar": "6 Tren AI Lindungi Pekerja!",
+        "subjudul": "Enam tren AI ini ubah cara perusahaan lindungi pekerja.",
+        "kata_kunci": [
+          {
+            "kata": "Tren AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Kamu mungkin mikir keselamatan kerja cuma soal helm dan rompi.",
+        "layout": "bullets",
+        "judul_layar": "Cuma Helm & Rompi?",
+        "subjudul": "Kamu mungkin mikir keselamatan kerja cuma soal helm dan rompi.",
+        "kata_kunci": [
+          {
+            "kata": "helm",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Padahal, enam teknologi K3 berbasis AI sekarang mulai mendeteksi bahaya sebelum terjadi.",
+        "layout": "bullets",
+        "judul_layar": "Deteksi Dini Bahaya",
+        "subjudul": "Padahal, enam teknologi K3 berbasis AI sekarang mulai mendeteksi bahaya sebelum terjadi.",
+        "kata_kunci": [
+          {
+            "kata": "enam",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Dari analisis postur tubuh sampai sensor pintar di lapangan. Perusahaan makin cepat cegah kecelakaan kerja tanpa ribet.",
+        "layout": "bullets",
+        "judul_layar": "Cegah Kecelakaan Cepat",
+        "subjudul": "Dari analisis postur tubuh sampai sensor pintar di lapangan. Perusahaan makin cepat cegah ",
+        "kata_kunci": [
+          {
+            "kata": "sensor",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Penasaran apa aja trennya? Simpan video ini dan follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Penasaran apa aja trennya? Simpan video ini dan follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

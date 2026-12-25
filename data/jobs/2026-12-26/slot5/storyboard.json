@@ -1,0 +1,218 @@
+{
+  "style": "cerita",
+  "environment": "mountain",
+  "durasi_detik": 24.0,
+  "label_kiri": "MANUAL",
+  "label_kanan": "PAKAI AI",
+  "judul": "AI Awasi Rumah Subsidi",
+  "hook": "AI Ikut Awasi Pembangunan Rumah?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "struggle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "Bingung cek manual!",
+      "gelembung_b": "Cek pakai sistem AI.",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "huff"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 4.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.65,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.7,
+        "y": 0.5,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "ladder",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Lama dan ribet...",
+      "gelembung_b": "Lebih cepat beres!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 8.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "limp",
+        "x": 0.3,
+        "y": 0.7,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "climb",
+        "x": 0.7,
+        "y": 0.4,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "chain_ball",
+          "pada": "a"
+        }
+      ],
+      "gelembung_a": "Banyak salahnya.",
+      "gelembung_b": "Sistem deteksi akurat.",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "drag"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "fall",
+        "x": 0.3,
+        "y": 0.75,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.3,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "rope",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Waduh, runtuh!",
+      "gelembung_b": "Aman terkontrol.",
+      "efek": [
+        "break"
+      ],
+      "sfx": [
+        "crash"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.3,
+        "y": 0.8,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.2,
+        "hadap": "kanan"
+      },
+      "properti": [
+        {
+          "jenis": "coin",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Pasrah deh.",
+      "gelembung_b": "Puncak tercapai!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "tada"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "AI Awasi Konstruksi!"
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.8,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.2,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "",
+      "gelembung_b": "Rumah subsidi tepat guna!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "puncak",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "Teknologi bikin kerja makin jelas."
+}

@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?",
+      "isi": "Bukan karena asal bakar uang buat proyek coba-coba, melainkan berkat disiplin keuangan yang super ketat.",
+      "cta": "Simpan video ini buat dipelajari nanti.",
+      "pertanyaan": "Seberapa ketat kamu mengatur anggaran keuanganmu bulan ini?",
+      "hashtag": [
+        "#KeuanganPintar",
+        "#DisiplinFinansial",
+        "#AturKeuangan",
+        "#PersonalFinance",
+        "#FinancialFreedom"
+      ]
+    },
+    {
+      "baris1": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?",
+      "isi": "Kuncinya ada pada disiplin keuangan yang super ketat dan tidak asal bakar uang untuk proyek coba-coba.",
+      "cta": "Simpan video ini buat dipelajari nanti.",
+      "pertanyaan": "Bagian mana dari anggaranmu yang paling susah dikontrol?",
+      "hashtag": [
+        "#TipsKeuangan",
+        "#BelajarKeuangan",
+        "#KelolaUang",
+        "#SmartMoney",
+        "#MoneyManagement"
+      ]
+    },
+    {
+      "baris1": "Kenapa Apple bisa terus ungguli raksasa teknologi lain?",
+      "isi": "Rahasianya terletak pada disiplin keuangan super ketat, bukan sekadar bakar uang untuk coba-coba.",
+      "cta": "Simpan video ini buat dipelajari nanti.",
+      "pertanyaan": "Menurutmu, apa tantangan terbesar dalam menjaga disiplin keuangan?",
+      "hashtag": [
+        "#KeuanganSehat",
+        "#StrategiBisnis",
+        "#KelolaKeuangan",
+        "#FinancialTips",
+        "#Budgeting"
+      ]
+    }
+  ],
+  "cover": "Rahasia Keuangan Apple",
+  "komentar_pin": "Yuk mulai atur anggaran seketat Apple! Coba tulis di kolom komentar, apa strategi andalanmu untuk hemat?",
+  "llm_provider": "gemini"
+}
