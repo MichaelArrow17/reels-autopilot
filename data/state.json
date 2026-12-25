@@ -31427,6 +31427,691 @@
       ],
       "scouted_at": "2026-12-25T06:01:50+08:00",
       "notified": false
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "shortlist": [
+        {
+          "judul": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 76.5,
+          "hook": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id?",
+          "angle": "Sudut kreator Indonesia: Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 1
+        },
+        {
+          "judul": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 76.5,
+          "hook": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id?",
+          "angle": "Sudut kreator Indonesia: Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 2
+        },
+        {
+          "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com",
+          "sumber": [
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 76.5,
+          "hook": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com?",
+          "angle": "Sudut kreator Indonesia: Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 3
+        },
+        {
+          "judul": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja - Isafety Magazine",
+          "sumber": [
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 76.5,
+          "hook": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi?",
+          "angle": "Sudut kreator Indonesia: Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja - Isafety Magazine",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 4
+        },
+        {
+          "judul": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
+          "sumber": [
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 76.5,
+          "hook": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom?",
+          "angle": "Sudut kreator Indonesia: AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 5
+        },
+        {
+          "judul": "Regulasi dan Kebijakan Keamanan AI Terbaru Menuntut Peran Pemerintah - Penasultra",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Regulasi dan Kebijakan Keamanan AI Terbaru Menuntut Peran Pemerintah - Penasultra?",
+          "angle": "Sudut kreator Indonesia: Regulasi dan Kebijakan Keamanan AI Terbaru Menuntut Peran Pemerintah - Penasultra",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 6
+        },
+        {
+          "judul": "Keandalan Agen AI Bergantung pada Evaluasi Berkelanjutan - borneonews",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Keandalan Agen AI Bergantung pada Evaluasi Berkelanjutan - borneonews?",
+          "angle": "Sudut kreator Indonesia: Keandalan Agen AI Bergantung pada Evaluasi Berkelanjutan - borneonews",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 7
+        },
+        {
+          "judul": "The End Of The World dan Kilas Balik Teknologi serta Isu Global Terkini - Penasultra",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "The End Of The World dan Kilas Balik Teknologi serta Isu Global?",
+          "angle": "Sudut kreator Indonesia: The End Of The World dan Kilas Balik Teknologi serta Isu Global Terkini - Penasultra",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 8
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content monetization",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cek Fakta: BPS Tegaskan Video Garis Kemiskinan Rp22 Ribu Sehari adalah Rekayasa AI dan Hoaks - Krjogja - Kr Jogja",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Cek Fakta: Foto Jokowi Temui Listyo Sigit di Penjara Dipastikan Hoaks, Diduga Hasil Manipulasi AI - NETIZ.ID",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gempa hari ini",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "bmkg hari ini",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "kitabisa",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "jadwal adzan",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "celtics vs heat",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "powerbank pesawat",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "cara pakai air cooler",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai air mawar yang benar",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai airpods iphone",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai air fryer philips",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai air fryer han river",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai air purifier",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "faceless content",
+          "alasan": "skor 56.0 < 65"
+        },
+        {
+          "judul": "faceless content creator",
+          "alasan": "skor 56.0 < 65"
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-26-s1-b2832c",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id",
+          "hook": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id?",
+          "topic": {
+            "judul": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 76.5,
+            "hook": "Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id?",
+            "angle": "Sudut kreator Indonesia: Cara Memanfaatkan ChatGPT dan Claude untuk Membuat Video AI - RRI.co.id",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 1
+          },
+          "status": "pending",
+          "created_at": "2026-12-26T06:02:00+08:00"
+        },
+        {
+          "id": "2026-12-26-s2-9cb6b7",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id",
+          "hook": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id?",
+          "topic": {
+            "judul": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 76.5,
+            "hook": "Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id?",
+            "angle": "Sudut kreator Indonesia: Cara Membuat Overlay Natal di CapCut dengan ChatGPT - RRI.co.id",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 2
+          },
+          "status": "pending",
+          "created_at": "2026-12-26T06:02:00+08:00"
+        },
+        {
+          "id": "2026-12-26-s3-adf7b4",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com",
+          "hook": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com?",
+          "topic": {
+            "judul": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com",
+            "sumber": [
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 76.5,
+            "hook": "Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com?",
+            "angle": "Sudut kreator Indonesia: Disiplin Keuangan Jadi Rahasia Apple Ungguli Raksasa Teknologi - Harianjogja.com",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 3
+          },
+          "status": "pending",
+          "created_at": "2026-12-26T06:02:00+08:00"
+        },
+        {
+          "id": "2026-12-26-s4-5ada85",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja - Isafety Magazine",
+          "hook": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi?",
+          "topic": {
+            "judul": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja - Isafety Magazine",
+            "sumber": [
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 76.5,
+            "hook": "Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi?",
+            "angle": "Sudut kreator Indonesia: Enam Tren Teknologi K3 Berbasis AI yang Mulai Mengubah Cara Perusahaan Melindungi Pekerja - Isafety Magazine",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 4
+          },
+          "status": "pending",
+          "created_at": "2026-12-26T06:02:00+08:00"
+        },
+        {
+          "id": "2026-12-26-s5-0086ce",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
+          "hook": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom?",
+          "topic": {
+            "judul": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
+            "sumber": [
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 76.5,
+            "hook": "AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom?",
+            "angle": "Sudut kreator Indonesia: AI Ikut Awasi Pembangunan Rumah Subsidi, Begini Cara Kerjanya - detikcom",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 5
+          },
+          "status": "pending",
+          "created_at": "2026-12-26T06:02:00+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-26T06:01:59+08:00",
+      "notified": false
     }
   },
   "telegram": {
