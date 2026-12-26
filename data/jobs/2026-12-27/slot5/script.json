@@ -1,0 +1,226 @@
+{
+  "judul": "OpenAI Rilis GPT-6.3 Astra: Privasi Makin Rentan?",
+  "hook": "Semakin canggih AI, semakin tipis juga batas privasi kita?",
+  "angle": "Di balik kecanggihan model AI terbaru yang makin mirip manusia, tersimpan kekhawatiran besar soal data pribadi yang makin gampang bocor.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Semakin canggih AI, semakin tipis juga batas privasi kita? OpenAI merilis versi terbaru yang makin pintar dan responsif. Namun, kecanggihan ini menuntut akses data pribadi yang lebih dalam dari kamu. Pilih hidup praktis pakai AI atau jaga privasi rapat-rapat? Simpan video ini.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Semakin canggih AI, semakin tipis juga batas privasi kita?",
+      "teks_layar": "Privasi Makin Tipis?",
+      "pose": "idle",
+      "keyword": "privasi",
+      "latar": "studio minimalis",
+      "image_query": "privacy warning icon stickman"
+    },
+    {
+      "id": 2,
+      "nama": "beat_1",
+      "narasi": "OpenAI merilis versi terbaru yang makin pintar dan responsif.",
+      "teks_layar": "AI Makin Pintar",
+      "pose": "point",
+      "keyword": "pintar",
+      "latar": "studio minimalis",
+      "image_query": "AI update stickman pointing"
+    },
+    {
+      "id": 3,
+      "nama": "beat_2",
+      "narasi": "Namun, kecanggihan ini menuntut akses data pribadi yang lebih dalam dari kamu.",
+      "teks_layar": "Akses Data Dalam",
+      "pose": "think",
+      "keyword": "data pribadi",
+      "latar": "studio minimalis",
+      "image_query": "data privacy stickman thinking"
+    },
+    {
+      "id": 4,
+      "nama": "beat_3",
+      "narasi": "Pilih hidup praktis pakai AI atau jaga privasi rapat-rapat?",
+      "teks_layar": "Praktis vs Privasi",
+      "pose": "shrug",
+      "keyword": "pilih",
+      "latar": "studio minimalis",
+      "image_query": "dilemma stickman shrug"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "save video stickman cheer"
+    }
+  ],
+  "caption": "Semakin canggih AI, semakin rentan juga data pribadi kita. Pilih hidup praktis atau jaga privasi rapat-rapat?",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#OpenAI",
+    "#PrivasiData",
+    "#Teknologi",
+    "#EdukasiAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Nama resmi rilis pembaruan dari OpenAI",
+    "Isu spesifik mengenai privasi dalam pembaruan tersebut"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Makin Canggih, Privasi Bocor?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Semakin canggih AI, semakin tipis juga batas privasi kita?",
+        "layout": "kinetic_title",
+        "judul_layar": "Privasi Makin Tipis?",
+        "subjudul": "Dilema AI Terbaru",
+        "kata_kunci": [
+          {
+            "kata": "privasi",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "beat_1",
+        "narasi": "OpenAI merilis versi terbaru yang makin pintar dan responsif.",
+        "layout": "icons",
+        "judul_layar": "Versi Terbaru",
+        "subjudul": "Lebih pintar dan responsif",
+        "kata_kunci": [
+          {
+            "kata": "pintar",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "beat_2",
+        "narasi": "Namun, kecanggihan ini menuntut akses data pribadi yang lebih dalam dari kamu.",
+        "layout": "comparison",
+        "judul_layar": "Akses Data",
+        "subjudul": "Risiko keamanan",
+        "kata_kunci": [
+          {
+            "kata": "data pribadi",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "lock"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "beat_3",
+        "narasi": "Pilih hidup praktis pakai AI atau jaga privasi rapat-rapat?",
+        "layout": "steps",
+        "judul_layar": "Pilihan Kamu",
+        "subjudul": "Tentukan sikap",
+        "kata_kunci": [
+          {
+            "kata": "pilih",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Pakai AI",
+          "Jaga Data"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Bagikan pendapatmu",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "chime"
+        ]
+      }
+    ]
+  }
+}

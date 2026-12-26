@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa banyak video profil orang terkenal terdengar lancar tapi kosong?",
+      "isi": "Banyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Jangan langsung percaya jika tidak ada tautan resmi.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Pernahkah kamu hampir percaya informasi tanpa sumber yang jelas?",
+      "hashtag": [
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#AntiHoax",
+        "#FactChecking"
+      ]
+    }
+  ],
+  "cover": "Jangan Percaya Informasi Tanpa Sumber",
+  "komentar_pin": "Yuk, mulai lebih kritis dan selalu cek sumber informasi sebelum percaya atau membagikannya!",
+  "llm_provider": "gemini"
+}

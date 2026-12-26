@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau ketik pesan pakai suara tanpa koneksi internet di Telegram?",
+      "isi": "Telegram baru saja merilis fitur TinyASR yang bisa mengenali suara secara offline. Fitur ini sudah mendukung hingga 75 bahasa langsung di perangkat kamu tanpa butuh kuota.",
+      "cta": "Simpan video ini biar kamu nggak lupa cara pakainya!",
+      "pertanyaan": "Kamu tipe orang yang lebih suka ketik teks atau kirim voice note nih?",
+      "hashtag": [
+        "#fiturtelegram",
+        "#tipsaplikasi",
+        "#kreatorkonten",
+        "#teknologiai",
+        "#telegramtips"
+      ]
+    },
+    {
+      "baris1": "Tahu gak kalau sekarang bisa ketik suara di Telegram secara offline?",
+      "isi": "Fitur TinyASR resmi dirilis Telegram untuk mengenali suara offline hingga 75 bahasa. Sangat membantu kreator yang sering bikin voice note panjang atau transkrip naskah.",
+      "cta": "Simpan video ini dan coba langsung fiturnya sekarang!",
+      "pertanyaan": "Kira-kira fitur transkrip suara offline ini bakal sering kamu pakai gak?",
+      "hashtag": [
+        "#telegramindonesia",
+        "#produktivitas",
+        "#kontenkreator",
+        "#teknologi",
+        "#telegramupdates"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya ubah suara jadi teks di Telegram tanpa butuh internet?",
+      "isi": "Telegram menghadirkan fitur bernama TinyASR yang bisa mengenali suara secara offline. Fitur ini mendukung hingga 75 bahasa untuk mempermudah pembuatan transkrip naskah.",
+      "cta": "Simpan video ini biar nggak kelupaan pas mau nyoba!",
+      "pertanyaan": "Bahasa apa yang paling pengin kamu coba pakai fitur ketik suara ini?",
+      "hashtag": [
+        "#fiturbaru",
+        "#tipsteknologi",
+        "#belajartranskrip",
+        "#aiindonesia",
+        "#aiupdates"
+      ]
+    }
+  ],
+  "cover": "Ketik Suara Telegram Tanpa Internet!",
+  "komentar_pin": "Fitur TinyASR ini membantu banget buat yang suka bikin voice note panjang tanpa makan kuota. Ada yang udah coba fiturnya?",
+  "llm_provider": "gemini"
+}

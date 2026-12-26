@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Semakin canggih AI, semakin tipis juga batas privasi kita?",
+      "isi": "OpenAI merilis versi terbaru yang makin pintar dan responsif. Namun, kecanggihan ini menuntut akses data pribadi yang lebih dalam dari kamu.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Lebih pilih hidup praktis pakai AI atau jaga privasi rapat-rapat?",
+      "hashtag": [
+        "#OpenAI",
+        "#KecerdasanBuatan",
+        "#PrivasiData",
+        "#AIUpdate",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Benarkah AI terbaru menuntut akses data pribadi yang lebih dalam?",
+      "isi": "OpenAI baru saja merilis versi yang makin pintar dan responsif. Di balik kecanggihannya, batas privasi kita terasa semakin tipis.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Menurutmu, seberapa aman data kita dipegang oleh AI?",
+      "hashtag": [
+        "#GPT63Astra",
+        "#TeknologiAI",
+        "#KeamananData",
+        "#PrivasiDigital",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Pilih hidup praktis pakai AI atau jaga privasi rapat-rapat?",
+      "isi": "OpenAI merilis versi terbaru yang makin pintar dan responsif seiring dengan akses data pribadi yang semakin dalam.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apa batasan kamu dalam membagikan data pribadi ke AI?",
+      "hashtag": [
+        "#OpenAIUpdate",
+        "#AIIndonesia",
+        "#DataPribadi",
+        "#MasaDepanAI",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Privasi Makin Rentan karena AI?",
+  "komentar_pin": "Pilih tim praktis pakai AI atau tim jaga privasi rapat-rapat? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

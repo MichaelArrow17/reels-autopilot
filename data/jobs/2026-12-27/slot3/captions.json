@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Suka geli gak sih liat orang yang sok anti AI?",
+      "isi": "Padahal fitur koreksi typo, rekomendasi lagu, sampai filter kamera di HP-mu sudah pakai AI jauh sebelum ChatGPT terkenal.",
+      "cta": "Follow untuk trik AI seru berikutnya!",
+      "pertanyaan": "Fitur AI mana yang paling sering kamu pakai tanpa sadar?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TipsTeknologi",
+        "#EdukasiAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Yakin kamu belum pernah pakai AI sebelumnya?",
+      "isi": "Dari koreksi ketikan yang typo, aplikasi musik yang tahu selera lagumu, sampai filter kamera, semuanya sudah pakai AI dari dulu.",
+      "cta": "Follow untuk trik AI seru berikutnya!",
+      "pertanyaan": "Kapan pertama kali kamu sadar kalau HP-mu sudah pintar?",
+      "hashtag": [
+        "#TeknologiHP",
+        "#FaktaUnik",
+        "#BelajarAI",
+        "#TechTips"
+      ]
+    },
+    {
+      "baris1": "Fitur HP ini ternyata sudah pakai AI dari dulu!",
+      "isi": "Mulai dari pembetulan typo otomatis, kurasi musik yang pas, hingga filter kamera instan adalah bukti kita sudah lama hidup berdampingan dengan AI.",
+      "cta": "Follow untuk trik AI seru berikutnya!",
+      "pertanyaan": "Menurutmu, apa hal paling keren dari AI di HP saat ini?",
+      "hashtag": [
+        "#FiturHP",
+        "#KreatorAI",
+        "#TeknologiModern",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "AI di HP tanpa sadar",
+  "komentar_pin": "Tulis di komentar, fitur AI apa yang paling gak bisa kamu lewatin sehari-hari?",
+  "llm_provider": "gemini"
+}

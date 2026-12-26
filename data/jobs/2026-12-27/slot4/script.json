@@ -1,0 +1,202 @@
+{
+  "judul": "Telegram Rilis TinyASR, Ketik Suara Tanpa Internet",
+  "hook": "Ketik pesan pakai suara di Telegram sekarang gak butuh internet lagi!",
+  "angle": "Fitur baru Telegram bikin hidup kreator konten dan penulis makin gampang buat transkrip suara tanpa takut boros kuota.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Ketik pesan pakai suara di Telegram sekarang gak butuh internet lagi! Telegram resmi merilis fitur TinyASR yang bisa mengenali suara secara offline. Fitur ini langsung mendukung hingga 75 bahasa tanpa perlu sambungan internet sama sekali di perangkatmu. Sangat membantu buat kamu kreator yang suka bikin voice note panjang atau transkrip naskah. Simpan video ini dan coba langsung fiturnya!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Ketik pesan pakai suara di Telegram sekarang gak butuh internet lagi!",
+      "teks_layar": "Ketik Suara Tanpa Internet?",
+      "pose": "shrug",
+      "keyword": "internet",
+      "latar": "studio terang",
+      "image_query": "telegram offline voice typing"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan_1",
+      "narasi": "Telegram resmi merilis fitur TinyASR yang bisa mengenali suara secara offline.",
+      "teks_layar": "TinyASR Offline",
+      "pose": "point",
+      "keyword": "TinyASR",
+      "latar": "studio terang",
+      "image_query": "ai speech recognition stickman"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan_2",
+      "narasi": "Fitur ini langsung mendukung hingga 75 bahasa tanpa perlu sambungan internet sama sekali di perangkatmu.",
+      "teks_layar": "75 Bahasa",
+      "pose": "typing",
+      "keyword": "75",
+      "latar": "studio terang",
+      "image_query": "languages icons stickman"
+    },
+    {
+      "id": 4,
+      "nama": "manfaat",
+      "narasi": "Sangat membantu buat kamu kreator yang suka bikin voice note panjang atau transkrip naskah.",
+      "teks_layar": "Bikin Transkrip Gampang",
+      "pose": "cheer",
+      "keyword": "kreator",
+      "latar": "studio terang",
+      "image_query": "content creator stickman"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini dan coba langsung fiturnya!",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "think",
+      "keyword": "Simpan",
+      "latar": "studio terang",
+      "image_query": "save video icon stickman"
+    }
+  ],
+  "caption": "Ketik pesan pakai suara di Telegram sekarang makin gampang berkat fitur TinyASR offline! Gak perlu takut boros kuota lagi buat transkrip naskah.",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#Telegram",
+    "#TinyASR",
+    "#TipsTelegram",
+    "#TranskripSuara"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur TinyASR di aplikasi Telegram versi terbaru",
+    "Apakah sudah bisa digunakan secara luas oleh pengguna umum"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Ketik Suara Tanpa Internet di Telegram!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Ketik pesan pakai suara di Telegram sekarang gak butuh internet lagi!",
+        "layout": "kinetic_title",
+        "judul_layar": "Ketik Suara Tanpa Internet?",
+        "subjudul": "Ketik pesan pakai suara di Telegram sekarang gak butuh internet lagi!",
+        "kata_kunci": [
+          {
+            "kata": "internet",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan_1",
+        "narasi": "Telegram resmi merilis fitur TinyASR yang bisa mengenali suara secara offline.",
+        "layout": "bullets",
+        "judul_layar": "TinyASR Offline",
+        "subjudul": "Telegram resmi merilis fitur TinyASR yang bisa mengenali suara secara offline.",
+        "kata_kunci": [
+          {
+            "kata": "TinyASR",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan_2",
+        "narasi": "Fitur ini langsung mendukung hingga 75 bahasa tanpa perlu sambungan internet sama sekali di perangkatmu.",
+        "layout": "steps",
+        "judul_layar": "75 Bahasa",
+        "subjudul": "Fitur ini langsung mendukung hingga 75 bahasa tanpa perlu sambungan internet sama sekali d",
+        "kata_kunci": [
+          {
+            "kata": "75",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "manfaat",
+        "narasi": "Sangat membantu buat kamu kreator yang suka bikin voice note panjang atau transkrip naskah.",
+        "layout": "bullets",
+        "judul_layar": "Bikin Transkrip Gampang",
+        "subjudul": "Sangat membantu buat kamu kreator yang suka bikin voice note panjang atau transkrip naskah",
+        "kata_kunci": [
+          {
+            "kata": "kreator",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini dan coba langsung fiturnya!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini dan coba langsung fiturnya!",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

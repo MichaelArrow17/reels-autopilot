@@ -1,0 +1,197 @@
+{
+  "judul": "AI yang Sudah Bertahun-tahun Anda Pakai Tanpa Sadar",
+  "hook": "Suka geli gak sih liat orang yang sok anti AI?",
+  "angle": "Banyak orang merasa anti AI, padahal fitur-fitur harian di HP yang biasa mereka pakai sebenarnya sudah memanfaatkan AI sejak lama.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Suka geli gak sih liat orang yang sok anti AI? Padahal, fitur di HP-mu dari dulu udah pinter banget gara-gara AI. Pas kamu ngetik dan typo-mu langsung bener sendiri, itu kerjaan AI. Pas aplikasi musik nemuin lagu yang pas banget sama seleramu, itu juga AI yang mikir. Bahkan filter kamera yang bikin mukamu mulus seketika, dari dulu udah pake teknologi ini. Jadi, kita tuh udah biasa hidup bareng AI jauh sebelum ChatGPT terkenal. Follow buat trik AI seru berikutnya!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Suka geli gak sih liat orang yang sok anti AI? Padahal, fitur di HP-mu dari dulu udah pinter banget gara-gara AI.",
+      "teks_layar": "Sok Anti AI?",
+      "pose": "shrug",
+      "keyword": "sok anti AI",
+      "latar": "smartphone screen",
+      "image_query": "stickman confused looking at smartphone glowing icons anti AI"
+    },
+    {
+      "id": 2,
+      "nama": "contoh_1_autocorrect",
+      "narasi": "Pas kamu ngetik dan typo-mu langsung bener sendiri, itu kerjaan AI.",
+      "teks_layar": "Auto-Correct = AI",
+      "pose": "typing",
+      "keyword": "typo bener sendiri",
+      "latar": "chat app interface",
+      "image_query": "stickman typing on smartphone text auto correction pop up"
+    },
+    {
+      "id": 3,
+      "nama": "contoh_2_musik",
+      "narasi": "Pas aplikasi musik nemuin lagu yang pas banget sama seleramu, itu juga AI yang mikir.",
+      "teks_layar": "Rekomendasi Musik = AI",
+      "pose": "point",
+      "keyword": "rekomendasi musik",
+      "latar": "music app interface",
+      "image_query": "stickman wearing headphones listening to music recommendation"
+    },
+    {
+      "id": 4,
+      "nama": "contoh_3_kamera",
+      "narasi": "Bahkan filter kamera yang bikin mukamu mulus seketika, dari dulu udah pake teknologi ini.",
+      "teks_layar": "Filter Kamera = AI",
+      "pose": "think",
+      "keyword": "filter kamera",
+      "latar": "camera screen with sparkles",
+      "image_query": "stickman taking selfie with glowing face camera beauty filter"
+    },
+    {
+      "id": 5,
+      "nama": "penutup_cta",
+      "narasi": "Jadi, kita tuh udah biasa hidup bareng AI jauh sebelum ChatGPT terkenal. Follow buat trik AI seru berikutnya!",
+      "teks_layar": "AI Udah Ada Dari Dulu!",
+      "pose": "cheer",
+      "keyword": "Follow buat trik AI",
+      "latar": "tech background neon",
+      "image_query": "stickman waving hand standing next to friendly robot"
+    }
+  ],
+  "caption": "Sok-sokan anti AI, padahal tiap hari HP-nya dibantu AI 😭 Siapa nih yang baru sadar kalau auto-correct sama filter kamera itu AI juga? Simpan video ini biar gak lupa!\n\n#KreatorAI #PoChai #FaktaAI #Teknologi #EdukasiAI #AIIndonesia",
+  "cta": "Follow buat trik AI seru berikutnya!",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#FaktaAI",
+    "#Teknologi",
+    "#AIIndonesia"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Penggunaan teknologi pembelajaran mesin dasar pada auto-correct, sistem rekomendasi musik, dan komputasi fotografi"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Tanpa Sadar, Kamu Pakai AI Tiap Hari!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Suka geli gak sih liat orang yang sok anti AI? Padahal, fitur di HP-mu dari dulu udah pinter banget gara-gara AI.",
+        "layout": "kinetic_title",
+        "judul_layar": "SOK ANTI AI?",
+        "subjudul": "Fitur HP-mu udah pakai AI dari dulu!",
+        "kata_kunci": [
+          {
+            "kata": "anti AI",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "contoh_1_autocorrect",
+        "narasi": "Pas kamu ngetik dan typo-mu langsung bener sendiri, itu kerjaan AI.",
+        "layout": "card",
+        "judul_layar": "TYPO BENER SENDIRI",
+        "subjudul": "Fitur Auto-Correct",
+        "kata_kunci": [
+          {
+            "kata": "Auto-Correct",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "contoh_2_musik",
+        "narasi": "Pas aplikasi musik nemuin lagu yang pas banget sama seleramu, itu juga AI yang mikir.",
+        "layout": "card",
+        "judul_layar": "REKOMENDASI MUSIK",
+        "subjudul": "Algoritma Selera Lagu",
+        "kata_kunci": [
+          {
+            "kata": "Musik",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "contoh_3_kamera",
+        "narasi": "Bahkan filter kamera yang bikin mukamu mulus seketika, dari dulu udah pake teknologi ini.",
+        "layout": "card",
+        "judul_layar": "FILTER KAMERA",
+        "subjudul": "Mulus Seketika",
+        "kata_kunci": [
+          {
+            "kata": "Filter",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "sparkle"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "penutup_cta",
+        "narasi": "Jadi, kita tuh udah biasa hidup bareng AI jauh sebelum ChatGPT terkenal. Follow buat trik AI seru berikutnya!",
+        "layout": "cta",
+        "judul_layar": "FOLLOW UNTUK INFO AI",
+        "subjudul": "Kreator AI Po Chai",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "cheer"
+        ]
+      }
+    ]
+  }
+}

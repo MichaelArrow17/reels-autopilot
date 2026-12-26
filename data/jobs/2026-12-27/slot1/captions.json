@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Game buatan 5 tahun bisa dijiplak AI dalam 20 menit saja?",
+      "isi": "Pengembang game ini memilih pensiun setelah karyanya yang dikerjakan selama bertahun-tahun diduplikasi AI dalam hitungan menit.",
+      "cta": "Simpan video ini",
+      "pertanyaan": "Apakah industri kreatif masih punya harapan ke depan?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#IndustriGame",
+        "#AIArt",
+        "#DeveloperGame",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa developer ini memilih pensiun setelah karyanya dijiplak AI?",
+      "isi": "Kerja keras selama lima tahun untuk merancang sebuah game habis ditiru AI hanya dalam waktu 20 menit.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu siapa yang harus disalahkan dalam kasus ini?",
+      "hashtag": [
+        "#EtikaAI",
+        "#PembuatGame",
+        "#BeritaTeknologi",
+        "#KreatorAI",
+        "#GameDev"
+      ]
+    },
+    {
+      "baris1": "Hanya 20 menit bagi AI untuk menjiplak game 5 tahun!",
+      "isi": "Seorang pengembang memutuskan untuk pensiun setelah game buatannya yang memakan waktu lima tahun berhasil dijiplak AI.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Apa solusi terbaik untuk melindungi karya para kreator?",
+      "hashtag": [
+        "#KaryaKreatif",
+        "#AIupdate",
+        "#MasaDepanAI",
+        "#DeveloperLokal",
+        "#TechNews"
+      ]
+    }
+  ],
+  "cover": "Game 5 Tahun Dijiplak AI 20 Menit",
+  "komentar_pin": "Bagaimana pendapatmu tentang kasus ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}
