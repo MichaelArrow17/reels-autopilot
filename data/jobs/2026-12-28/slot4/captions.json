@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah AI akan kendalikan manusia pada tahun 2027?",
+      "isi": "Prediksi ini datang langsung dari Elon Musk mengenai masa depan kecerdasan buatan.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurut kamu, apakah hal ini benar-benar akan terjadi?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#ElonMusk",
+        "#TeknologiMasaDepan",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "AI Kendalikan Manusia 2027?",
+  "komentar_pin": "Gimana pendapat kalian soal prediksi Elon Musk ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

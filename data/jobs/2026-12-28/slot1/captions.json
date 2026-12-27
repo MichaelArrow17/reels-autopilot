@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "AI Google ngeluarin suara dan bahasa aneh yang bikin merinding!",
+      "isi": "Sejumlah pengguna kaget pas denger Gemini tiba-tiba ngeluarin bahasa asing yang nggak ada di kamus. Google sendiri akhirnya ngakuin kalau itu cuma error pada sistem audio mereka.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Kalau AI di depan kamu mulai ngomong bahasa misterius, kamu berani matiin atau lanjut ngobrol?",
+      "hashtag": [
+        "#GeminiAI",
+        "#GoogleError",
+        "#KecerdasanBuatan",
+        "#AIUpdate",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Pernah dengar Gemini ngomong bahasa asing yang nggak ada di kamus?",
+      "isi": "Pengguna dibuat kaget saat Gemini tiba-tiba mengeluarkan suara dan bahasa aneh. Google mengonfirmasi bahwa kejadian tersebut murni merupakan error pada sistem audio mereka.",
+      "cta": "Simpan",
+      "pertanyaan": "Kira-kira apa yang ada di pikiranmu kalau ngalamin hal ini secara langsung?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#AIGoogle",
+        "#BeritaAI",
+        "#TeknologiTerbaru",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Kenapa Gemini tiba-tiba ngeluarin suara dan bahasa aneh?",
+      "isi": "Sejumlah pengguna sempat kaget mendengarnya karena bahasa tersebut tidak ada di kamus. Pihak Google pun telah mengakui bahwa kejadian itu hanyalah error pada sistem audio.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Menurutmu murni error sistem atau ada hal lain? Tulis pendapatmu!",
+      "hashtag": [
+        "#KasusAI",
+        "#TeknologiAI",
+        "#UpdateTeknologi",
+        "#FaktaAI",
+        "#TechNews"
+      ]
+    }
+  ],
+  "cover": "Gemini Google Bicara Bahasa Misterius",
+  "komentar_pin": "Gimana menurut kalian, ini murni error sistem audio atau ada hal lain yang bikin penasaran? Tulis di bawah ya!",
+  "llm_provider": "gemini"
+}

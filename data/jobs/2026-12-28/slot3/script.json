@@ -1,0 +1,247 @@
+{
+  "judul": "Google AI Pro vs ChatGPT Plus vs Claude Pro, Harga 2027",
+  "hook": "Langganan AI berbayar makin mahal, mending pilih yang mana tahun ini?",
+  "angle": "Bantu kreator dan pekerja kantoran nentuin langganan AI paling worth it tanpa buang duit.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Langganan AI berbayar makin mahal, mending pilih yang mana tahun ini? Kamu pasti bingung kan mau langganan Google AI Pro, ChatGPT Plus, atau Claude Pro. Ketiga raksasa ini punya keunggulan sendiri buat kerjaan harianmu. Kalau budget kamu terbatas, tanyain dulu ke diri sendiri, butuh buat nulis atau riset data? Jangan buru-buru keluarin duit sebelum tahu fitur aslinya. Simpan video ini biar nggak salah pilih!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Langganan AI berbayar makin mahal, mending pilih yang mana tahun ini?",
+      "teks_layar": "Langganan AI Makin Mahal?",
+      "pose": "shrug",
+      "keyword": "mahal",
+      "latar": "studio minimalis",
+      "image_query": "confused stickman looking at price tag"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Kamu pasti bingung kan mau langganan Google AI Pro, ChatGPT Plus, atau Claude Pro.",
+      "teks_layar": "Google AI vs ChatGPT vs Claude",
+      "pose": "think",
+      "keyword": "bingung",
+      "latar": "studio minimalis",
+      "image_query": "stickman choosing between three options"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Ketiga raksasa ini punya keunggulan sendiri buat kerjaan harianmu.",
+      "teks_layar": "Pilih Sesuai Kebutuhan",
+      "pose": "point",
+      "keyword": "keunggulan",
+      "latar": "studio minimalis",
+      "image_query": "stickman presenting charts"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Kalau budget kamu terbatas, tanyain dulu ke diri sendiri, butuh buat nulis atau riset data?",
+      "teks_layar": "Cek Budget & Kebutuhan",
+      "pose": "typing",
+      "keyword": "budget",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Jangan buru-buru keluarin duit sebelum tahu fitur aslinya. Simpan video ini biar nggak salah pilih!",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "Simpan video ini",
+      "latar": "studio minimalis",
+      "image_query": "happy stickman holding bookmark icon"
+    }
+  ],
+  "caption": "Jangan asal langganan AI kalau belum tahu mana yang paling pas buat dompet dan kerjaan kamu. Simpan video ini biar nggak salah pilih!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#ChatGPT",
+    "#ClaudeAI",
+    "#GoogleAI",
+    "#TipsTeknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur utama dan kisaran harga langganan AI terbaru"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Pilih AI Mana yang Worth It?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Langganan AI berbayar makin mahal, mending pilih yang mana tahun ini?",
+        "layout": "kinetic_title",
+        "judul_layar": "Langganan AI Makin Mahal?",
+        "subjudul": "Pilih yang mana tahun ini?",
+        "kata_kunci": [
+          {
+            "kata": "Mahal",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Kamu pasti bingung kan mau langganan Google AI Pro, ChatGPT Plus, atau Claude Pro.",
+        "layout": "comparison",
+        "judul_layar": "Pilihan AI Pro",
+        "subjudul": "Tiga raksasa AI",
+        "kata_kunci": [
+          {
+            "kata": "Google",
+            "warna": "aksen"
+          },
+          {
+            "kata": "ChatGPT",
+            "warna": "hijau"
+          },
+          {
+            "kata": "Claude",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Ketiga raksasa ini punya keunggulan sendiri buat kerjaan harianmu.",
+        "layout": "steps",
+        "judul_layar": "Keunggulan",
+        "subjudul": "Buat kerjaan harianmu",
+        "kata_kunci": [
+          {
+            "kata": "Kerjaan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Riset data",
+          "Menulis konten",
+          "Analisis coding"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Kalau budget kamu terbatas, tanyain dulu ke diri sendiri, butuh buat nulis atau riset data?",
+        "layout": "card",
+        "judul_layar": "Cek Budget",
+        "subjudul": "Jangan buang duit",
+        "kata_kunci": [
+          {
+            "kata": "Budget",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "dollar"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [
+          {
+            "label": "Tentukan kebutuhan",
+            "nilai": 0.0
+          },
+          {
+            "label": "Cek fitur asli",
+            "nilai": 0.0
+          },
+          {
+            "label": "Sesuaikan dompet",
+            "nilai": 0.0
+          }
+        ],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Jangan buru-buru keluarin duit sebelum tahu fitur aslinya. Simpan video ini biar nggak salah pilih!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Biar nggak salah pilih",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

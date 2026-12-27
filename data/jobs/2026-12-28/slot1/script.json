@@ -1,0 +1,201 @@
+{
+  "judul": "AI Google Eror, Gemini Bicara Bahasa Misterius",
+  "hook": "Pernah dengar AI ngomong bahasa asing yang nggak ada di kamus?",
+  "angle": "Bikin penasaran pengguna AI soal gangguan suara aneh Gemini yang bikin merinding.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah dengar AI ngomong bahasa asing yang nggak ada di kamus? Sejumlah pengguna kaget pas denger Gemini tiba-tiba ngeluarin suara dan bahasa aneh yang bikin merinding. Google sendiri akhirnya ngakuin kalau itu cuma error pada sistem audio mereka. Tapi jujur, kalau AI di depan kamu mulai ngomong sendiri, kamu berani matiin atau malah lanjut ngobrol? Coba tulis di komentar, dan follow akun Po Chai buat update AI lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah dengar AI ngomong bahasa asing yang nggak ada di kamus?",
+      "teks_layar": "AI NGOMONG BAHASA ANEH?",
+      "pose": "think",
+      "keyword": "bahasa asing",
+      "latar": "studio gelap",
+      "image_query": "stickman confused AI voice"
+    },
+    {
+      "id": 2,
+      "nama": "cerita",
+      "narasi": "Sejumlah pengguna kaget pas denger Gemini tiba-tiba ngeluarin suara dan bahasa aneh yang bikin merinding.",
+      "teks_layar": "GEMINI BIKIN MERINDING",
+      "pose": "point",
+      "keyword": "merinding",
+      "latar": "studio gelap",
+      "image_query": "stickman surprised phone"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan",
+      "narasi": "Google sendiri akhirnya ngakuin kalau itu cuma error pada sistem audio mereka.",
+      "teks_layar": "ERROR AUDIO",
+      "pose": "idle",
+      "keyword": "error",
+      "latar": "studio gelap",
+      "image_query": "stickman reading error"
+    },
+    {
+      "id": 4,
+      "nama": "dilema",
+      "narasi": "Tapi jujur, kalau AI di depan kamu mulai ngomong sendiri, kamu berani matiin atau malah lanjut ngobrol?",
+      "teks_layar": "MATIIN ATAU LANJUT?",
+      "pose": "shrug",
+      "keyword": "ngobrol",
+      "latar": "studio gelap",
+      "image_query": "stickman thinking choice"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Coba tulis di komentar, dan follow akun Po Chai buat update AI lainnya.",
+      "teks_layar": "FOLLOW PO CHAI",
+      "pose": "cheer",
+      "keyword": "follow",
+      "latar": "studio gelap",
+      "image_query": "stickman pointing follow"
+    }
+  ],
+  "caption": "Pernah denger AI ngomong sendiri pake bahasa misterius? Bikin merinding banget! Kalau kejadian ke kamu, berani lanjut atau dimatiin?",
+  "cta": "Follow akun Po Chai buat update AI lainnya.",
+  "hashtag": [
+    "#KreatorAI",
+    "#GeminiGoogle",
+    "#AIEror",
+    "#Teknologi",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan resmi Google terkait gangguan audio Gemini Live"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI GOOGLE ERROR NGOMONG BAHASA ANEH!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah dengar AI ngomong bahasa asing yang nggak ada di kamus?",
+        "layout": "kinetic_title",
+        "judul_layar": "AI NGOMONG BAHASA ANEH?",
+        "subjudul": "Pernah dengar AI ngomong bahasa asing yang nggak ada di kamus?",
+        "kata_kunci": [
+          {
+            "kata": "bahasa asing",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "cerita",
+        "narasi": "Sejumlah pengguna kaget pas denger Gemini tiba-tiba ngeluarin suara dan bahasa aneh yang bikin merinding.",
+        "layout": "bullets",
+        "judul_layar": "GEMINI BIKIN MERINDING",
+        "subjudul": "Sejumlah pengguna kaget pas denger Gemini tiba-tiba ngeluarin suara dan bahasa aneh yang b",
+        "kata_kunci": [
+          {
+            "kata": "merinding",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan",
+        "narasi": "Google sendiri akhirnya ngakuin kalau itu cuma error pada sistem audio mereka.",
+        "layout": "bullets",
+        "judul_layar": "ERROR AUDIO",
+        "subjudul": "Google sendiri akhirnya ngakuin kalau itu cuma error pada sistem audio mereka.",
+        "kata_kunci": [
+          {
+            "kata": "error",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "dilema",
+        "narasi": "Tapi jujur, kalau AI di depan kamu mulai ngomong sendiri, kamu berani matiin atau malah lanjut ngobrol?",
+        "layout": "bullets",
+        "judul_layar": "MATIIN ATAU LANJUT?",
+        "subjudul": "Tapi jujur, kalau AI di depan kamu mulai ngomong sendiri, kamu berani matiin atau malah la",
+        "kata_kunci": [
+          {
+            "kata": "ngobrol",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Coba tulis di komentar, dan follow akun Po Chai buat update AI lainnya.",
+        "layout": "cta",
+        "judul_layar": "FOLLOW PO CHAI",
+        "subjudul": "Coba tulis di komentar, dan follow akun Po Chai buat update AI lainnya.",
+        "kata_kunci": [
+          {
+            "kata": "follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

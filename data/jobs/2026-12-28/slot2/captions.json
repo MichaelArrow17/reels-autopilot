@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Ngasih PR ke ChatGPT buat anak sekolah itu pinter atau blunder?",
+      "isi": "AI seharusnya jadi guru les pribadi, bukan tukang joki PR yang bikin otak jadi malas.",
+      "cta": "Simpan video ini supaya kamu makin bijak pakai AI.",
+      "pertanyaan": "Biasanya kamu pakai AI buat apa aja nih?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#PendidikanIndonesia",
+        "#TipsBelajar",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Biarin otak malas pakai AI itu justru lagi gali lubang buat diri sendiri?",
+      "isi": "Alih-alih nyontek jawaban mentah, gunakan AI untuk bertanya konsep yang susah dipahami.",
+      "cta": "Simpan video ini supaya kamu makin bijak pakai AI.",
+      "pertanyaan": "Setuju nggak kalau AI cuma jadi alat bantu?",
+      "hashtag": [
+        "#BelajarBijak",
+        "#AIuntukBelajar",
+        "#TipsPelajar",
+        "#EdTech"
+      ]
+    },
+    {
+      "baris1": "Ngerjain semua tugas lewat AI dalam hitungan detik itu solusi atau blunder?",
+      "isi": "Mulai sekarang manfaatkan teknologi sebagai alat bantu belajar yang tepat, bukan jalan pintas.",
+      "cta": "Simpan video ini supaya kamu makin bijak pakai AI.",
+      "pertanyaan": "Apa materi tersulit yang pernah kamu tanyakan ke AI?",
+      "hashtag": [
+        "#ChatGPTIndonesia",
+        "#ProduktivitasBelajar",
+        "#AIinEducation",
+        "#BelajarKreatif"
+      ]
+    }
+  ],
+  "cover": "AI: Guru Les atau Joki PR?",
+  "komentar_pin": "Kamu tim pakai AI buat nanya konsep atau cuma nyontek jawaban? Coba tulis di bawah!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Bingung pilih Google AI Pro, ChatGPT Plus, atau Claude Pro tahun ini?",
+      "isi": "Ketiga raksasa AI ini punya keunggulan masing-masing untuk membantu kerjaan harianmu. Pastikan tahu fitur aslinya sebelum mengeluarkan budget untuk berlangganan.",
+      "cta": "Simpan video ini biar nggak salah pilih!",
+      "pertanyaan": "Kalau kamu, lebih sering pakai AI buat nulis atau riset data?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#ToolsAI",
+        "#ChatGPTIndonesia",
+        "#TeknologiTerbaru",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Langganan AI makin mahal, mending pilih Google, ChatGPT, atau Claude?",
+      "isi": "Tanya dulu ke diri sendiri, apakah kebutuhan utamamu untuk menulis atau riset data. Jangan buru-buru keluarin duit sebelum tahu kebutuhan aslimu.",
+      "cta": "Simpan video ini biar nggak salah pilih!",
+      "pertanyaan": "Menurutmu langganan AI mana yang paling worth it saat ini?",
+      "hashtag": [
+        "#GoogleAI",
+        "#ClaudeAI",
+        "#TipsAI",
+        "#ProduktivitasKerja",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Mending langganan Google AI Pro, ChatGPT Plus, atau Claude Pro?",
+      "isi": "Setiap layanan punya keunggulan tersendiri untuk mendukung pekerjaan harianmu. Sesuaikan pilihan dengan budget dan kebutuhan utamamu antara nulis atau riset.",
+      "cta": "Simpan video ini biar nggak salah pilih!",
+      "pertanyaan": "Apa pertimbangan utamamu sebelum langganan AI berbayar?",
+      "hashtag": [
+        "#AItools",
+        "#RekomendasiAI",
+        "#PenulisAI",
+        "#TeknologiAI",
+        "#FutureTech"
+      ]
+    }
+  ],
+  "cover": "Pilih AI Mana Tahun Ini?",
+  "komentar_pin": "Tulis di komentar, AI mana yang jadiAndalan kerjaanmu sehari-hari!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,231 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "PANIK",
+    "label_kanan": "SIAP",
+    "judul": "Elon Musk Prediksi AI Akan Kendalikan Manusia pada Tahun 2027",
+    "hook": "Benarkah AI bakal bener-bener kuasai manusia tahun depan?",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "menyerah"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berjuang"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Wah, AI mau kuasai kita!",
+        "gelembung_b": "Santai, tetap belajar kok.",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "beep"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.7,
+          "y": 0.5,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "tengah"
+          }
+        ],
+        "gelembung_a": "Udah ngeri duluan...",
+        "gelembung_b": "Adaptasi aja terus.",
+        "efek": [],
+        "sfx": [
+          "click"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 8.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "struggle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "climb",
+          "x": 0.65,
+          "y": 0.45,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "ladder",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Bisa gak ya?",
+        "gelembung_b": "Fokus tingkatkan skill!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "whoosh"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 12.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "fall",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.65,
+          "y": 0.4,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Pasrah deh...",
+        "gelembung_b": "Manusia pegang kendali.",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "pop"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 16.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.3,
+          "hadap": "kiri"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Kalah telak.",
+        "gelembung_b": "Siap hadapi masa depan!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "Siap Hadapi AI!"
+      },
+      {
+        "t": 20.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "wave",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "",
+        "gelembung_b": "Jangan panik ya!",
+        "efek": [],
+        "sfx": [
+          "bell"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 16.0,
+      "jenis": "capai_puncak",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "SIAP sampai di ujung. PANIK tetap di tempat."
+  },
+  "judul": "Elon Musk Prediksi AI Akan Kendalikan Manusia pada Tahun 2027",
+  "hook": "Benarkah AI bakal bener-bener kuasai manusia tahun depan?",
+  "angle": "Membahas prediksi ekstrem Elon Musk soal masa depan AI dengan santai dan realistis.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Benarkah AI bakal bener-bener kuasai manusia tahun depan?\n\nSIAP sampai di ujung. PANIK tetap di tempat.\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan asli Elon Musk mengenai prediksi timeline AI"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "SIAP",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "SIAP sampai di ujung. PANIK tetap di tempat."
+}

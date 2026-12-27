@@ -1,0 +1,441 @@
+[
+  {
+    "text": "Langganan AI berbayar makin",
+    "start": 0.0,
+    "end": 1.6093417749999996,
+    "words": [
+      {
+        "word": "Langganan",
+        "start": 0.234083,
+        "duration": 0.4853854499999999
+      },
+      {
+        "word": "AI",
+        "start": 0.7194684499999999,
+        "duration": 0.13482929166666668
+      },
+      {
+        "word": "berbayar",
+        "start": 0.8542977416666666,
+        "duration": 0.45841959166666646
+      },
+      {
+        "word": "makin",
+        "start": 1.312717333333333,
+        "duration": 0.29662444166666657
+      }
+    ]
+  },
+  {
+    "text": "mahal, mending pilih yang",
+    "start": 1.6093417749999996,
+    "end": 3.139886824999999,
+    "words": [
+      {
+        "word": "mahal,",
+        "start": 1.6093417749999996,
+        "duration": 0.29662444166666657
+      },
+      {
+        "word": "mending",
+        "start": 1.9059662166666662,
+        "duration": 0.7485351583333335
+      },
+      {
+        "word": "pilih",
+        "start": 2.6545013749999997,
+        "duration": 0.29662444166666635
+      },
+      {
+        "word": "yang",
+        "start": 2.951125816666666,
+        "duration": 0.1887610083333331
+      }
+    ]
+  },
+  {
+    "text": "mana tahun ini?",
+    "start": 3.139886824999999,
+    "end": 4.972987574999999,
+    "words": [
+      {
+        "word": "mana",
+        "start": 3.139886824999999,
+        "duration": 0.26965858333333337
+      },
+      {
+        "word": "tahun",
+        "start": 3.4095454083333325,
+        "duration": 0.2966244416666668
+      },
+      {
+        "word": "ini?",
+        "start": 3.7061698499999993,
+        "duration": 1.2668177250000001
+      }
+    ]
+  },
+  {
+    "text": "Kamu pasti bingung kan",
+    "start": 4.972987574999999,
+    "end": 6.051621908333333,
+    "words": [
+      {
+        "word": "Kamu",
+        "start": 4.972987574999999,
+        "duration": 0.26965858333333337
+      },
+      {
+        "word": "pasti",
+        "start": 5.242646158333333,
+        "duration": 0.29662444166666724
+      },
+      {
+        "word": "bingung",
+        "start": 5.5392706,
+        "duration": 0.3505561583333332
+      },
+      {
+        "word": "kan",
+        "start": 5.889826758333333,
+        "duration": 0.16179514999999967
+      }
+    ]
+  },
+  {
+    "text": "mau langganan Google AI",
+    "start": 6.051621908333333,
+    "end": 7.1572220999999985,
+    "words": [
+      {
+        "word": "mau",
+        "start": 6.051621908333333,
+        "duration": 0.16179514999999967
+      },
+      {
+        "word": "langganan",
+        "start": 6.213417058333333,
+        "duration": 0.485385449999999
+      },
+      {
+        "word": "Google",
+        "start": 6.698802508333332,
+        "duration": 0.3235903000000011
+      },
+      {
+        "word": "AI",
+        "start": 7.022392808333333,
+        "duration": 0.1348292916666658
+      }
+    ]
+  },
+  {
+    "text": "Pro, ChatGPT Plus, atau",
+    "start": 7.1572220999999985,
+    "end": 8.479491424999999,
+    "words": [
+      {
+        "word": "Pro,",
+        "start": 7.1572220999999985,
+        "duration": 0.5941911500000003
+      },
+      {
+        "word": "ChatGPT",
+        "start": 7.751413249999999,
+        "duration": 0.26965858333333337
+      },
+      {
+        "word": "Plus,",
+        "start": 8.021071833333332,
+        "duration": 0.18876100833333354
+      },
+      {
+        "word": "atau",
+        "start": 8.209832841666666,
+        "duration": 0.26965858333333337
+      }
+    ]
+  },
+  {
+    "text": "Claude Pro.",
+    "start": 8.479491424999999,
+    "end": 9.309584874999999,
+    "words": [
+      {
+        "word": "Claude",
+        "start": 8.479491424999999,
+        "duration": 0.6682983
+      },
+      {
+        "word": "Pro.",
+        "start": 9.147789724999999,
+        "duration": 0.16179514999999967
+      }
+    ]
+  },
+  {
+    "text": "Ketiga raksasa ini punya",
+    "start": 9.309584874999999,
+    "end": 11.72334365,
+    "words": [
+      {
+        "word": "Ketiga",
+        "start": 9.309584874999999,
+        "duration": 0.40448787500000094
+      },
+      {
+        "word": "raksasa",
+        "start": 9.71407275,
+        "duration": 1.469953733333334
+      },
+      {
+        "word": "ini",
+        "start": 11.184026483333334,
+        "duration": 0.2426927249999995
+      },
+      {
+        "word": "punya",
+        "start": 11.426719208333333,
+        "duration": 0.29662444166666724
+      }
+    ]
+  },
+  {
+    "text": "keunggulan sendiri buat kerjaan",
+    "start": 11.72334365,
+    "end": 13.206465858333333,
+    "words": [
+      {
+        "word": "keunggulan",
+        "start": 11.72334365,
+        "duration": 0.5123513083333329
+      },
+      {
+        "word": "sendiri",
+        "start": 12.235694958333333,
+        "duration": 0.43145373333333303
+      },
+      {
+        "word": "buat",
+        "start": 12.667148691666666,
+        "duration": 0.18876100833333354
+      },
+      {
+        "word": "kerjaan",
+        "start": 12.8559097,
+        "duration": 0.3505561583333332
+      }
+    ]
+  },
+  {
+    "text": "harianmu. Kalau budget kamu",
+    "start": 13.206465858333333,
+    "end": 15.594029775000001,
+    "words": [
+      {
+        "word": "harianmu.",
+        "start": 13.206465858333333,
+        "duration": 0.4584195916666687
+      },
+      {
+        "word": "Kalau",
+        "start": 13.664885450000002,
+        "duration": 0.29662444166666546
+      },
+      {
+        "word": "budget",
+        "start": 13.961509891666667,
+        "duration": 1.3628612999999987
+      },
+      {
+        "word": "kamu",
+        "start": 15.324371191666666,
+        "duration": 0.26965858333333514
+      }
+    ]
+  },
+  {
+    "text": "terbatas, tanyain dulu ke",
+    "start": 15.594029775000001,
+    "end": 17.200972399999998,
+    "words": [
+      {
+        "word": "terbatas,",
+        "start": 15.594029775000001,
+        "duration": 0.45841959166666335
+      },
+      {
+        "word": "tanyain",
+        "start": 16.052449366666664,
+        "duration": 0.3505561583333332
+      },
+      {
+        "word": "dulu",
+        "start": 16.403005524999998,
+        "duration": 0.6631375833333379
+      },
+      {
+        "word": "ke",
+        "start": 17.066143108333335,
+        "duration": 0.13482929166666224
+      }
+    ]
+  },
+  {
+    "text": "diri sendiri, butuh buat",
+    "start": 17.200972399999998,
+    "end": 18.76307416666667,
+    "words": [
+      {
+        "word": "diri",
+        "start": 17.200972399999998,
+        "duration": 0.2696585833333316
+      },
+      {
+        "word": "sendiri,",
+        "start": 17.47063098333333,
+        "duration": 0.4314537333333348
+      },
+      {
+        "word": "butuh",
+        "start": 17.902084716666664,
+        "duration": 0.29662444166666546
+      },
+      {
+        "word": "buat",
+        "start": 18.19870915833333,
+        "duration": 0.5643650083333398
+      }
+    ]
+  },
+  {
+    "text": "nulis atau riset data?",
+    "start": 18.76307416666667,
+    "end": 19.895640216666667,
+    "words": [
+      {
+        "word": "nulis",
+        "start": 18.76307416666667,
+        "duration": 0.29662444166666546
+      },
+      {
+        "word": "atau",
+        "start": 19.059698608333335,
+        "duration": 0.2696585833333316
+      },
+      {
+        "word": "riset",
+        "start": 19.329357191666666,
+        "duration": 0.296624441666669
+      },
+      {
+        "word": "data?",
+        "start": 19.625981633333335,
+        "duration": 0.2696585833333316
+      }
+    ]
+  },
+  {
+    "text": "Jangan buru-buru keluarin duit",
+    "start": 19.895640216666667,
+    "end": 22.480290283333332,
+    "words": [
+      {
+        "word": "Jangan",
+        "start": 19.895640216666667,
+        "duration": 1.3981522999999996
+      },
+      {
+        "word": "buru-buru",
+        "start": 21.293792516666667,
+        "duration": 0.5393171666666667
+      },
+      {
+        "word": "keluarin",
+        "start": 21.833109683333333,
+        "duration": 0.4584195916666687
+      },
+      {
+        "word": "duit",
+        "start": 22.291529275000002,
+        "duration": 0.18876100833332998
+      }
+    ]
+  },
+  {
+    "text": "sebelum tahu fitur aslinya.",
+    "start": 22.480290283333332,
+    "end": 23.909480775,
+    "words": [
+      {
+        "word": "sebelum",
+        "start": 22.480290283333332,
+        "duration": 0.4314537333333348
+      },
+      {
+        "word": "tahu",
+        "start": 22.911744016666667,
+        "duration": 0.2696585833333316
+      },
+      {
+        "word": "fitur",
+        "start": 23.1814026,
+        "duration": 0.29662444166666546
+      },
+      {
+        "word": "aslinya.",
+        "start": 23.478027041666664,
+        "duration": 0.4314537333333348
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini biar",
+    "start": 23.909480775,
+    "end": 26.014628249999998,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 23.909480775,
+        "duration": 1.3770692999999987
+      },
+      {
+        "word": "video",
+        "start": 25.286550074999997,
+        "duration": 0.29662444166666546
+      },
+      {
+        "word": "ini",
+        "start": 25.583174516666663,
+        "duration": 0.24269272500000127
+      },
+      {
+        "word": "biar",
+        "start": 25.825867241666664,
+        "duration": 0.18876100833333354
+      }
+    ]
+  },
+  {
+    "text": "nggak salah pilih!",
+    "start": 26.014628249999998,
+    "end": 26.823603999999996,
+    "words": [
+      {
+        "word": "nggak",
+        "start": 26.014628249999998,
+        "duration": 0.2157268666666674
+      },
+      {
+        "word": "salah",
+        "start": 26.230355116666665,
+        "duration": 0.29662444166666546
+      },
+      {
+        "word": "pilih!",
+        "start": 26.52697955833333,
+        "duration": 0.29662444166666546
+      }
+    ]
+  }
+]

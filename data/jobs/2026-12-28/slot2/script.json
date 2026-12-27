@@ -1,0 +1,200 @@
+{
+  "judul": "Kecerdasan Buatan di Kelas: Alat Bantu Belajar, Bukan Jalan Pintas",
+  "hook": "Ngasih PR ke ChatGPT buat anak sekolah itu pinter atau blunder?",
+  "angle": "Menyadarkan pelajar Indonesia agar memakai AI buat belajar, bukan cuma nyontek instan.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Ngasih PR ke ChatGPT buat anak sekolah itu pinter atau blunder? Kamu mungkin sering nyuruh AI ngerjain semua tugas dalam hitungan detik. Padahal, kalau otak dibiarin malas, kamu justru lagi gali lubang buat diri sendiri. AI itu seharusnya jadi guru les pribadi, bukan tukang joki PR. Mulai sekarang, pakai AI buat nanya konsep yang susah, bukan buat nyontek jawaban mentah. Simpan video ini supaya kamu makin bijak pakai AI.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Ngasih PR ke ChatGPT buat anak sekolah itu pinter atau blunder?",
+      "teks_layar": "Pinter atau Blunder?",
+      "pose": "shrug",
+      "keyword": "blunder",
+      "latar": "studio minimalis",
+      "image_query": "student confused looking at laptop"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Kamu mungkin sering nyuruh AI ngerjain semua tugas dalam hitungan detik.",
+      "teks_layar": "Tugas selesai instan",
+      "pose": "typing",
+      "keyword": "detik",
+      "latar": "studio minimalis",
+      "image_query": "fast typing AI generation"
+    },
+    {
+      "id": 3,
+      "nama": "dampak",
+      "narasi": "Padahal, kalau otak dibiarin malas, kamu justru lagi gali lubang buat diri sendiri.",
+      "teks_layar": "Otak jadi tumpul",
+      "pose": "think",
+      "keyword": "malas",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking hard"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "AI itu seharusnya jadi guru les pribadi, bukan tukang joki PR. Mulai sekarang, pakai AI buat nanya konsep yang susah, bukan buat nyontek jawaban mentah.",
+      "teks_layar": "Guru les pribadi",
+      "pose": "point",
+      "keyword": "konsep",
+      "latar": "studio minimalis",
+      "image_query": "AI tutor concept"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini supaya kamu makin bijak pakai AI.",
+      "teks_layar": "Simpan video ini",
+      "pose": "cheer",
+      "keyword": "Simpan",
+      "latar": "studio minimalis",
+      "image_query": "save icon motion graphic"
+    }
+  ],
+  "caption": "Ngasih tugas ke AI itu emang cepet, tapi otak kamu gimana? Yuk jadi pelajar cerdas yang pakai AI buat belajar, bukan cuma nyontek. #KreatorAI",
+  "cta": "Simpan video ini supaya kamu makin bijak pakai AI.",
+  "hashtag": [
+    "#KreatorAI",
+    "#BelajarAI",
+    "#TipsBelajar",
+    "#EdukasiIndonesia"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Opini umum pendidikan terkait etika penggunaan AI di sekolah"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Ngasih PR ke AI: Pinter atau Blunder?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Ngasih PR ke ChatGPT buat anak sekolah itu pinter atau blunder?",
+        "layout": "kinetic_title",
+        "judul_layar": "Pinter atau Blunder?",
+        "subjudul": "Ngasih PR ke ChatGPT buat anak sekolah itu pinter atau blunder?",
+        "kata_kunci": [
+          {
+            "kata": "blunder",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Kamu mungkin sering nyuruh AI ngerjain semua tugas dalam hitungan detik.",
+        "layout": "bullets",
+        "judul_layar": "Tugas selesai instan",
+        "subjudul": "Kamu mungkin sering nyuruh AI ngerjain semua tugas dalam hitungan detik.",
+        "kata_kunci": [
+          {
+            "kata": "detik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "dampak",
+        "narasi": "Padahal, kalau otak dibiarin malas, kamu justru lagi gali lubang buat diri sendiri.",
+        "layout": "bullets",
+        "judul_layar": "Otak jadi tumpul",
+        "subjudul": "Padahal, kalau otak dibiarin malas, kamu justru lagi gali lubang buat diri sendiri.",
+        "kata_kunci": [
+          {
+            "kata": "malas",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "AI itu seharusnya jadi guru les pribadi, bukan tukang joki PR. Mulai sekarang, pakai AI buat nanya konsep yang susah, bukan buat nyontek jawaban mentah.",
+        "layout": "bullets",
+        "judul_layar": "Guru les pribadi",
+        "subjudul": "AI itu seharusnya jadi guru les pribadi, bukan tukang joki PR. Mulai sekarang, pakai AI bu",
+        "kata_kunci": [
+          {
+            "kata": "konsep",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini supaya kamu makin bijak pakai AI.",
+        "layout": "cta",
+        "judul_layar": "Simpan video ini",
+        "subjudul": "Simpan video ini supaya kamu makin bijak pakai AI.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

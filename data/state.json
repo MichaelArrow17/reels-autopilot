@@ -1295,6 +1295,36 @@
       "tanggal": "2026-12-27",
       "angle": "Di balik kecanggihan model AI terbaru yang makin mirip manusia, tersimpan kekhawatiran besar soal data pribadi yang makin gampang bocor.",
       "slot": 5
+    },
+    {
+      "judul": "AI Google Eror, Gemini Bicara Bahasa Misterius",
+      "tanggal": "2026-12-28",
+      "angle": "Bikin penasaran pengguna AI soal gangguan suara aneh Gemini yang bikin merinding.",
+      "slot": 1
+    },
+    {
+      "judul": "Kecerdasan Buatan di Kelas: Alat Bantu Belajar, Bukan Jalan Pintas",
+      "tanggal": "2026-12-28",
+      "angle": "Menyadarkan pelajar Indonesia agar memakai AI buat belajar, bukan cuma nyontek instan.",
+      "slot": 2
+    },
+    {
+      "judul": "Google AI Pro vs ChatGPT Plus vs Claude Pro, Harga 2027",
+      "tanggal": "2026-12-28",
+      "angle": "Bantu kreator dan pekerja kantoran nentuin langganan AI paling worth it tanpa buang duit.",
+      "slot": 3
+    },
+    {
+      "judul": "Elon Musk Prediksi AI Akan Kendalikan Manusia pada Tahun 2027",
+      "tanggal": "2026-12-28",
+      "angle": "Membahas prediksi ekstrem Elon Musk soal masa depan AI dengan santai dan realistis.",
+      "slot": 4
+    },
+    {
+      "judul": "Apa itu LLM, dijelaskan pakai analogi dapur",
+      "tanggal": "2026-12-28",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 5
     }
   ],
   "days": {
@@ -33299,7 +33329,7 @@
           "id": "2026-12-28-s1-c40991",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Horor! AI Google Eror, Gemini Bicara Bahasa Misterius, Suara Aneh",
+          "judul": "AI Google Eror, Gemini Bicara Bahasa Misterius",
           "hook": "Pernah dengar AI ngomong bahasa asing yang nggak ada di kamus?",
           "topic": {
             "rank": 1,
@@ -33330,8 +33360,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-28T06:01:20+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-28T06:01:20+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot1/script.json",
+          "caption": "AI Google ngeluarin suara dan bahasa aneh yang bikin merinding!\nSejumlah pengguna kaget pas denger Gemini tiba-tiba ngeluarin bahasa asing yang nggak ada di kamus. Google sendiri akhirnya ngakuin kalau itu cuma error pada sistem audio mereka.\nKomentar jawaban\nKalau AI di depan kamu mulai ngomong bahasa misterius, kamu berani matiin atau lanjut ngobrol?\n#GeminiAI #GoogleError #KecerdasanBuatan #AIUpdate #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 25.896,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-28-s2-6a9f98",
@@ -33368,8 +33412,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-28T06:01:20+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-28T06:01:20+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot2/script.json",
+          "caption": "Ngasih PR ke ChatGPT buat anak sekolah itu pinter atau blunder?\nAI seharusnya jadi guru les pribadi, bukan tukang joki PR yang bikin otak jadi malas.\nSimpan video ini supaya kamu makin bijak pakai AI.\nBiasanya kamu pakai AI buat apa aja nih?\n#KecerdasanBuatan #PendidikanIndonesia #TipsBelajar #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 29.266016,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-28-s3-736c77",
@@ -33406,8 +33464,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-28T06:01:20+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-28T06:01:20+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot3/script.json",
+          "caption": "Bingung pilih Google AI Pro, ChatGPT Plus, atau Claude Pro tahun ini?\nKetiga raksasa AI ini punya keunggulan masing-masing untuk membantu kerjaan harianmu. Pastikan tahu fitur aslinya sebelum mengeluarkan budget untuk berlangganan.\nSimpan video ini biar nggak salah pilih!\nKalau kamu, lebih sering pakai AI buat nulis atau riset data?\n#KecerdasanBuatan #ToolsAI #ChatGPTIndonesia #TeknologiTerbaru #AI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 27.8,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-28-s4-7749ed",
@@ -33444,8 +33516,23 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2026-12-28T06:01:20+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-28T06:01:20+08:00",
+          "style": "cerita",
+          "style_reason": "rotasi setelah 6× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot4/script.json",
+          "caption": "Benarkah AI akan kendalikan manusia pada tahun 2027?\nPrediksi ini datang langsung dari Elon Musk mengenai masa depan kecerdasan buatan.\nKomentar jawaban\nMenurut kamu, apakah hal ini benar-benar akan terjadi?\n#KecerdasanBuatan #ElonMusk #TeknologiMasaDepan #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-28-s5-948f25",
@@ -33483,8 +33570,24 @@
             "sinyal": null,
             "rank": 5
           },
-          "status": "pending",
-          "created_at": "2026-12-28T06:01:20+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-28T06:01:20+08:00",
+          "style": "kolase",
+          "style_reason": "keragaman batch (dari penjelas, yakin 74)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-28/slot5/script.json",
+          "caption": "Kenapa video profil orang terkenal bisa lancar padahal sumbernya kosong?\nBanyak informasi terdengar meyakinkan padahal sumbernya kosong. Kita perlu waspada dengan tanggal, gelar, atau jumlah yang tidak punya tautan resmi.\nSimpan video ini.\nPernah hampir percaya berita tanpa sumber yang jelas?\n#literasidigital #cekh fakta #antihox #factcheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         }
       ],
       "scouted_at": "2026-12-28T06:01:19+08:00",
@@ -33498,41 +33601,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-12",
-      "slot": 3,
-      "style": "penjelas",
-      "judul": "Kecerdasan Buatan & Akuntansi: Apa yang Dapat dan Belum Dapat Dilakukan AI",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "Prompt ChatGPT Bikin Modul Ajar Deep Learning",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-12",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Fitur rahasia Claude AI yang jarang dipakai orang",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": 1,
-      "style": "cerita",
-      "judul": "Kebiasaan AI",
-      "reason": "rotasi (topik netral)"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": 2,
-      "style": "penjelas",
-      "judul": "OpenAI Klaim Satu Jawaban ChatGPT Pakai Setetes Air",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-13",
       "slot": 3,
@@ -34057,6 +34125,41 @@
       "style": "penjelas",
       "judul": "OpenAI Rilis GPT-6.3 Astra: Privasi Makin Rentan?",
       "reason": "topik info"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": 1,
+      "style": "penjelas",
+      "judul": "AI Google Eror, Gemini Bicara Bahasa Misterius",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Kecerdasan Buatan di Kelas: Alat Bantu Belajar, Bukan Jalan Pintas",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "Google AI Pro vs ChatGPT Plus vs Claude Pro, Harga 2027",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": 4,
+      "style": "cerita",
+      "judul": "Elon Musk Prediksi AI Akan Kendalikan Manusia pada Tahun 2027",
+      "reason": "rotasi setelah 6× penjelas"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": 5,
+      "style": "kolase",
+      "judul": "Apa itu LLM, dijelaskan pakai analogi dapur",
+      "reason": "keragaman batch (dari penjelas, yakin 74)"
     }
   ]
 }
