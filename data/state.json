@@ -33592,6 +33592,553 @@
       ],
       "scouted_at": "2026-12-28T06:01:19+08:00",
       "notified": false
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "YouTube Music Mulai Tandai Lagu Buatan AI, Pendengar Kini Bisa Mengenali Konten Artifisial",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 89.5,
+          "hook": "Lagu AI di YouTube sekarang ada labelnya, gimana bedainnya?",
+          "angle": "Musisi dan pendengar musik di Indonesia bakal makin gampang ketipu lagu AI kalau nggak tahu ciri-cirinya.",
+          "beats": [
+            "Awal: Banyak lagu enak di YouTube yang ternyata 100 persen dibikin AI tanpa penyanyi asli.",
+            "Konflik: YouTube akhirnya bikin aturan baru buat pasang tanda khusus di lagu buatan AI.",
+            "Payoff: Cara cek gampang buat tahu lagu favoritmu asli manusia atau bikinan robot."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kebijakan resmi YouTube Music terkait label konten AI per Desember 2026"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Google Perketat Keamanan Gemini untuk Cegah Pembobolan Enkripsi",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 8,
+            "safety": 10
+          },
+          "skor_total": 84.0,
+          "hook": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data!",
+          "angle": "Kecanggihan AI makin ngeri sampai Google harus bikin pagar pembatas ketat biar nggak disalahgunakan hacker.",
+          "beats": [
+            "Awal: Gemini makin pintar sampai bisa nembus sistem enkripsi yang rumit.",
+            "Konflik: Google langsung pasang rem darurat dan larang fitur itu dipakai sembarangan.",
+            "Payoff: Batasan etika AI bikin kita sadar kalau teknologi canggih punya sisi gelap."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pernyataan resmi Google soal pembatasan enkripsi pada model Gemini"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "AI Dashcam Deteksi Sopir Merokok hingga Main Ponsel",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 82.0,
+          "hook": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI!",
+          "angle": "Kebiasaan nyetir santai sambil nge-chat di jalanan Indonesia bakal susah lolos dari intaian dashcam pintar.",
+          "beats": [
+            "Awal: Banyak kecelakaan terjadi karena sopir ngantuk atau sibuk main HP.",
+            "Konflik: Dashcam berbasis AI kini bisa ngasih peringatan otomatis kalau sopir merokok atau meleng.",
+            "Payoff: Teknologi pengawas perjalanan bikin standar keselamatan berkendara naik drastis."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Penerapan teknologi AI Dashcam di sektor transportasi darat"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Gemini AI Nomor Tiga Pencarian Indonesia 2026, Ini Cara Memakainya Untuk Pemula",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 10,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 8,
+            "safety": 10
+          },
+          "skor_total": 83.0,
+          "hook": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+          "angle": "Warga +62 mulai masif pakai AI buat bantu kerjaan harian, tapi banyak yang belum tahu trik utamanya.",
+          "beats": [
+            "Awal: Gemini masuk jajaran puncak pencarian terpopuler di Indonesia.",
+            "Konflik: Sayangnya, masih banyak yang cuma pakai buat ngobrol biasa tanpa tahu potensi aslinya.",
+            "Payoff: Tips singkat cara pakai Gemini biar kerjaan kantor kelar dalam hitungan detik."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Tren penelusuran Gemini AI di Indonesia"
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Bisakah AI menerjemahkan suara kucing, anjing, dan burung?",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 8,
+            "trend_velocity": 6,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 82.5,
+          "hook": "Beneran bisa? AI sekarang diklaim paham bahasa kucing dan anjing!",
+          "angle": "Pecinta hewan peliharaan di Indonesia pasti penasaran pengen tahu apa isi kepala anabul mereka.",
+          "beats": [
+            "Awal: Kucing ngeong atau anjing menggonggong sering bikin kita bingung maunya apa.",
+            "Konflik: Riset terbaru pakai AI buat menganalisis frekuensi suara hewan jadi arti kata.",
+            "Payoff: Apakah teknologi ini beneran akurat atau cuma trik keren doang?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Studi riset penerjemahan suara hewan menggunakan kecerdasan buatan"
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt k12",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content monetization",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Temui KPID Sumut, Bobby Nasution Dorong Lembaga Penyiaran Adaptasi Teknologi dan Tangkal Hoaks - BITV Online",
+          "alasan": "indikasi hoaks / klaim tidak terverifikasi",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu LLM, dijelaskan pakai analogi dapur",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "liverpool f.c.",
+          "alasan": "Diluar niche teknologi/AI dan kreator (topik olahraga sepak bola murni)."
+        },
+        {
+          "judul": "waktu sholat jakarta",
+          "alasan": "Topik jadwal ibadah harian, tidak relevan dengan niche AI/kreator."
+        },
+        {
+          "judul": "niat puasa qadha",
+          "alasan": "Topik keagamaan spesifik, di luar fokus niche AI dan konten kreator."
+        },
+        {
+          "judul": "China Mulai Atur Kecerdasan Buatan! Parlemen Perdana Bahas RUU Regulasi AI",
+          "alasan": "Terlalu berat secara geopolitik/kebijakan hukum untuk format Reels pendek 30 detik."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-29-s1-ab13be",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "YouTube Music Mulai Tandai Lagu Buatan AI, Pendengar Kini Bisa Mengenali Konten Artifisial",
+          "hook": "Lagu AI di YouTube sekarang ada labelnya, gimana bedainnya?",
+          "topic": {
+            "rank": 1,
+            "judul": "YouTube Music Mulai Tandai Lagu Buatan AI, Pendengar Kini Bisa Mengenali Konten Artifisial",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 89.5,
+            "hook": "Lagu AI di YouTube sekarang ada labelnya, gimana bedainnya?",
+            "angle": "Musisi dan pendengar musik di Indonesia bakal makin gampang ketipu lagu AI kalau nggak tahu ciri-cirinya.",
+            "beats": [
+              "Awal: Banyak lagu enak di YouTube yang ternyata 100 persen dibikin AI tanpa penyanyi asli.",
+              "Konflik: YouTube akhirnya bikin aturan baru buat pasang tanda khusus di lagu buatan AI.",
+              "Payoff: Cara cek gampang buat tahu lagu favoritmu asli manusia atau bikinan robot."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kebijakan resmi YouTube Music terkait label konten AI per Desember 2026"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-29T06:01:38+08:00"
+        },
+        {
+          "id": "2026-12-29-s2-2a7c12",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Google Perketat Keamanan Gemini untuk Cegah Pembobolan Enkripsi",
+          "hook": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data!",
+          "topic": {
+            "rank": 2,
+            "judul": "Google Perketat Keamanan Gemini untuk Cegah Pembobolan Enkripsi",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 8,
+              "safety": 10
+            },
+            "skor_total": 84.0,
+            "hook": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data!",
+            "angle": "Kecanggihan AI makin ngeri sampai Google harus bikin pagar pembatas ketat biar nggak disalahgunakan hacker.",
+            "beats": [
+              "Awal: Gemini makin pintar sampai bisa nembus sistem enkripsi yang rumit.",
+              "Konflik: Google langsung pasang rem darurat dan larang fitur itu dipakai sembarangan.",
+              "Payoff: Batasan etika AI bikin kita sadar kalau teknologi canggih punya sisi gelap."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pernyataan resmi Google soal pembatasan enkripsi pada model Gemini"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-29T06:01:38+08:00"
+        },
+        {
+          "id": "2026-12-29-s3-54688b",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "AI Dashcam Deteksi Sopir Merokok hingga Main Ponsel",
+          "hook": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI!",
+          "topic": {
+            "rank": 3,
+            "judul": "AI Dashcam Deteksi Sopir Merokok hingga Main Ponsel",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 82.0,
+            "hook": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI!",
+            "angle": "Kebiasaan nyetir santai sambil nge-chat di jalanan Indonesia bakal susah lolos dari intaian dashcam pintar.",
+            "beats": [
+              "Awal: Banyak kecelakaan terjadi karena sopir ngantuk atau sibuk main HP.",
+              "Konflik: Dashcam berbasis AI kini bisa ngasih peringatan otomatis kalau sopir merokok atau meleng.",
+              "Payoff: Teknologi pengawas perjalanan bikin standar keselamatan berkendara naik drastis."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Penerapan teknologi AI Dashcam di sektor transportasi darat"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-29T06:01:38+08:00"
+        },
+        {
+          "id": "2026-12-29-s4-61f1d7",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Gemini AI Nomor Tiga Pencarian Indonesia 2026, Ini Cara Memakainya Untuk Pemula",
+          "hook": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+          "topic": {
+            "rank": 4,
+            "judul": "Gemini AI Nomor Tiga Pencarian Indonesia 2026, Ini Cara Memakainya Untuk Pemula",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 10,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 8,
+              "safety": 10
+            },
+            "skor_total": 83.0,
+            "hook": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+            "angle": "Warga +62 mulai masif pakai AI buat bantu kerjaan harian, tapi banyak yang belum tahu trik utamanya.",
+            "beats": [
+              "Awal: Gemini masuk jajaran puncak pencarian terpopuler di Indonesia.",
+              "Konflik: Sayangnya, masih banyak yang cuma pakai buat ngobrol biasa tanpa tahu potensi aslinya.",
+              "Payoff: Tips singkat cara pakai Gemini biar kerjaan kantor kelar dalam hitungan detik."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Tren penelusuran Gemini AI di Indonesia"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-29T06:01:39+08:00"
+        },
+        {
+          "id": "2026-12-29-s5-368036",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Bisakah AI menerjemahkan suara kucing, anjing, dan burung?",
+          "hook": "Beneran bisa? AI sekarang diklaim paham bahasa kucing dan anjing!",
+          "topic": {
+            "rank": 5,
+            "judul": "Bisakah AI menerjemahkan suara kucing, anjing, dan burung?",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 8,
+              "trend_velocity": 6,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 82.5,
+            "hook": "Beneran bisa? AI sekarang diklaim paham bahasa kucing dan anjing!",
+            "angle": "Pecinta hewan peliharaan di Indonesia pasti penasaran pengen tahu apa isi kepala anabul mereka.",
+            "beats": [
+              "Awal: Kucing ngeong atau anjing menggonggong sering bikin kita bingung maunya apa.",
+              "Konflik: Riset terbaru pakai AI buat menganalisis frekuensi suara hewan jadi arti kata.",
+              "Payoff: Apakah teknologi ini beneran akurat atau cuma trik keren doang?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Studi riset penerjemahan suara hewan menggunakan kecerdasan buatan"
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-29T06:01:39+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-29T06:01:38+08:00",
+      "notified": false
     }
   },
   "telegram": {

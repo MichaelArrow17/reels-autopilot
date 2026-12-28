@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:36:47.652421+00:00",
+  "updated_at": "2026-12-28T22:01:38.189455+00:00",
   "providers": {
     "llm:gemini": {
       "category": "llm",
@@ -7,11 +7,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": "2026-11-23T22:31:19.043565+00:00",
-      "last_success_at": "2026-12-27T22:36:45.000476+00:00",
+      "last_success_at": "2026-12-28T22:01:38.189393+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 467,
+      "success_count": 468,
       "failure_count": 2
     },
     "tts:edge_tts": {
@@ -111,11 +111,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-27T22:01:00.566774+00:00",
+      "last_success_at": "2026-12-28T22:01:07.101219+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 45,
+      "success_count": 46,
       "failure_count": 0
     },
     "topics:youtube_autocomplete": {
@@ -124,11 +124,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-27T22:01:00.990640+00:00",
+      "last_success_at": "2026-12-28T22:01:07.691564+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 45,
+      "success_count": 46,
       "failure_count": 0
     },
     "topics:youtube_api": {
@@ -137,11 +137,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-27T22:01:00.991540+00:00",
+      "last_success_at": "2026-12-28T22:01:07.692335+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 45,
+      "success_count": 46,
       "failure_count": 0
     },
     "topics:reddit_rss": {
@@ -150,11 +150,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-27T22:01:01.165566+00:00",
+      "last_success_at": "2026-12-28T22:01:07.898053+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 45,
+      "success_count": 46,
       "failure_count": 0
     },
     "topics:news_rss": {
@@ -163,11 +163,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-27T22:01:07.881852+00:00",
+      "last_success_at": "2026-12-28T22:01:11.559280+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 45,
+      "success_count": 46,
       "failure_count": 0
     },
     "topics:evergreen_bank": {
@@ -176,11 +176,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-27T22:01:07.882976+00:00",
+      "last_success_at": "2026-12-28T22:01:11.560194+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 45,
+      "success_count": 46,
       "failure_count": 0
     }
   }
