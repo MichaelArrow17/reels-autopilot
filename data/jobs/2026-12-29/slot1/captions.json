@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa banyak video profil terkenal terdengar lancar tapi sumbernya kosong?",
+      "isi": "Banyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong. Kalau ada tanggal, gelar, atau jumlah, pastikan tanyakan dulu dari mana asalnya.",
+      "cta": "Simpan video ini untuk panduan saat kamu butuh cek fakta.",
+      "pertanyaan": "Pernahkah kamu hampir percaya informasi tanpa sumber yang jelas?",
+      "hashtag": [
+        "#CekFakta",
+        "#LiterasiDigital",
+        "#AIawareness",
+        "#Antihox",
+        "#FactCheck"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara mengenali informasi tanpa tautan resmi?",
+      "isi": "Kalau tidak ada tautan resmi, jangan langsung percaya begitu saja. Skandal, mundur jabatan, atau kabar duka tanpa sumber valid sebaiknya tidak disebar.",
+      "cta": "Tulis di komentar kalau ada yang mau kamu cek.",
+      "pertanyaan": "Menurutmu, apa alasan utama orang mudah percaya berita bohong?",
+      "hashtag": [
+        "#SaringSebelumSharing",
+        "#BijakMedsos",
+        "#LiterasiAI",
+        "#VerifikasiData",
+        "#DigitalLiteracy"
+      ]
+    },
+    {
+      "baris1": "Berani pastikan kebenaran berita duka atau skandal tanpa sumber?",
+      "isi": "Skandal, mundur jabatan, atau kabar duka tanpa sumber yang jelas sangat berbahaya jika langsung disebar. Selalu tanyakan asal data atau tanggalnya.",
+      "cta": "Komentar jawabanmu di bawah ini ya.",
+      "pertanyaan": "Bagaimana caramu biasanya memverifikasi berita yang mencurigakan?",
+      "hashtag": [
+        "#AntiHoax",
+        "#LiterasiMedia",
+        "#AIIndonesia",
+        "#PikirDulu",
+        "#CriticalThinking"
+      ]
+    }
+  ],
+  "cover": "Kenali Video AI Tanpa Sumber Resmi",
+  "komentar_pin": "Ada informasi yang bikin ragu? Tulis di komentar, kita cek faktanya sama-sama!",
+  "llm_provider": "gemini"
+}

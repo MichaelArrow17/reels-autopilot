@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah AI bisa menerjemahkan suara hewan peliharaan kita?",
+      "isi": "Teknologi kecerdasan buatan kini sedang dikembangkan untuk membaca pola suara dan perilaku berbagai jenis hewan.",
+      "cta": "Komentar jawaban untuk ikut berdiskusi.",
+      "pertanyaan": "Menurutmu, apa hewan pertama yang harus diterjemahkan AI?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiHewan",
+        "#AIIndonesia",
+        "#AnimalAI"
+      ]
+    }
+  ],
+  "cover": "AI Bisa Terjemahkan Suara Hewan?",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar ya!",
+  "llm_provider": "gemini"
+}

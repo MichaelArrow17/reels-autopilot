@@ -1,0 +1,201 @@
+{
+  "judul": "Google Perketat Keamanan Gemini untuk Cegah Pembobolan Enkripsi",
+  "hook": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data!",
+  "angle": "Kecanggihan AI makin ngeri sampai Google harus bikin pagar pembatas ketat biar nggak disalahgunakan hacker.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data! Gemini makin pintar sampai bisa nembus sistem enkripsi yang rumit. Google langsung pasang rem darurat dan larang fitur itu dipakai sembarangan. Batasan etika AI bikin kita sadar kalau teknologi canggih punya sisi gelap. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data!",
+      "teks_layar": "Google Larang AI Bobol Data!",
+      "pose": "shrug",
+      "keyword": "Google",
+      "latar": "studio minimalis",
+      "image_query": "google logo warning"
+    },
+    {
+      "id": 2,
+      "nama": "konflik_1",
+      "narasi": "Gemini makin pintar sampai bisa nembus sistem enkripsi yang rumit.",
+      "teks_layar": "Gemini Tembus Enkripsi",
+      "pose": "typing",
+      "keyword": "Gemini",
+      "latar": "studio minimalis",
+      "image_query": "AI hacking code screen"
+    },
+    {
+      "id": 3,
+      "nama": "konflik_2",
+      "narasi": "Google langsung pasang rem darurat dan larang fitur itu dipakai sembarangan.",
+      "teks_layar": "Google Pasang Rem Darurat",
+      "pose": "point",
+      "keyword": "rem darurat",
+      "latar": "studio minimalis",
+      "image_query": "security lock AI"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Batasan etika AI bikin kita sadar kalau teknologi canggih punya sisi gelap.",
+      "teks_layar": "Sisi Gelap Teknologi Canggih",
+      "pose": "think",
+      "keyword": "sisi gelap",
+      "latar": "studio minimalis",
+      "image_query": "cyber ethics concept"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part 2.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "follow button icon"
+    }
+  ],
+  "caption": "Google memperketat keamanan Gemini agar tidak disalahgunakan untuk membobol enkripsi data. Teknologi canggih memang punya dua sisi yang harus diawasi!",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#GoogleGemini",
+    "#KecerdasanBuatan",
+    "#KeamananSiber",
+    "#TeknologiTerbaru"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan resmi Google soal pembatasan enkripsi pada model Gemini"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Google Larang AI Bobol Data!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data!",
+        "layout": "kinetic_title",
+        "judul_layar": "Google Larang AI Bobol Data!",
+        "subjudul": "Hati-hati, Google resmi larang AI Gemini dipakai buat bobol data!",
+        "kata_kunci": [
+          {
+            "kata": "Google",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik_1",
+        "narasi": "Gemini makin pintar sampai bisa nembus sistem enkripsi yang rumit.",
+        "layout": "bullets",
+        "judul_layar": "Gemini Tembus Enkripsi",
+        "subjudul": "Gemini makin pintar sampai bisa nembus sistem enkripsi yang rumit.",
+        "kata_kunci": [
+          {
+            "kata": "Gemini",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "konflik_2",
+        "narasi": "Google langsung pasang rem darurat dan larang fitur itu dipakai sembarangan.",
+        "layout": "bullets",
+        "judul_layar": "Google Pasang Rem Darurat",
+        "subjudul": "Google langsung pasang rem darurat dan larang fitur itu dipakai sembarangan.",
+        "kata_kunci": [
+          {
+            "kata": "rem darurat",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Batasan etika AI bikin kita sadar kalau teknologi canggih punya sisi gelap.",
+        "layout": "bullets",
+        "judul_layar": "Sisi Gelap Teknologi Canggih",
+        "subjudul": "Batasan etika AI bikin kita sadar kalau teknologi canggih punya sisi gelap.",
+        "kata_kunci": [
+          {
+            "kata": "sisi gelap",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Follow buat part 2.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

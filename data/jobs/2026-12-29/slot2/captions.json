@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah AI Gemini sekarang bisa bobol sistem enkripsi yang rumit?",
+      "isi": "Google resmi melarang AI Gemini dipakai untuk membobol data dan langsung memasang rem darurat demi keamanan.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, seberapa bahaya AI kalau tidak dibatasi etika?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#KecerdasanBuatan",
+        "#KeamananSiber",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa Google langsung pasang rem darurat untuk AI Gemini?",
+      "isi": "Gemini kini semakin pintar hingga mampu menembus sistem enkripsi yang rumit dan memicu larangan penggunaan data.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Apakah kamu khawatir dengan sisi gelap teknologi canggih ini?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#EtikaAI",
+        "#TeknologiTerbaru",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Apakah benar AI Gemini mampu menembus sistem enkripsi yang rumit?",
+      "isi": "Google secara resmi melarang penggunaan fitur tersebut karena batasan etika menunjukkan teknologi canggih punya sisi gelap.",
+      "cta": "Simpan video ini agar tidak lupa.",
+      "pertanyaan": "Bagaimana pendapatmu tentang batasan etika untuk AI?",
+      "hashtag": [
+        "#GoogleGemini",
+        "#BahayaAI",
+        "#DuniaTeknologi",
+        "#AI"
+      ]
+    }
+  ],
+  "cover": "Google Larang Gemini Bobol Data",
+  "komentar_pin": "Tulis pendapatmu di komentar: seberapa penting batasan etika untuk kecerdasan buatan?",
+  "llm_provider": "gemini"
+}

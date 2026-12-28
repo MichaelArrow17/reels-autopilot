@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+      "isi": "Banyak yang masih memakainya cuma buat ngobrol biasa. Padahal ada trik instruksi spesifik biar kerjaan kantor kelar dalam hitungan detik.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Apa kendala terbesar kamu saat memakai AI untuk kerjaan?",
+      "hashtag": [
+        "#GeminiAI",
+        "#TipsKantor",
+        "#BelajarAI",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+      "isi": "Padahal kamu mungkin masih memakainya cuma buat ngobrol biasa. Cukup kasih instruksi spesifik dan biarkan AI merangkum semuanya.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Sudah coba pakai Gemini buat merangkum dokumen belum?",
+      "hashtag": [
+        "#GeminiAI",
+        "#Productivity",
+        "#AIIndonesia",
+        "#TipsKerja"
+      ]
+    },
+    {
+      "baris1": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+      "isi": "Ada trik rahasia biar kerjaan kantor kelar dalam hitungan detik dengan merangkum semuanya lewat instruksi spesifik.",
+      "cta": "Komentar jawaban kamu di bawah.",
+      "pertanyaan": "Biasanya AI dipakai buat apa saja di meja kerjamu?",
+      "hashtag": [
+        "#GeminiAI",
+        "#KreatorAI",
+        "#Teknologi",
+        "#TechTips"
+      ]
+    }
+  ],
+  "cover": "Trik Gemini AI Pemula",
+  "komentar_pin": "Tulis di komentar: apa hal paling sering kamu tanyakan ke AI setiap hari?",
+  "llm_provider": "gemini"
+}

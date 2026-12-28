@@ -1,0 +1,201 @@
+{
+  "judul": "AI Dashcam Deteksi Sopir Merokok hingga Main Ponsel",
+  "hook": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI!",
+  "angle": "Kebiasaan nyetir santai sambil nge-chat di jalanan Indonesia bakal susah lolos dari intaian dashcam pintar.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI! Banyak kecelakaan terjadi karena kamu ngantuk atau sibuk main HP di jalan. Untungnya, dashcam berbasis AI kini bisa ngasih peringatan otomatis kalau kamu merokok atau meleng. Teknologi pengawas perjalanan ini bakal bikin standar keselamatan berkendara naik drastis. Simpan video ini biar kamu gak ketinggalan info.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI!",
+      "teks_layar": "Terciduk Kamera AI!",
+      "pose": "idle",
+      "keyword": "Kamera AI",
+      "latar": "jalanan kota",
+      "image_query": "stickman shocked driving car looking at phone"
+    },
+    {
+      "id": 2,
+      "nama": "konflik_1",
+      "narasi": "Banyak kecelakaan terjadi karena kamu ngantuk atau sibuk main HP di jalan.",
+      "teks_layar": "Bahaya Main HP",
+      "pose": "point",
+      "keyword": "kecelakaan",
+      "latar": "dalam kabin mobil",
+      "image_query": "stickman driving distracted"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Untungnya, dashcam berbasis AI kini bisa ngasih peringatan otomatis kalau kamu merokok atau meleng.",
+      "teks_layar": "Dashcam Pintar",
+      "pose": "typing",
+      "keyword": "peringatan otomatis",
+      "latar": "dashboard mobil",
+      "image_query": "stickman looking at dashcam"
+    },
+    {
+      "id": 4,
+      "nama": "payoff",
+      "narasi": "Teknologi pengawas perjalanan ini bakal bikin standar keselamatan berkendara naik drastis.",
+      "teks_layar": "Keselamatan Naik",
+      "pose": "cheer",
+      "keyword": "keselamatan",
+      "latar": "jalan raya aman",
+      "image_query": "stickman smiling driving safe"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar kamu gak ketinggalan info.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "studio po chai",
+      "image_query": "stickman pointing to save button"
+    }
+  ],
+  "caption": "Kebiasaan nyetir sambil main HP sekarang gak bakal bisa lolos lagi dari intaian AI dashcam. Keselamatan di jalan makin ketat!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#DashcamAI",
+    "#KeselamatanJalan",
+    "#TipsBerkendara",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Penerapan teknologi AI Dashcam di sektor transportasi darat"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Sopir Main HP Terciduk AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI!",
+        "layout": "kinetic_title",
+        "judul_layar": "Terciduk Kamera AI!",
+        "subjudul": "Sopir bandel main HP pas nyetir sekarang langsung terciduk kamera AI!",
+        "kata_kunci": [
+          {
+            "kata": "Kamera AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik_1",
+        "narasi": "Banyak kecelakaan terjadi karena kamu ngantuk atau sibuk main HP di jalan.",
+        "layout": "bullets",
+        "judul_layar": "Bahaya Main HP",
+        "subjudul": "Banyak kecelakaan terjadi karena kamu ngantuk atau sibuk main HP di jalan.",
+        "kata_kunci": [
+          {
+            "kata": "kecelakaan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Untungnya, dashcam berbasis AI kini bisa ngasih peringatan otomatis kalau kamu merokok atau meleng.",
+        "layout": "bullets",
+        "judul_layar": "Dashcam Pintar",
+        "subjudul": "Untungnya, dashcam berbasis AI kini bisa ngasih peringatan otomatis kalau kamu merokok ata",
+        "kata_kunci": [
+          {
+            "kata": "peringatan otomatis",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "payoff",
+        "narasi": "Teknologi pengawas perjalanan ini bakal bikin standar keselamatan berkendara naik drastis.",
+        "layout": "bullets",
+        "judul_layar": "Keselamatan Naik",
+        "subjudul": "Teknologi pengawas perjalanan ini bakal bikin standar keselamatan berkendara naik drastis.",
+        "kata_kunci": [
+          {
+            "kata": "keselamatan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar kamu gak ketinggalan info.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini",
+        "subjudul": "Simpan video ini biar kamu gak ketinggalan info.",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

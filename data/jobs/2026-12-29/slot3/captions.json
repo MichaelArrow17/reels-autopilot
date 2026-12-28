@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa sekarang sopir bandel main HP langsung terciduk kamera AI?",
+      "isi": "Teknologi dashcam berbasis AI kini bisa memberikan peringatan otomatis jika pengemudi kedapatan merokok atau meleng saat di jalan. Inovasi pengawas perjalanan ini dirancang untuk menaikkan standar keselamatan berkendara secara drastis.",
+      "cta": "Simpan video ini biar kamu gak ketinggalan info.",
+      "pertanyaan": "Menurutmu, apakah aturan wajib dashcam AI ini harus segera diterapkan untuk semua kendaraan umum?",
+      "hashtag": [
+        "#AIDashcam",
+        "#KeselamatanBerkendara",
+        "#TeknologiAI",
+        "#TeknologiTransportasi",
+        "#DrivingSafety"
+      ]
+    },
+    {
+      "baris1": "Bagaimana dashcam AI bisa mendeteksi sopir yang main ponsel dan merokok?",
+      "isi": "Kamera AI pada dashcam modern mampu mendeteksi aktivitas berbahaya seperti merokok atau meleng dan langsung memberikan peringatan otomatis. Kehadiran teknologi pengawas perjalanan ini diproyeksikan membuat standar keselamatan berkendara naik drastis.",
+      "cta": "Simpan video ini biar kamu gak ketinggalan info.",
+      "pertanyaan": "Seberapa ampuh teknologi AI seperti ini untuk menekan angka kecelakaan akibat sopir ngantuk atau main HP?",
+      "hashtag": [
+        "#DashcamMobil",
+        "#KameraAI",
+        "#KeselamatanJalan",
+        "#InovasiOtomotif",
+        "#SmartDriving"
+      ]
+    },
+    {
+      "baris1": "Apa benar dashcam AI bisa beri peringatan otomatis saat sopir meleng?",
+      "isi": "Banyak kecelakaan terjadi akibat pengemudi mengantuk atau sibuk bermain HP, sehingga dashcam berbasis AI hadir untuk memberikan peringatan otomatis jika pengemudi merokok atau meleng. Teknologi pengawas perjalanan ini siap mendongkrak standar keselamatan berkendara secara drastis.",
+      "cta": "Simpan video ini biar kamu gak ketinggalan info.",
+      "pertanyaan": "Pernahkah kamu hampir mengalami kecelakaan karena pengemudi lain tidak fokus di jalan?",
+      "hashtag": [
+        "#KecelakaanLaluLintas",
+        "#SopirNakal",
+        "#TeknologiTerbaru",
+        "#OtomotifIndonesia",
+        "#AItechnology"
+      ]
+    }
+  ],
+  "cover": "Dashcam AI Deteksi Sopir Main HP",
+  "komentar_pin": "Gimana pendapatmu soal teknologi dashcam AI ini? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}

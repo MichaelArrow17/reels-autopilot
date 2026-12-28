@@ -1,0 +1,200 @@
+{
+  "judul": "Cara Memakai Gemini AI Untuk Pemula",
+  "hook": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+  "angle": "Warga +62 mulai masif pakai AI buat bantu kerjaan harian, tapi banyak yang belum tahu trik utamanya.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini? Padahal kamu mungkin masih memakainya cuma buat ngobrol biasa. Padahal ada trik rahasia biar kerjaan kantor kelar dalam hitungan detik. Cukup kasih instruksi spesifik dan biarkan AI merangkum semuanya. Mau coba trik ini sekarang? Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+      "teks_layar": "Gemini Dicari di Indonesia?",
+      "pose": "idle",
+      "keyword": "Gemini",
+      "latar": "studio minimalis",
+      "image_query": "search trend minimalist"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Padahal kamu mungkin masih memakainya cuma buat ngobrol biasa.",
+      "teks_layar": "Cuma Buat Ngobrol?",
+      "pose": "shrug",
+      "keyword": "ngobrol",
+      "latar": "studio minimalis",
+      "image_query": "chatting app icon"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Padahal ada trik rahasia biar kerjaan kantor kelar dalam hitungan detik.",
+      "teks_layar": "Kerjaan Kelar Cepat",
+      "pose": "point",
+      "keyword": "trik rahasia",
+      "latar": "studio minimalis",
+      "image_query": "fast work productivity"
+    },
+    {
+      "id": 4,
+      "nama": "aksi",
+      "narasi": "Cukup kasih instruksi spesifik dan biarkan AI merangkum semuanya.",
+      "teks_layar": "Beri Instruksi Spesifik",
+      "pose": "typing",
+      "keyword": "instruksi",
+      "latar": "studio minimalis",
+      "image_query": "ai prompt typing"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Mau coba trik ini sekarang? Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "studio minimalis",
+      "image_query": "follow button social media"
+    }
+  ],
+  "caption": "Banyak yang belum tahu potensi penuh Gemini AI buat kerjaan harian. Simpan video ini dan coba praktikin sekarang!",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#GeminiAI",
+    "#TipsProductivity",
+    "#BelajarAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tren penelusuran Gemini AI di Indonesia"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Trik Gemini AI Untuk Pemula",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+        "layout": "kinetic_title",
+        "judul_layar": "Gemini Dicari di Indonesia?",
+        "subjudul": "Kenapa Gemini jadi kata paling dicari orang Indonesia tahun ini?",
+        "kata_kunci": [
+          {
+            "kata": "Gemini",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Padahal kamu mungkin masih memakainya cuma buat ngobrol biasa.",
+        "layout": "bullets",
+        "judul_layar": "Cuma Buat Ngobrol?",
+        "subjudul": "Padahal kamu mungkin masih memakainya cuma buat ngobrol biasa.",
+        "kata_kunci": [
+          {
+            "kata": "ngobrol",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Padahal ada trik rahasia biar kerjaan kantor kelar dalam hitungan detik.",
+        "layout": "bullets",
+        "judul_layar": "Kerjaan Kelar Cepat",
+        "subjudul": "Padahal ada trik rahasia biar kerjaan kantor kelar dalam hitungan detik.",
+        "kata_kunci": [
+          {
+            "kata": "trik rahasia",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "aksi",
+        "narasi": "Cukup kasih instruksi spesifik dan biarkan AI merangkum semuanya.",
+        "layout": "bullets",
+        "judul_layar": "Beri Instruksi Spesifik",
+        "subjudul": "Cukup kasih instruksi spesifik dan biarkan AI merangkum semuanya.",
+        "kata_kunci": [
+          {
+            "kata": "instruksi",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Mau coba trik ini sekarang? Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Mau coba trik ini sekarang? Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

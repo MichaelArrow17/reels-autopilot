@@ -1,0 +1,208 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "BINGUNG",
+    "label_kanan": "PAHAM",
+    "judul": "AI Terjemahkan Suara Hewan",
+    "hook": "Beneran bisa? AI paham bahasa hewan!",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "bingung"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berusaha"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "stand",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Hewan ngomong apa sih?",
+        "gelembung_b": "Coba pakai AI.",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "beep"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.65,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Ah, mana ngerti.",
+        "gelembung_b": "Analisis suara...",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "click"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 9.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "look",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.68,
+          "y": 0.5,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "",
+        "gelembung_b": "Ketemu polanya!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "success"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 14.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "stand",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.65,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "ladder",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Seriusan nih?",
+        "gelembung_b": "Akurat banget!",
+        "efek": [
+          "break"
+        ],
+        "sfx": [
+          "taada"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "AI Paham Arti Suara Anabul!"
+      },
+      {
+        "t": 19.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "walk",
+          "x": 0.35,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.5,
+          "hadap": "kiri"
+        },
+        "properti": [],
+        "gelembung_a": "Mau coba juga.",
+        "gelembung_b": "Yeay, paham!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 14.0,
+      "jenis": "break_wall",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "Teknologi bantu kita lebih dekat."
+  },
+  "judul": "AI Terjemahkan Suara Hewan",
+  "hook": "Beneran bisa? AI paham bahasa hewan!",
+  "angle": "Pecinta hewan peliharaan di Indonesia pasti penasaran pengen tahu apa isi kepala anabul mereka.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Masih bingung soal AI Terjemahkan Suara Hewan? Ini cara praktis yang bisa kamu coba.\n\nTeknologi bantu kita lebih dekat.\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Studi riset penerjemahan suara hewan menggunakan kecerdasan buatan"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "PAHAM",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "Teknologi bantu kita lebih dekat."
+}
