@@ -34242,6 +34242,699 @@
       ],
       "scouted_at": "2026-12-29T06:01:38+08:00",
       "notified": false
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "shortlist": [
+        {
+          "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 76.5,
+          "hook": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model -?",
+          "angle": "Sudut kreator Indonesia: Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 1
+        },
+        {
+          "judul": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id?",
+          "angle": "Sudut kreator Indonesia: Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 2
+        },
+        {
+          "judul": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian - Muhammadiyah",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian?",
+          "angle": "Sudut kreator Indonesia: Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian - Muhammadiyah",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 3
+        },
+        {
+          "judul": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto - CNN Indonesia",
+          "sumber": [
+            "google_news_ai",
+            "cnn_tekno"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto -?",
+          "angle": "Sudut kreator Indonesia: Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto - CNN Indonesia",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 4
+        },
+        {
+          "judul": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami - Harian Kami",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami?",
+          "angle": "Sudut kreator Indonesia: Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami - Harian Kami",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 5
+        },
+        {
+          "judul": "5 Tren Teknologi Informasi 2027, AI Melaju dan Keamanan Siber Jadi Taruhan - VOI.ID",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "5 Tren Teknologi Informasi 2027, AI Melaju dan Keamanan Siber Jadi Taruhan?",
+          "angle": "Sudut kreator Indonesia: 5 Tren Teknologi Informasi 2027, AI Melaju dan Keamanan Siber Jadi Taruhan - VOI.ID",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 6
+        },
+        {
+          "judul": "Cek 5 Risiko AI untuk Kesehatan Anda, Wajib Tahu - Bloomberg Technoz",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Cek 5 Risiko AI untuk Kesehatan Anda, Wajib Tahu - Bloomberg Technoz?",
+          "angle": "Sudut kreator Indonesia: Cek 5 Risiko AI untuk Kesehatan Anda, Wajib Tahu - Bloomberg Technoz",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 7
+        },
+        {
+          "judul": "Hypernet Bidik Pertumbuhan Bisnis Lewat Investasi AI dan Cloud di 2027 - RM.ID",
+          "sumber": [
+            "google_news_ai",
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 5,
+            "niche_fit": 8,
+            "trend_velocity": 10,
+            "evergreen_vs_viral": 7,
+            "bisa_stickman": 8,
+            "safety": 8
+          },
+          "skor_total": 75.0,
+          "hook": "Hypernet Bidik Pertumbuhan Bisnis Lewat Investasi AI dan Cloud di 2027 -?",
+          "angle": "Sudut kreator Indonesia: Hypernet Bidik Pertumbuhan Bisnis Lewat Investasi AI dan Cloud di 2027 - RM.ID",
+          "beats": [
+            "Hook: taruh penonton di dalam pertanyaan.",
+            "Konflik: apa yang biasanya disalahpahami.",
+            "Payoff: satu langkah yang bisa langsung dicoba."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Jangan mengarang angka; cek klaim sebelum naskah final."
+          ],
+          "angle_baru": false,
+          "sinyal": null,
+          "rank": 8
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content monetization",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu LLM, dijelaskan pakai analogi dapur",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "anton stach",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "klasemen hull city vs leeds",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "swansea city",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "leyton orient vs leicester",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "hasil liga inggris",
+          "alasan": "di luar niche Kreator AI"
+        },
+        {
+          "judul": "subuh hari ini",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "subuh jakarta",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "waktu sholat hari ini",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "man city",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "benfica",
+          "alasan": "skor 54.5 < 65"
+        },
+        {
+          "judul": "cara pakai air cooler",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai air mawar yang benar",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai air purifier levoit",
+          "alasan": "skor 63.5 < 65"
+        },
+        {
+          "judul": "cara pakai airpods iphone",
+          "alasan": "skor 63.5 < 65"
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-30-s1-41a0ed",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
+          "hook": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model -?",
+          "topic": {
+            "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 76.5,
+            "hook": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model -?",
+            "angle": "Sudut kreator Indonesia: Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 1
+          },
+          "status": "pending",
+          "created_at": "2026-12-30T06:02:37+08:00"
+        },
+        {
+          "id": "2026-12-30-s2-290933",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id",
+          "hook": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id?",
+          "topic": {
+            "judul": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id",
+            "sumber": [
+              "google_news_ai",
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 5,
+              "niche_fit": 8,
+              "trend_velocity": 10,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 75.0,
+            "hook": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id?",
+            "angle": "Sudut kreator Indonesia: Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 2
+          },
+          "status": "pending",
+          "created_at": "2026-12-30T06:02:37+08:00"
+        },
+        {
+          "id": "2026-12-30-s3-94651e",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian - Muhammadiyah",
+          "hook": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian?",
+          "topic": {
+            "judul": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian - Muhammadiyah",
+            "sumber": [
+              "google_news_ai",
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 5,
+              "niche_fit": 8,
+              "trend_velocity": 10,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 75.0,
+            "hook": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian?",
+            "angle": "Sudut kreator Indonesia: Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian - Muhammadiyah",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 3
+          },
+          "status": "pending",
+          "created_at": "2026-12-30T06:02:37+08:00"
+        },
+        {
+          "id": "2026-12-30-s4-79d247",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto - CNN Indonesia",
+          "hook": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto -?",
+          "topic": {
+            "judul": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto - CNN Indonesia",
+            "sumber": [
+              "google_news_ai",
+              "cnn_tekno"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 5,
+              "niche_fit": 8,
+              "trend_velocity": 10,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 75.0,
+            "hook": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto -?",
+            "angle": "Sudut kreator Indonesia: Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto - CNN Indonesia",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 4
+          },
+          "status": "pending",
+          "created_at": "2026-12-30T06:02:37+08:00"
+        },
+        {
+          "id": "2026-12-30-s5-d6517e",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami - Harian Kami",
+          "hook": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami?",
+          "topic": {
+            "judul": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami - Harian Kami",
+            "sumber": [
+              "google_news_ai",
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 5,
+              "niche_fit": 8,
+              "trend_velocity": 10,
+              "evergreen_vs_viral": 7,
+              "bisa_stickman": 8,
+              "safety": 8
+            },
+            "skor_total": 75.0,
+            "hook": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami?",
+            "angle": "Sudut kreator Indonesia: Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami - Harian Kami",
+            "beats": [
+              "Hook: taruh penonton di dalam pertanyaan.",
+              "Konflik: apa yang biasanya disalahpahami.",
+              "Payoff: satu langkah yang bisa langsung dicoba."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Jangan mengarang angka; cek klaim sebelum naskah final."
+            ],
+            "angle_baru": false,
+            "sinyal": null,
+            "rank": 5
+          },
+          "status": "pending",
+          "created_at": "2026-12-30T06:02:37+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-30T06:02:36+08:00",
+      "notified": false
     }
   },
   "telegram": {
