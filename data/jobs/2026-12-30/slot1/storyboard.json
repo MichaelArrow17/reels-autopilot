@@ -1,0 +1,194 @@
+{
+  "style": "cerita",
+  "environment": "office",
+  "durasi_detik": 24.0,
+  "label_kiri": "PASRAH",
+  "label_kanan": "ATUR PRIVASI",
+  "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitter",
+  "hook": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model -?",
+  "karakter": [
+    {
+      "id": "a",
+      "warna": "abu",
+      "peran": "menyerah"
+    },
+    {
+      "id": "b",
+      "warna": "kuning",
+      "peran": "berjuang"
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "durasi": 3.5,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "sit",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Chat kita dibaca orang?",
+      "gelembung_b": "Tenang, bisa diatur!",
+      "efek": [
+        "dust"
+      ],
+      "sfx": [
+        "click"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 3.5,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "reach",
+        "x": 0.7,
+        "y": 0.55,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "Ah biarin aja deh",
+      "gelembung_b": "Buka setting yuk",
+      "efek": [],
+      "sfx": [
+        "tap"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 7.5,
+      "durasi": 4.5,
+      "aksi_a": {
+        "nama": "kneel",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "push",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [
+        {
+          "jenis": "wall",
+          "pada": "b"
+        }
+      ],
+      "gelembung_a": "Emang bisa ditolak?",
+      "gelembung_b": "Matiin data training!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "whoosh"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 12.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "fall",
+        "x": 0.3,
+        "y": 0.65,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "stand",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Data ku dipakai...",
+      "gelembung_b": "Privasi aman bro!",
+      "efek": [
+        "sparks"
+      ],
+      "sfx": [
+        "success"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    },
+    {
+      "t": 16.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "sit",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "celebrate",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "properti": [],
+      "gelembung_a": "Tau gitu dari dulu",
+      "gelembung_b": "Yuk atur sekarang!",
+      "efek": [
+        "glow"
+      ],
+      "sfx": [
+        "cheer"
+      ],
+      "klimaks": true,
+      "teks_klimaks": "Privasi Aman!"
+    },
+    {
+      "t": 20.0,
+      "durasi": 4.0,
+      "aksi_a": {
+        "nama": "idle",
+        "x": 0.3,
+        "y": 0.6,
+        "hadap": "kanan"
+      },
+      "aksi_b": {
+        "nama": "wave",
+        "x": 0.7,
+        "y": 0.6,
+        "hadap": "kiri"
+      },
+      "properti": [],
+      "gelembung_a": "",
+      "gelembung_b": "Gampang kan?",
+      "efek": [],
+      "sfx": [
+        "ding"
+      ],
+      "klimaks": false,
+      "teks_klimaks": ""
+    }
+  ],
+  "klimaks": {
+    "t": 16.0,
+    "jenis": "puncak",
+    "pemenang": "b"
+  },
+  "narasi_penuh": "",
+  "pakai_vo": false,
+  "moral": "ATUR PRIVASI sampai di ujung. PASRAH tetap di tempat."
+}

@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Siapa sebenarnya yang bisa membaca chat ChatGPT kita?",
+      "isi": "Ternyata tidak semua chat aman dari tinjauan manusia. Ada ketentuan di mana tim khusus bisa membaca percakapan untuk kepentingan evaluasi dan pelatihan sistem.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Menurutmu, apakah privasi data kita di AI masih aman?",
+      "hashtag": [
+        "#ChatGPT",
+        "#PrivasiData",
+        "#KecerdasanBuatan",
+        "#AIethics"
+      ]
+    },
+    {
+      "baris1": "Bagaimana cara menolak pelatihan model AI dari chat kita?",
+      "isi": "Kita sebenarnya memiliki kendali untuk menolak data percakapan digunakan dalam pelatihan model. Pengaturan privasi ini bisa diubah langsung melalui menu pengaturan akun.",
+      "cta": "Simpan",
+      "pertanyaan": "Sudahkah kamu mengecek pengaturan privasi akun AI-mu hari ini?",
+      "hashtag": [
+        "#TipsTeknologi",
+        "#ChatGPTIndonesia",
+        "#DataPribadi",
+        "#TechTips"
+      ]
+    },
+    {
+      "baris1": "Apakah chat ChatGPT kamu dipakai untuk pelatihan model AI?",
+      "isi": "Banyak pengguna tidak sadar bahwa riwayat obrolan secara default bisa berkontribusi melatih sistem. Mengetahui cara mengaturnya adalah langkah awal melindungi data.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Pernahkah kamu sengaja mematikan fitur riwayat chat?",
+      "hashtag": [
+        "#AIIndonesia",
+        "#KeamananSiber",
+        "#ChatGPTTricks",
+        "#CyberSecurity"
+      ]
+    }
+  ],
+  "cover": "Siapa yang Baca Chat ChatGPT?",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar ya! Jangan lupa tap save kalau video ini bermanfaat.",
+  "llm_provider": "gemini"
+}

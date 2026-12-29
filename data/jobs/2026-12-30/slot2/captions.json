@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa bajumu cepat rusak padahal sudah pakai mode cuci yang benar?",
+      "isi": "Pabrikan seperti LG menyematkan teknologi AI di mesin cuci untuk otomatis mendeteksi jenis serat kain dan berat pakaian, sehingga cucian bersih maksimal tanpa bikin baju cepat tipis.",
+      "cta": "Simpan video ini supaya bajumu awet.",
+      "pertanyaan": "Pernahkah kamu salah menebak mode cuci untuk baju kesayanganmu?",
+      "hashtag": [
+        "#MesinCuciAI",
+        "#TipsMerawatBaju",
+        "#TeknologiRumah",
+        "#LaundryHacks",
+        "#SmartHome"
+      ]
+    },
+    {
+      "baris1": "Susah menebak karakter kain secara manual saat mau mencuci baju?",
+      "isi": "Teknologi kecerdasan buatan pada mesin cuci modern otomatis mendeteksi jenis serat kain dan berat pakaian, menghasilkan cucian bersih maksimal tanpa bikin baju cepat tipis.",
+      "cta": "Komentar jawaban di bawah ya.",
+      "pertanyaan": "Menurutmu, seberapa penting fitur AI untuk peralatan rumah tangga?",
+      "hashtag": [
+        "#MesinCuciAI",
+        "#MerawatPakaian",
+        "#InovasiTeknologi",
+        "#TipsLaundry",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Apakah bajumu sering cepat tipis setelah beberapa kali dicuci?",
+      "isi": "Teknologi kecerdasan buatan otomatis mendeteksi jenis serat kain dan berat pakaian, membuat hasil cucian bersih maksimal tanpa bikin baju cepat tipis.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Apa merk mesin cuci andalanmu di rumah saat ini?",
+      "hashtag": [
+        "#MesinCuciAI",
+        "#TeknologiAI",
+        "#PakaianAwet",
+        "#TipsRumahTangga",
+        "#HomeAppliance"
+      ]
+    }
+  ],
+  "cover": "Kenapa Baju Cepat Rusak Saat Dicuci?",
+  "komentar_pin": "Baju cepat rusak bukan karena cara jemurnya saja, tapi kadang salah di deteksi jenis kainnya. Kamu tim cuci manual atau pakai mesin?",
+  "llm_provider": "gemini"
+}

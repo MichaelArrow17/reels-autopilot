@@ -1355,6 +1355,36 @@
       "tanggal": "2026-12-29",
       "angle": "Pecinta hewan peliharaan di Indonesia pasti penasaran pengen tahu apa isi kepala anabul mereka.",
       "slot": 5
+    },
+    {
+      "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitter",
+      "tanggal": "2026-12-30",
+      "angle": "Sudut kreator Indonesia: Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
+      "slot": 1
+    },
+    {
+      "judul": "Mesin Cuci Pakai AI",
+      "tanggal": "2026-12-30",
+      "angle": "Memperkuat pasar mesin cuci dengan teknologi kecerdasan buatan",
+      "slot": 2
+    },
+    {
+      "judul": "AI Makin Pintar, Manusia Malah Rawan Tumpul?",
+      "tanggal": "2026-12-30",
+      "angle": "Sudut pandang kreator Indonesia tentang pesan penting Haedar Nashir agar manusia tidak kehilangan daya pikir dan empati di era AI",
+      "slot": 3
+    },
+    {
+      "judul": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto - CNN Indonesia",
+      "tanggal": "2026-12-30",
+      "angle": "Cek sumber sebelum menyebar kisah orang nyata.",
+      "slot": 4
+    },
+    {
+      "judul": "Paham Istilah Conversational Voice AI",
+      "tanggal": "2026-12-30",
+      "angle": "Sudut kreator Indonesia: Memahami istilah Conversational Voice AI dengan mudah",
+      "slot": 5
     }
   ],
   "days": {
@@ -34737,7 +34767,7 @@
           "id": "2026-12-30-s1-41a0ed",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
+          "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitter",
           "hook": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model -?",
           "topic": {
             "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitteri",
@@ -34769,14 +34799,29 @@
             "sinyal": null,
             "rank": 1
           },
-          "status": "pending",
-          "created_at": "2026-12-30T06:02:37+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-30T06:02:37+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot1/script.json",
+          "caption": "Siapa sebenarnya yang bisa membaca chat ChatGPT kita?\nTernyata tidak semua chat aman dari tinjauan manusia. Ada ketentuan di mana tim khusus bisa membaca percakapan untuk kepentingan evaluasi dan pelatihan sistem.\nKomentar jawaban\nMenurutmu, apakah privasi data kita di AI masih aman?\n#ChatGPT #PrivasiData #KecerdasanBuatan #AIethics",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.4,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2026-12-30-s2-290933",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id",
+          "judul": "Mesin Cuci Pakai AI",
           "hook": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id?",
           "topic": {
             "judul": "Memperkuat Pasar Mesin Cuci, LG Rajin Menyematkan Teknologi Kecerdasan Buatan - kontan.co.id",
@@ -34809,14 +34854,28 @@
             "sinyal": null,
             "rank": 2
           },
-          "status": "pending",
-          "created_at": "2026-12-30T06:02:37+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-30T06:02:37+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot2/script.json",
+          "caption": "Kenapa bajumu cepat rusak padahal sudah pakai mode cuci yang benar?\nPabrikan seperti LG menyematkan teknologi AI di mesin cuci untuk otomatis mendeteksi jenis serat kain dan berat pakaian, sehingga cucian bersih maksimal tanpa bikin baju cepat tipis.\nSimpan video ini supaya bajumu awet.\nPernahkah kamu salah menebak mode cuci untuk baju kesayanganmu?\n#MesinCuciAI #TipsMerawatBaju #TeknologiRumah #LaundryHacks #SmartHome",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.5,
+            "duration": 30.2,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-30-s3-94651e",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian - Muhammadiyah",
+          "judul": "AI Makin Pintar, Manusia Malah Rawan Tumpul?",
           "hook": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian?",
           "topic": {
             "judul": "Teknologi Makin Cerdas, Haedar Nashir Ingatkan Manusia Jangan Kehilangan Kecerdasan dan Kepedulian - Muhammadiyah",
@@ -34849,8 +34908,22 @@
             "sinyal": null,
             "rank": 3
           },
-          "status": "pending",
-          "created_at": "2026-12-30T06:02:37+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-30T06:02:37+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot3/script.json",
+          "caption": "Makin sering pakai AI, otak malah terasa makin malas mikir?\nHaedar Nashir mengingatkan bahwa saat alat bantu makin pintar, manusia berisiko kehilangan kecerdasan sejati dan rasa peduli.\nGunakan teknologi untuk efisiensi, tapi simpan keputusan penting di tangan nurani agar kita tetap berpikir kritis.\nSimpan video ini biar selalu ingat esensi manusia!\nMenurutmu, di batas apa kita harus berhenti bergantung pada AI?\n#PoChai #KecerdasanBuatan #EtikaAI #BerpikirKritis #ArtificialIntelligence",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 40.2,
+            "errors": []
+          }
         },
         {
           "id": "2026-12-30-s4-79d247",
@@ -34889,14 +34962,30 @@
             "sinyal": null,
             "rank": 4
           },
-          "status": "pending",
-          "created_at": "2026-12-30T06:02:37+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-30T06:02:37+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 3× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot4/script.json",
+          "caption": "Kenapa banyak profil terkenal terdengar lancar tapi sumbernya kosong?\nBanyak video profil orang terkenal terdengar lancar, padahal sumbernya kosong. Pastikan selalu mengecek tanggal, gelar, dan jumlah dari sumber terpercaya sebelum percaya.\nSimpan video ini\nPernahkah kamu hampir percaya informasi tanpa sumber yang jelas?\n#literasidigital #cekalur #faktahukum #aigeneration #factcheck",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 26.832,
+            "errors": []
+          },
+          "credits": "",
+          "klaim": []
         },
         {
           "id": "2026-12-30-s5-d6517e",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami - Harian Kami",
+          "judul": "Paham Istilah Conversational Voice AI",
           "hook": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami?",
           "topic": {
             "judul": "Istilah-istilah yang sering digunakan dalam teknologi Conversational Voice AI - Harian Kami - Harian Kami",
@@ -34929,8 +35018,22 @@
             "sinyal": null,
             "rank": 5
           },
-          "status": "pending",
-          "created_at": "2026-12-30T06:02:37+08:00"
+          "status": "rendered",
+          "created_at": "2026-12-30T06:02:37+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2026-12-30/slot5/script.json",
+          "caption": "Bingung sama istilah Conversational Voice AI yang sliweran di internet?\nKuncinya ada di dua hal utama yaitu ASR agar AI bisa dengerin suara kamu dan TTS agar AI bisa ngomong balik pakai suara natural.\nFollow untuk part berikutnya\nIstilah teknologi apa lagi nih yang bikin kamu penasaran?\n#ConversationalAI #VoiceAI #Teknologi #KecerdasanBuatan #AI",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.4,
+            "duration": 28.584,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2026-12-30T06:02:36+08:00",
@@ -34944,41 +35047,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-14",
-      "slot": 3,
-      "style": "kolase",
-      "judul": "Aset Digital Tanpa Wajah",
-      "reason": "keragaman batch (dari penjelas, yakin 62)"
-    },
-    {
-      "date": "2026-12-14",
-      "slot": 4,
-      "style": "penjelas",
-      "judul": "Prompt ChatGPT Edit Foto",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-14",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "Bikin Video AI di CapCut",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": 1,
-      "style": "cerita",
-      "judul": "Ketika Mesin Menjawab, tapi Kepala Kita Ikut Berhenti Bekerja",
-      "reason": "topik motivasi"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": 2,
-      "style": "kolase",
-      "judul": "Ancaman Deepfake Suara Mengintai Keluarga",
-      "reason": "keragaman batch (dari penjelas, yakin 62)"
-    },
     {
       "date": "2026-12-15",
       "slot": 3,
@@ -35503,6 +35571,41 @@
       "style": "cerita",
       "judul": "AI Terjemahkan Suara Hewan",
       "reason": "rotasi setelah 4× penjelas"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "Siapa yang Bisa Membaca Chat ChatGPT dan Cara Menolak Pelatihan Model - Pasquale Pillitter",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Mesin Cuci Pakai AI",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": 3,
+      "style": "penjelas",
+      "judul": "AI Makin Pintar, Manusia Malah Rawan Tumpul?",
+      "reason": "topik info"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": 4,
+      "style": "kolase",
+      "judul": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto - CNN Indonesia",
+      "reason": "rotasi setelah 3× penjelas"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Paham Istilah Conversational Voice AI",
+      "reason": "topik info"
     }
   ]
 }

@@ -1,0 +1,200 @@
+{
+  "judul": "Paham Istilah Conversational Voice AI",
+  "hook": "Bingung sama istilah Conversational Voice AI yang sliweran di internet?",
+  "angle": "Sudut kreator Indonesia: Memahami istilah Conversational Voice AI dengan mudah",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Bingung sama istilah Conversational Voice AI yang sliweran di internet? Tenang, kuncinya ada di dua hal utama. Pertama, ASR atau Automatic Speech Recognition yang bikin AI bisa dengerin suara kamu. Kedua, TTS atau Text-to-Speech yang bikin AI bisa ngomong balik pakai suara natural. Jadi, AI nggak cuma paham teks, tapi bener-bener ngobrol kayak manusia. Follow buat tahu istilah teknologi lainnya.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Bingung sama istilah Conversational Voice AI yang sliweran di internet?",
+      "teks_layar": "Bingung Istilah Voice AI?",
+      "pose": "idle",
+      "keyword": "Voice AI",
+      "latar": "minimalis",
+      "image_query": "confused stickman looking at tech terms"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Tenang, kuncinya ada di dua hal utama.",
+      "teks_layar": "Kuncinya Ada 2 Hal!",
+      "pose": "point",
+      "keyword": "dua hal",
+      "latar": "minimalis",
+      "image_query": "stickman pointing at two points"
+    },
+    {
+      "id": 3,
+      "nama": "penjelasan_satu",
+      "narasi": "Pertama, ASR atau Automatic Speech Recognition yang bikin AI bisa dengerin suara kamu.",
+      "teks_layar": "1. ASR (Dengerin Suara)",
+      "pose": "typing",
+      "keyword": "ASR",
+      "latar": "minimalis",
+      "image_query": "stickman listening to sound waves"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan_dua",
+      "narasi": "Kedua, TTS atau Text-to-Speech yang bikin AI bisa ngomong balik pakai suara natural.",
+      "teks_layar": "2. TTS (Ngomong Natural)",
+      "pose": "cheer",
+      "keyword": "TTS",
+      "latar": "minimalis",
+      "image_query": "stickman talking with speaker icon"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Jadi, AI nggak cuma paham teks, tapi bener-bener ngobrol kayak manusia. Follow buat tahu istilah teknologi lainnya.",
+      "teks_layar": "Follow Buat Part 2!",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "minimalis",
+      "image_query": "stickman pointing to follow button"
+    }
+  ],
+  "caption": "Biar nggak ketinggalan jaman, pahami dulu istilah dasar di dunia Conversational Voice AI ini ya!",
+  "cta": "Follow buat tahu istilah teknologi lainnya.",
+  "hashtag": [
+    "#KreatorAI",
+    "#VoiceAI",
+    "#Teknologi",
+    "#BelajarAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Definisi ASR dan TTS sesuai standar industri teknologi"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Paham Istilah Voice AI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Bingung sama istilah Conversational Voice AI yang sliweran di internet?",
+        "layout": "kinetic_title",
+        "judul_layar": "Bingung Istilah Voice AI?",
+        "subjudul": "Bingung sama istilah Conversational Voice AI yang sliweran di internet?",
+        "kata_kunci": [
+          {
+            "kata": "Voice AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Tenang, kuncinya ada di dua hal utama.",
+        "layout": "bullets",
+        "judul_layar": "Kuncinya Ada 2 Hal!",
+        "subjudul": "Tenang, kuncinya ada di dua hal utama.",
+        "kata_kunci": [
+          {
+            "kata": "dua hal",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "penjelasan_satu",
+        "narasi": "Pertama, ASR atau Automatic Speech Recognition yang bikin AI bisa dengerin suara kamu.",
+        "layout": "bullets",
+        "judul_layar": "1. ASR (Dengerin Suara)",
+        "subjudul": "Pertama, ASR atau Automatic Speech Recognition yang bikin AI bisa dengerin suara kamu.",
+        "kata_kunci": [
+          {
+            "kata": "ASR",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan_dua",
+        "narasi": "Kedua, TTS atau Text-to-Speech yang bikin AI bisa ngomong balik pakai suara natural.",
+        "layout": "bullets",
+        "judul_layar": "2. TTS (Ngomong Natural)",
+        "subjudul": "Kedua, TTS atau Text-to-Speech yang bikin AI bisa ngomong balik pakai suara natural.",
+        "kata_kunci": [
+          {
+            "kata": "TTS",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Jadi, AI nggak cuma paham teks, tapi bener-bener ngobrol kayak manusia. Follow buat tahu istilah teknologi lainnya.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2!",
+        "subjudul": "Jadi, AI nggak cuma paham teks, tapi bener-bener ngobrol kayak manusia. Follow buat tahu i",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

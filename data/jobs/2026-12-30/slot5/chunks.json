@@ -1,0 +1,421 @@
+[
+  {
+    "text": "Bingung sama istilah Conversational",
+    "start": 0.0,
+    "end": 2.17509324,
+    "words": [
+      {
+        "word": "Bingung",
+        "start": 0.232542,
+        "duration": 0.37137009
+      },
+      {
+        "word": "sama",
+        "start": 0.60391209,
+        "duration": 0.2856693
+      },
+      {
+        "word": "istilah",
+        "start": 0.88958139,
+        "duration": 0.45707088000000007
+      },
+      {
+        "word": "Conversational",
+        "start": 1.34665227,
+        "duration": 0.8284409699999997
+      }
+    ]
+  },
+  {
+    "text": "Voice AI yang sliweran",
+    "start": 2.17509324,
+    "end": 3.3177704400000003,
+    "words": [
+      {
+        "word": "Voice",
+        "start": 2.17509324,
+        "duration": 0.3142362300000001
+      },
+      {
+        "word": "AI",
+        "start": 2.48932947,
+        "duration": 0.14283465000000017
+      },
+      {
+        "word": "yang",
+        "start": 2.63216412,
+        "duration": 0.19996851000000015
+      },
+      {
+        "word": "sliweran",
+        "start": 2.8321326300000003,
+        "duration": 0.48563781000000006
+      }
+    ]
+  },
+  {
+    "text": "di internet?",
+    "start": 3.3177704400000003,
+    "end": 5.1438269000000005,
+    "words": [
+      {
+        "word": "di",
+        "start": 3.3177704400000003,
+        "duration": 0.14283465000000017
+      },
+      {
+        "word": "internet?",
+        "start": 3.4606050900000005,
+        "duration": 1.68322181
+      }
+    ]
+  },
+  {
+    "text": "Tenang, kuncinya ada di",
+    "start": 5.1438269000000005,
+    "end": 6.782371890000002,
+    "words": [
+      {
+        "word": "Tenang,",
+        "start": 5.1438269000000005,
+        "duration": 0.7529701600000003
+      },
+      {
+        "word": "kuncinya",
+        "start": 5.896797060000001,
+        "duration": 0.48563781000000006
+      },
+      {
+        "word": "ada",
+        "start": 6.382434870000001,
+        "duration": 0.25710237000000014
+      },
+      {
+        "word": "di",
+        "start": 6.639537240000001,
+        "duration": 0.14283465000000106
+      }
+    ]
+  },
+  {
+    "text": "dua hal utama.",
+    "start": 6.782371890000002,
+    "end": 8.536487070000003,
+    "words": [
+      {
+        "word": "dua",
+        "start": 6.782371890000002,
+        "duration": 0.1714015799999995
+      },
+      {
+        "word": "hal",
+        "start": 6.953773470000002,
+        "duration": 0.17140158000000127
+      },
+      {
+        "word": "utama.",
+        "start": 7.125175050000003,
+        "duration": 1.4113120200000004
+      }
+    ]
+  },
+  {
+    "text": "Pertama, ASR atau Automatic",
+    "start": 8.536487070000003,
+    "end": 10.508701360000003,
+    "words": [
+      {
+        "word": "Pertama,",
+        "start": 8.536487070000003,
+        "duration": 0.9152378799999994
+      },
+      {
+        "word": "ASR",
+        "start": 9.451724950000003,
+        "duration": 0.1714015799999995
+      },
+      {
+        "word": "atau",
+        "start": 9.623126530000002,
+        "duration": 0.28566930000000035
+      },
+      {
+        "word": "Automatic",
+        "start": 9.908795830000003,
+        "duration": 0.5999055300000009
+      }
+    ]
+  },
+  {
+    "text": "Speech Recognition yang bikin",
+    "start": 10.508701360000003,
+    "end": 11.937047860000003,
+    "words": [
+      {
+        "word": "Speech",
+        "start": 10.508701360000003,
+        "duration": 0.25710237000000014
+      },
+      {
+        "word": "Recognition",
+        "start": 10.765803730000004,
+        "duration": 0.6570393899999996
+      },
+      {
+        "word": "yang",
+        "start": 11.422843120000003,
+        "duration": 0.1999685099999997
+      },
+      {
+        "word": "bikin",
+        "start": 11.622811630000003,
+        "duration": 0.31423623000000056
+      }
+    ]
+  },
+  {
+    "text": "AI bisa dengerin suara",
+    "start": 11.937047860000003,
+    "end": 13.165425850000004,
+    "words": [
+      {
+        "word": "AI",
+        "start": 11.937047860000003,
+        "duration": 0.14283464999999929
+      },
+      {
+        "word": "bisa",
+        "start": 12.079882510000003,
+        "duration": 0.28566930000000035
+      },
+      {
+        "word": "dengerin",
+        "start": 12.365551810000003,
+        "duration": 0.48563781000000006
+      },
+      {
+        "word": "suara",
+        "start": 12.851189620000003,
+        "duration": 0.31423623000000056
+      }
+    ]
+  },
+  {
+    "text": "kamu. Kedua, TTS atau",
+    "start": 13.165425850000004,
+    "end": 15.700173260000003,
+    "words": [
+      {
+        "word": "kamu.",
+        "start": 13.165425850000004,
+        "duration": 1.3139193000000002
+      },
+      {
+        "word": "Kedua,",
+        "start": 14.479345150000004,
+        "duration": 0.31423623000000056
+      },
+      {
+        "word": "TTS",
+        "start": 14.793581380000004,
+        "duration": 0.6209225799999984
+      },
+      {
+        "word": "atau",
+        "start": 15.414503960000003,
+        "duration": 0.28566930000000035
+      }
+    ]
+  },
+  {
+    "text": "Text-to-Speech yang bikin AI",
+    "start": 15.700173260000003,
+    "end": 16.957118180000002,
+    "words": [
+      {
+        "word": "Text-to-Speech",
+        "start": 15.700173260000003,
+        "duration": 0.5999055299999974
+      },
+      {
+        "word": "yang",
+        "start": 16.30007879,
+        "duration": 0.1999685100000015
+      },
+      {
+        "word": "bikin",
+        "start": 16.500047300000002,
+        "duration": 0.31423623000000234
+      },
+      {
+        "word": "AI",
+        "start": 16.814283530000004,
+        "duration": 0.1428346499999975
+      }
+    ]
+  },
+  {
+    "text": "bisa ngomong balik pakai",
+    "start": 16.957118180000002,
+    "end": 18.24263003,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 16.957118180000002,
+        "duration": 0.2856693000000021
+      },
+      {
+        "word": "ngomong",
+        "start": 17.242787480000004,
+        "duration": 0.3713700899999992
+      },
+      {
+        "word": "balik",
+        "start": 17.614157570000003,
+        "duration": 0.3142362299999988
+      },
+      {
+        "word": "pakai",
+        "start": 17.928393800000002,
+        "duration": 0.3142362299999988
+      }
+    ]
+  },
+  {
+    "text": "suara natural.",
+    "start": 18.24263003,
+    "end": 19.013937140000003,
+    "words": [
+      {
+        "word": "suara",
+        "start": 18.24263003,
+        "duration": 0.31423623000000234
+      },
+      {
+        "word": "natural.",
+        "start": 18.556866260000003,
+        "duration": 0.45707087999999985
+      }
+    ]
+  },
+  {
+    "text": "Jadi, AI nggak cuma",
+    "start": 19.013937140000003,
+    "end": 21.405812830000006,
+    "words": [
+      {
+        "word": "Jadi,",
+        "start": 19.013937140000003,
+        "duration": 1.3116903000000022
+      },
+      {
+        "word": "AI",
+        "start": 20.325627440000005,
+        "duration": 0.1428346499999975
+      },
+      {
+        "word": "nggak",
+        "start": 20.468462090000003,
+        "duration": 0.6516814400000044
+      },
+      {
+        "word": "cuma",
+        "start": 21.120143530000007,
+        "duration": 0.28566929999999857
+      }
+    ]
+  },
+  {
+    "text": "paham teks, tapi bener-bener",
+    "start": 21.405812830000006,
+    "end": 23.20607633000001,
+    "words": [
+      {
+        "word": "paham",
+        "start": 21.405812830000006,
+        "duration": 0.31423623000000234
+      },
+      {
+        "word": "teks,",
+        "start": 21.720049060000008,
+        "duration": 0.19996850999999793
+      },
+      {
+        "word": "tapi",
+        "start": 21.920017570000006,
+        "duration": 0.6575862999999984
+      },
+      {
+        "word": "bener-bener",
+        "start": 22.577603870000004,
+        "duration": 0.6284724600000047
+      }
+    ]
+  },
+  {
+    "text": "ngobrol kayak manusia.",
+    "start": 23.20607633000001,
+    "end": 24.348753530000003,
+    "words": [
+      {
+        "word": "ngobrol",
+        "start": 23.20607633000001,
+        "duration": 0.3713700899999992
+      },
+      {
+        "word": "kayak",
+        "start": 23.57744642000001,
+        "duration": 0.3142362299999988
+      },
+      {
+        "word": "manusia.",
+        "start": 23.891682650000007,
+        "duration": 0.4570708799999963
+      }
+    ]
+  },
+  {
+    "text": "Follow buat tahu istilah",
+    "start": 24.348753530000003,
+    "end": 26.695807380000005,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 24.348753530000003,
+        "duration": 1.4043451599999983
+      },
+      {
+        "word": "buat",
+        "start": 25.75309869,
+        "duration": 0.19996851000000504
+      },
+      {
+        "word": "tahu",
+        "start": 25.953067200000007,
+        "duration": 0.285669299999995
+      },
+      {
+        "word": "istilah",
+        "start": 26.2387365,
+        "duration": 0.4570708800000034
+      }
+    ]
+  },
+  {
+    "text": "teknologi lainnya.",
+    "start": 26.695807380000005,
+    "end": 27.667083,
+    "words": [
+      {
+        "word": "teknologi",
+        "start": 26.695807380000005,
+        "duration": 0.5999055300000009
+      },
+      {
+        "word": "lainnya.",
+        "start": 27.295712910000006,
+        "duration": 0.37137008999999566
+      }
+    ]
+  }
+]

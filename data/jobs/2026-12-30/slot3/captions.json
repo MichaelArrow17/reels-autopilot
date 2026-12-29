@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Makin sering pakai AI, otak malah terasa makin malas mikir?",
+      "isi": "Haedar Nashir mengingatkan bahwa saat alat bantu makin pintar, manusia berisiko kehilangan kecerdasan sejati dan rasa peduli.\nGunakan teknologi untuk efisiensi, tapi simpan keputusan penting di tangan nurani agar kita tetap berpikir kritis.",
+      "cta": "Simpan video ini biar selalu ingat esensi manusia!",
+      "pertanyaan": "Menurutmu, di batas apa kita harus berhenti bergantung pada AI?",
+      "hashtag": [
+        "#PoChai",
+        "#KecerdasanBuatan",
+        "#EtikaAI",
+        "#BerpikirKritis",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apakah teknologi canggih bikin kita jadi malas mikir?",
+      "isi": "Tokoh Muhammadiyah Haedar Nashir menyoroti risiko manusia kehilangan kecerdasan sejati dan kepedulian saat alat makin pintar.\nJangan biarkan mesin mengendalikan arah hidupmu; jadikan AI sebagai alat untuk terus bertumbuh.",
+      "cta": "Simpan video ini biar selalu ingat esensi manusia!",
+      "pertanyaan": "Bagaimana caramu menjaga agar tetap kritis di tengah gempuran AI?",
+      "hashtag": [
+        "#PoChai",
+        "#RefleksiDiri",
+        "#TeknologiDanManusia",
+        "#Kritis",
+        "#TechEthics"
+      ]
+    },
+    {
+      "baris1": "Benarkah AI bikin manusia berisiko tumpul berpikir?",
+      "isi": "Pesan penting dari Haedar Nashir: saat alat bantu semakin pintar, ada ancaman kehilangan kecerdasan sejati serta rasa peduli.\nPastikan keputusan penting tetap di tangan nurani dan jadikan teknologi teman bertumbuh.",
+      "cta": "Simpan video ini biar selalu ingat esensi manusia!",
+      "pertanyaan": "Pernah merasa terlalu bergantung pada jawaban instan dari AI?",
+      "hashtag": [
+        "#PoChai",
+        "#HaedarNashir",
+        "#KecerdasanSejali",
+        "#PesanMoral",
+        "#Mindset"
+      ]
+    }
+  ],
+  "cover": "AI Pintar, Manusia Malah Tumpul?",
+  "komentar_pin": "Biar nggak lupa pesan penting ini, yuk simpan videonya sekarang!",
+  "llm_provider": "gemini"
+}

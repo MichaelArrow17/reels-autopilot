@@ -1,0 +1,206 @@
+{
+  "judul": "Mesin Cuci Pakai AI",
+  "hook": "Baju kamu cepat rusak tiap kali dicuci?",
+  "angle": "Memperkuat pasar mesin cuci dengan teknologi kecerdasan buatan",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Baju kamu cepat rusak tiap kali dicuci? Padahal rasanya sudah pakai mode yang benar. Masalahnya, kain punya karakter berbeda yang susah ditebak manual. Makanya, pabrikan seperti LG mulai rajin menyematkan teknologi kecerdasan buatan di mesin cuci. Fitur ini otomatis mendeteksi jenis serat kain dan berat pakaian. Hasilnya, cucian bersih maksimal tanpa bikin baju cepat tipis. Simpan video ini supaya bajumu awet.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Baju kamu cepat rusak tiap kali dicuci?",
+      "teks_layar": "Baju Cepat Rusak?",
+      "pose": "shrug",
+      "keyword": "rusak",
+      "latar": "kamar",
+      "image_query": "damaged clothes laundry"
+    },
+    {
+      "id": 2,
+      "nama": "konflik",
+      "narasi": "Padahal rasanya sudah pakai mode yang benar. Masalahnya, kain punya karakter berbeda yang susah ditebak manual.",
+      "teks_layar": "Salah Pilih Mode",
+      "pose": "think",
+      "keyword": "manual",
+      "latar": "ruang tamu",
+      "image_query": "washing machine settings"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Makanya, pabrikan seperti LG mulai rajin menyematkan teknologi kecerdasan buatan di mesin cuci.",
+      "teks_layar": "Mesin Cuci AI",
+      "pose": "point",
+      "keyword": "kecerdasan buatan",
+      "latar": "studio",
+      "image_query": "smart washing machine"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan",
+      "narasi": "Fitur ini otomatis mendeteksi jenis serat kain dan berat pakaian. Hasilnya, cucian bersih maksimal tanpa bikin baju cepat tipis.",
+      "teks_layar": "Deteksi Otomatis",
+      "pose": "typing",
+      "keyword": "serat kain",
+      "latar": "studio",
+      "image_query": "fabric care technology"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini supaya bajumu awet.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "studio",
+      "image_query": "save icon"
+    }
+  ],
+  "caption": "Pernah mikir kenapa baju gampang melar? Ternyata kuncinya ada di teknologi pencucian yang menyesuaikan jenis kain. Gimana menurutmu?",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#MesinCuciAI",
+    "#TipsRumah",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "LG menyematkan teknologi kecerdasan buatan pada lini mesin cuci."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Baju Cepat Rusak karena Salah Cuci?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Baju kamu cepat rusak tiap kali dicuci?",
+        "layout": "kinetic_title",
+        "judul_layar": "Baju Cepat Rusak?",
+        "subjudul": "Kenali penyebabnya",
+        "kata_kunci": [
+          {
+            "kata": "rusak",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konflik",
+        "narasi": "Padahal rasanya sudah pakai mode yang benar. Masalahnya, kain punya karakter berbeda yang susah ditebak manual.",
+        "layout": "card",
+        "judul_layar": "Mode Manual",
+        "subjudul": "Susah tebak karakter kain",
+        "kata_kunci": [
+          {
+            "kata": "manual",
+            "warna": "abu"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Makanya, pabrikan seperti LG mulai rajin menyematkan teknologi kecerdasan buatan di mesin cuci.",
+        "layout": "hero_number",
+        "judul_layar": "Teknologi AI",
+        "subjudul": "Hadir di mesin cuci modern",
+        "kata_kunci": [
+          {
+            "kata": "kecerdasan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan",
+        "narasi": "Fitur ini otomatis mendeteksi jenis serat kain dan berat pakaian. Hasilnya, cucian bersih maksimal tanpa bikin baju cepat tipis.",
+        "layout": "bullets",
+        "judul_layar": "Deteksi Serat",
+        "subjudul": "Cucian bersih maksimal",
+        "kata_kunci": [
+          {
+            "kata": "serat",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini supaya bajumu awet.",
+        "layout": "cta",
+        "judul_layar": "Simpan Video",
+        "subjudul": "Agar bajumu lebih awet",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

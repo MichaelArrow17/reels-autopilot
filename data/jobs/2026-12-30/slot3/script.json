@@ -1,0 +1,225 @@
+{
+  "judul": "AI Makin Pintar, Manusia Malah Rawan Tumpul?",
+  "hook": "Pernah nggak ngerasa, makin sering kamu pakai AI, otak malah terasa makin malas mikir?",
+  "angle": "Sudut pandang kreator Indonesia tentang pesan penting Haedar Nashir agar manusia tidak kehilangan daya pikir dan empati di era AI",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah nggak ngerasa, makin sering kamu pakai AI, otak malah terasa makin malas mikir? Teknologi zaman sekarang memang serba cepat dan canggih. Tapi tokoh Muhammadiyah, Haedar Nashir, baru saja kasih pengingat yang menampar kita semua. Ketika alat bantu makin pintar, manusia justru berisiko kehilangan kecerdasan sejati dan rasa peduli sesama. Jangan sampai mesin yang kendalikan arah hidupmu. Gunakan AI buat efisiensi, tapi simpan keputusan penting di tangan nuranimu. Jadikan teknologi alat bertumbuh, bukan alasan berhenti berpikir kritis. Simpan video ini biar selalu ingat esensi manusia!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah nggak ngerasa, makin sering kamu pakai AI, otak malah terasa makin malas mikir?",
+      "teks_layar": "OTAK JADI MAGER?",
+      "pose": "idle",
+      "keyword": "otak malas mikir",
+      "latar": "ruang kerja digital redup",
+      "image_query": "stickman staring blankly at a glowing smartphone screen"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Teknologi zaman sekarang memang serba cepat dan canggih. Tapi tokoh Muhammadiyah, Haedar Nashir, baru saja kasih pengingat yang menampar kita semua.",
+      "teks_layar": "PESAN HAEDAR NASHIR",
+      "pose": "point",
+      "keyword": "pengingat penting",
+      "latar": "panggung seminar modern",
+      "image_query": "stickman pointing to a headline board about human intelligence and AI"
+    },
+    {
+      "id": 3,
+      "nama": "inti_masalah",
+      "narasi": "Ketika alat bantu makin pintar, manusia justru berisiko kehilangan kecerdasan sejati dan rasa peduli sesama.",
+      "teks_layar": "CERDAS VS EMPATI",
+      "pose": "think",
+      "keyword": "kehilangan empati",
+      "latar": "latar grafis perbandingan",
+      "image_query": "stickman balancing a glowing robot chip and a warm human heart"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Jangan sampai mesin yang kendalikan arah hidupmu. Gunakan AI buat efisiensi, tapi simpan keputusan penting di tangan nuranimu.",
+      "teks_layar": "KENDALIKAN ALAT",
+      "pose": "typing",
+      "keyword": "keputusan nurani",
+      "latar": "meja kerja produktif",
+      "image_query": "stickman typing on laptop with confidence taking full control"
+    },
+    {
+      "id": 5,
+      "nama": "payoff_cta",
+      "narasi": "Jadikan teknologi alat bertumbuh, bukan alasan berhenti berpikir kritis. Simpan video ini biar selalu ingat esensi manusia!",
+      "teks_layar": "TETAP KRITIS!",
+      "pose": "cheer",
+      "keyword": "simpan video ini",
+      "latar": "latar terang optimis",
+      "image_query": "stickman standing proudly with glowing brain and heart icons"
+    }
+  ],
+  "caption": "AI makin pintar tiap hari, tapi jangan sampai bikin daya pikir dan rasa peduli kita tumpul. Pesan penting dari Haedar Nashir ini pas banget buat renungan kita semua sebagai pengguna teknologi. Tetap jadi nakhoda atas alat yang kamu pakai. 💡\n\nSimpan video ini buat pengingat harian kamu!",
+  "cta": "Simpan video ini biar selalu ingat esensi manusia!",
+  "hashtag": [
+    "#KreatorAI",
+    "#KecerdasanBuatan",
+    "#RefleksiDiri",
+    "#TeknologiDanManusia",
+    "#Muhammadiyah"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pernyataan Haedar Nashir mengenai pentingnya menjaga kecerdasan dan kepedulian manusia di tengah pesatnya perkembangan teknologi."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI MAKIN PINTAR, KITA MAKIN TUMPUL?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah nggak ngerasa, makin sering kamu pakai AI, otak malah terasa makin malas mikir?",
+        "layout": "kinetic_title",
+        "judul_layar": "OTAK JADI MAGER?",
+        "subjudul": "efek samping terlalu bergantung AI",
+        "kata_kunci": [
+          {
+            "kata": "MAGER",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Teknologi zaman sekarang memang serba cepat dan canggih. Tapi tokoh Muhammadiyah, Haedar Nashir, baru saja kasih pengingat yang menampar kita semua.",
+        "layout": "card",
+        "judul_layar": "PESAN PENTING",
+        "subjudul": "Haedar Nashir mengingatkan kita",
+        "kata_kunci": [
+          {
+            "kata": "PENTING",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "quote"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "woosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "inti_masalah",
+        "narasi": "Ketika alat bantu makin pintar, manusia justru berisiko kehilangan kecerdasan sejati dan rasa peduli sesama.",
+        "layout": "comparison",
+        "judul_layar": "JANGAN TERTUKAR",
+        "subjudul": "mesin cerdas vs manusia berempati",
+        "kata_kunci": [
+          {
+            "kata": "EMPATI",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "heart"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ting"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Jangan sampai mesin yang kendalikan arah hidupmu. Gunakan AI buat efisiensi, tapi simpan keputusan penting di tangan nuranimu.",
+        "layout": "steps",
+        "judul_layar": "PEGANG KENDALI",
+        "subjudul": "AI alat bantu, kamu penentunya",
+        "kata_kunci": [
+          {
+            "kata": "NURANI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "AI untuk efisiensi",
+          "Nurani untuk keputusan"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "payoff_cta",
+        "narasi": "Jadikan teknologi alat bertumbuh, bukan alasan berhenti berpikir kritis. Simpan video ini biar selalu ingat esensi manusia!",
+        "layout": "cta",
+        "judul_layar": "SIMPAN VIDEO INI",
+        "subjudul": "tetap asah daya pikir kritis",
+        "kata_kunci": [
+          {
+            "kata": "SIMPAN",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "chime"
+        ]
+      }
+    ]
+  }
+}

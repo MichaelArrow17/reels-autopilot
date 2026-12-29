@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Bingung sama istilah Conversational Voice AI yang sliweran di internet?",
+      "isi": "Kuncinya ada di dua hal utama yaitu ASR agar AI bisa dengerin suara kamu dan TTS agar AI bisa ngomong balik pakai suara natural.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Istilah teknologi apa lagi nih yang bikin kamu penasaran?",
+      "hashtag": [
+        "#ConversationalAI",
+        "#VoiceAI",
+        "#Teknologi",
+        "#KecerdasanBuatan",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Paham Istilah Conversational Voice AI dengan mudah!",
+      "isi": "Teknologi ini bikin AI nggak cuma paham teks, tapi bener-bener bisa ngobrol kayak manusia berkat ASR dan TTS.",
+      "cta": "Simpan",
+      "pertanyaan": "Menurut kamu, fitur suara AI ini paling berguna buat apa?",
+      "hashtag": [
+        "#VoiceAI",
+        "#TeknologiTerbaru",
+        "#AIIndonesia",
+        "#TipsTeknologi",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Kenapa Conversational Voice AI bisa ngobrol kayak manusia?",
+      "isi": "Rahasianya ada pada ASR untuk mendengarkan suara dan TTS untuk membuat AI berbicara dengan suara natural.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Kamu sudah pernah coba ngobrol pakai Voice AI belum?",
+      "hashtag": [
+        "#ConversationalAI",
+        "#ASRTTS",
+        "#InovasiTeknologi",
+        "#DuniaAI",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Paham Conversational Voice AI",
+  "komentar_pin": "Gimana, sekarang udah gak bingung lagi kan sama istilah Conversational Voice AI? Tulis di komentar ya!",
+  "llm_provider": "gemini"
+}
