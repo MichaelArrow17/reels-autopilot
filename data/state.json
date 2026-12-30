@@ -35038,6 +35038,540 @@
       ],
       "scouted_at": "2026-12-30T06:02:36+08:00",
       "notified": false
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Pace-Quitting Mengemuka, Peneliti AI Khawatir Teknologi Melaju Terlalu Cepat",
+          "sumber": [
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 10,
+            "safety": 10
+          },
+          "skor_total": 92,
+          "hook": "AI udah jalan terlalu cepat sampai manusia mulai kewalahan?",
+          "angle": "Bahasan soal fenomena 'pace-quitting' di mana orang mulai capek dan sengaja ninggalin tren AI yang geraknya nggak ngotak.",
+          "beats": [
+            "Stickman lagi megang HP tapi pusing karena tiap minggu ada update AI baru.",
+            "Ilustrasi peneliti dan pekerja mulai stop pakai fitur baru karena FOMO akut.",
+            "Kesimpulan: Kadang pelan-pelan itu perlu, nggak semua teknologi harus kita kejar."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Definisi dan konteks istilah pace-quitting dalam riset teknologi terbaru."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "5 Bos Teknologi Dipanggil Kongres AS, Partai Demokrat Siapkan Aturan Ketat AI",
+          "sumber": [
+            "google_news_tech"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 9,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 6,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 84,
+          "hook": "Bos-bos AI akhirnya dipanggil ke 'medan perang' sama pemerintah!",
+          "angle": "Kenapa para petinggi perusahaan AI besar mendadak disidang dan bikin regulasi makin ketat.",
+          "beats": [
+            "Stickman bos AI dipanggil duduk di kursi panas depan meja hijau Kongres.",
+            "Alasan utama pemanggilan: masalah keamanan data dan kecepatan perkembangan AI yang kebablasan.",
+            "Dampaknya ke kreator kecil dan pengguna umum ke depannya."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Daftar perusahaan atau bos teknologi yang dipanggil dalam agenda tersebut."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Chery kenalkan teknologi embodied AI lewat robot di Jakarta",
+          "sumber": [
+            "google_news_tech"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 8,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 82,
+          "hook": "Robot AI bentuk fisik mulai masuk Indonesia, masa depan udah dekat?",
+          "angle": "Melihat tren 'embodied AI' atau robot ber-AI yang mulai dipamerkan di Jakarta dan apa artinya buat kita.",
+          "beats": [
+            "Stickman kaget lihat robot asisten jalan-jalan di pameran Jakarta.",
+            "Penjelasan simpel apa itu embodied AI (AI yang punya raga/fisik).",
+            "Refleksi santai: bakal bantu kerjaan rumah atau malah bikin kita jadi pemalas?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Konteks pameran dan jenis robot ber-AI yang dibawa oleh Chery ke Jakarta."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "faceless content with ai",
+          "sumber": [
+            "yt_autocomplete"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 9,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 89,
+          "hook": "Mau bikin konten tanpa nampang muka tapi tetep dapet cuan pakai AI?",
+          "angle": "Tips praktis buat kreator pemula Indonesia yang mau nyemplung ke dunia konten tanpa harus tunjukin muka.",
+          "beats": [
+            "Stickman malu atau pemalu tapi pengen bikin video Reels/TikTok yang estetik.",
+            "Workflow bikin konten faceless: dari ide pakai ChatGPT sampai visual pakai AI.",
+            "Kunci suksesnya: konsistensi dan cerita yang unik, bukan muka yang ganteng/cantik."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pencarian populer terkait formula konten faceless di YouTube Indonesia."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Teknologi: Google diretas saat Natal, kode model AI tercanggihnya dicuri",
+          "sumber": [
+            "google_news_tech"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 72,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 5,
+            "bisa_stickman": 8,
+            "safety": 10
+          },
+          "skor_total": 81,
+          "hook": "Raksasa Google kecolongan! Kode rahasia AI tercanggihnya dicuri hacker.",
+          "angle": "Cerita di balik insiden peretasan server Google pas hari Natal dan betapa rentannya rahasia dapur teknologi sekarang.",
+          "beats": [
+            "Stickman pakai topi hacker duduk di depan laptop pas hari Natal.",
+            "Fakta bahwa kode model AI penting Google berhasil dibobol pihak luar.",
+            "Pelajaran penting: bahkan perusahaan paling canggih di dunia pun bisa kebobolan."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kronologi dasar berita peretasan Google pada libur Natal tersebut."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content monetization",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu LLM, dijelaskan pakai analogi dapur",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "korupsi",
+          "alasan": "Masuk dalam kategori isu sensitif/politik/hukum yang berisiko melanggar aturan safety platform."
+        },
+        {
+          "judul": "chatgpt trading bot",
+          "alasan": "Berpotensi melanggar ketentuan safety terkait janji atau rekomendasi finansial/trading."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2026-12-31-s1-ed175d",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Pace-Quitting Mengemuka, Peneliti AI Khawatir Teknologi Melaju Terlalu Cepat",
+          "hook": "AI udah jalan terlalu cepat sampai manusia mulai kewalahan?",
+          "topic": {
+            "rank": 1,
+            "judul": "Pace-Quitting Mengemuka, Peneliti AI Khawatir Teknologi Melaju Terlalu Cepat",
+            "sumber": [
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 10,
+              "safety": 10
+            },
+            "skor_total": 92,
+            "hook": "AI udah jalan terlalu cepat sampai manusia mulai kewalahan?",
+            "angle": "Bahasan soal fenomena 'pace-quitting' di mana orang mulai capek dan sengaja ninggalin tren AI yang geraknya nggak ngotak.",
+            "beats": [
+              "Stickman lagi megang HP tapi pusing karena tiap minggu ada update AI baru.",
+              "Ilustrasi peneliti dan pekerja mulai stop pakai fitur baru karena FOMO akut.",
+              "Kesimpulan: Kadang pelan-pelan itu perlu, nggak semua teknologi harus kita kejar."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Definisi dan konteks istilah pace-quitting dalam riset teknologi terbaru."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-31T06:03:51+08:00"
+        },
+        {
+          "id": "2026-12-31-s2-4841a8",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "5 Bos Teknologi Dipanggil Kongres AS, Partai Demokrat Siapkan Aturan Ketat AI",
+          "hook": "Bos-bos AI akhirnya dipanggil ke 'medan perang' sama pemerintah!",
+          "topic": {
+            "rank": 2,
+            "judul": "5 Bos Teknologi Dipanggil Kongres AS, Partai Demokrat Siapkan Aturan Ketat AI",
+            "sumber": [
+              "google_news_tech"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 9,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 6,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 84,
+            "hook": "Bos-bos AI akhirnya dipanggil ke 'medan perang' sama pemerintah!",
+            "angle": "Kenapa para petinggi perusahaan AI besar mendadak disidang dan bikin regulasi makin ketat.",
+            "beats": [
+              "Stickman bos AI dipanggil duduk di kursi panas depan meja hijau Kongres.",
+              "Alasan utama pemanggilan: masalah keamanan data dan kecepatan perkembangan AI yang kebablasan.",
+              "Dampaknya ke kreator kecil dan pengguna umum ke depannya."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Daftar perusahaan atau bos teknologi yang dipanggil dalam agenda tersebut."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-31T06:03:51+08:00"
+        },
+        {
+          "id": "2026-12-31-s3-0bb82f",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Chery kenalkan teknologi embodied AI lewat robot di Jakarta",
+          "hook": "Robot AI bentuk fisik mulai masuk Indonesia, masa depan udah dekat?",
+          "topic": {
+            "rank": 3,
+            "judul": "Chery kenalkan teknologi embodied AI lewat robot di Jakarta",
+            "sumber": [
+              "google_news_tech"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 8,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 82,
+            "hook": "Robot AI bentuk fisik mulai masuk Indonesia, masa depan udah dekat?",
+            "angle": "Melihat tren 'embodied AI' atau robot ber-AI yang mulai dipamerkan di Jakarta dan apa artinya buat kita.",
+            "beats": [
+              "Stickman kaget lihat robot asisten jalan-jalan di pameran Jakarta.",
+              "Penjelasan simpel apa itu embodied AI (AI yang punya raga/fisik).",
+              "Refleksi santai: bakal bantu kerjaan rumah atau malah bikin kita jadi pemalas?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Konteks pameran dan jenis robot ber-AI yang dibawa oleh Chery ke Jakarta."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-31T06:03:51+08:00"
+        },
+        {
+          "id": "2026-12-31-s4-3e4ad7",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "faceless content with ai",
+          "hook": "Mau bikin konten tanpa nampang muka tapi tetep dapet cuan pakai AI?",
+          "topic": {
+            "rank": 4,
+            "judul": "faceless content with ai",
+            "sumber": [
+              "yt_autocomplete"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 9,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 89,
+            "hook": "Mau bikin konten tanpa nampang muka tapi tetep dapet cuan pakai AI?",
+            "angle": "Tips praktis buat kreator pemula Indonesia yang mau nyemplung ke dunia konten tanpa harus tunjukin muka.",
+            "beats": [
+              "Stickman malu atau pemalu tapi pengen bikin video Reels/TikTok yang estetik.",
+              "Workflow bikin konten faceless: dari ide pakai ChatGPT sampai visual pakai AI.",
+              "Kunci suksesnya: konsistensi dan cerita yang unik, bukan muka yang ganteng/cantik."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pencarian populer terkait formula konten faceless di YouTube Indonesia."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-31T06:03:51+08:00"
+        },
+        {
+          "id": "2026-12-31-s5-e2e2ff",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Teknologi: Google diretas saat Natal, kode model AI tercanggihnya dicuri",
+          "hook": "Raksasa Google kecolongan! Kode rahasia AI tercanggihnya dicuri hacker.",
+          "topic": {
+            "rank": 5,
+            "judul": "Teknologi: Google diretas saat Natal, kode model AI tercanggihnya dicuri",
+            "sumber": [
+              "google_news_tech"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 72,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 5,
+              "bisa_stickman": 8,
+              "safety": 10
+            },
+            "skor_total": 81,
+            "hook": "Raksasa Google kecolongan! Kode rahasia AI tercanggihnya dicuri hacker.",
+            "angle": "Cerita di balik insiden peretasan server Google pas hari Natal dan betapa rentannya rahasia dapur teknologi sekarang.",
+            "beats": [
+              "Stickman pakai topi hacker duduk di depan laptop pas hari Natal.",
+              "Fakta bahwa kode model AI penting Google berhasil dibobol pihak luar.",
+              "Pelajaran penting: bahkan perusahaan paling canggih di dunia pun bisa kebobolan."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kronologi dasar berita peretasan Google pada libur Natal tersebut."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2026-12-31T06:03:51+08:00"
+        }
+      ],
+      "scouted_at": "2026-12-31T06:03:50+08:00",
+      "notified": false
     }
   },
   "telegram": {
