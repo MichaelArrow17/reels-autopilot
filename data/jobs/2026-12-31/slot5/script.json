@@ -1,0 +1,222 @@
+{
+  "judul": "Google Diretas Saat Natal",
+  "hook": "Raksasa Google kecolongan! Kode rahasia AI tercanggihnya dicuri hacker.",
+  "angle": "Cerita di balik insiden peretasan server Google pas hari Natal dan betapa rentannya rahasia dapur teknologi sekarang.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Raksasa Google kecolongan! Pas hari Natal kemarin, server mereka dibobol hacker. Bukan data biasa, tapi kode model AI tercanggihnya yang dicuri. Padahal, sistem keamanan mereka sudah sekelas dunia. Ini bukti kalau tidak ada yang benar-benar aman di internet. Rahasia dapur teknologi paling ketat pun bisa bocor. Simpan video ini supaya kamu makin paham soal keamanan siber.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Raksasa Google kecolongan! Pas hari Natal kemarin, server mereka dibobol hacker.",
+      "teks_layar": "Google Diretas Saat Natal!",
+      "pose": "idle",
+      "keyword": "Google",
+      "latar": "kantor gelap",
+      "image_query": "hacker laptop natal"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan",
+      "narasi": "Bukan data biasa, tapi kode model AI tercanggihnya yang dicuri.",
+      "teks_layar": "Kode AI Tercanggih Dicuri",
+      "pose": "typing",
+      "keyword": "AI",
+      "latar": "server room",
+      "image_query": "ai code leak"
+    },
+    {
+      "id": 3,
+      "nama": "konflik",
+      "narasi": "Padahal, sistem keamanan mereka sudah sekelas dunia.",
+      "teks_layar": "Keamanan Tingkat Tinggi",
+      "pose": "think",
+      "keyword": "keamanan",
+      "latar": "antarmuka digital",
+      "image_query": "secure server"
+    },
+    {
+      "id": 4,
+      "nama": "pembelajaran",
+      "narasi": "Ini bukti kalau tidak ada yang benar-benar aman di internet. Rahasia dapur teknologi paling ketat pun bisa bocor.",
+      "teks_layar": "Tidak Ada yang Aman",
+      "pose": "shrug",
+      "keyword": "aman",
+      "latar": "internet",
+      "image_query": "cyber breach"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini supaya kamu makin paham soal keamanan siber.",
+      "teks_layar": "Simpan Video Ini",
+      "pose": "point",
+      "keyword": "Simpan",
+      "latar": "minimalis",
+      "image_query": "save button"
+    }
+  ],
+  "caption": "Ternyata perusahaan sekelas Google bisa kebobolan juga pas hari Natal. Menurut kamu gimana? Simpan video ini buat belajar siber!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#Google",
+    "#CyberSecurity",
+    "#Teknologi",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Kronologi dasar berita peretasan Google pada libur Natal tersebut."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "GOOGLE DIRETAS SAAT NATAL!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Raksasa Google kecolongan! Pas hari Natal kemarin, server mereka dibobol hacker.",
+        "layout": "kinetic_title",
+        "judul_layar": "GOOGLE DIRETAS",
+        "subjudul": "Pas Hari Natal",
+        "kata_kunci": [
+          {
+            "kata": "Google",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "shield"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan",
+        "narasi": "Bukan data biasa, tapi kode model AI tercanggihnya yang dicuri.",
+        "layout": "card",
+        "judul_layar": "KODE AI DICURI",
+        "subjudul": "Model tercanggih dibobol",
+        "kata_kunci": [
+          {
+            "kata": "AI",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "konflik",
+        "narasi": "Padahal, sistem keamanan mereka sudah sekelas dunia.",
+        "layout": "comparison",
+        "judul_layar": "KEAMANAN SIBER",
+        "subjudul": "Ekspektasi vs Realita",
+        "kata_kunci": [
+          {
+            "kata": "keamanan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "lock"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "pembelajaran",
+        "narasi": "Ini bukti kalau tidak ada yang benar-benar aman di internet. Rahasia dapur teknologi paling ketat pun bisa bocor.",
+        "layout": "bullets",
+        "judul_layar": "PELAJARAN",
+        "subjudul": "Tidak ada yang 100% aman",
+        "kata_kunci": [
+          {
+            "kata": "aman",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "alert"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini supaya kamu makin paham soal keamanan siber.",
+        "layout": "cta",
+        "judul_layar": "SIMPAN VIDEO",
+        "subjudul": "Biar nggak ketinggalan info",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bookmark"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}

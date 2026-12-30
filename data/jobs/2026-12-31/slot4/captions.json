@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau bikin konten tapi pemalu dan nggak mau nampang muka?",
+      "isi": "Kamu bisa bikin konten faceless estetik cuma pakai bantuan AI dengan meracik ide di ChatGPT dan mengubahnya jadi visual menarik.",
+      "cta": "Simpan video ini biar kamu nggak lupa!",
+      "pertanyaan": "Apa kendala terbesar kamu saat mau mulai bikin konten?",
+      "hashtag": [
+        "#KontenFaceless",
+        "#BelajarAI",
+        "#TipsKreator",
+        "#AIIndonesia",
+        "#contentcreator"
+      ]
+    },
+    {
+      "baris1": "Gimana cara bikin konten video tanpa harus nampang muka?",
+      "isi": "Kunci sukses konten faceless terletak pada cerita yang unik dan konsistensi posting, bukan pada tampang yang ganteng atau cantik.",
+      "cta": "Simpan video ini biar kamu nggak lupa!",
+      "pertanyaan": "Lebih suka bikin konten pakai muka atau faceless?",
+      "hashtag": [
+        "#FacelessChannel",
+        "#IdeKonten",
+        "#ArtificialIntelligence",
+        "#PenulisAI",
+        "#aiart"
+      ]
+    },
+    {
+      "baris1": "Nggak mau nampang di kamera tapi tetap mau bikin konten?",
+      "isi": "Ubah naskah cerita dari ChatGPT jadi visual menarik pakai gambar AI atau animasi teks simpel untuk hasil yang estetik.",
+      "cta": "Simpan video ini biar kamu nggak lupa!",
+      "pertanyaan": "Udah pernah coba bikin naskah pakai ChatGPT belum?",
+      "hashtag": [
+        "#TipsAI",
+        "#KreatorPemula",
+        "#ChatGPTIndonesia",
+        "#VideoFaceless",
+        "#digitalcreator"
+      ]
+    }
+  ],
+  "cover": "Bikin Konten Faceless Pakai AI",
+  "komentar_pin": "Tulis di komentar, apa topik konten faceless pertama yang mau kamu buat?",
+  "llm_provider": "gemini"
+}

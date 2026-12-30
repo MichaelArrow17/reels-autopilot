@@ -1,0 +1,198 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "road",
+    "durasi_detik": 24.0,
+    "label_kiri": "IKUTI SEMUA",
+    "label_kanan": "PELAN TAPI PASTI",
+    "judul": "Pace-Quitting Mengemuka, Peneliti AI Khawatir Teknologi Melaju Terlalu Cepat",
+    "hook": "AI udah jalan terlalu cepat sampai manusia mulai kewalahan?",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "menyerah"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berjuang"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "walk",
+          "x": 0.3,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "walk",
+          "x": 0.15,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Update baru lagi?",
+        "gelembung_b": "Santai aja...",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "footstep"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 4.5,
+        "aksi_a": {
+          "nama": "struggle",
+          "x": 0.45,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "walk",
+          "x": 0.35,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Duh pusing banget!",
+        "gelembung_b": "Fokus satu aja.",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "beep"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 8.5,
+        "durasi": 4.5,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.5,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "walk",
+          "x": 0.55,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Capek, menyerah deh.",
+        "gelembung_b": "Lanjut jalan pelan.",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "sigh"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 13.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.5,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.75,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "FOMO akut...",
+        "gelembung_b": "Ketemu tujuannya!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "success"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 18.0,
+        "durasi": 6.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.5,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.82,
+          "y": 0.7,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "",
+        "gelembung_b": "Nggak harus ngebut kok!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "Pace-Quitting: Pelan tapi nikmat!"
+      }
+    ],
+    "klimaks": {
+      "t": 18.0,
+      "jenis": "finish_line",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "Kadang pelan-pelan itu perlu, nggak semua teknologi harus kita kejar."
+  },
+  "judul": "Pace-Quitting Mengemuka, Peneliti AI Khawatir Teknologi Melaju Terlalu Cepat",
+  "hook": "AI udah jalan terlalu cepat sampai manusia mulai kewalahan?",
+  "angle": "Bahasan soal fenomena 'pace-quitting' di mana orang mulai capek dan sengaja ninggalin tren AI yang geraknya nggak ngotak.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "AI udah jalan terlalu cepat sampai manusia mulai kewalahan?\n\nKadang pelan-pelan itu perlu, nggak semua teknologi harus kita kejar.\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Definisi dan konteks istilah pace-quitting dalam riset teknologi terbaru."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "PELAN TAPI PASTI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "Kadang pelan-pelan itu perlu, nggak semua teknologi harus kita kejar."
+}

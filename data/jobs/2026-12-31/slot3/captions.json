@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Robot AI bentuk fisik tiba-tiba nongkrong di Jakarta?",
+      "isi": "Namanya embodied AI, teknologi kecerdasan buatan yang bukan cuma ngobrol di layar tapi punya raga untuk bantu beres-beres rumah.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Kira-kira robot ini bakal benar-benar bantu kerjaan kamu atau malah bikin makin mager?",
+      "hashtag": [
+        "#RobotAI",
+        "#EmbodiedAI",
+        "#TeknologiMasaDepan",
+        "#ArtificialIntelligence",
+        "#AIIndonesia"
+      ]
+    },
+    {
+      "baris1": "Embodied AI: Asisten fisik dengan raga yang sudah tiba di Jakarta?",
+      "isi": "AI jenis ini tidak cuma bisa ngobrol di layar komputer, tapi hadir dalam bentuk fisik untuk membantu berbagai urusan rumah.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurut kamu, kehadiran asisten fisik ini bakal jadi solusi atau ancaman?",
+      "hashtag": [
+        "#EmbodiedAI",
+        "#AIJakarta",
+        "#InovasiTeknologi",
+        "#MasaDepan",
+        "#FutureTech"
+      ]
+    },
+    {
+      "baris1": "Bayangin punya asisten fisik berbentuk robot AI buat beres-beres rumah?",
+      "isi": "Teknologi yang disebut embodied AI ini kini sudah tiba di Jakarta dan siap mengubah cara kita menjalani keseharian.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Pekerjaan rumah mana yang paling ingin kamu delegasikan ke robot ini?",
+      "hashtag": [
+        "#RobotAI",
+        "#TeknologiAI",
+        "#KecerdasanBuatan",
+        "#AIUpdate",
+        "#TechTrends"
+      ]
+    }
+  ],
+  "cover": "Robot AI Berwujud Fisik di Jakarta",
+  "komentar_pin": "Kamu Tim Terima Kasih Robot atau Tim Takut Mager? Tulis jawabanmu di bawah!",
+  "llm_provider": "gemini"
+}

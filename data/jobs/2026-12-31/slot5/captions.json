@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa Google bisa kecolongan pas hari Natal kemarin?",
+      "isi": "Server raksasa Google dibobol hacker dan kode model AI tercanggihnya berhasil dicuri. Padahal sistem keamanan mereka sudah sekelas dunia.",
+      "cta": "Simpan video ini supaya kamu makin paham soal keamanan siber.",
+      "pertanyaan": "Menurutmu, masih adakah sistem digital yang benar-benar aman dari serangan hacker?",
+      "hashtag": [
+        "#KeamananSiber",
+        "#Hacker",
+        "#Google",
+        "#CyberSecurity"
+      ]
+    }
+  ],
+  "cover": "Google Diretas Saat Natal!",
+  "komentar_pin": "Gimana menurut kalian, sistem sekelas Google aja bisa dibobol, apalagi yang lain? Coba tulis pendapatmu di bawah!",
+  "llm_provider": "gemini"
+}

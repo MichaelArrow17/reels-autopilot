@@ -1,0 +1,372 @@
+[
+  {
+    "text": "Banyak video profil orang",
+    "start": 0.0,
+    "end": 1.4999251851851851,
+    "words": [
+      {
+        "word": "Banyak",
+        "start": 0.224854,
+        "duration": 0.33262726570048307
+      },
+      {
+        "word": "video",
+        "start": 0.5574812657004831,
+        "duration": 0.30490832689210945
+      },
+      {
+        "word": "profil",
+        "start": 0.8623895925925925,
+        "duration": 0.33262726570048307
+      },
+      {
+        "word": "orang",
+        "start": 1.1950168582930756,
+        "duration": 0.30490832689210956
+      }
+    ]
+  },
+  {
+    "text": "terkenal terdengar lancar, padahal",
+    "start": 1.4999251851851851,
+    "end": 3.6748633301127214,
+    "words": [
+      {
+        "word": "terkenal",
+        "start": 1.4999251851851851,
+        "duration": 0.4712219597423508
+      },
+      {
+        "word": "terdengar",
+        "start": 1.971147144927536,
+        "duration": 0.49894089855072465
+      },
+      {
+        "word": "lancar,",
+        "start": 2.4700880434782606,
+        "duration": 0.7612722657004833
+      },
+      {
+        "word": "padahal",
+        "start": 3.231360309178744,
+        "duration": 0.4435030209339774
+      }
+    ]
+  },
+  {
+    "text": "sumbernya kosong.",
+    "start": 3.6748633301127214,
+    "end": 5.532660494363929,
+    "words": [
+      {
+        "word": "sumbernya",
+        "start": 3.6748633301127214,
+        "duration": 0.49894089855072465
+      },
+      {
+        "word": "kosong.",
+        "start": 4.173804228663446,
+        "duration": 1.3588562657004832
+      }
+    ]
+  },
+  {
+    "text": "Kalau ada tanggal, gelar,",
+    "start": 5.532660494363929,
+    "end": 7.501356801932367,
+    "words": [
+      {
+        "word": "Kalau",
+        "start": 5.532660494363929,
+        "duration": 0.3049083268921091
+      },
+      {
+        "word": "ada",
+        "start": 5.837568821256038,
+        "duration": 0.24947044927536233
+      },
+      {
+        "word": "tanggal,",
+        "start": 6.087039270531401,
+        "duration": 0.7325342045088572
+      },
+      {
+        "word": "gelar,",
+        "start": 6.819573475040258,
+        "duration": 0.6817833268921092
+      }
+    ]
+  },
+  {
+    "text": "atau jumlah, tanya dulu",
+    "start": 7.501356801932367,
+    "end": 9.15747917069243,
+    "words": [
+      {
+        "word": "atau",
+        "start": 7.501356801932367,
+        "duration": 0.2771893880837357
+      },
+      {
+        "word": "jumlah,",
+        "start": 7.778546190016103,
+        "duration": 0.3326272657004825
+      },
+      {
+        "word": "tanya",
+        "start": 8.111173455716585,
+        "duration": 0.7691163268921084
+      },
+      {
+        "word": "dulu",
+        "start": 8.880289782608694,
+        "duration": 0.2771893880837357
+      }
+    ]
+  },
+  {
+    "text": "dari mana angkanya.",
+    "start": 9.15747917069243,
+    "end": 11.182829906602251,
+    "words": [
+      {
+        "word": "dari",
+        "start": 9.15747917069243,
+        "duration": 0.2771893880837357
+      },
+      {
+        "word": "mana",
+        "start": 9.434668558776165,
+        "duration": 0.2771893880837357
+      },
+      {
+        "word": "angkanya.",
+        "start": 9.711857946859901,
+        "duration": 1.47097195974235
+      }
+    ]
+  },
+  {
+    "text": "Kalau tidak ada tautan",
+    "start": 11.182829906602251,
+    "end": 12.782494275362314,
+    "words": [
+      {
+        "word": "Kalau",
+        "start": 11.182829906602251,
+        "duration": 0.3049083268921091
+      },
+      {
+        "word": "tidak",
+        "start": 11.48773823349436,
+        "duration": 0.3049083268921091
+      },
+      {
+        "word": "ada",
+        "start": 11.79264656038647,
+        "duration": 0.24947044927536233
+      },
+      {
+        "word": "tautan",
+        "start": 12.042117009661832,
+        "duration": 0.7403772657004826
+      }
+    ]
+  },
+  {
+    "text": "resmi, jangan langsung percaya.",
+    "start": 12.782494275362314,
+    "end": 15.291911032206116,
+    "words": [
+      {
+        "word": "resmi,",
+        "start": 12.782494275362314,
+        "duration": 0.3049083268921091
+      },
+      {
+        "word": "jangan",
+        "start": 13.087402602254423,
+        "duration": 0.3326272657004825
+      },
+      {
+        "word": "langsung",
+        "start": 13.420029867954906,
+        "duration": 0.3880651433172311
+      },
+      {
+        "word": "percaya.",
+        "start": 13.808095011272137,
+        "duration": 1.483816020933979
+      }
+    ]
+  },
+  {
+    "text": "Skandal, mundur jabatan, atau",
+    "start": 15.291911032206116,
+    "end": 17.47524291143317,
+    "words": [
+      {
+        "word": "Skandal,",
+        "start": 15.291911032206116,
+        "duration": 0.7564502045088553
+      },
+      {
+        "word": "mundur",
+        "start": 16.04836123671497,
+        "duration": 0.3326272657004843
+      },
+      {
+        "word": "jabatan,",
+        "start": 16.380988502415455,
+        "duration": 0.4435030209339743
+      },
+      {
+        "word": "atau",
+        "start": 16.82449152334943,
+        "duration": 0.6507513880837408
+      }
+    ]
+  },
+  {
+    "text": "kabar duka apalagi: tanpa",
+    "start": 17.47524291143317,
+    "end": 19.29701279066022,
+    "words": [
+      {
+        "word": "kabar",
+        "start": 17.47524291143317,
+        "duration": 0.3049083268921038
+      },
+      {
+        "word": "duka",
+        "start": 17.780151238325274,
+        "duration": 0.27718938808374105
+      },
+      {
+        "word": "apalagi:",
+        "start": 18.057340626409015,
+        "duration": 0.526659837359098
+      },
+      {
+        "word": "tanpa",
+        "start": 18.584000463768113,
+        "duration": 0.7130123268921054
+      }
+    ]
+  },
+  {
+    "text": "sumber, jangan disebar.",
+    "start": 19.29701279066022,
+    "end": 20.72139534299516,
+    "words": [
+      {
+        "word": "sumber,",
+        "start": 19.29701279066022,
+        "duration": 0.33262726570048073
+      },
+      {
+        "word": "jangan",
+        "start": 19.6296400563607,
+        "duration": 0.648252265700485
+      },
+      {
+        "word": "disebar.",
+        "start": 20.277892322061184,
+        "duration": 0.4435030209339743
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini, dan",
+    "start": 20.72139534299516,
+    "end": 22.84029801771336,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 20.72139534299516,
+        "duration": 1.3982102657004845
+      },
+      {
+        "word": "video",
+        "start": 22.119605608695643,
+        "duration": 0.3049083268921109
+      },
+      {
+        "word": "ini,",
+        "start": 22.424513935587754,
+        "duration": 0.2494704492753641
+      },
+      {
+        "word": "dan",
+        "start": 22.673984384863118,
+        "duration": 0.16631363285024037
+      }
+    ]
+  },
+  {
+    "text": "kalau ada yang mau",
+    "start": 22.84029801771336,
+    "end": 24.175855998389686,
+    "words": [
+      {
+        "word": "kalau",
+        "start": 22.84029801771336,
+        "duration": 0.7257413268921127
+      },
+      {
+        "word": "ada",
+        "start": 23.56603934460547,
+        "duration": 0.249470449275357
+      },
+      {
+        "word": "yang",
+        "start": 23.81550979388083,
+        "duration": 0.19403257165861731
+      },
+      {
+        "word": "mau",
+        "start": 24.009542365539446,
+        "duration": 0.16631363285024037
+      }
+    ]
+  },
+  {
+    "text": "kamu cek, tulis di",
+    "start": 24.175855998389686,
+    "end": 25.43948604025764,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 24.175855998389686,
+        "duration": 0.27718938808374105
+      },
+      {
+        "word": "cek,",
+        "start": 24.453045386473427,
+        "duration": 0.16631363285024037
+      },
+      {
+        "word": "tulis",
+        "start": 24.619359019323667,
+        "duration": 0.6815323268921105
+      },
+      {
+        "word": "di",
+        "start": 25.300891346215778,
+        "duration": 0.13859469404186342
+      }
+    ]
+  },
+  {
+    "text": "komentar.",
+    "start": 25.43948604025764,
+    "end": 26.039486040257643,
+    "words": [
+      {
+        "word": "komentar.",
+        "start": 25.43948604025764,
+        "duration": 0.47122195974235126
+      }
+    ]
+  }
+]

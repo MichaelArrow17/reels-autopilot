@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah peneliti AI mulai khawatir teknologi melaju terlalu cepat?",
+      "isi": "Fenomena pace-quitting kini tengah mengemuka di kalangan para peneliti AI yang merasa kewalahan.",
+      "cta": "Simpan video ini agar tidak ketinggalan info.",
+      "pertanyaan": "Bagaimana pendapatmu tentang kecepatan perkembangan AI saat ini?",
+      "hashtag": [
+        "#PaceQuitting",
+        "#KecerdasanBuatan",
+        "#TeknologiAI",
+        "#DuniaIT",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Apa itu fenomena pace-quitting yang kini sedang ramai dibahas?",
+      "isi": "Banyak peneliti AI merasa cemas karena laju perkembangan teknologi ini sudah terlalu cepat.",
+      "cta": "Komentar jawabanmu di bawah ya.",
+      "pertanyaan": "Apakah kamu juga merasa kewalahan dengan kemajuan teknologi?",
+      "hashtag": [
+        "#PaceQuitting",
+        "#PenelitiAI",
+        "#TrenTeknologi",
+        "#BeritaAI",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Mengapa para ahli AI mulai khawatir dengan kecepatan teknologi?",
+      "isi": "Situasi ini memunculkan istilah pace-quitting di tengah pesatnya inovasi kecerdasan buatan.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, perlukah pengembangan AI ini direm?",
+      "hashtag": [
+        "#PaceQuitting",
+        "#IsuAI",
+        "#MasaDepanTeknologi",
+        "#OpiniTekno",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Peneliti AI Khawatir Teknologi Terlalu Cepat?",
+  "komentar_pin": "Tulis pendapatmu di kolom komentar dan jangan lupa follow akun ini untuk info menarik seputar AI lainnya!",
+  "llm_provider": "gemini"
+}

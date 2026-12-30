@@ -1,0 +1,387 @@
+[
+  {
+    "text": "Raksasa Google kecolongan!",
+    "start": 0.0,
+    "end": 1.620740102189781,
+    "words": [
+      {
+        "word": "Raksasa",
+        "start": 0.260062,
+        "duration": 0.43541699270072987
+      },
+      {
+        "word": "Google",
+        "start": 0.6954789927007299,
+        "duration": 0.32656274452554745
+      },
+      {
+        "word": "kecolongan!",
+        "start": 1.0220417372262773,
+        "duration": 0.5986983649635036
+      }
+    ]
+  },
+  {
+    "text": "Pas hari Natal kemarin,",
+    "start": 1.620740102189781,
+    "end": 3.841923270072992,
+    "words": [
+      {
+        "word": "Pas",
+        "start": 1.620740102189781,
+        "duration": 1.2142813722627739
+      },
+      {
+        "word": "hari",
+        "start": 2.835021474452555,
+        "duration": 0.2721356204379557
+      },
+      {
+        "word": "Natal",
+        "start": 3.1071570948905105,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "kemarin,",
+        "start": 3.4065062773722623,
+        "duration": 0.43541699270072964
+      }
+    ]
+  },
+  {
+    "text": "server mereka dibobol hacker.",
+    "start": 3.841923270072992,
+    "end": 5.759107182481753,
+    "words": [
+      {
+        "word": "server",
+        "start": 3.841923270072992,
+        "duration": 0.7470007445255478
+      },
+      {
+        "word": "mereka",
+        "start": 4.58892401459854,
+        "duration": 0.40820343065693443
+      },
+      {
+        "word": "dibobol",
+        "start": 4.997127445255474,
+        "duration": 0.43541699270073053
+      },
+      {
+        "word": "hacker.",
+        "start": 5.432544437956205,
+        "duration": 0.3265627445255479
+      }
+    ]
+  },
+  {
+    "text": "Bukan data biasa, tapi",
+    "start": 5.759107182481753,
+    "end": 8.369263788321168,
+    "words": [
+      {
+        "word": "Bukan",
+        "start": 5.759107182481753,
+        "duration": 1.3215361824817524
+      },
+      {
+        "word": "data",
+        "start": 7.080643364963505,
+        "duration": 0.2721356204379557
+      },
+      {
+        "word": "biasa,",
+        "start": 7.352778985401461,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "tapi",
+        "start": 7.6521281678832125,
+        "duration": 0.717135620437956
+      }
+    ]
+  },
+  {
+    "text": "kode model AI tercanggihnya yang dicuri.",
+    "start": 8.369263788321168,
+    "end": 10.355853817518247,
+    "words": [
+      {
+        "word": "kode",
+        "start": 8.369263788321168,
+        "duration": 0.2721356204379557
+      },
+      {
+        "word": "model",
+        "start": 8.641399408759124,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "AI",
+        "start": 8.940748591240876,
+        "duration": 0.13606781021897696
+      },
+      {
+        "word": "tercanggihnya",
+        "start": 9.076816401459853,
+        "duration": 0.6803390510948901
+      },
+      {
+        "word": "yang",
+        "start": 9.757155452554743,
+        "duration": 0.19049493430656916
+      },
+      {
+        "word": "dicuri.",
+        "start": 9.947650386861312,
+        "duration": 0.40820343065693443
+      }
+    ]
+  },
+  {
+    "text": "Padahal, sistem keamanan mereka",
+    "start": 10.355853817518247,
+    "end": 13.428814540145982,
+    "words": [
+      {
+        "word": "Padahal,",
+        "start": 10.355853817518247,
+        "duration": 1.4662509927007292
+      },
+      {
+        "word": "sistem",
+        "start": 11.822104810218976,
+        "duration": 0.735875744525547
+      },
+      {
+        "word": "keamanan",
+        "start": 12.557980554744523,
+        "duration": 0.46263055474452486
+      },
+      {
+        "word": "mereka",
+        "start": 13.020611109489048,
+        "duration": 0.40820343065693443
+      }
+    ]
+  },
+  {
+    "text": "sudah sekelas dunia.",
+    "start": 13.428814540145982,
+    "end": 14.462929897810215,
+    "words": [
+      {
+        "word": "sudah",
+        "start": 13.428814540145982,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "sekelas",
+        "start": 13.728163722627734,
+        "duration": 0.43541699270072876
+      },
+      {
+        "word": "dunia.",
+        "start": 14.163580715328463,
+        "duration": 0.2993491824817518
+      }
+    ]
+  },
+  {
+    "text": "Ini bukti kalau tidak",
+    "start": 14.462929897810215,
+    "end": 16.644212503649634,
+    "words": [
+      {
+        "word": "Ini",
+        "start": 14.462929897810215,
+        "duration": 1.2832350583941619
+      },
+      {
+        "word": "bukti",
+        "start": 15.746164956204376,
+        "duration": 0.2993491824817536
+      },
+      {
+        "word": "kalau",
+        "start": 16.04551413868613,
+        "duration": 0.29934918248174824
+      },
+      {
+        "word": "tidak",
+        "start": 16.344863321167878,
+        "duration": 0.29934918248175535
+      }
+    ]
+  },
+  {
+    "text": "ada yang benar-benar aman",
+    "start": 16.644212503649634,
+    "end": 17.95046348175182,
+    "words": [
+      {
+        "word": "ada",
+        "start": 16.644212503649634,
+        "duration": 0.2449220583941596
+      },
+      {
+        "word": "yang",
+        "start": 16.889134562043793,
+        "duration": 0.19049493430657094
+      },
+      {
+        "word": "benar-benar",
+        "start": 17.079629496350364,
+        "duration": 0.5986983649635036
+      },
+      {
+        "word": "aman",
+        "start": 17.678327861313868,
+        "duration": 0.2721356204379539
+      }
+    ]
+  },
+  {
+    "text": "di internet.",
+    "start": 17.95046348175182,
+    "end": 19.702703846715327,
+    "words": [
+      {
+        "word": "di",
+        "start": 17.95046348175182,
+        "duration": 0.13606781021897874
+      },
+      {
+        "word": "internet.",
+        "start": 18.0865312919708,
+        "duration": 1.6161725547445265
+      }
+    ]
+  },
+  {
+    "text": "Rahasia dapur teknologi paling",
+    "start": 19.702703846715327,
+    "end": 21.335517569343065,
+    "words": [
+      {
+        "word": "Rahasia",
+        "start": 19.702703846715327,
+        "duration": 0.43541699270073053
+      },
+      {
+        "word": "dapur",
+        "start": 20.138120839416057,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "teknologi",
+        "start": 20.43747002189781,
+        "duration": 0.5714848029197057
+      },
+      {
+        "word": "paling",
+        "start": 21.008954824817515,
+        "duration": 0.3265627445255497
+      }
+    ]
+  },
+  {
+    "text": "ketat pun bisa bocor.",
+    "start": 21.335517569343065,
+    "end": 23.4247999270073,
+    "words": [
+      {
+        "word": "ketat",
+        "start": 21.335517569343065,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "pun",
+        "start": 21.634866751824816,
+        "duration": 0.16328137226277306
+      },
+      {
+        "word": "bisa",
+        "start": 21.79814812408759,
+        "duration": 0.27213562043795747
+      },
+      {
+        "word": "bocor.",
+        "start": 22.070283744525547,
+        "duration": 1.3545161824817527
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini supaya",
+    "start": 23.4247999270073,
+    "end": 24.70383734306569,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 23.4247999270073,
+        "duration": 0.3265627445255461
+      },
+      {
+        "word": "video",
+        "start": 23.751362671532846,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "ini",
+        "start": 24.050711854014597,
+        "duration": 0.2449220583941596
+      },
+      {
+        "word": "supaya",
+        "start": 24.295633912408757,
+        "duration": 0.40820343065693265
+      }
+    ]
+  },
+  {
+    "text": "kamu makin paham soal",
+    "start": 24.70383734306569,
+    "end": 25.765166262773725,
+    "words": [
+      {
+        "word": "kamu",
+        "start": 24.70383734306569,
+        "duration": 0.27213562043795747
+      },
+      {
+        "word": "makin",
+        "start": 24.975972963503647,
+        "duration": 0.2993491824817518
+      },
+      {
+        "word": "paham",
+        "start": 25.2753221459854,
+        "duration": 0.29934918248175535
+      },
+      {
+        "word": "soal",
+        "start": 25.574671328467154,
+        "duration": 0.19049493430657094
+      }
+    ]
+  },
+  {
+    "text": "keamanan siber.",
+    "start": 25.765166262773725,
+    "end": 26.527146,
+    "words": [
+      {
+        "word": "keamanan",
+        "start": 25.765166262773725,
+        "duration": 0.4626305547445213
+      },
+      {
+        "word": "siber.",
+        "start": 26.227796817518247,
+        "duration": 0.2993491824817518
+      }
+    ]
+  }
+]

@@ -1,0 +1,215 @@
+{
+  "judul": "Bikin Konten Faceless Pakai AI",
+  "hook": "Mau bikin konten video tapi kamu pemalu dan nggak mau nampang muka di kamera?",
+  "angle": "Tips praktis buat kreator pemula Indonesia yang mau nyemplung ke dunia konten tanpa harus tunjukin muka.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau bikin konten video tapi kamu pemalu dan nggak mau nampang muka di kamera? Tenang, kamu tetep bisa bikin konten faceless estetik cuma pakai bantuan AI! Pertama, racik ide dan naskah cerita kamu lewat ChatGPT. Kedua, ubah naskah tadi jadi visual menarik pakai gambar AI atau animasi teks simpel. Kunci sukses konten faceless itu bukan muka yang ganteng atau cantik, melainkan cerita yang unik dan konsistensi posting. Simpan video ini biar kamu nggak lupa!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau bikin konten video tapi kamu pemalu dan nggak mau nampang muka di kamera?",
+      "teks_layar": "Nggak Mau Nampang Muka?",
+      "pose": "idle",
+      "keyword": "konten pemalu faceless",
+      "latar": "kamar studio minimalis",
+      "image_query": "shy stickman hiding face camera content creator"
+    },
+    {
+      "id": 2,
+      "nama": "solusi",
+      "narasi": "Tenang, kamu tetep bisa bikin konten faceless estetik cuma pakai bantuan AI!",
+      "teks_layar": "Bikin Konten Faceless Pakai AI",
+      "pose": "cheer",
+      "keyword": "konten faceless AI",
+      "latar": "ruang kerja digital modern",
+      "image_query": "happy stickman using AI tools for content"
+    },
+    {
+      "id": 3,
+      "nama": "workflow",
+      "narasi": "Pertama, racik ide dan naskah cerita kamu lewat ChatGPT. Kedua, ubah naskah tadi jadi visual menarik pakai gambar AI atau animasi teks simpel.",
+      "teks_layar": "1. Naskah ChatGPT\n2. Visual & Teks AI",
+      "pose": "typing",
+      "keyword": "workflow AI content",
+      "latar": "layar komputer dengan elemen AI",
+      "image_query": "stickman typing on laptop create script visual"
+    },
+    {
+      "id": 4,
+      "nama": "kunci_sukses",
+      "narasi": "Kunci sukses konten faceless itu bukan muka yang ganteng atau cantik, melainkan cerita yang unik dan konsistensi posting.",
+      "teks_layar": "Cerita Unik + Konsistensi",
+      "pose": "think",
+      "keyword": "kunci sukses faceless",
+      "latar": "grafik pertumbuhan konten",
+      "image_query": "stickman thinking visual narrative consistency"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini biar kamu nggak lupa!",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "point",
+      "keyword": "simpan video tutorial",
+      "latar": "tombol bookmark dan follow sosial media",
+      "image_query": "stickman pointing to save button"
+    }
+  ],
+  "caption": "Pengen bikin konten tapi pemalu dan nggak mau nampang muka? 🤖 Simak workflow simpel ini buat bikin konten faceless estetik modal AI!",
+  "cta": "Simpan video ini biar kamu nggak lupa!",
+  "hashtag": [
+    "#KreatorAI",
+    "#FacelessContent",
+    "#TipsKonten",
+    "#BelajarAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Pencarian populer terkait formula konten faceless di YouTube Indonesia."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Konten Faceless Modal AI",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau bikin konten video tapi kamu pemalu dan nggak mau nampang muka di kamera?",
+        "layout": "kinetic_title",
+        "judul_layar": "Mau Bikin Konten?",
+        "subjudul": "Tapi Pemalu & Nggak Mau Nampang Muka",
+        "kata_kunci": [
+          {
+            "kata": "Nampang Muka",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "solusi",
+        "narasi": "Tenang, kamu tetep bisa bikin konten faceless estetik cuma pakai bantuan AI!",
+        "layout": "icons",
+        "judul_layar": "Solusi Faceless",
+        "subjudul": "Bikin Konten Estetik Pakai AI",
+        "kata_kunci": [
+          {
+            "kata": "Faceless",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "workflow",
+        "narasi": "Pertama, racik ide dan naskah cerita kamu lewat ChatGPT. Kedua, ubah naskah tadi jadi visual menarik pakai gambar AI atau animasi teks simpel.",
+        "layout": "steps",
+        "judul_layar": "Workflow AI",
+        "subjudul": "2 Langkah Mudah",
+        "kata_kunci": [
+          {
+            "kata": "ChatGPT",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "1. Naskah via ChatGPT",
+          "2. Visual & Teks via AI"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "kunci_sukses",
+        "narasi": "Kunci sukses konten faceless itu bukan muka yang ganteng atau cantik, melainkan cerita yang unik dan konsistensi posting.",
+        "layout": "comparison",
+        "judul_layar": "Kunci Sukses",
+        "subjudul": "Bukan Muka, Tapi Cerita",
+        "kata_kunci": [
+          {
+            "kata": "Konsistensi",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini biar kamu nggak lupa!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Coba Sekarang Juga",
+        "kata_kunci": [
+          {
+            "kata": "Simpan",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

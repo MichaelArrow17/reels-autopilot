@@ -1,0 +1,201 @@
+{
+  "judul": "Robot AI Masuk Jakarta",
+  "hook": "Robot AI bentuk fisik mulai masuk Indonesia, masa depan udah dekat?",
+  "angle": "Melihat tren 'embodied AI' atau robot ber-AI yang mulai dipamerkan di Jakarta dan apa artinya buat kita.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Robot AI bentuk fisik tiba-tiba nongkrong di Jakarta. Namanya embodied AI, AI yang bukan cuma ngobrol di layar tapi punya raga. Bayangin punya asisten fisik buat beres-beres rumah. Tapi pertanyaannya, bakal bantu kerjaan kamu atau malah bikin kamu makin mager? Coba pikirin deh. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Robot AI bentuk fisik tiba-tiba nongkrong di Jakarta.",
+      "teks_layar": "Robot AI di Jakarta?",
+      "pose": "shrug",
+      "keyword": "Jakarta",
+      "latar": "Pameran",
+      "image_query": "robot exhibition jakarta"
+    },
+    {
+      "id": 2,
+      "nama": "penjelasan",
+      "narasi": "Namanya embodied AI, AI yang bukan cuma ngobrol di layar tapi punya raga.",
+      "teks_layar": "Embodied AI: AI Punya Badan",
+      "pose": "point",
+      "keyword": "embodied AI",
+      "latar": "Polos",
+      "image_query": "robot humanoid"
+    },
+    {
+      "id": 3,
+      "nama": "aplikasi",
+      "narasi": "Bayangin punya asisten fisik buat beres-beres rumah.",
+      "teks_layar": "Asisten Rumah Tangga",
+      "pose": "typing",
+      "keyword": "asisten fisik",
+      "latar": "Rumah",
+      "image_query": "robot cleaning house"
+    },
+    {
+      "id": 4,
+      "nama": "refleksi",
+      "narasi": "Tapi pertanyaannya, bakal bantu kerjaan kamu atau malah bikin kamu makin mager?",
+      "teks_layar": "Bantu atau Mager?",
+      "pose": "think",
+      "keyword": "mager",
+      "latar": "Polos",
+      "image_query": "thinking stickman"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Coba pikirin deh. Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "cheer",
+      "keyword": "Follow",
+      "latar": "Polos",
+      "image_query": "follow button"
+    }
+  ],
+  "caption": "Kira-kira kalau robot AI sudah bebas jalan di rumah kamu, tugas apa yang bakal kamu serahin duluan? Tulis di komentar ya!",
+  "cta": "Follow buat part dua.",
+  "hashtag": [
+    "#KreatorAI",
+    "#EmbodiedAI",
+    "#RobotAI",
+    "#Teknologi",
+    "#MasaDepan"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Konteks pameran dan jenis robot ber-AI yang dibawa oleh Chery ke Jakarta."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Robot AI Masuk Indonesia?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Robot AI bentuk fisik tiba-tiba nongkrong di Jakarta.",
+        "layout": "kinetic_title",
+        "judul_layar": "Robot AI di Jakarta?",
+        "subjudul": "Robot AI bentuk fisik tiba-tiba nongkrong di Jakarta.",
+        "kata_kunci": [
+          {
+            "kata": "Jakarta",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "penjelasan",
+        "narasi": "Namanya embodied AI, AI yang bukan cuma ngobrol di layar tapi punya raga.",
+        "layout": "bullets",
+        "judul_layar": "Embodied AI: AI Punya Badan",
+        "subjudul": "Namanya embodied AI, AI yang bukan cuma ngobrol di layar tapi punya raga.",
+        "kata_kunci": [
+          {
+            "kata": "embodied AI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "aplikasi",
+        "narasi": "Bayangin punya asisten fisik buat beres-beres rumah.",
+        "layout": "bullets",
+        "judul_layar": "Asisten Rumah Tangga",
+        "subjudul": "Bayangin punya asisten fisik buat beres-beres rumah.",
+        "kata_kunci": [
+          {
+            "kata": "asisten fisik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "refleksi",
+        "narasi": "Tapi pertanyaannya, bakal bantu kerjaan kamu atau malah bikin kamu makin mager?",
+        "layout": "bullets",
+        "judul_layar": "Bantu atau Mager?",
+        "subjudul": "Tapi pertanyaannya, bakal bantu kerjaan kamu atau malah bikin kamu makin mager?",
+        "kata_kunci": [
+          {
+            "kata": "mager",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Coba pikirin deh. Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Follow Buat Part 2",
+        "subjudul": "Coba pikirin deh. Follow buat part dua.",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}
