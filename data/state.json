@@ -35675,6 +35675,571 @@
       ],
       "scouted_at": "2026-12-31T06:03:50+08:00",
       "notified": false
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "shortlist": [
+        {
+          "rank": 1,
+          "judul": "Gemini Live Bakal Bisa Kendalikan Aplikasi Android lewat Suara",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "viral",
+          "kedaluwarsa_jam": 48,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 9,
+            "evergreen_vs_viral": 5,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 86,
+          "hook": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri?",
+          "angle": "Fitur baru Gemini Live bikin kita berasa punya asisten pribadi sungguhan tanpa harus sentuh layar.",
+          "beats": [
+            "Karakter stickman mau buka aplikasi tapi males scroll.",
+            "Tiba-tiba ngobrol santai ke Gemini Live buat buka dan jalanin aplikasi.",
+            "Payoff: HP gerak sendiri, masa depan film sci-fi resmi jadi nyata di tangan."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Kemampuan Gemini Live mengendalikan aplikasi Android lewat perintah suara."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 2,
+          "judul": "Bos AI Meta Prediksi Kecerdasan Buatan Bisa Lebih Jago dari Manusia Bangun Bisnis",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 88,
+          "hook": "Yakin mau nge-gaji karyawan kalau AI bisa bangun bisnis sendiri?",
+          "angle": "Bos AI Meta bilang sebentar lagi AI bakal lebih pintar dari manusia dalam urusan bikin dan ngurus bisnis.",
+          "beats": [
+            "Stickman pusing mikirin modal dan strategi bisnis yang rumit.",
+            "Petinggi Meta kasih bocoran kalau AI bakal ambil alih logika bisnis.",
+            "Payoff: Apakah kita bakal jadi bos atau malah jadi bawahan si AI?"
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Pernyataan resmi petinggi AI Meta terkait kemampuan AI membangun bisnis."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 3,
+          "judul": "Apakah AI akan mengambil pekerjaan saya di 2027?",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 10,
+            "niche_fit": 10,
+            "trend_velocity": 8,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 91,
+          "hook": "Siap-siap, pekerjaanmu di 2027 masuk daftar aman atau diganti AI?",
+          "angle": "Menghadapi ketakutan pekerja kantoran dan kreator di tahun 2027 saat AI makin brutal efisiensinya.",
+          "beats": [
+            "Stickman kerja lembur sambil mandangin layar laptop penuh cemas.",
+            "Data 2027 menunjukkan jenis pekerjaan apa saja yang paling diincar otomatisasi.",
+            "Payoff: Bukannya diganti AI, tapi kamu bakal diganti sama orang yang jago pakai AI."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Analisis data tren ketenagakerjaan dan dampak AI di tahun 2027."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 4,
+          "judul": "Google Perbarui SynthID Detector, Begini Cara Mengenali Foto dan Video Buatan AI",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 9,
+            "niche_fit": 9,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 85,
+          "hook": "Udah gak bisa dibohongi! Begini cara Google ciduk foto & video palsu buatan AI.",
+          "angle": "Makin maraknya deepfake bikin Google ngeluarin senjata rahasia bernama SynthID buat deteksi konten AI.",
+          "beats": [
+            "Stickman ketipu sama video hoaks di sosmed yang keliatan asli banget.",
+            "Google update SynthID untuk kasih tanda air tak kasat mata di konten AI.",
+            "Payoff: Era 'melihat belum tentu percaya' resmi dimulai tahun ini."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Fitur terbaru pembaruan SynthID Detector dari Google."
+          ],
+          "angle_baru": true
+        },
+        {
+          "rank": 5,
+          "judul": "Ramalan Teknologi AI 2027: Biaya Penggunaan Makin Murah, Biaya Pengembangannya Naik",
+          "sumber": [
+            "google_news_ai"
+          ],
+          "tipe": "evergreen",
+          "kedaluwarsa_jam": null,
+          "skor": {
+            "curiosity_gap": 8,
+            "niche_fit": 10,
+            "trend_velocity": 7,
+            "evergreen_vs_viral": 8,
+            "bisa_stickman": 9,
+            "safety": 10
+          },
+          "skor_total": 83,
+          "hook": "Kenapa bikin AI makin mahal, tapi kita pakainya malah makin murah?",
+          "angle": "Kontradiksi industri AI di 2027: Raksasa teknologi tekor buat riset, tapi end-user bisa pakai gratis/murah.",
+          "beats": [
+            "Stickman bingung kenapa langganan AI makin terjangkau padahal servernya canggih.",
+            "Bedah modal triliunan dolarnya perusahaan pembuat model AI.",
+            "Payoff: Keuntungan besar ada di tangan kita sebagai pengguna akhir."
+          ],
+          "fakta_yang_wajib_dicek": [
+            "Laporan tren biaya pengembangan dan penggunaan model AI 2027."
+          ],
+          "angle_baru": true
+        }
+      ],
+      "ditolak": [
+        {
+          "judul": "cara pakai ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt ai agent",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt astra explained",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt without subscription",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt codex",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt plus free",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt aaron matheney",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "chatgpt k12",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis unlimited",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis terbaru",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis untuk membuat video animasi",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis generate video",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis tanpa limit",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "ai gratis edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai full course",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "claude ai coding",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai gratis",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai di capcut",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai durasi panjang",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "bikin video ai dari foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "gemini google",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "prompt chatgpt edit foto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content monetization",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "faceless content ideas for tiktok",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Thareq Kemal, Putra BJ Habibie Meninggal Dunia, Dikenal Lewat Teknologi Hijau - kontan.co.id",
+          "alasan": "tragedi / berita duka — gerbang safety",
+          "tahap": "gerbang_safety"
+        },
+        {
+          "judul": "Peretas Korea Utara Gunakan AI Buatan AS untuk Curi Aset Kripto",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa AI kadang ngarang fakta",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa hook dua detik menentukan Reels",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu TTS dan kenapa suaranya makin natural",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Cara cek fakta hasil AI sebelum diposting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Apa itu LLM, dijelaskan pakai analogi dapur",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa prompt pendek kadang lebih jitu",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa kreator perlu mirroring ke beberapa platform",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa caption Reels tetap penting meski ada suara",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "Kenapa label konten AI itu penting",
+          "alasan": "sudah pernah dibuat (dedupe)",
+          "tahap": "dedupe"
+        },
+        {
+          "judul": "timberwolves vs nuggets",
+          "alasan": "Berita olahraga harian/pertandingan basket, tidak sesuai dengan niche AI/teknologi/kreator."
+        },
+        {
+          "judul": "al ittihad",
+          "alasan": "Berita sepak bola, di luar fokus niche AI dan kreator konten."
+        },
+        {
+          "judul": "jj gabriel",
+          "alasan": "Topik tren olahraga/sepak bola, tidak relevan dengan target audiens."
+        },
+        {
+          "judul": "imlek 2027",
+          "alasan": "Topik kalender umum yang terlalu luas dan tidak spesifik ke ranah AI/produktivitas."
+        },
+        {
+          "judul": "alexis mac allister",
+          "alasan": "Gosip/berita atlet sepak bola, di luar batasan niche akun."
+        },
+        {
+          "judul": "hornets vs spurs",
+          "alasan": "Hasil pertandingan olahraga, tidak ada kaitan dengan kreator atau AI."
+        }
+      ],
+      "videos": [
+        {
+          "id": "2027-01-01-s1-38f43f",
+          "slot": 1,
+          "slot_label": "07:30",
+          "judul": "Gemini Live Bakal Bisa Kendalikan Aplikasi Android lewat Suara",
+          "hook": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri?",
+          "topic": {
+            "rank": 1,
+            "judul": "Gemini Live Bakal Bisa Kendalikan Aplikasi Android lewat Suara",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "viral",
+            "kedaluwarsa_jam": 48,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 9,
+              "evergreen_vs_viral": 5,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 86,
+            "hook": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri?",
+            "angle": "Fitur baru Gemini Live bikin kita berasa punya asisten pribadi sungguhan tanpa harus sentuh layar.",
+            "beats": [
+              "Karakter stickman mau buka aplikasi tapi males scroll.",
+              "Tiba-tiba ngobrol santai ke Gemini Live buat buka dan jalanin aplikasi.",
+              "Payoff: HP gerak sendiri, masa depan film sci-fi resmi jadi nyata di tangan."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Kemampuan Gemini Live mengendalikan aplikasi Android lewat perintah suara."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2027-01-01T06:01:47+08:00"
+        },
+        {
+          "id": "2027-01-01-s2-d3f086",
+          "slot": 2,
+          "slot_label": "12:00",
+          "judul": "Bos AI Meta Prediksi Kecerdasan Buatan Bisa Lebih Jago dari Manusia Bangun Bisnis",
+          "hook": "Yakin mau nge-gaji karyawan kalau AI bisa bangun bisnis sendiri?",
+          "topic": {
+            "rank": 2,
+            "judul": "Bos AI Meta Prediksi Kecerdasan Buatan Bisa Lebih Jago dari Manusia Bangun Bisnis",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 88,
+            "hook": "Yakin mau nge-gaji karyawan kalau AI bisa bangun bisnis sendiri?",
+            "angle": "Bos AI Meta bilang sebentar lagi AI bakal lebih pintar dari manusia dalam urusan bikin dan ngurus bisnis.",
+            "beats": [
+              "Stickman pusing mikirin modal dan strategi bisnis yang rumit.",
+              "Petinggi Meta kasih bocoran kalau AI bakal ambil alih logika bisnis.",
+              "Payoff: Apakah kita bakal jadi bos atau malah jadi bawahan si AI?"
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Pernyataan resmi petinggi AI Meta terkait kemampuan AI membangun bisnis."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2027-01-01T06:01:47+08:00"
+        },
+        {
+          "id": "2027-01-01-s3-c8228f",
+          "slot": 3,
+          "slot_label": "17:00",
+          "judul": "Apakah AI akan mengambil pekerjaan saya di 2027?",
+          "hook": "Siap-siap, pekerjaanmu di 2027 masuk daftar aman atau diganti AI?",
+          "topic": {
+            "rank": 3,
+            "judul": "Apakah AI akan mengambil pekerjaan saya di 2027?",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 10,
+              "niche_fit": 10,
+              "trend_velocity": 8,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 91,
+            "hook": "Siap-siap, pekerjaanmu di 2027 masuk daftar aman atau diganti AI?",
+            "angle": "Menghadapi ketakutan pekerja kantoran dan kreator di tahun 2027 saat AI makin brutal efisiensinya.",
+            "beats": [
+              "Stickman kerja lembur sambil mandangin layar laptop penuh cemas.",
+              "Data 2027 menunjukkan jenis pekerjaan apa saja yang paling diincar otomatisasi.",
+              "Payoff: Bukannya diganti AI, tapi kamu bakal diganti sama orang yang jago pakai AI."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Analisis data tren ketenagakerjaan dan dampak AI di tahun 2027."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2027-01-01T06:01:47+08:00"
+        },
+        {
+          "id": "2027-01-01-s4-92a93b",
+          "slot": 4,
+          "slot_label": "19:00",
+          "judul": "Google Perbarui SynthID Detector, Begini Cara Mengenali Foto dan Video Buatan AI",
+          "hook": "Udah gak bisa dibohongi! Begini cara Google ciduk foto & video palsu buatan AI.",
+          "topic": {
+            "rank": 4,
+            "judul": "Google Perbarui SynthID Detector, Begini Cara Mengenali Foto dan Video Buatan AI",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 9,
+              "niche_fit": 9,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 85,
+            "hook": "Udah gak bisa dibohongi! Begini cara Google ciduk foto & video palsu buatan AI.",
+            "angle": "Makin maraknya deepfake bikin Google ngeluarin senjata rahasia bernama SynthID buat deteksi konten AI.",
+            "beats": [
+              "Stickman ketipu sama video hoaks di sosmed yang keliatan asli banget.",
+              "Google update SynthID untuk kasih tanda air tak kasat mata di konten AI.",
+              "Payoff: Era 'melihat belum tentu percaya' resmi dimulai tahun ini."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Fitur terbaru pembaruan SynthID Detector dari Google."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2027-01-01T06:01:47+08:00"
+        },
+        {
+          "id": "2027-01-01-s5-38f7ef",
+          "slot": 5,
+          "slot_label": "21:00",
+          "judul": "Ramalan Teknologi AI 2027: Biaya Penggunaan Makin Murah, Biaya Pengembangannya Naik",
+          "hook": "Kenapa bikin AI makin mahal, tapi kita pakainya malah makin murah?",
+          "topic": {
+            "rank": 5,
+            "judul": "Ramalan Teknologi AI 2027: Biaya Penggunaan Makin Murah, Biaya Pengembangannya Naik",
+            "sumber": [
+              "google_news_ai"
+            ],
+            "tipe": "evergreen",
+            "kedaluwarsa_jam": null,
+            "skor": {
+              "curiosity_gap": 8,
+              "niche_fit": 10,
+              "trend_velocity": 7,
+              "evergreen_vs_viral": 8,
+              "bisa_stickman": 9,
+              "safety": 10
+            },
+            "skor_total": 83,
+            "hook": "Kenapa bikin AI makin mahal, tapi kita pakainya malah makin murah?",
+            "angle": "Kontradiksi industri AI di 2027: Raksasa teknologi tekor buat riset, tapi end-user bisa pakai gratis/murah.",
+            "beats": [
+              "Stickman bingung kenapa langganan AI makin terjangkau padahal servernya canggih.",
+              "Bedah modal triliunan dolarnya perusahaan pembuat model AI.",
+              "Payoff: Keuntungan besar ada di tangan kita sebagai pengguna akhir."
+            ],
+            "fakta_yang_wajib_dicek": [
+              "Laporan tren biaya pengembangan dan penggunaan model AI 2027."
+            ],
+            "angle_baru": true
+          },
+          "status": "pending",
+          "created_at": "2027-01-01T06:01:47+08:00"
+        }
+      ],
+      "scouted_at": "2027-01-01T06:01:46+08:00",
+      "notified": false
     }
   },
   "telegram": {
