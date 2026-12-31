@@ -1,0 +1,201 @@
+{
+  "judul": "Cara Kenali Foto dan Video AI dengan SynthID Google",
+  "hook": "Udah gak bisa dibohongi! Begini cara Google ciduk foto & video palsu buatan AI.",
+  "angle": "Makin maraknya deepfake bikin Google ngeluarin senjata rahasia bernama SynthID buat deteksi konten AI.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Pernah ketipu video hoaks di sosmed yang keliatan asli banget? Tenang, Google resmi update alat baru bernama SynthID Detector. Fungsinya buat ngenalin foto dan video buatan kecerdasan buatan lewat tanda air tak kasat mata. Jadi, sistemnya nanam kode khusus yang gak bisa dilihat mata telanjang tapi gampang dilacak. Era melihat belum tentu percaya resmi dimulai tahun ini. Simpan video ini biar gak gampang tertipu!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Pernah ketipu video hoaks di sosmed yang keliatan asli banget?",
+      "teks_layar": "Kapan Terakhir Ketipu Hoaks?",
+      "pose": "shrug",
+      "keyword": "hoaks",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at fake video social media"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Tenang, Google resmi update alat baru bernama SynthID Detector.",
+      "teks_layar": "Update SynthID Google",
+      "pose": "point",
+      "keyword": "SynthID",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at Google logo tech"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Fungsinya buat ngenalin foto dan video buatan kecerdasan buatan lewat tanda air tak kasat mata.",
+      "teks_layar": "Tanda Air Tak Kasat Mata",
+      "pose": "typing",
+      "keyword": "tanda air",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing watermarking digital content"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan",
+      "narasi": "Jadi, sistemnya nanam kode khusus yang gak bisa dilihat mata telanjang tapi gampang dilacak.",
+      "teks_layar": "Kode Khusus Terlacak",
+      "pose": "think",
+      "keyword": "dilacak",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking scanning code"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Era melihat belum tentu percaya resmi dimulai tahun ini. Simpan video ini biar gak gampang tertipu!",
+      "teks_layar": "Simpan Video Ini!",
+      "pose": "cheer",
+      "keyword": "Simpan video",
+      "latar": "studio minimalis",
+      "image_query": "stickman cheering save video social media"
+    }
+  ],
+  "caption": "Makin canggihnya AI bikin kita harus lebih teliti. Untungnya Google rilis pembaruan SynthID Detector buat ngenalin konten palsu. Gimana menurut kamu?",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#SynthID",
+    "#Deepfake",
+    "#EdukasiAI",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur terbaru pembaruan SynthID Detector dari Google."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Ciduk Foto & Video AI!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Pernah ketipu video hoaks di sosmed yang keliatan asli banget?",
+        "layout": "kinetic_title",
+        "judul_layar": "Kapan Terakhir Ketipu Hoaks?",
+        "subjudul": "Pernah ketipu video hoaks di sosmed yang keliatan asli banget?",
+        "kata_kunci": [
+          {
+            "kata": "hoaks",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Tenang, Google resmi update alat baru bernama SynthID Detector.",
+        "layout": "bullets",
+        "judul_layar": "Update SynthID Google",
+        "subjudul": "Tenang, Google resmi update alat baru bernama SynthID Detector.",
+        "kata_kunci": [
+          {
+            "kata": "SynthID",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Fungsinya buat ngenalin foto dan video buatan kecerdasan buatan lewat tanda air tak kasat mata.",
+        "layout": "bullets",
+        "judul_layar": "Tanda Air Tak Kasat Mata",
+        "subjudul": "Fungsinya buat ngenalin foto dan video buatan kecerdasan buatan lewat tanda air tak kasat ",
+        "kata_kunci": [
+          {
+            "kata": "tanda air",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan",
+        "narasi": "Jadi, sistemnya nanam kode khusus yang gak bisa dilihat mata telanjang tapi gampang dilacak.",
+        "layout": "bullets",
+        "judul_layar": "Kode Khusus Terlacak",
+        "subjudul": "Jadi, sistemnya nanam kode khusus yang gak bisa dilihat mata telanjang tapi gampang dilaca",
+        "kata_kunci": [
+          {
+            "kata": "dilacak",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Era melihat belum tentu percaya resmi dimulai tahun ini. Simpan video ini biar gak gampang tertipu!",
+        "layout": "cta",
+        "judul_layar": "Simpan Video Ini!",
+        "subjudul": "Era melihat belum tentu percaya resmi dimulai tahun ini. Simpan video ini biar gak gampang",
+        "kata_kunci": [
+          {
+            "kata": "Simpan video",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

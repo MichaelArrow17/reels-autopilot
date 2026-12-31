@@ -1,0 +1,226 @@
+{
+  "judul": "Ramalan Teknologi AI 2027: Biaya Penggunaan Makin Murah, Biaya Pengembangannya Naik",
+  "hook": "Kenapa bikin AI makin mahal, tapi kita pakainya malah makin murah?",
+  "angle": "Kontradiksi industri AI di 2027: Raksasa teknologi tekor buat riset, tapi end-user bisa pakai gratis/murah.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Kenapa bikin AI makin mahal, tapi kita pakainya malah makin murah? Padahal di balik layar, biaya risetnya tembus triliunan rupiah buat server canggih. Perusahaan pembuat model AI saling bakar modal demi teknologi terkuat. Tapi tenang, buat kamu sebagai pengguna akhir, persaingan ini bikin harga langganan makin ramah di kantong. Keuntungan besar justru ada di tangan kita. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Kenapa bikin AI makin mahal, tapi kita pakainya malah makin murah?",
+      "teks_layar": "BIKIN AI MAHAL, PAKAI MURAH?",
+      "pose": "shrug",
+      "keyword": "mahal",
+      "latar": "studio minimalis",
+      "image_query": "confused stickman looking at expensive server vs cheap price"
+    },
+    {
+      "id": 2,
+      "nama": "konteks",
+      "narasi": "Padahal di balik layar, biaya risetnya tembus triliunan rupiah buat server canggih.",
+      "teks_layar": "BIAYA RISET TRILIUNAN",
+      "pose": "think",
+      "keyword": "triliunan",
+      "latar": "studio minimalis",
+      "image_query": "stickman thinking about massive data center servers"
+    },
+    {
+      "id": 3,
+      "nama": "konflik",
+      "narasi": "Perusahaan pembuat model AI saling bakar modal demi teknologi terkuat.",
+      "teks_layar": "BAKAR MODAL",
+      "pose": "point",
+      "keyword": "bakar modal",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at fierce market competition"
+    },
+    {
+      "id": 4,
+      "nama": "solusi",
+      "narasi": "Tapi tenang, buat kamu sebagai pengguna akhir, persaingan ini bikin harga langganan makin ramah di kantong.",
+      "teks_layar": "HARGA LANGGANAN RAMAH",
+      "pose": "cheer",
+      "keyword": "ramah",
+      "latar": "studio minimalis",
+      "image_query": "happy stickman celebrating cheap subscription"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Keuntungan besar justru ada di tangan kita. Follow buat part 2.",
+      "teks_layar": "UNTUNGNYA DI KITA!",
+      "pose": "typing",
+      "keyword": "keuntungan",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop with user benefit icon"
+    }
+  ],
+  "caption": "Pernah mikir nggak, kenapa bikin AI makin boncos buat perusahaan, tapi kita malah makin gampang dan murah pakainya? Simak penjelasannya!",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#TeknologiAI",
+    "#MasaDepan",
+    "#KecerdasanBuatan",
+    "#PoChai"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Laporan tren biaya pengembangan dan penggunaan model AI 2027."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "AI Makin Murah Tapi Bikinnya Mahal?",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Kenapa bikin AI makin mahal, tapi kita pakainya malah makin murah?",
+        "layout": "kinetic_title",
+        "judul_layar": "Bikin AI Mahal, Pakai Murah?",
+        "subjudul": "Kontradiksi industri AI",
+        "kata_kunci": [
+          {
+            "kata": "mahal",
+            "warna": "merah"
+          },
+          {
+            "kata": "murah",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "konteks",
+        "narasi": "Padahal di balik layar, biaya risetnya tembus triliunan rupiah buat server canggih.",
+        "layout": "hero_number",
+        "judul_layar": "Biaya Riset Server",
+        "subjudul": "Modal raksasa teknologi",
+        "kata_kunci": [
+          {
+            "kata": "triliunan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "server"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "konflik",
+        "narasi": "Perusahaan pembuat model AI saling bakar modal demi teknologi terkuat.",
+        "layout": "comparison",
+        "judul_layar": "Persaingan Industri",
+        "subjudul": "Bakar modal vs pengguna",
+        "kata_kunci": [
+          {
+            "kata": "bakar modal",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "fire"
+        ],
+        "perbandingan": {
+          "kiri": {
+            "judul": "LAMA",
+            "nilai": "",
+            "poin": [],
+            "warna": "abu",
+            "ikon": ""
+          },
+          "kanan": {
+            "judul": "BARU",
+            "nilai": "",
+            "poin": [],
+            "warna": "hijau",
+            "ikon": ""
+          }
+        },
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "solusi",
+        "narasi": "Tapi tenang, buat kamu sebagai pengguna akhir, persaingan ini bikin harga langganan makin ramah di kantong.",
+        "layout": "card",
+        "judul_layar": "Keuntungan Pengguna",
+        "subjudul": "Langganan makin terjangkau",
+        "kata_kunci": [
+          {
+            "kata": "ramah",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Keuntungan besar justru ada di tangan kita. Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Untungnya di Kita!",
+        "subjudul": "Follow buat part 2",
+        "kata_kunci": [
+          {
+            "kata": "keuntungan",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "bell"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      }
+    ]
+  }
+}

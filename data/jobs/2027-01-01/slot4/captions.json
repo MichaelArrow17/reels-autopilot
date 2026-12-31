@@ -1,0 +1,20 @@
+{
+  "varian": [
+    {
+      "baris1": "Pernah ketipu video hoaks di sosmed yang keliatan asli banget?",
+      "isi": "Google resmi update alat baru bernama SynthID Detector yang berfungsi ngenalin foto dan video buatan AI lewat tanda air tak kasat mata. Sistemnya nanam kode khusus yang gak bisa dilihat mata telanjang tapi gampang dilacak.",
+      "cta": "Simpan video ini biar gak gampang tertipu!",
+      "pertanyaan": "Pernah gak terkecoh sama konten AI yang keliatan nyata banget?",
+      "hashtag": [
+        "#SynthID",
+        "#Deepfake",
+        "#KecerdasanBuatan",
+        "#AIIndonesia",
+        "#FactCheck"
+      ]
+    }
+  ],
+  "cover": "Alat Deteksi Foto dan Video AI",
+  "komentar_pin": "Gimana, makin ngeri atau makin tenang dengan adanya alat deteksi AI kayak gini? Coba tulis pendapatmu di bawah!",
+  "llm_provider": "gemini"
+}

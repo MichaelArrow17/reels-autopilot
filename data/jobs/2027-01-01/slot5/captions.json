@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa bikin AI makin mahal, tapi kita pakainya makin murah?",
+      "isi": "Di balik layar, biaya risetnya tembus triliunan rupiah buat server canggih. Perusahaan pembuat model AI saling bakar modal demi teknologi terkuat.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Menurutmu, sampai kapan perusahaan AI sanggup bakar modal?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiAI",
+        "#MasaDepanAI",
+        "#AITrends"
+      ]
+    },
+    {
+      "baris1": "Kenapa bikin AI makin mahal, tapi kita pakainya makin murah?",
+      "isi": "Biaya riset AI tembus triliunan rupiah demi membangun server canggih. Persaingan ketat antar perusahaan membuat harga langganan jadi ramah di kantong.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Apakah kamu lebih suka pakai AI gratis atau langganan?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiAI",
+        "#BeritaTekno",
+        "#AI"
+      ]
+    },
+    {
+      "baris1": "Kenapa bikin AI makin mahal, tapi kita pakainya makin murah?",
+      "isi": "Perusahaan pembuat model AI saling bakar modal demi teknologi terkuat. Keuntungan besar justru ada di tangan kita sebagai pengguna akhir.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Apa aplikasi AI yang paling sering kamu pakai?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#TeknologiAI",
+        "#Inovasi",
+        "#ArtificialIntelligence"
+      ]
+    }
+  ],
+  "cover": "Kenapa Bikin AI Makin Mahal?",
+  "komentar_pin": "Tulis jawabanmu di komentar dan jangan lupa follow Po Chai untuk info AI menarik lainnya!",
+  "llm_provider": "gemini"
+}

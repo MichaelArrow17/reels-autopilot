@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Benarkah AI bisa lebih jago dari manusia bangun bisnis?",
+      "isi": "Banyak video profil orang terkenal terdengar lancar padahal sumbernya kosong. Pastikan selalu cek tanggal, gelar, atau jumlah dari mana angkanya.",
+      "cta": "Simpan video ini.",
+      "pertanyaan": "Mana hoaks paling tidak masuk akal yang pernah kamu temui di media sosial?",
+      "hashtag": [
+        "#KecerdasanBuatan",
+        "#LiterasiDigital",
+        "#CekFakta",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Apakah AI bakal menggantikan manusia dalam berbisnis?",
+      "isi": "Tanpa tautan resmi, jangan langsung percaya pada informasi yang beredar. Skandal, mundur jabatan, atau kabar duka tanpa sumber jelas jangan disebar.",
+      "cta": "Komentar jawabanmu di bawah.",
+      "pertanyaan": "Bagaimana caramu biasanya memverifikasi berita yang lewat di beranda?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#AntiHoaks",
+        "#OpiniPublik",
+        "#TechNews"
+      ]
+    },
+    {
+      "baris1": "Seberapa pintar AI dalam merintis sebuah bisnis?",
+      "isi": "Sumber yang kosong membuat video profil terlihat lancar tapi meragukan. Selalu tanyakan keaslian tanggal, gelar, atau jumlah dari setiap informasi.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Pernahkah kamu hampir percaya berita palsu yang ternyata dibuat oleh AI?",
+      "hashtag": [
+        "#MetaAI",
+        "#EdukasiDigital",
+        "#FaktaUnik",
+        "#FutureTech"
+      ]
+    }
+  ],
+  "cover": "Bisnis AI Kalahkan Manusia?",
+  "komentar_pin": "Tulis pertanyaan atau klaim yang ingin kamu cek faktanya di sini!",
+  "llm_provider": "gemini"
+}

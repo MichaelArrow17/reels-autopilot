@@ -1,0 +1,414 @@
+[
+  {
+    "text": "Kenapa bikin AI makin",
+    "start": 0.0,
+    "end": 1.3609744913793103,
+    "words": [
+      {
+        "word": "Kenapa",
+        "start": 0.234417,
+        "duration": 0.40234196120689647
+      },
+      {
+        "word": "bikin",
+        "start": 0.6367589612068965,
+        "duration": 0.2950507715517241
+      },
+      {
+        "word": "AI",
+        "start": 0.9318097327586206,
+        "duration": 0.1341139870689656
+      },
+      {
+        "word": "makin",
+        "start": 1.0659237198275862,
+        "duration": 0.2950507715517241
+      }
+    ]
+  },
+  {
+    "text": "mahal, tapi kita pakainya",
+    "start": 1.3609744913793103,
+    "end": 3.080614767241379,
+    "words": [
+      {
+        "word": "mahal,",
+        "start": 1.3609744913793103,
+        "duration": 0.2950507715517241
+      },
+      {
+        "word": "tapi",
+        "start": 1.6560252629310344,
+        "duration": 0.7003739741379307
+      },
+      {
+        "word": "kita",
+        "start": 2.356399237068965,
+        "duration": 0.2682279741379312
+      },
+      {
+        "word": "pakainya",
+        "start": 2.6246272112068962,
+        "duration": 0.4559875560344828
+      }
+    ]
+  },
+  {
+    "text": "malah makin murah?",
+    "start": 3.080614767241379,
+    "end": 5.054788081896551,
+    "words": [
+      {
+        "word": "malah",
+        "start": 3.080614767241379,
+        "duration": 0.2950507715517241
+      },
+      {
+        "word": "makin",
+        "start": 3.375665538793103,
+        "duration": 0.2950507715517241
+      },
+      {
+        "word": "murah?",
+        "start": 3.6707163103448273,
+        "duration": 1.384071771551724
+      }
+    ]
+  },
+  {
+    "text": "Padahal di balik layar,",
+    "start": 5.054788081896551,
+    "end": 6.614939370689655,
+    "words": [
+      {
+        "word": "Padahal",
+        "start": 5.054788081896551,
+        "duration": 0.42916475862068904
+      },
+      {
+        "word": "di",
+        "start": 5.48395284051724,
+        "duration": 0.13411398706896627
+      },
+      {
+        "word": "balik",
+        "start": 5.6180668275862065,
+        "duration": 0.7018217715517236
+      },
+      {
+        "word": "layar,",
+        "start": 6.31988859913793,
+        "duration": 0.29505077155172454
+      }
+    ]
+  },
+  {
+    "text": "biaya risetnya tembus triliunan",
+    "start": 6.614939370689655,
+    "end": 8.170661620689655,
+    "words": [
+      {
+        "word": "biaya",
+        "start": 6.614939370689655,
+        "duration": 0.29505077155172366
+      },
+      {
+        "word": "risetnya",
+        "start": 6.909990142241378,
+        "duration": 0.4559875560344828
+      },
+      {
+        "word": "tembus",
+        "start": 7.365977698275861,
+        "duration": 0.32187356896551833
+      },
+      {
+        "word": "triliunan",
+        "start": 7.6878512672413795,
+        "duration": 0.4828103534482757
+      }
+    ]
+  },
+  {
+    "text": "rupiah buat server canggih.",
+    "start": 8.170661620689655,
+    "end": 10.45548970689655,
+    "words": [
+      {
+        "word": "rupiah",
+        "start": 8.170661620689655,
+        "duration": 0.32187356896551655
+      },
+      {
+        "word": "buat",
+        "start": 8.492535189655172,
+        "duration": 0.18775958189655206
+      },
+      {
+        "word": "server",
+        "start": 8.680294771551724,
+        "duration": 0.32187356896551833
+      },
+      {
+        "word": "canggih.",
+        "start": 9.002168340517242,
+        "duration": 1.453321366379308
+      }
+    ]
+  },
+  {
+    "text": "Perusahaan pembuat model AI",
+    "start": 10.45548970689655,
+    "end": 11.823452374999999,
+    "words": [
+      {
+        "word": "Perusahaan",
+        "start": 10.45548970689655,
+        "duration": 0.5901015431034509
+      },
+      {
+        "word": "pembuat",
+        "start": 11.045591250000001,
+        "duration": 0.3486963663793077
+      },
+      {
+        "word": "model",
+        "start": 11.394287616379309,
+        "duration": 0.29505077155172543
+      },
+      {
+        "word": "AI",
+        "start": 11.689338387931034,
+        "duration": 0.1341139870689645
+      }
+    ]
+  },
+  {
+    "text": "saling bakar modal demi",
+    "start": 11.823452374999999,
+    "end": 13.003655461206893,
+    "words": [
+      {
+        "word": "saling",
+        "start": 11.823452374999999,
+        "duration": 0.32187356896551833
+      },
+      {
+        "word": "bakar",
+        "start": 12.145325943965517,
+        "duration": 0.2950507715517219
+      },
+      {
+        "word": "modal",
+        "start": 12.440376715517239,
+        "duration": 0.29505077155172543
+      },
+      {
+        "word": "demi",
+        "start": 12.735427487068964,
+        "duration": 0.268227974137929
+      }
+    ]
+  },
+  {
+    "text": "teknologi terkuat.",
+    "start": 13.003655461206893,
+    "end": 15.026859573275857,
+    "words": [
+      {
+        "word": "teknologi",
+        "start": 13.003655461206893,
+        "duration": 0.5632787456896544
+      },
+      {
+        "word": "terkuat.",
+        "start": 13.566934206896548,
+        "duration": 1.4599253663793093
+      }
+    ]
+  },
+  {
+    "text": "Tapi tenang, buat kamu",
+    "start": 15.026859573275857,
+    "end": 16.47669867241379,
+    "words": [
+      {
+        "word": "Tapi",
+        "start": 15.026859573275857,
+        "duration": 0.26822797413793253
+      },
+      {
+        "word": "tenang,",
+        "start": 15.29508754741379,
+        "duration": 0.725623568965517
+      },
+      {
+        "word": "buat",
+        "start": 16.020711116379307,
+        "duration": 0.1877595818965503
+      },
+      {
+        "word": "kamu",
+        "start": 16.208470698275857,
+        "duration": 0.26822797413793253
+      }
+    ]
+  },
+  {
+    "text": "sebagai pengguna akhir, persaingan",
+    "start": 16.47669867241379,
+    "end": 18.604492909482754,
+    "words": [
+      {
+        "word": "sebagai",
+        "start": 16.47669867241379,
+        "duration": 0.4291647586206899
+      },
+      {
+        "word": "pengguna",
+        "start": 16.90586343103448,
+        "duration": 0.4559875560344828
+      },
+      {
+        "word": "akhir,",
+        "start": 17.361850987068962,
+        "duration": 0.7330087715517237
+      },
+      {
+        "word": "persaingan",
+        "start": 18.094859758620686,
+        "duration": 0.5096331508620686
+      }
+    ]
+  },
+  {
+    "text": "ini bikin harga langganan",
+    "start": 18.604492909482754,
+    "end": 19.918809982758617,
+    "words": [
+      {
+        "word": "ini",
+        "start": 18.604492909482754,
+        "duration": 0.24140517672413964
+      },
+      {
+        "word": "bikin",
+        "start": 18.845898086206894,
+        "duration": 0.2950507715517219
+      },
+      {
+        "word": "harga",
+        "start": 19.140948857758616,
+        "duration": 0.29505077155172543
+      },
+      {
+        "word": "langganan",
+        "start": 19.43599962931034,
+        "duration": 0.4828103534482757
+      }
+    ]
+  },
+  {
+    "text": "makin ramah di kantong.",
+    "start": 19.918809982758617,
+    "end": 22.026825879310337,
+    "words": [
+      {
+        "word": "makin",
+        "start": 19.918809982758617,
+        "duration": 0.2950507715517219
+      },
+      {
+        "word": "ramah",
+        "start": 20.21386075431034,
+        "duration": 0.2950507715517219
+      },
+      {
+        "word": "di",
+        "start": 20.50891152586206,
+        "duration": 1.1692179870689685
+      },
+      {
+        "word": "kantong.",
+        "start": 21.67812951293103,
+        "duration": 0.3486963663793077
+      }
+    ]
+  },
+  {
+    "text": "Keuntungan besar justru ada",
+    "start": 22.026825879310337,
+    "end": 23.39478854741379,
+    "words": [
+      {
+        "word": "Keuntungan",
+        "start": 22.026825879310337,
+        "duration": 0.5096331508620722
+      },
+      {
+        "word": "besar",
+        "start": 22.53645903017241,
+        "duration": 0.2950507715517219
+      },
+      {
+        "word": "justru",
+        "start": 22.83150980172413,
+        "duration": 0.3218735689655219
+      },
+      {
+        "word": "ada",
+        "start": 23.153383370689653,
+        "duration": 0.24140517672413608
+      }
+    ]
+  },
+  {
+    "text": "di tangan kita.",
+    "start": 23.39478854741379,
+    "end": 25.21658707758621,
+    "words": [
+      {
+        "word": "di",
+        "start": 23.39478854741379,
+        "duration": 0.1341139870689645
+      },
+      {
+        "word": "tangan",
+        "start": 23.528902534482754,
+        "duration": 1.419456568965522
+      },
+      {
+        "word": "kita.",
+        "start": 24.948359103448276,
+        "duration": 0.2682279741379361
+      }
+    ]
+  },
+  {
+    "text": "Follow buat part 2.",
+    "start": 25.21658707758621,
+    "end": 26.021271,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 25.21658707758621,
+        "duration": 0.3218735689655148
+      },
+      {
+        "word": "buat",
+        "start": 25.538460646551727,
+        "duration": 0.1877595818965503
+      },
+      {
+        "word": "part",
+        "start": 25.726220228448277,
+        "duration": 0.1877595818965503
+      },
+      {
+        "word": "2.",
+        "start": 25.913979810344827,
+        "duration": 0.10729118965517159
+      }
+    ]
+  }
+]

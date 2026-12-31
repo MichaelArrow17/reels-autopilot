@@ -1,0 +1,392 @@
+[
+  {
+    "text": "Cuma ngomong doang, HP",
+    "start": 0.0,
+    "end": 1.649990056603774,
+    "words": [
+      {
+        "word": "Cuma",
+        "start": 0.236625,
+        "duration": 0.2744591823899373
+      },
+      {
+        "word": "ngomong",
+        "start": 0.5110841823899372,
+        "duration": 0.3567969371069183
+      },
+      {
+        "word": "doang,",
+        "start": 0.8678811194968555,
+        "duration": 0.21956734591194993
+      },
+      {
+        "word": "HP",
+        "start": 1.0874484654088055,
+        "duration": 0.5625415911949685
+      }
+    ]
+  },
+  {
+    "text": "Android kamu bisa gerak",
+    "start": 1.649990056603774,
+    "end": 2.8576104591194973,
+    "words": [
+      {
+        "word": "Android",
+        "start": 1.649990056603774,
+        "duration": 0.3567969371069184
+      },
+      {
+        "word": "kamu",
+        "start": 2.0067869937106924,
+        "duration": 0.27445918238993716
+      },
+      {
+        "word": "bisa",
+        "start": 2.2812461761006295,
+        "duration": 0.27445918238993716
+      },
+      {
+        "word": "gerak",
+        "start": 2.5557053584905667,
+        "duration": 0.3019051006289306
+      }
+    ]
+  },
+  {
+    "text": "sendiri? Pernah males banget",
+    "start": 2.8576104591194973,
+    "end": 5.297581289308177,
+    "words": [
+      {
+        "word": "sendiri?",
+        "start": 2.8576104591194973,
+        "duration": 1.4793636918238997
+      },
+      {
+        "word": "Pernah",
+        "start": 4.336974150943397,
+        "duration": 0.32935101886792406
+      },
+      {
+        "word": "males",
+        "start": 4.666325169811321,
+        "duration": 0.3019051006289315
+      },
+      {
+        "word": "banget",
+        "start": 4.968230270440253,
+        "duration": 0.32935101886792406
+      }
+    ]
+  },
+  {
+    "text": "kan, cuma buat buka",
+    "start": 5.297581289308177,
+    "end": 6.609171591194969,
+    "words": [
+      {
+        "word": "kan,",
+        "start": 5.297581289308177,
+        "duration": 0.5705505094339625
+      },
+      {
+        "word": "cuma",
+        "start": 5.868131798742139,
+        "duration": 0.27445918238993716
+      },
+      {
+        "word": "buat",
+        "start": 6.142590981132076,
+        "duration": 0.19212142767295592
+      },
+      {
+        "word": "buka",
+        "start": 6.334712408805032,
+        "duration": 0.27445918238993716
+      }
+    ]
+  },
+  {
+    "text": "aplikasi dan scroll layar?",
+    "start": 6.609171591194969,
+    "end": 8.95060083018868,
+    "words": [
+      {
+        "word": "aplikasi",
+        "start": 6.609171591194969,
+        "duration": 0.5489183647798743
+      },
+      {
+        "word": "dan",
+        "start": 7.158089955974844,
+        "duration": 0.16467550943396247
+      },
+      {
+        "word": "scroll",
+        "start": 7.322765465408806,
+        "duration": 0.2470132641509437
+      },
+      {
+        "word": "layar?",
+        "start": 7.56977872955975,
+        "duration": 1.3808221006289303
+      }
+    ]
+  },
+  {
+    "text": "Sekarang, Gemini Live bakal",
+    "start": 8.95060083018868,
+    "end": 10.804213496855347,
+    "words": [
+      {
+        "word": "Sekarang,",
+        "start": 8.95060083018868,
+        "duration": 0.865559610062892
+      },
+      {
+        "word": "Gemini",
+        "start": 9.816160440251572,
+        "duration": 0.4116887735849062
+      },
+      {
+        "word": "Live",
+        "start": 10.227849213836478,
+        "duration": 0.2744591823899363
+      },
+      {
+        "word": "bakal",
+        "start": 10.502308396226415,
+        "duration": 0.3019051006289324
+      }
+    ]
+  },
+  {
+    "text": "bisa kendalikan semua aplikasi",
+    "start": 10.804213496855347,
+    "end": 12.53330634591195,
+    "words": [
+      {
+        "word": "bisa",
+        "start": 10.804213496855347,
+        "duration": 0.2744591823899363
+      },
+      {
+        "word": "kendalikan",
+        "start": 11.078672679245283,
+        "duration": 0.6038102012578612
+      },
+      {
+        "word": "semua",
+        "start": 11.682482880503144,
+        "duration": 0.3019051006289306
+      },
+      {
+        "word": "aplikasi",
+        "start": 11.984387981132075,
+        "duration": 0.5489183647798743
+      }
+    ]
+  },
+  {
+    "text": "di HP kamu cukup",
+    "start": 12.53330634591195,
+    "end": 13.384129811320754,
+    "words": [
+      {
+        "word": "di",
+        "start": 12.53330634591195,
+        "duration": 0.13722959119496814
+      },
+      {
+        "word": "HP",
+        "start": 12.670535937106918,
+        "duration": 0.13722959119496814
+      },
+      {
+        "word": "kamu",
+        "start": 12.807765528301886,
+        "duration": 0.27445918238993805
+      },
+      {
+        "word": "cukup",
+        "start": 13.082224710691824,
+        "duration": 0.3019051006289306
+      }
+    ]
+  },
+  {
+    "text": "pakai suara.",
+    "start": 13.384129811320754,
+    "end": 15.011961012578615,
+    "words": [
+      {
+        "word": "pakai",
+        "start": 13.384129811320754,
+        "duration": 0.3019051006289306
+      },
+      {
+        "word": "suara.",
+        "start": 13.686034911949685,
+        "duration": 1.32592610062893
+      }
+    ]
+  },
+  {
+    "text": "Tinggal ngobrol santai, perintah",
+    "start": 15.011961012578615,
+    "end": 16.968549515723268,
+    "words": [
+      {
+        "word": "Tinggal",
+        "start": 15.011961012578615,
+        "duration": 0.3567969371069175
+      },
+      {
+        "word": "ngobrol",
+        "start": 15.368757949685532,
+        "duration": 0.3567969371069175
+      },
+      {
+        "word": "santai,",
+        "start": 15.72555488679245,
+        "duration": 0.7764140188679232
+      },
+      {
+        "word": "perintah",
+        "start": 16.501968905660373,
+        "duration": 0.46658061006289486
+      }
+    ]
+  },
+  {
+    "text": "apa aja langsung dieksekusi",
+    "start": 16.968549515723268,
+    "end": 18.450629100628927,
+    "words": [
+      {
+        "word": "apa",
+        "start": 16.968549515723268,
+        "duration": 0.2470132641509437
+      },
+      {
+        "word": "aja",
+        "start": 17.21556277987421,
+        "duration": 0.2470132641509437
+      },
+      {
+        "word": "langsung",
+        "start": 17.462576044025155,
+        "duration": 0.3842428553459101
+      },
+      {
+        "word": "dieksekusi",
+        "start": 17.846818899371065,
+        "duration": 0.6038102012578612
+      }
+    ]
+  },
+  {
+    "text": "otomatis. Masa depan film",
+    "start": 18.450629100628927,
+    "end": 20.814304176100624,
+    "words": [
+      {
+        "word": "otomatis.",
+        "start": 18.450629100628927,
+        "duration": 1.5951893647798734
+      },
+      {
+        "word": "Masa",
+        "start": 20.0458184654088,
+        "duration": 0.2744591823899363
+      },
+      {
+        "word": "depan",
+        "start": 20.320277647798736,
+        "duration": 0.3019051006289324
+      },
+      {
+        "word": "film",
+        "start": 20.62218274842767,
+        "duration": 0.19212142767295504
+      }
+    ]
+  },
+  {
+    "text": "sci-fi resmi jadi nyata",
+    "start": 20.814304176100624,
+    "end": 21.994478660377354,
+    "words": [
+      {
+        "word": "sci-fi",
+        "start": 20.814304176100624,
+        "duration": 0.3019051006289324
+      },
+      {
+        "word": "resmi",
+        "start": 21.116209276729556,
+        "duration": 0.30190510062892884
+      },
+      {
+        "word": "jadi",
+        "start": 21.418114377358485,
+        "duration": 0.2744591823899398
+      },
+      {
+        "word": "nyata",
+        "start": 21.692573559748425,
+        "duration": 0.30190510062892884
+      }
+    ]
+  },
+  {
+    "text": "di tangan kamu.",
+    "start": 21.994478660377354,
+    "end": 23.837226452830183,
+    "words": [
+      {
+        "word": "di",
+        "start": 21.994478660377354,
+        "duration": 0.1372295911949699
+      },
+      {
+        "word": "tangan",
+        "start": 22.131708251572324,
+        "duration": 1.4310590188679235
+      },
+      {
+        "word": "kamu.",
+        "start": 23.562767270440247,
+        "duration": 0.2744591823899363
+      }
+    ]
+  },
+  {
+    "text": "Follow buat part 2.",
+    "start": 23.837226452830183,
+    "end": 24.660603999999992,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 23.837226452830183,
+        "duration": 0.3293510188679285
+      },
+      {
+        "word": "buat",
+        "start": 24.166577471698112,
+        "duration": 0.19212142767295148
+      },
+      {
+        "word": "part",
+        "start": 24.358698899371063,
+        "duration": 0.1921214276729586
+      },
+      {
+        "word": "2.",
+        "start": 24.550820327044022,
+        "duration": 0.10978367295597025
+      }
+    ]
+  }
+]

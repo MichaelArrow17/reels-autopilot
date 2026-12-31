@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri?",
+      "isi": "Gemini Live bisa kendalikan semua aplikasi di HP kamu cukup pakai suara dan perintah langsung dieksekusi otomatis.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Aplikasi apa yang paling males kamu buka pakai tangan?",
+      "hashtag": [
+        "#GeminiLive",
+        "#AndroidAI",
+        "#TeknologiTerbaru",
+        "#AIIndonesia",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Pernah males banget kan, cuma buat buka aplikasi dan scroll layar?",
+      "isi": "Sekarang Gemini Live hadir untuk mengendalikan semua aplikasi di HP kamu cukup pakai suara secara santai.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Siap beralih pakai suara untuk aktivitas HP sehari-hari?",
+      "hashtag": [
+        "#AsistenAI",
+        "#GoogleGemini",
+        "#InovasiTeknologi",
+        "#GadgetUpdate",
+        "#FutureTech"
+      ]
+    },
+    {
+      "baris1": "Masa depan film sci-fi resmi jadi nyata di tangan kamu?",
+      "isi": "Kamu bisa kendalikan aplikasi di HP cukup pakai suara lewat Gemini Live tanpa perlu repot scroll layar lagi.",
+      "cta": "Simpan",
+      "pertanyaan": "Fitur film sci-fi mana lagi yang kamu tunggu jadi nyata?",
+      "hashtag": [
+        "#SmartphoneCanggih",
+        "#ArtificialIntelligence",
+        "#TipsAndroid",
+        "#TeknologiAI",
+        "#GadgetTrends"
+      ]
+    }
+  ],
+  "cover": "HP gerak sendiri pakai suara",
+  "komentar_pin": "Gimana, makin canggih atau malah ngeri? Coba tulis pendapat kamu di komentar ya!",
+  "llm_provider": "gemini"
+}

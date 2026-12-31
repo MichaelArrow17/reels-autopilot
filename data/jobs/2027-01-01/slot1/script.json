@@ -1,0 +1,219 @@
+{
+  "judul": "Gemini Live Kendalikan HP Lewat Suara",
+  "hook": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri?",
+  "angle": "Fitur baru Gemini Live bikin kita berasa punya asisten pribadi sungguhan tanpa harus sentuh layar.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri? Pernah males banget kan, cuma buat buka aplikasi dan scroll layar? Sekarang, Gemini Live bakal bisa kendalikan semua aplikasi di HP kamu cukup pakai suara. Tinggal ngobrol santai, perintah apa aja langsung dieksekusi otomatis. Masa depan film sci-fi resmi jadi nyata di tangan kamu. Follow buat part 2.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri?",
+      "teks_layar": "HP Android Gerak Sendiri?",
+      "pose": "shrug",
+      "keyword": "gerak sendiri",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at smartphone"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Pernah males banget kan, cuma buat buka aplikasi dan scroll layar?",
+      "teks_layar": "Males Scroll?",
+      "pose": "sit",
+      "keyword": "males banget",
+      "latar": "studio minimalis",
+      "image_query": "lazy stickman sitting on sofa"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Sekarang, Gemini Live bakal bisa kendalikan semua aplikasi di HP kamu cukup pakai suara.",
+      "teks_layar": "Gemini Live Pakai Suara",
+      "pose": "point",
+      "keyword": "Gemini Live",
+      "latar": "studio minimalis",
+      "image_query": "stickman pointing at glowing phone"
+    },
+    {
+      "id": 4,
+      "nama": "penjelasan",
+      "narasi": "Tinggal ngobrol santai, perintah apa aja langsung dieksekusi otomatis.",
+      "teks_layar": "Eksekusi Otomatis",
+      "pose": "typing",
+      "keyword": "perintah",
+      "latar": "studio minimalis",
+      "image_query": "stickman talking to phone"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Masa depan film sci-fi resmi jadi nyata di tangan kamu. Follow buat part 2.",
+      "teks_layar": "Masa Depan Nyata",
+      "pose": "cheer",
+      "keyword": "sci-fi",
+      "latar": "studio minimalis",
+      "image_query": "happy stickman cheering"
+    }
+  ],
+  "caption": "Cukup ngomong, HP Android kamu bisa nurut apa kata kamu berkat fitur baru Gemini Live. Gimana menurut kamu?",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#GeminiLive",
+    "#Android",
+    "#Teknologi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Kemampuan Gemini Live mengendalikan aplikasi Android lewat perintah suara."
+  ],
+  "is_ai_generated": true,
+  "cover_text": "HP Android Bisa Dikendalikan Suara!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Cuma ngomong doang, HP Android kamu bisa gerak sendiri?",
+        "layout": "kinetic_title",
+        "judul_layar": "HP Android Gerak Sendiri?",
+        "subjudul": "Fitur baru Gemini Live",
+        "kata_kunci": [
+          {
+            "kata": "gerak sendiri",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "smartphone"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Pernah males banget kan, cuma buat buka aplikasi dan scroll layar?",
+        "layout": "icons",
+        "judul_layar": "Males Scroll?",
+        "subjudul": "Buka aplikasi jadi beban",
+        "kata_kunci": [
+          {
+            "kata": "males banget",
+            "warna": "abu"
+          }
+        ],
+        "ikon": [
+          "help"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Sekarang, Gemini Live bakal bisa kendalikan semua aplikasi di HP kamu cukup pakai suara.",
+        "layout": "steps",
+        "judul_layar": "Gemini Live",
+        "subjudul": "Kendalikan HP pakai suara",
+        "kata_kunci": [
+          {
+            "kata": "Gemini Live",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "mic"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Buka suara",
+          "Perintah",
+          "Selesai"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "penjelasan",
+        "narasi": "Tinggal ngobrol santai, perintah apa aja langsung dieksekusi otomatis.",
+        "layout": "progress",
+        "judul_layar": "Eksekusi Otomatis",
+        "subjudul": "Tanpa sentuh layar",
+        "kata_kunci": [
+          {
+            "kata": "perintah",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "check"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [
+          {
+            "label": "Ngobrol santai",
+            "nilai": 0.0
+          },
+          {
+            "label": "Otomatis jalan",
+            "nilai": 0.0
+          }
+        ],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Masa depan film sci-fi resmi jadi nyata di tangan kamu. Follow buat part 2.",
+        "layout": "cta",
+        "judul_layar": "Masa Depan Nyata",
+        "subjudul": "Ikuti info teknologi terbaru",
+        "kata_kunci": [
+          {
+            "kata": "sci-fi",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "star"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "success"
+        ]
+      }
+    ]
+  }
+}
