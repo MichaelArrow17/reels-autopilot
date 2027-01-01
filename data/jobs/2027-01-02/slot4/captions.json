@@ -1,0 +1,43 @@
+{
+  "varian": [
+    {
+      "baris1": "Kenapa hasil gambar AI kamu masih aneh dan serem?",
+      "isi": "Hasil AI sering aneh karena kurang detail. Coba gunakan rumus subjek, detail, dan gaya pencahayaan agar hasilnya jauh lebih bagus.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Bagian mana dari rumus prompt ini yang paling sering kamu lupakan?",
+      "hashtag": [
+        "#TeknologiAI",
+        "#PromptChatGPT",
+        "#TipsAI",
+        "#AIGeneratedArt"
+      ]
+    },
+    {
+      "baris1": "Jangan asal nyuruh AI kalau mau hasil yang bagus!",
+      "isi": "Supaya tidak aneh dan serem, gambar AI butuh rumus yang tepat yaitu menggabungkan subjek, detail, dan gaya pencahayaan.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Biasanya gaya pencahayaan seperti apa yang paling susah kamu deskripsikan ke AI?",
+      "hashtag": [
+        "#BelajarAI",
+        "#ChatGPTIndonesia",
+        "#DesainGrafis",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Hasil gambar AI kamu masih aneh dan serem?",
+      "isi": "Bedanya kelihatan banget kalau kamu pakai rumus khusus yang terdiri dari subjek, detail, dan gaya pencahayaan.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Apa tantangan terbesar kamu saat mencoba membuat gambar pakai AI?",
+      "hashtag": [
+        "#KreatorAI",
+        "#TipsDesain",
+        "#PromptEngineering",
+        "#DigitalArt"
+      ]
+    }
+  ],
+  "cover": "Rumus Prompt ChatGPT Foto Keren",
+  "komentar_pin": "Simpan dulu videonya biar gampang dipraktikin pas lagi bikin gambar AI nanti ya!",
+  "llm_provider": "gemini"
+}

@@ -1,0 +1,201 @@
+{
+  "judul": "Otomatisasi Google Sheets Pakai Gemini & Apps Script",
+  "hook": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam?",
+  "angle": "Nggak perlu jago coding buat bikin tools otomatisasi Excel atau Google Sheets sendiri.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam? Capek banget kan. Padahal, kamu sebenarnya nggak perlu jago coding sama sekali buat bikin tools otomatisasi sendiri. Cukup buka Gemini, lalu minta AI ini buat bikin kode Google Apps Script sesuai perintahmu. Tinggal salin kodenya, tempel di Ekstensi Google Sheets, dan klik jalankan. Sederhana banget! Tugas rumit yang biasanya makan waktu berjam-jam sekarang selesai seketika. Simpan video ini biar nggak lupa cara pakainya!",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam? Capek banget kan.",
+      "teks_layar": "Rekap Manual Tiap Malam?",
+      "pose": "sit",
+      "keyword": "rekap manual",
+      "latar": "meja kantor malam hari",
+      "image_query": "stickman stressed at office desk at night with paperwork"
+    },
+    {
+      "id": 2,
+      "nama": "masalah_coding",
+      "narasi": "Padahal, kamu sebenarnya nggak perlu jago coding sama sekali buat bikin tools otomatisasi sendiri.",
+      "teks_layar": "Tanpa Jago Coding!",
+      "pose": "shrug",
+      "keyword": "tanpa coding",
+      "latar": "latar polos modern",
+      "image_query": "stickman shrugging near code icons"
+    },
+    {
+      "id": 3,
+      "nama": "perintah_gemini",
+      "narasi": "Cukup buka Gemini, lalu minta AI ini buat bikin kode Google Apps Script sesuai perintahmu.",
+      "teks_layar": "Gemini Tuliskan Kode",
+      "pose": "typing",
+      "keyword": "Gemini Apps Script",
+      "latar": "layar laptop gemini ai",
+      "image_query": "stickman typing on laptop with AI interface"
+    },
+    {
+      "id": 4,
+      "nama": "eksekusi_kode",
+      "narasi": "Tinggal salin kodenya, tempel di Ekstensi Google Sheets, dan klik jalankan. Sederhana banget!",
+      "teks_layar": "Salin, Tempel, Jalan!",
+      "pose": "point",
+      "keyword": "Google Sheets",
+      "latar": "tampilan google sheets script editor",
+      "image_query": "stickman pointing to google sheets automated script"
+    },
+    {
+      "id": 5,
+      "nama": "penutup_cta",
+      "narasi": "Tugas rumit yang biasanya makan waktu berjam-jam sekarang selesai seketika. Simpan video ini biar nggak lupa cara pakainya!",
+      "teks_layar": "Selesai Seketika!",
+      "pose": "cheer",
+      "keyword": "simpan video ini",
+      "latar": "latar selebrasi",
+      "image_query": "stickman celebrating task finished quickly"
+    }
+  ],
+  "caption": "Capek rekap data manual tiap hari? 😩 Kamu bisa bikin Google Sheets jalan otomatis pakai bantuan Gemini dan Apps Script, tanpa perlu bisa koding sama sekali!\n\nSave video ini biar nggak lupa pas mau coba ya! 📌",
+  "cta": "Simpan video ini biar nggak lupa cara pakainya!",
+  "hashtag": [
+    "#KreatorAI",
+    "#GoogleAppsScript",
+    "#GeminiAI",
+    "#TipsProduktif",
+    "#OtomatisasiKerja"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Integrasi dasar Gemini dengan Google Apps Script"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "OTOMATISIN GOOGLE SHEETS TANPA CODING!",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "dark",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam? Capek banget kan.",
+        "layout": "kinetic_title",
+        "judul_layar": "REKAP MANUAL TIAP MALAM?",
+        "subjudul": "Capek lembur melulu",
+        "kata_kunci": [
+          {
+            "kata": "REKAP MANUAL",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "thud"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah_coding",
+        "narasi": "Padahal, kamu sebenarnya nggak perlu jago coding sama sekali buat bikin tools otomatisasi sendiri.",
+        "layout": "card",
+        "judul_layar": "GAK PERLU JAGO CODING",
+        "subjudul": "Siapa saja bisa bikin otomatisasi",
+        "kata_kunci": [
+          {
+            "kata": "GAK PERLU CODING",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "perintah_gemini",
+        "narasi": "Cukup buka Gemini, lalu minta AI ini buat bikin kode Google Apps Script sesuai perintahmu.",
+        "layout": "icons",
+        "judul_layar": "MINTA GEMINI BIKIN KODE",
+        "subjudul": "Google Apps Script Otomatis",
+        "kata_kunci": [
+          {
+            "kata": "GEMINI",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "eksekusi_kode",
+        "narasi": "Tinggal salin kodenya, tempel di Ekstensi Google Sheets, dan klik jalankan. Sederhana banget!",
+        "layout": "steps",
+        "judul_layar": "CARA PAKAI",
+        "subjudul": "Mudah dan Cepat",
+        "kata_kunci": [
+          {
+            "kata": "SALIN TEMPEL",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Salin Kode",
+          "Tempel di Sheets",
+          "Klik Jalan"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "penutup_cta",
+        "narasi": "Tugas rumit yang biasanya makan waktu berjam-jam sekarang selesai seketika. Simpan video ini biar nggak lupa cara pakainya!",
+        "layout": "cta",
+        "judul_layar": "SELESAI SEKETIKA",
+        "subjudul": "Simpan video ini sekarang!",
+        "kata_kunci": [
+          {
+            "kata": "SIMPAN VIDEO",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "cheer"
+        ]
+      }
+    ]
+  }
+}

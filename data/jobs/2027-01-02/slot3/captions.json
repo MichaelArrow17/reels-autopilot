@@ -1,0 +1,19 @@
+{
+  "varian": [
+    {
+      "baris1": "Bagaimana evolusi konten tanpa wajah di era AI?",
+      "isi": "Evolusi media kini bergeser ke konten tanpa wajah dengan fokus utama pada tulisan.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apa pendapatmu tentang tren konten tanpa wajah saat ini?",
+      "hashtag": [
+        "#KontenTanpaWajah",
+        "#EvolusiMedia",
+        "#PenulisAI",
+        "#AIContent"
+      ]
+    }
+  ],
+  "cover": "Evolusi Konten Tanpa Wajah",
+  "komentar_pin": "Tulis jawabanmu di komentar ya!",
+  "llm_provider": "gemini"
+}

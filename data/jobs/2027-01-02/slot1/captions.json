@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Apa skill tersembunyi Claude AI yang jarang diketahui?",
+      "isi": "Claude AI punya kemampuan unik yang sering dilewatkan banyak pengguna dalam menyelesaikan tugas sehari-hari. Fitur ini dirancang khusus untuk meningkatkan produktivitas secara signifikan.",
+      "cta": "Komentar jawaban",
+      "pertanyaan": "Apa fitur AI favorit yang biasa kamu pakai?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#KecerdasanBuatan",
+        "#ProduktivitasAI",
+        "#TechTips",
+        "#ArtificialIntelligence"
+      ]
+    },
+    {
+      "baris1": "Benarkah Claude AI punya kemampuan rahasia ini?",
+      "isi": "Banyak yang belum tahu bagaimana cara memaksimalkan fungsi tersembunyi dari asisten virtual ini. Eksplorasi mendalam bisa membuka potensi kerja yang lebih efisien.",
+      "cta": "Simpan",
+      "pertanyaan": "Sudah pernah coba fitur canggih dari Claude AI?",
+      "hashtag": [
+        "#ClaudeAI",
+        "#TipsAI",
+        "#TeknologiTerbaru",
+        "#AItools",
+        "#TechTrends"
+      ]
+    },
+    {
+      "baris1": "Sudahkah kamu tahu fungsi tersembunyi Claude AI?",
+      "isi": "Asisten AI ini menyimpan berbagai kemampuan menarik yang belum banyak dieksplorasi oleh pengguna umum. Memahaminya bisa membantu pekerjaan jadi jauh lebih cepat.",
+      "cta": "Follow untuk part berikutnya",
+      "pertanyaan": "Mau tahu lebih banyak trik seputar AI? Tulis di bawah!",
+      "hashtag": [
+        "#ClaudeAI",
+        "#BelajarAI",
+        "#InovasiTeknologi",
+        "#TipsProduktivitas",
+        "#MachineLearning"
+      ]
+    }
+  ],
+  "cover": "Skill Tersembunyi Claude AI",
+  "komentar_pin": "Tulis di komentar, apa fitur Claude AI paling berguna menurutmu?",
+  "llm_provider": "gemini"
+}

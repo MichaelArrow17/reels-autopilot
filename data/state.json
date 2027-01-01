@@ -1445,6 +1445,36 @@
       "tanggal": "2027-01-01",
       "angle": "Kontradiksi industri AI di 2027: Raksasa teknologi tekor buat riset, tapi end-user bisa pakai gratis/murah.",
       "slot": 5
+    },
+    {
+      "judul": "Skill Tersembunyi Claude AI",
+      "tanggal": "2027-01-02",
+      "angle": "Banyak orang pakai AI cuma buat nanya biasa, padahal fitur tersembunyi ini bisa hemat waktu kerja berjam-jam.",
+      "slot": 1
+    },
+    {
+      "judul": "Bikin Video AI Lucu Buat Ngerjain Temen Kantor",
+      "tanggal": "2027-01-02",
+      "angle": "Bikin konten AI nggak harus serius, pakai cara iseng ini dijamin FYP.",
+      "slot": 2
+    },
+    {
+      "judul": "Evolusi Konten Tanpa Wajah di Era AI",
+      "tanggal": "2027-01-02",
+      "angle": "Strategi otomatisasi produksi konten berbasis kecerdasan buatan.",
+      "slot": 3
+    },
+    {
+      "judul": "Rumus Prompt ChatGPT Foto Keren",
+      "tanggal": "2027-01-02",
+      "angle": "Banyak yang mengeluh hasil gambar AI jelek, padahal rumusan kalimatnya yang kurang tepat.",
+      "slot": 4
+    },
+    {
+      "judul": "Otomatisasi Google Sheets Pakai Gemini & Apps Script",
+      "tanggal": "2027-01-02",
+      "angle": "Nggak perlu jago coding buat bikin tools otomatisasi Excel atau Google Sheets sendiri.",
+      "slot": 5
     }
   ],
   "days": {
@@ -36760,7 +36790,7 @@
           "id": "2027-01-02-s1-c12146",
           "slot": 1,
           "slot_label": "07:30",
-          "judul": "claude ai skills",
+          "judul": "Skill Tersembunyi Claude AI",
           "hook": "Bukan cuma ngetik, Claude AI punya skill tersembunyi yang jarang dipakai!",
           "topic": {
             "rank": 1,
@@ -36791,14 +36821,29 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2027-01-02T06:01:29+08:00"
+          "status": "rendered",
+          "created_at": "2027-01-02T06:01:29+08:00",
+          "style": "cerita",
+          "style_reason": "keragaman batch (dari penjelas, yakin 86)",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot1/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot1/script.json",
+          "caption": "Apa skill tersembunyi Claude AI yang jarang diketahui?\nClaude AI punya kemampuan unik yang sering dilewatkan banyak pengguna dalam menyelesaikan tugas sehari-hari. Fitur ini dirancang khusus untuk meningkatkan produktivitas secara signifikan.\nKomentar jawaban\nApa fitur AI favorit yang biasa kamu pakai?\n#ClaudeAI #KecerdasanBuatan #ProduktivitasAI #TechTips #ArtificialIntelligence",
+          "tts_provider": "ambient",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.2,
+            "peak": -1.2,
+            "duration": 24.0,
+            "errors": []
+          },
+          "storyboard_fallback": false
         },
         {
           "id": "2027-01-02-s2-0d22ce",
           "slot": 2,
           "slot_label": "12:00",
-          "judul": "bikin video ai lucu",
+          "judul": "Bikin Video AI Lucu Buat Ngerjain Temen Kantor",
           "hook": "Cara gampang bikin video AI lucu buat ngerjain temen kantor!",
           "topic": {
             "rank": 2,
@@ -36829,14 +36874,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2027-01-02T06:01:29+08:00"
+          "status": "rendered",
+          "created_at": "2027-01-02T06:01:29+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot2/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot2/script.json",
+          "caption": "Mau ngerjain temen kantor pakai video AI lucu tapi nggak tahu caranya?\nUbah ide absurd jadi video kocak dalam tiga langkah gampang menggunakan generator video AI gratis. Download hasilnya lalu kirim ke grup kantor biar suasana makin seru.\nFollow untuk part berikutnya.\nIde konyol apa yang mau kamu coba buat duluan?\n#videoai #kreatorai #tipsai #bikinvideo #AItools",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -13.9,
+            "peak": -1.4,
+            "duration": 27.024,
+            "errors": []
+          }
         },
         {
           "id": "2027-01-02-s3-613c15",
           "slot": 3,
           "slot_label": "17:00",
-          "judul": "faceless content with ai",
+          "judul": "Evolusi Konten Tanpa Wajah di Era AI",
           "hook": "Mau jadi kreator tapi malu muka? Biar AI yang kerja!",
           "topic": {
             "rank": 3,
@@ -36867,14 +36926,36 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2027-01-02T06:01:29+08:00"
+          "status": "rendered",
+          "created_at": "2027-01-02T06:01:29+08:00",
+          "style": "kolase",
+          "style_reason": "rotasi setelah 4× penjelas",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/script.json",
+          "caption": "Bagaimana evolusi konten tanpa wajah di era AI?\nEvolusi media kini bergeser ke konten tanpa wajah dengan fokus utama pada tulisan.\nKomentar jawaban\nApa pendapatmu tentang tren konten tanpa wajah saat ini?\n#KontenTanpaWajah #EvolusiMedia #PenulisAI #AIContent\n\nFoto: James Laver / Wikimedia Commons (Public domain)",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 4.333333,
+            "errors": []
+          },
+          "credits": "Foto: James Laver / Wikimedia Commons (Public domain)",
+          "klaim": [
+            {
+              "teks": "Praktik pembuatan konten tanpa menampilkan wajah (faceless content) telah berkembang seiring adopsi teknologi digital.",
+              "sumber_url": "https://www.wikipedia.org",
+              "sumber_nama": "Wikipedia"
+            }
+          ]
         },
         {
           "id": "2027-01-02-s4-bc9e11",
           "slot": 4,
           "slot_label": "19:00",
-          "judul": "prompt chatgpt foto keren",
+          "judul": "Rumus Prompt ChatGPT Foto Keren",
           "hook": "Jangan asal nyuruh AI! Ini rumus prompt biar hasil fotonya estetik.",
           "topic": {
             "rank": 4,
@@ -36905,14 +36986,28 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2027-01-02T06:01:29+08:00"
+          "status": "rendered",
+          "created_at": "2027-01-02T06:01:29+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot4/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot4/script.json",
+          "caption": "Kenapa hasil gambar AI kamu masih aneh dan serem?\nHasil AI sering aneh karena kurang detail. Coba gunakan rumus subjek, detail, dan gaya pencahayaan agar hasilnya jauh lebih bagus.\nSimpan video ini buat dicoba nanti.\nBagian mana dari rumus prompt ini yang paling sering kamu lupakan?\n#TeknologiAI #PromptChatGPT #TipsAI #AIGeneratedArt",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 18.36,
+            "errors": []
+          }
         },
         {
           "id": "2027-01-02-s5-110a67",
           "slot": 5,
           "slot_label": "21:00",
-          "judul": "gemini google apps script",
+          "judul": "Otomatisasi Google Sheets Pakai Gemini & Apps Script",
           "hook": "Bikin tugas kantor otomatis pakai Gemini dan Apps Script tanpa pusing!",
           "topic": {
             "rank": 5,
@@ -36943,8 +37038,22 @@
             ],
             "angle_baru": true
           },
-          "status": "pending",
-          "created_at": "2027-01-02T06:01:29+08:00"
+          "status": "rendered",
+          "created_at": "2027-01-02T06:01:29+08:00",
+          "style": "penjelas",
+          "style_reason": "topik info",
+          "mp4": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot5/reel.mp4",
+          "script_path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot5/script.json",
+          "caption": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam?\nNggak perlu jago coding sama sekali buat bikin tools otomatisasi sendiri. Cukup minta Gemini buat bikin kode Google Apps Script sesuai perintahmu.\nSimpan video ini biar nggak lupa cara pakainya!\nFitur apa di Google Sheets yang paling bikin kamu pusing kalau dikerjakan manual?\n#GoogleSheets #AutomasiAI #GoogleAppsScript #TipsProduktif #ProductivityHacks",
+          "tts_provider": "edge_tts",
+          "llm_provider": "gemini",
+          "qc_ok": true,
+          "qc": {
+            "lufs": -14.0,
+            "peak": -1.5,
+            "duration": 34.032,
+            "errors": []
+          }
         }
       ],
       "scouted_at": "2027-01-02T06:01:28+08:00",
@@ -36958,41 +37067,6 @@
   "paused": false,
   "paused_until": null,
   "style_history": [
-    {
-      "date": "2026-12-17",
-      "slot": 3,
-      "style": "cerita",
-      "judul": "Kapan Indonesia Punya AI Lokal Gratis?",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": 4,
-      "style": "kolase",
-      "judul": "claude ai coding",
-      "reason": "rotasi setelah 3× penjelas"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": 5,
-      "style": "penjelas",
-      "judul": "AI Prediksi Lonjakan DBD di Indonesia",
-      "reason": "topik info"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": 3,
-      "style": "cerita",
-      "judul": "Korea Selatan Luncurkan AI Buatan Lokal, Gratis untuk Seluruh Warga",
-      "reason": "keragaman batch (dari penjelas, yakin 74)"
-    },
-    {
-      "date": "2026-12-18",
-      "slot": 1,
-      "style": "penjelas",
-      "judul": "Negara Maju Rilis AI Gratis untuk Pajak",
-      "reason": "topik info"
-    },
     {
       "date": "2026-12-18",
       "slot": 2,
@@ -37516,6 +37590,41 @@
       "slot": 5,
       "style": "penjelas",
       "judul": "Ramalan Teknologi AI 2027: Biaya Penggunaan Makin Murah, Biaya Pengembangannya Naik",
+      "reason": "topik info"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 1,
+      "style": "cerita",
+      "judul": "Skill Tersembunyi Claude AI",
+      "reason": "keragaman batch (dari penjelas, yakin 86)"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 2,
+      "style": "penjelas",
+      "judul": "Bikin Video AI Lucu Buat Ngerjain Temen Kantor",
+      "reason": "topik info"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 3,
+      "style": "kolase",
+      "judul": "Evolusi Konten Tanpa Wajah di Era AI",
+      "reason": "rotasi setelah 4× penjelas"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 4,
+      "style": "penjelas",
+      "judul": "Rumus Prompt ChatGPT Foto Keren",
+      "reason": "topik info"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 5,
+      "style": "penjelas",
+      "judul": "Otomatisasi Google Sheets Pakai Gemini & Apps Script",
       "reason": "topik info"
     }
   ]

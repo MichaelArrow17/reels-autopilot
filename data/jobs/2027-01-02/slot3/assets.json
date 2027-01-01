@@ -1,0 +1,42 @@
+[
+  {
+    "query": "vintage silhouette portrait",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_1.jpg",
+    "license": "Public domain",
+    "author": "James Laver",
+    "source_url": "File:Portraits in oil and vinegar by Laver, James.djvu",
+    "attribution": "James Laver / Wikimedia Commons (Public domain)",
+    "provider": "wikimedia",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_1_cut.png"
+  },
+  {
+    "query": "old typewriter and paper",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_2_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_2_cut.png"
+  },
+  {
+    "query": "antique magnifying glass on documents",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_3_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_3_cut.png"
+  },
+  {
+    "query": "vintage notebook vintage pen",
+    "path": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_4_ill.png",
+    "license": "original",
+    "author": "Po Chai",
+    "source_url": "",
+    "attribution": "Ilustrasi: Po Chai (karya sendiri)",
+    "provider": "illustration",
+    "cutout": "/home/runner/work/reels-autopilot/reels-autopilot/data/jobs/2027-01-02/slot3/cutout_4_cut.png"
+  }
+]

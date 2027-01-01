@@ -1444,5 +1444,35 @@
     "tanggal": "2027-01-01",
     "angle": "Kontradiksi industri AI di 2027: Raksasa teknologi tekor buat riset, tapi end-user bisa pakai gratis/murah.",
     "slot": 5
+  },
+  {
+    "judul": "Skill Tersembunyi Claude AI",
+    "tanggal": "2027-01-02",
+    "angle": "Banyak orang pakai AI cuma buat nanya biasa, padahal fitur tersembunyi ini bisa hemat waktu kerja berjam-jam.",
+    "slot": 1
+  },
+  {
+    "judul": "Bikin Video AI Lucu Buat Ngerjain Temen Kantor",
+    "tanggal": "2027-01-02",
+    "angle": "Bikin konten AI nggak harus serius, pakai cara iseng ini dijamin FYP.",
+    "slot": 2
+  },
+  {
+    "judul": "Evolusi Konten Tanpa Wajah di Era AI",
+    "tanggal": "2027-01-02",
+    "angle": "Strategi otomatisasi produksi konten berbasis kecerdasan buatan.",
+    "slot": 3
+  },
+  {
+    "judul": "Rumus Prompt ChatGPT Foto Keren",
+    "tanggal": "2027-01-02",
+    "angle": "Banyak yang mengeluh hasil gambar AI jelek, padahal rumusan kalimatnya yang kurang tepat.",
+    "slot": 4
+  },
+  {
+    "judul": "Otomatisasi Google Sheets Pakai Gemini & Apps Script",
+    "tanggal": "2027-01-02",
+    "angle": "Nggak perlu jago coding buat bikin tools otomatisasi Excel atau Google Sheets sendiri.",
+    "slot": 5
   }
 ]

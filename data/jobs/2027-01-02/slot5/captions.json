@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam?",
+      "isi": "Nggak perlu jago coding sama sekali buat bikin tools otomatisasi sendiri. Cukup minta Gemini buat bikin kode Google Apps Script sesuai perintahmu.",
+      "cta": "Simpan video ini biar nggak lupa cara pakainya!",
+      "pertanyaan": "Fitur apa di Google Sheets yang paling bikin kamu pusing kalau dikerjakan manual?",
+      "hashtag": [
+        "#GoogleSheets",
+        "#AutomasiAI",
+        "#GoogleAppsScript",
+        "#TipsProduktif",
+        "#ProductivityHacks"
+      ]
+    },
+    {
+      "baris1": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam?",
+      "isi": "Tugas rumit yang biasanya makan waktu berjam-jam bisa selesai seketika dengan bantuan Gemini dan Apps Script.",
+      "cta": "Simpan video ini biar nggak lupa cara pakainya!",
+      "pertanyaan": "Sudah pernah coba pakai Gemini untuk bantu pekerjaan kantor belum?",
+      "hashtag": [
+        "#OtomatisasiData",
+        "#GeminiAI",
+        "#GoogleWorkspace",
+        "#TipsKerja",
+        "#TechTips"
+      ]
+    },
+    {
+      "baris1": "Masih rekap data Google Sheets secara manual sampai lembur tiap malam?",
+      "isi": "Cukup salin kode dari Gemini, tempel di Ekstensi Google Sheets, dan klik jalankan untuk buat tools otomatisasi sendiri.",
+      "cta": "Simpan video ini biar nggak lupa cara pakainya!",
+      "pertanyaan": "Berapa jam biasanya waktu yang kamu habiskan untuk rekap data seharian?",
+      "hashtag": [
+        "#AppsScript",
+        "#BelajarAI",
+        "#EfisiensiKerja",
+        "#SpreadsheetTricks",
+        "#LifeHacks"
+      ]
+    }
+  ],
+  "cover": "Otomatisasi Google Sheets Pakai AI",
+  "komentar_pin": "Yuk share di sini: Tugas spreadsheet apa yang paling ingin kamu otomatisasi pakai AI?",
+  "llm_provider": "gemini"
+}

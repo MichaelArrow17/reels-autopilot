@@ -1,0 +1,424 @@
+[
+  {
+    "text": "Mau ngerjain temen kantor",
+    "start": 0.0,
+    "end": 1.4447714768310909,
+    "words": [
+      {
+        "word": "Mau",
+        "start": 0.241062,
+        "duration": 0.16795946188340805
+      },
+      {
+        "word": "ngerjain",
+        "start": 0.40902146188340804,
+        "duration": 0.3919054110612854
+      },
+      {
+        "word": "temen",
+        "start": 0.8009268729446934,
+        "duration": 0.30792568011958155
+      },
+      {
+        "word": "kantor",
+        "start": 1.108852553064275,
+        "duration": 0.33591892376681587
+      }
+    ]
+  },
+  {
+    "text": "pakai video AI lucu",
+    "start": 1.4447714768310909,
+    "end": 2.480521491778774,
+    "words": [
+      {
+        "word": "pakai",
+        "start": 1.4447714768310909,
+        "duration": 0.30792568011958155
+      },
+      {
+        "word": "video",
+        "start": 1.7526971569506724,
+        "duration": 0.30792568011958155
+      },
+      {
+        "word": "AI",
+        "start": 2.060622837070254,
+        "duration": 0.1399662182361734
+      },
+      {
+        "word": "lucu",
+        "start": 2.2005890553064273,
+        "duration": 0.2799324364723468
+      }
+    ]
+  },
+  {
+    "text": "tapi nggak tahu caranya?",
+    "start": 2.480521491778774,
+    "end": 4.7885362122571005,
+    "words": [
+      {
+        "word": "tapi",
+        "start": 2.480521491778774,
+        "duration": 0.2799324364723468
+      },
+      {
+        "word": "nggak",
+        "start": 2.760453928251121,
+        "duration": 0.22394594917787725
+      },
+      {
+        "word": "tahu",
+        "start": 2.984399877428998,
+        "duration": 0.2799324364723468
+      },
+      {
+        "word": "caranya?",
+        "start": 3.264332313901345,
+        "duration": 1.5242038983557555
+      }
+    ]
+  },
+  {
+    "text": "Tenang, kamu bisa ubah",
+    "start": 4.7885362122571005,
+    "end": 6.407189445440956,
+    "words": [
+      {
+        "word": "Tenang,",
+        "start": 4.7885362122571005,
+        "duration": 0.7788559237668151
+      },
+      {
+        "word": "kamu",
+        "start": 5.567392136023916,
+        "duration": 0.2799324364723468
+      },
+      {
+        "word": "bisa",
+        "start": 5.847324572496262,
+        "duration": 0.2799324364723468
+      },
+      {
+        "word": "ubah",
+        "start": 6.127257008968609,
+        "duration": 0.2799324364723468
+      }
+    ]
+  },
+  {
+    "text": "ide absurd jadi video",
+    "start": 6.407189445440956,
+    "end": 7.5829056786248135,
+    "words": [
+      {
+        "word": "ide",
+        "start": 6.407189445440956,
+        "duration": 0.25193919282511246
+      },
+      {
+        "word": "absurd",
+        "start": 6.659128638266068,
+        "duration": 0.3359189237668172
+      },
+      {
+        "word": "jadi",
+        "start": 6.995047562032886,
+        "duration": 0.2799324364723468
+      },
+      {
+        "word": "video",
+        "start": 7.274979998505232,
+        "duration": 0.3079256801195811
+      }
+    ]
+  },
+  {
+    "text": "kocak dalam tiga langkah",
+    "start": 7.5829056786248135,
+    "end": 8.842601642750372,
+    "words": [
+      {
+        "word": "kocak",
+        "start": 7.5829056786248135,
+        "duration": 0.3079256801195811
+      },
+      {
+        "word": "dalam",
+        "start": 7.890831358744395,
+        "duration": 0.3079256801195811
+      },
+      {
+        "word": "tiga",
+        "start": 8.198757038863976,
+        "duration": 0.2799324364723468
+      },
+      {
+        "word": "langkah",
+        "start": 8.478689475336322,
+        "duration": 0.36391216741404975
+      }
+    ]
+  },
+  {
+    "text": "gampang. Pertama, tulis prompt",
+    "start": 8.842601642750372,
+    "end": 11.709582581464872,
+    "words": [
+      {
+        "word": "gampang.",
+        "start": 8.842601642750372,
+        "duration": 1.3921201674140509
+      },
+      {
+        "word": "Pertama,",
+        "start": 10.234721810164423,
+        "duration": 0.9149958983557553
+      },
+      {
+        "word": "tulis",
+        "start": 11.149717708520178,
+        "duration": 0.3079256801195811
+      },
+      {
+        "word": "prompt",
+        "start": 11.45764338863976,
+        "duration": 0.25193919282511246
+      }
+    ]
+  },
+  {
+    "text": "yang paling konyol di",
+    "start": 11.709582581464872,
+    "end": 12.717339352765318,
+    "words": [
+      {
+        "word": "yang",
+        "start": 11.709582581464872,
+        "duration": 0.1959527055306438
+      },
+      {
+        "word": "paling",
+        "start": 11.905535286995516,
+        "duration": 0.3359189237668154
+      },
+      {
+        "word": "konyol",
+        "start": 12.241454210762331,
+        "duration": 0.3359189237668154
+      },
+      {
+        "word": "di",
+        "start": 12.577373134529147,
+        "duration": 0.1399662182361716
+      }
+    ]
+  },
+  {
+    "text": "generator video AI gratis.",
+    "start": 12.717339352765318,
+    "end": 15.117342291479819,
+    "words": [
+      {
+        "word": "generator",
+        "start": 12.717339352765318,
+        "duration": 0.5878581165919279
+      },
+      {
+        "word": "video",
+        "start": 13.305197469357246,
+        "duration": 0.3079256801195811
+      },
+      {
+        "word": "AI",
+        "start": 13.613123149476827,
+        "duration": 0.13996621823617517
+      },
+      {
+        "word": "gratis.",
+        "start": 13.753089367713002,
+        "duration": 1.3642529237668164
+      }
+    ]
+  },
+  {
+    "text": "Kedua, tunggu sebentar sampai",
+    "start": 15.117342291479819,
+    "end": 17.01986596113602,
+    "words": [
+      {
+        "word": "Kedua,",
+        "start": 15.117342291479819,
+        "duration": 0.7548006801195797
+      },
+      {
+        "word": "tunggu",
+        "start": 15.872142971599398,
+        "duration": 0.3359189237668154
+      },
+      {
+        "word": "sebentar",
+        "start": 16.208061895366214,
+        "duration": 0.4758851420029906
+      },
+      {
+        "word": "sampai",
+        "start": 16.683947037369204,
+        "duration": 0.3359189237668154
+      }
+    ]
+  },
+  {
+    "text": "videonya jadi dan siap",
+    "start": 17.01986596113602,
+    "end": 18.139595707025403,
+    "words": [
+      {
+        "word": "videonya",
+        "start": 17.01986596113602,
+        "duration": 0.47588514200298704
+      },
+      {
+        "word": "jadi",
+        "start": 17.495751103139007,
+        "duration": 0.2799324364723468
+      },
+      {
+        "word": "dan",
+        "start": 17.775683539611354,
+        "duration": 0.1679594618834095
+      },
+      {
+        "word": "siap",
+        "start": 17.943643001494763,
+        "duration": 0.19595270553064026
+      }
+    ]
+  },
+  {
+    "text": "bikin ngakak.",
+    "start": 18.139595707025403,
+    "end": 19.8978773109118,
+    "words": [
+      {
+        "word": "bikin",
+        "start": 18.139595707025403,
+        "duration": 0.3079256801195811
+      },
+      {
+        "word": "ngakak.",
+        "start": 18.447521387144985,
+        "duration": 1.4503559237668142
+      }
+    ]
+  },
+  {
+    "text": "Ketiga, download hasilnya lalu",
+    "start": 19.8978773109118,
+    "end": 21.912165955156944,
+    "words": [
+      {
+        "word": "Ketiga,",
+        "start": 19.8978773109118,
+        "duration": 0.8665656547085234
+      },
+      {
+        "word": "download",
+        "start": 20.764442965620322,
+        "duration": 0.39190541106128407
+      },
+      {
+        "word": "hasilnya",
+        "start": 21.156348376681606,
+        "duration": 0.47588514200298704
+      },
+      {
+        "word": "lalu",
+        "start": 21.632233518684593,
+        "duration": 0.27993243647235033
+      }
+    ]
+  },
+  {
+    "text": "kirim ke grup kantor",
+    "start": 21.912165955156944,
+    "end": 22.891929482810156,
+    "words": [
+      {
+        "word": "kirim",
+        "start": 21.912165955156944,
+        "duration": 0.3079256801195811
+      },
+      {
+        "word": "ke",
+        "start": 22.220091635276525,
+        "duration": 0.13996621823616806
+      },
+      {
+        "word": "grup",
+        "start": 22.360057853512693,
+        "duration": 0.1959527055306438
+      },
+      {
+        "word": "kantor",
+        "start": 22.556010559043337,
+        "duration": 0.335918923766819
+      }
+    ]
+  },
+  {
+    "text": "biar suasana makin seru.",
+    "start": 22.891929482810156,
+    "end": 25.206028203288483,
+    "words": [
+      {
+        "word": "biar",
+        "start": 22.891929482810156,
+        "duration": 0.1959527055306438
+      },
+      {
+        "word": "suasana",
+        "start": 23.0878821883408,
+        "duration": 0.44789189835575627
+      },
+      {
+        "word": "makin",
+        "start": 23.535774086696556,
+        "duration": 0.3079256801195811
+      },
+      {
+        "word": "seru.",
+        "start": 23.843699766816137,
+        "duration": 1.362328436472346
+      }
+    ]
+  },
+  {
+    "text": "Follow buat part dua.",
+    "start": 25.206028203288483,
+    "end": 26.101811999999995,
+    "words": [
+      {
+        "word": "Follow",
+        "start": 25.206028203288483,
+        "duration": 0.33591892376681187
+      },
+      {
+        "word": "buat",
+        "start": 25.541947127055295,
+        "duration": 0.1959527055306438
+      },
+      {
+        "word": "part",
+        "start": 25.73789983258594,
+        "duration": 0.1959527055306438
+      },
+      {
+        "word": "dua.",
+        "start": 25.933852538116582,
+        "duration": 0.16795946188341304
+      }
+    ]
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "judul": "Evolusi Konten Tanpa Wajah di Era AI",
+  "hook": "Bagaimana sebuah kanal informasi dapat terus hidup dan konsisten tanpa pernah memperlihatkan satu wajah pun di depan kamera?",
+  "angle": "Strategi otomatisasi produksi konten berbasis kecerdasan buatan.",
+  "subjek": "Konten Tanpa Wajah",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "TANPA WAJAH EVOLUSI MEDIA FOKUS UTAMA TULIS DI KOMENTAR",
+  "caption": "Evolusi cara kita menyampaikan cerita di era digital. Tanpa harus tampil, fokus berpindah sepenuhnya pada kualitas gagasan. #KreatorAI #PoChai #KontenDigital",
+  "cta": "Tulis jawabanmu di komentar.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#KontenDigital",
+    "#EdukasiAI"
+  ],
+  "klaim": [
+    {
+      "teks": "Praktik pembuatan konten tanpa menampilkan wajah (faceless content) telah berkembang seiring adopsi teknologi digital.",
+      "sumber_url": "https://www.wikipedia.org",
+      "sumber_nama": "Wikipedia"
+    }
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Praktik pembuatan konten tanpa menampilkan wajah (faceless content) telah berkembang seiring adopsi teknologi digital."
+  ],
+  "cover_text": "KONTEN TANPA WAJAH",
+  "image_query": "vintage typewriter minimalist",
+  "is_ai_generated": true,
+  "bab": [
+    {
+      "nama": "hook",
+      "label": "TANPA WAJAH",
+      "gambar_query": "vintage silhouette portrait",
+      "kata_kunci": [
+        "wajah",
+        "kamera"
+      ],
+      "latar": [
+        46,
+        28,
+        24
+      ]
+    },
+    {
+      "nama": "timeline",
+      "label": "EVOLUSI MEDIA",
+      "gambar_query": "old typewriter and paper",
+      "kata_kunci": [
+        "digital",
+        "kreator"
+      ],
+      "latar": [
+        22,
+        36,
+        38
+      ]
+    },
+    {
+      "nama": "twist",
+      "label": "FOKUS UTAMA",
+      "gambar_query": "antique magnifying glass on documents",
+      "kata_kunci": [
+        "narasi",
+        "fokus"
+      ],
+      "latar": [
+        28,
+        26,
+        46
+      ]
+    },
+    {
+      "nama": "tanya",
+      "label": "TULIS DI KOMENTAR",
+      "gambar_query": "vintage notebook vintage pen",
+      "kata_kunci": [
+        "komentar",
+        "pendapat"
+      ],
+      "latar": [
+        40,
+        32,
+        22
+      ]
+    }
+  ],
+  "style": "kolase",
+  "struktur": [
+    "hook",
+    "timeline",
+    "twist",
+    "tanya"
+  ],
+  "llm_provider": "gemini",
+  "storyboard_fallback": false
+}

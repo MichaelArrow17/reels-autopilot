@@ -1,0 +1,46 @@
+{
+  "varian": [
+    {
+      "baris1": "Mau ngerjain temen kantor pakai video AI lucu tapi nggak tahu caranya?",
+      "isi": "Ubah ide absurd jadi video kocak dalam tiga langkah gampang menggunakan generator video AI gratis. Download hasilnya lalu kirim ke grup kantor biar suasana makin seru.",
+      "cta": "Follow untuk part berikutnya.",
+      "pertanyaan": "Ide konyol apa yang mau kamu coba buat duluan?",
+      "hashtag": [
+        "#videoai",
+        "#kreatorai",
+        "#tipsai",
+        "#bikinvideo",
+        "#AItools"
+      ]
+    },
+    {
+      "baris1": "Gimana caranya ubah ide absurd jadi video kocak buat ngerjain temen?",
+      "isi": "Cukup tulis prompt paling konyol di generator video AI gratis dan tunggu sebentar sampai videonya jadi. Langsung kirim ke grup kantor biar suasana makin seru.",
+      "cta": "Simpan video ini buat dicoba nanti.",
+      "pertanyaan": "Siapa temen kantor yang paling cocok dikerjain pakai video ini?",
+      "hashtag": [
+        "#videoai",
+        "#lucu",
+        "#tipsai",
+        "#kreatif",
+        "#AIvideo"
+      ]
+    },
+    {
+      "baris1": "Mau bikin video AI lucu buat ngerjain temen kantor dengan gampang?",
+      "isi": "Kamu bisa bikin video kocak dalam tiga langkah, mulai dari tulis prompt konyol sampai download hasilnya. Suasana kantor dijamin bakal makin seru.",
+      "cta": "Komentar jawaban kamu di bawah.",
+      "pertanyaan": "Pernah nggak kepikiran bikin video AI buat ngerjain orang?",
+      "hashtag": [
+        "#videoai",
+        "#prankkantor",
+        "#tipsai",
+        "#aiindonesia",
+        "#artificialintelligence"
+      ]
+    }
+  ],
+  "cover": "Bikin Video AI Buat Ngerjain Temen",
+  "komentar_pin": "Tulis di komentar ide konyol apa yang mau kamu buat jadi video AI!",
+  "llm_provider": "gemini"
+}

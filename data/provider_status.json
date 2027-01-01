@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:01:28.664399+00:00",
+  "updated_at": "2027-01-01T22:37:55.405018+00:00",
   "providers": {
     "llm:gemini": {
       "category": "llm",
@@ -7,11 +7,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": "2026-11-23T22:31:19.043565+00:00",
-      "last_success_at": "2027-01-01T22:01:28.664328+00:00",
+      "last_success_at": "2027-01-01T22:37:31.634420+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 512,
+      "success_count": 522,
       "failure_count": 2
     },
     "tts:edge_tts": {
@@ -20,38 +20,38 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-31T22:35:39.669377+00:00",
+      "last_success_at": "2027-01-01T22:37:53.525061+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 198,
+      "success_count": 202,
       "failure_count": 0
     },
     "images:openverse": {
       "category": "images",
       "provider_id": "openverse",
       "consecutive_failures": 1,
-      "last_error": "HTTP 429: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 49170 seconds.\"}",
-      "last_error_at": "2026-12-31T22:31:51.279911+00:00",
+      "last_error": "RuntimeError: openverse: tidak ada hasil berlisensi komersial",
+      "last_error_at": "2027-01-01T22:37:54.962455+00:00",
       "last_success_at": "2026-12-15T16:29:21.547469+00:00",
-      "cooldown_until": "2027-01-01T12:11:21.279891+00:00",
-      "quota_exhausted": true,
-      "quota_reset_at": "2027-01-01T12:11:21.279891+00:00",
+      "cooldown_until": "2027-01-01T22:42:54.962478+00:00",
+      "quota_exhausted": false,
+      "quota_reset_at": null,
       "success_count": 1,
-      "failure_count": 67
+      "failure_count": 69
     },
     "images:wikimedia": {
       "category": "images",
       "provider_id": "wikimedia",
       "consecutive_failures": 1,
       "last_error": "RuntimeError: wikimedia: tidak ada berkas berlisensi komersial yang cocok",
-      "last_error_at": "2026-12-31T22:31:51.560210+00:00",
+      "last_error_at": "2027-01-01T22:37:55.367495+00:00",
       "last_success_at": "2026-11-29T22:32:41.553440+00:00",
-      "cooldown_until": "2026-12-31T22:36:51.560221+00:00",
+      "cooldown_until": "2027-01-01T22:42:55.367514+00:00",
       "quota_exhausted": false,
       "quota_reset_at": null,
       "success_count": 1,
-      "failure_count": 66
+      "failure_count": 68
     },
     "images:local": {
       "category": "images",
@@ -59,11 +59,11 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_error_at": null,
-      "last_success_at": "2026-12-31T22:35:40.438196+00:00",
+      "last_success_at": "2027-01-01T22:37:55.404961+00:00",
       "cooldown_until": null,
       "quota_exhausted": false,
       "quota_reset_at": null,
-      "success_count": 149,
+      "success_count": 152,
       "failure_count": 0
     },
     "llm:github_models": {

@@ -1,0 +1,519 @@
+[
+  {
+    "text": "Masih rekap data Google",
+    "start": 0.0,
+    "end": 1.4373942323462412,
+    "words": [
+      {
+        "word": "Masih",
+        "start": 0.243792,
+        "duration": 0.2984005580865603
+      },
+      {
+        "word": "rekap",
+        "start": 0.5421925580865603,
+        "duration": 0.2984005580865603
+      },
+      {
+        "word": "data",
+        "start": 0.8405931161731206,
+        "duration": 0.27127323462414576
+      },
+      {
+        "word": "Google",
+        "start": 1.1118663507972664,
+        "duration": 0.32552788154897483
+      }
+    ]
+  },
+  {
+    "text": "Sheets secara manual sampai",
+    "start": 1.4373942323462412,
+    "end": 2.739505758542141,
+    "words": [
+      {
+        "word": "Sheets",
+        "start": 1.4373942323462412,
+        "duration": 0.24414591116173123
+      },
+      {
+        "word": "secara",
+        "start": 1.6815401435079724,
+        "duration": 0.4069098519362184
+      },
+      {
+        "word": "manual",
+        "start": 2.088449995444191,
+        "duration": 0.3255278815489753
+      },
+      {
+        "word": "sampai",
+        "start": 2.413977876993166,
+        "duration": 0.32552788154897483
+      }
+    ]
+  },
+  {
+    "text": "lembur tiap malam?",
+    "start": 2.739505758542141,
+    "end": 4.610221462414578,
+    "words": [
+      {
+        "word": "lembur",
+        "start": 2.739505758542141,
+        "duration": 0.32552788154897483
+      },
+      {
+        "word": "tiap",
+        "start": 3.065033640091116,
+        "duration": 0.18989126423690195
+      },
+      {
+        "word": "malam?",
+        "start": 3.2549249043280177,
+        "duration": 1.3552965580865601
+      }
+    ]
+  },
+  {
+    "text": "Capek banget kan.",
+    "start": 4.610221462414578,
+    "end": 5.3969138428246,
+    "words": [
+      {
+        "word": "Capek",
+        "start": 4.610221462414578,
+        "duration": 0.2984005580865601
+      },
+      {
+        "word": "banget",
+        "start": 4.908622020501138,
+        "duration": 0.3255278815489753
+      },
+      {
+        "word": "kan.",
+        "start": 5.234149902050113,
+        "duration": 0.16276394077448675
+      }
+    ]
+  },
+  {
+    "text": "Padahal, kamu sebenarnya nggak",
+    "start": 5.3969138428246,
+    "end": 8.368939956719815,
+    "words": [
+      {
+        "word": "Padahal,",
+        "start": 5.3969138428246,
+        "duration": 1.4433711753986334
+      },
+      {
+        "word": "kamu",
+        "start": 6.840285018223233,
+        "duration": 0.7148352346241458
+      },
+      {
+        "word": "sebenarnya",
+        "start": 7.555120252847379,
+        "duration": 0.5968011161731201
+      },
+      {
+        "word": "nggak",
+        "start": 8.1519213690205,
+        "duration": 0.21701858769931626
+      }
+    ]
+  },
+  {
+    "text": "perlu jago coding sama",
+    "start": 8.368939956719815,
+    "end": 9.535414865603641,
+    "words": [
+      {
+        "word": "perlu",
+        "start": 8.368939956719815,
+        "duration": 0.29840055808656096
+      },
+      {
+        "word": "jago",
+        "start": 8.667340514806376,
+        "duration": 0.2712732346241449
+      },
+      {
+        "word": "coding",
+        "start": 8.938613749430521,
+        "duration": 0.3255278815489753
+      },
+      {
+        "word": "sama",
+        "start": 9.264141630979497,
+        "duration": 0.2712732346241449
+      }
+    ]
+  },
+  {
+    "text": "sekali buat bikin tools",
+    "start": 9.535414865603641,
+    "end": 10.647635127562639,
+    "words": [
+      {
+        "word": "sekali",
+        "start": 9.535414865603641,
+        "duration": 0.40690985193622
+      },
+      {
+        "word": "buat",
+        "start": 9.942324717539861,
+        "duration": 0.18989126423690195
+      },
+      {
+        "word": "bikin",
+        "start": 10.132215981776763,
+        "duration": 0.2984005580865592
+      },
+      {
+        "word": "tools",
+        "start": 10.430616539863323,
+        "duration": 0.21701858769931626
+      }
+    ]
+  },
+  {
+    "text": "otomatisasi sendiri.",
+    "start": 10.647635127562639,
+    "end": 12.884468683371294,
+    "words": [
+      {
+        "word": "otomatisasi",
+        "start": 10.647635127562639,
+        "duration": 0.7866923804100221
+      },
+      {
+        "word": "sendiri.",
+        "start": 11.434327507972661,
+        "duration": 1.4501411753986329
+      }
+    ]
+  },
+  {
+    "text": "Cukup buka Gemini, lalu",
+    "start": 12.884468683371294,
+    "end": 14.591388562642363,
+    "words": [
+      {
+        "word": "Cukup",
+        "start": 12.884468683371294,
+        "duration": 0.29840055808656096
+      },
+      {
+        "word": "buka",
+        "start": 13.182869241457855,
+        "duration": 0.2712732346241449
+      },
+      {
+        "word": "Gemini,",
+        "start": 13.454142476082,
+        "duration": 0.8659728519362186
+      },
+      {
+        "word": "lalu",
+        "start": 14.320115328018218,
+        "duration": 0.2712732346241449
+      }
+    ]
+  },
+  {
+    "text": "minta AI ini buat",
+    "start": 14.591388562642363,
+    "end": 15.45946291343963,
+    "words": [
+      {
+        "word": "minta",
+        "start": 14.591388562642363,
+        "duration": 0.29840055808656096
+      },
+      {
+        "word": "AI",
+        "start": 14.889789120728924,
+        "duration": 0.13563661731207333
+      },
+      {
+        "word": "ini",
+        "start": 15.025425738040997,
+        "duration": 0.24414591116173057
+      },
+      {
+        "word": "buat",
+        "start": 15.269571649202728,
+        "duration": 0.18989126423690195
+      }
+    ]
+  },
+  {
+    "text": "bikin kode Google Apps",
+    "start": 15.45946291343963,
+    "end": 16.544555851936213,
+    "words": [
+      {
+        "word": "bikin",
+        "start": 15.45946291343963,
+        "duration": 0.2984005580865592
+      },
+      {
+        "word": "kode",
+        "start": 15.75786347152619,
+        "duration": 0.27127323462414665
+      },
+      {
+        "word": "Google",
+        "start": 16.029136706150336,
+        "duration": 0.3255278815489753
+      },
+      {
+        "word": "Apps",
+        "start": 16.35466458769931,
+        "duration": 0.18989126423690195
+      }
+    ]
+  },
+  {
+    "text": "Script sesuai perintahmu.",
+    "start": 16.544555851936213,
+    "end": 18.74073976082004,
+    "words": [
+      {
+        "word": "Script",
+        "start": 16.544555851936213,
+        "duration": 0.24414591116173057
+      },
+      {
+        "word": "sesuai",
+        "start": 16.788701763097944,
+        "duration": 0.3255278815489753
+      },
+      {
+        "word": "perintahmu.",
+        "start": 17.11422964464692,
+        "duration": 1.6265101161731224
+      }
+    ]
+  },
+  {
+    "text": "Tinggal salin kodenya, tempel",
+    "start": 18.74073976082004,
+    "end": 20.576089580865602,
+    "words": [
+      {
+        "word": "Tinggal",
+        "start": 18.74073976082004,
+        "duration": 0.3526552050113878
+      },
+      {
+        "word": "salin",
+        "start": 19.09339496583143,
+        "duration": 0.29840055808656274
+      },
+      {
+        "word": "kodenya,",
+        "start": 19.39179552391799,
+        "duration": 0.8587661753986353
+      },
+      {
+        "word": "tempel",
+        "start": 20.250561699316627,
+        "duration": 0.3255278815489753
+      }
+    ]
+  },
+  {
+    "text": "di Ekstensi Google Sheets,",
+    "start": 20.576089580865602,
+    "end": 22.02756448974943,
+    "words": [
+      {
+        "word": "di",
+        "start": 20.576089580865602,
+        "duration": 0.13563661731207333
+      },
+      {
+        "word": "Ekstensi",
+        "start": 20.711726198177676,
+        "duration": 0.4611644988610486
+      },
+      {
+        "word": "Google",
+        "start": 21.172890697038724,
+        "duration": 0.3255278815489753
+      },
+      {
+        "word": "Sheets,",
+        "start": 21.4984185785877,
+        "duration": 0.5291459111617307
+      }
+    ]
+  },
+  {
+    "text": "dan klik jalankan.",
+    "start": 22.02756448974943,
+    "end": 22.841384193621867,
+    "words": [
+      {
+        "word": "dan",
+        "start": 22.02756448974943,
+        "duration": 0.16276394077448586
+      },
+      {
+        "word": "klik",
+        "start": 22.190328430523916,
+        "duration": 0.18989126423690195
+      },
+      {
+        "word": "jalankan.",
+        "start": 22.380219694760818,
+        "duration": 0.4611644988610486
+      }
+    ]
+  },
+  {
+    "text": "Sederhana banget!",
+    "start": 22.841384193621867,
+    "end": 24.807231867881548,
+    "words": [
+      {
+        "word": "Sederhana",
+        "start": 22.841384193621867,
+        "duration": 1.6403197927107058
+      },
+      {
+        "word": "banget!",
+        "start": 24.481703986332572,
+        "duration": 0.3255278815489753
+      }
+    ]
+  },
+  {
+    "text": "Tugas rumit yang biasanya",
+    "start": 24.807231867881548,
+    "end": 27.248421747152616,
+    "words": [
+      {
+        "word": "Tugas",
+        "start": 24.807231867881548,
+        "duration": 1.4917335580865583
+      },
+      {
+        "word": "rumit",
+        "start": 26.298965425968106,
+        "duration": 0.2984005580865592
+      },
+      {
+        "word": "yang",
+        "start": 26.597365984054665,
+        "duration": 0.18989126423690195
+      },
+      {
+        "word": "biasanya",
+        "start": 26.787257248291567,
+        "duration": 0.4611644988610486
+      }
+    ]
+  },
+  {
+    "text": "makan waktu berjam-jam sekarang",
+    "start": 27.248421747152616,
+    "end": 28.794679184510244,
+    "words": [
+      {
+        "word": "makan",
+        "start": 27.248421747152616,
+        "duration": 0.2984005580865592
+      },
+      {
+        "word": "waktu",
+        "start": 27.546822305239175,
+        "duration": 0.2984005580865592
+      },
+      {
+        "word": "berjam-jam",
+        "start": 27.845222863325734,
+        "duration": 0.48829182232346113
+      },
+      {
+        "word": "sekarang",
+        "start": 28.333514685649195,
+        "duration": 0.4611644988610486
+      }
+    ]
+  },
+  {
+    "text": "selesai seketika.",
+    "start": 28.794679184510244,
+    "end": 29.771262829157166,
+    "words": [
+      {
+        "word": "selesai",
+        "start": 28.794679184510244,
+        "duration": 0.43403717539863607
+      },
+      {
+        "word": "seketika.",
+        "start": 29.22871635990888,
+        "duration": 0.5425464692482862
+      }
+    ]
+  },
+  {
+    "text": "Simpan video ini biar",
+    "start": 29.771262829157166,
+    "end": 31.866603444191334,
+    "words": [
+      {
+        "word": "Simpan",
+        "start": 29.771262829157166,
+        "duration": 1.362902881548976
+      },
+      {
+        "word": "video",
+        "start": 31.134165710706142,
+        "duration": 0.29840055808655563
+      },
+      {
+        "word": "ini",
+        "start": 31.432566268792698,
+        "duration": 0.24414591116173057
+      },
+      {
+        "word": "biar",
+        "start": 31.67671217995443,
+        "duration": 0.1898912642369055
+      }
+    ]
+  },
+  {
+    "text": "nggak lupa cara pakainya!",
+    "start": 31.866603444191334,
+    "end": 33.087332999999994,
+    "words": [
+      {
+        "word": "nggak",
+        "start": 31.866603444191334,
+        "duration": 0.21701858769931448
+      },
+      {
+        "word": "lupa",
+        "start": 32.08362203189065,
+        "duration": 0.27127323462414665
+      },
+      {
+        "word": "cara",
+        "start": 32.354895266514795,
+        "duration": 0.27127323462414665
+      },
+      {
+        "word": "pakainya!",
+        "start": 32.62616850113894,
+        "duration": 0.46116449886105215
+      }
+    ]
+  }
+]

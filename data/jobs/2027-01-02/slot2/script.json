@@ -1,0 +1,214 @@
+{
+  "judul": "Bikin Video AI Lucu Buat Ngerjain Temen Kantor",
+  "hook": "Mau ngerjain temen kantor pakai video AI lucu tapi nggak tahu caranya?",
+  "angle": "Bikin konten AI nggak harus serius, pakai cara iseng ini dijamin FYP.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Mau ngerjain temen kantor pakai video AI lucu tapi nggak tahu caranya? Tenang, kamu bisa ubah ide absurd jadi video kocak dalam tiga langkah gampang. Pertama, tulis prompt yang paling konyol di generator video AI gratis. Kedua, tunggu sebentar sampai videonya jadi dan siap bikin ngakak. Ketiga, download hasilnya lalu kirim ke grup kantor biar suasana makin seru. Follow buat part dua.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Mau ngerjain temen kantor pakai video AI lucu tapi nggak tahu caranya?",
+      "teks_layar": "Ngerjain Temen Pakai AI?",
+      "pose": "idle",
+      "keyword": "video AI lucu",
+      "latar": "kantor",
+      "image_query": "stickman confused office"
+    },
+    {
+      "id": 2,
+      "nama": "langkah_satu",
+      "narasi": "Tenang, kamu bisa ubah ide absurd jadi video kocak dalam tiga langkah gampang.",
+      "teks_layar": "3 Langkah Gampang",
+      "pose": "point",
+      "keyword": "tiga langkah",
+      "latar": "studio",
+      "image_query": "stickman pointing to screen"
+    },
+    {
+      "id": 3,
+      "nama": "langkah_dua",
+      "narasi": "Pertama, tulis prompt yang paling konyol di generator video AI gratis. Kedua, tunggu sebentar sampai videonya jadi dan siap bikin ngakak.",
+      "teks_layar": "Prompt Konyol",
+      "pose": "typing",
+      "keyword": "generator video",
+      "latar": "studio",
+      "image_query": "stickman typing laptop"
+    },
+    {
+      "id": 4,
+      "nama": "langkah_tiga",
+      "narasi": "Ketiga, download hasilnya lalu kirim ke grup kantor biar suasana makin seru.",
+      "teks_layar": "Kirim ke Grup",
+      "pose": "cheer",
+      "keyword": "grup kantor",
+      "latar": "kantor",
+      "image_query": "stickman happy phone"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Follow buat part dua.",
+      "teks_layar": "Follow Buat Part 2",
+      "pose": "point",
+      "keyword": "Follow",
+      "latar": "studio",
+      "image_query": "stickman follow button"
+    }
+  ],
+  "caption": "Gampang banget kan? Yuk cobain sekarang buat ngerjain temen kamu! #KreatorAI #VideoLucu",
+  "cta": "Follow buat part 2",
+  "hashtag": [
+    "#KreatorAI",
+    "#VideoLucu",
+    "#AIIndonesia"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Tools generator video AI gratis yang populer saat ini"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "Bikin Video AI Lucu Buat Ngerjain Temen",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Mau ngerjain temen kantor pakai video AI lucu tapi nggak tahu caranya?",
+        "layout": "kinetic_title",
+        "judul_layar": "Video AI Lucu",
+        "subjudul": "Cara iseng buat ngerjain temen",
+        "kata_kunci": [
+          {
+            "kata": "lucu",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "smile"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "langkah_satu",
+        "narasi": "Tenang, kamu bisa ubah ide absurd jadi video kocak dalam tiga langkah gampang.",
+        "layout": "hero_number",
+        "judul_layar": "3 Langkah Gampang",
+        "subjudul": "Ide absurd jadi video",
+        "kata_kunci": [
+          {
+            "kata": "tiga",
+            "warna": "emas"
+          }
+        ],
+        "ikon": [
+          "list"
+        ],
+        "perbandingan": null,
+        "counter": {
+          "dari": 0.0,
+          "ke": 3.0,
+          "label": "Langkah",
+          "awalan": ""
+        },
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "langkah_dua",
+        "narasi": "Pertama, tulis prompt yang paling konyol di generator video AI gratis. Kedua, tunggu sebentar sampai videonya jadi dan siap bikin ngakak.",
+        "layout": "steps",
+        "judul_layar": "Proses Bikin",
+        "subjudul": "Tulis prompt dan tunggu",
+        "kata_kunci": [
+          {
+            "kata": "prompt",
+            "warna": "hijau"
+          }
+        ],
+        "ikon": [
+          "cpu"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [
+          "Tulis prompt",
+          "Tunggu hasil",
+          "Kirim video"
+        ],
+        "progress_poin": [],
+        "sfx": [
+          "click"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "langkah_tiga",
+        "narasi": "Ketiga, download hasilnya lalu kirim ke grup kantor biar suasana makin seru.",
+        "layout": "card",
+        "judul_layar": "Siap Kirim",
+        "subjudul": "Bikin grup makin seru",
+        "kata_kunci": [
+          {
+            "kata": "kantor",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [
+          "send"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Follow buat part dua.",
+        "layout": "cta",
+        "judul_layar": "Jangan Lupa",
+        "subjudul": "Follow buat part 2",
+        "kata_kunci": [
+          {
+            "kata": "Follow",
+            "warna": "merah"
+          }
+        ],
+        "ikon": [
+          "user-plus"
+        ],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "ding"
+        ]
+      }
+    ]
+  }
+}

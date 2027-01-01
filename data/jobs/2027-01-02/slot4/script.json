@@ -1,0 +1,200 @@
+{
+  "judul": "Rumus Prompt ChatGPT Foto Keren",
+  "hook": "Jangan asal nyuruh AI! Ini rumus prompt biar hasil fotonya estetik.",
+  "angle": "Banyak yang mengeluh hasil gambar AI jelek, padahal rumusan kalimatnya yang kurang tepat.",
+  "bahasa": "id",
+  "durasi_target_detik": 35,
+  "narasi_penuh": "Hasil gambar AI kamu masih aneh dan serem? Jangan asal nyuruh AI kalau mau hasil yang bagus. Coba pakai rumus subjek, detail, dan gaya pencahayaan. Lihat bedanya sebelum dan sesudah pakai rumus ini. Simpan video ini buat dicoba nanti.",
+  "adegan": [
+    {
+      "id": 1,
+      "nama": "hook",
+      "narasi": "Hasil gambar AI kamu masih aneh dan serem?",
+      "teks_layar": "GAMBAR AI SEREM?",
+      "pose": "shrug",
+      "keyword": "aneh",
+      "latar": "studio minimalis",
+      "image_query": "stickman confused looking at distorted ai image"
+    },
+    {
+      "id": 2,
+      "nama": "masalah",
+      "narasi": "Jangan asal nyuruh AI kalau mau hasil yang bagus.",
+      "teks_layar": "JANGAN ASAL NYURUH AI",
+      "pose": "point",
+      "keyword": "asal",
+      "latar": "studio minimalis",
+      "image_query": "stickman typing on laptop angrily"
+    },
+    {
+      "id": 3,
+      "nama": "solusi",
+      "narasi": "Coba pakai rumus subjek, detail, dan gaya pencahayaan.",
+      "teks_layar": "SUBJEK + DETAIL + CAHAYA",
+      "pose": "typing",
+      "keyword": "rumus",
+      "latar": "studio minimalis",
+      "image_query": "stickman writing prompt formula on whiteboard"
+    },
+    {
+      "id": 4,
+      "nama": "perbandingan",
+      "narasi": "Lihat bedanya sebelum dan sesudah pakai rumus ini.",
+      "teks_layar": "SEBELUM VS SESUDAH",
+      "pose": "think",
+      "keyword": "estetik",
+      "latar": "studio minimalis",
+      "image_query": "stickman showing comparison of bad and good ai art"
+    },
+    {
+      "id": 5,
+      "nama": "cta",
+      "narasi": "Simpan video ini buat dicoba nanti.",
+      "teks_layar": "SIMPAN VIDEO INI",
+      "pose": "cheer",
+      "keyword": "simpan",
+      "latar": "studio minimalis",
+      "image_query": "stickman smiling holding saved icon"
+    }
+  ],
+  "caption": "Biar nggak Zonk lagi kalau bikin gambar pakai AI, cobain rumus ini deh. Dijamin hasilnya langsung estetik!",
+  "cta": "Simpan video ini",
+  "hashtag": [
+    "#KreatorAI",
+    "#PromptAI",
+    "#TipsAI",
+    "#BelajarAI"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Struktur prompt generator gambar AI standar"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "RUMUS PROMPT AI ESTETIK",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "style": "penjelas",
+  "visual": {
+    "mode": "light",
+    "bab": [
+      {
+        "id": 1,
+        "label": "01/05",
+        "nama": "hook",
+        "narasi": "Hasil gambar AI kamu masih aneh dan serem?",
+        "layout": "kinetic_title",
+        "judul_layar": "GAMBAR AI SEREM?",
+        "subjudul": "Hasil gambar AI kamu masih aneh dan serem?",
+        "kata_kunci": [
+          {
+            "kata": "aneh",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "pop"
+        ]
+      },
+      {
+        "id": 2,
+        "label": "02/05",
+        "nama": "masalah",
+        "narasi": "Jangan asal nyuruh AI kalau mau hasil yang bagus.",
+        "layout": "bullets",
+        "judul_layar": "JANGAN ASAL NYURUH AI",
+        "subjudul": "Jangan asal nyuruh AI kalau mau hasil yang bagus.",
+        "kata_kunci": [
+          {
+            "kata": "asal",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 3,
+        "label": "03/05",
+        "nama": "solusi",
+        "narasi": "Coba pakai rumus subjek, detail, dan gaya pencahayaan.",
+        "layout": "bullets",
+        "judul_layar": "SUBJEK + DETAIL + CAHAYA",
+        "subjudul": "Coba pakai rumus subjek, detail, dan gaya pencahayaan.",
+        "kata_kunci": [
+          {
+            "kata": "rumus",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 4,
+        "label": "04/05",
+        "nama": "perbandingan",
+        "narasi": "Lihat bedanya sebelum dan sesudah pakai rumus ini.",
+        "layout": "comparison",
+        "judul_layar": "SEBELUM VS SESUDAH",
+        "subjudul": "Lihat bedanya sebelum dan sesudah pakai rumus ini.",
+        "kata_kunci": [
+          {
+            "kata": "estetik",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      },
+      {
+        "id": 5,
+        "label": "05/05",
+        "nama": "cta",
+        "narasi": "Simpan video ini buat dicoba nanti.",
+        "layout": "cta",
+        "judul_layar": "SIMPAN VIDEO INI",
+        "subjudul": "Simpan video ini buat dicoba nanti.",
+        "kata_kunci": [
+          {
+            "kata": "simpan",
+            "warna": "aksen"
+          }
+        ],
+        "ikon": [],
+        "perbandingan": null,
+        "counter": null,
+        "langkah": [],
+        "progress_poin": [],
+        "sfx": [
+          "whoosh",
+          "pop"
+        ]
+      }
+    ]
+  }
+}

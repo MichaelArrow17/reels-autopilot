@@ -1,0 +1,208 @@
+{
+  "style": "cerita",
+  "storyboard": {
+    "style": "cerita",
+    "environment": "office",
+    "durasi_detik": 24.0,
+    "label_kiri": "CARA BIASA",
+    "label_kanan": "CLAUDE SKILLS",
+    "judul": "Skill Tersembunyi Claude AI",
+    "hook": "Bukan cuma ngetik biasa!",
+    "karakter": [
+      {
+        "id": "a",
+        "warna": "abu",
+        "peran": "menyerah"
+      },
+      {
+        "id": "b",
+        "warna": "kuning",
+        "peran": "berjuang"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "durasi": 4.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "sit",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Ngetik lama banget...",
+        "gelembung_b": "Pakai fitur skills!",
+        "efek": [
+          "dust"
+        ],
+        "sfx": [
+          "typing"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 4.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "struggle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "reach",
+          "x": 0.7,
+          "y": 0.5,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "coin",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Hasilnya biasa aja...",
+        "gelembung_b": "Langsung jadi instan!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "ding"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 9.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "sit",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "push",
+          "x": 0.7,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "ladder",
+            "pada": "b"
+          }
+        ],
+        "gelembung_a": "Duh, cape...",
+        "gelembung_b": "Hemat waktu kerja!",
+        "efek": [
+          "sparks"
+        ],
+        "sfx": [
+          "success"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      },
+      {
+        "t": 14.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "kneel",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "stand",
+          "x": 0.7,
+          "y": 0.5,
+          "hadap": "kanan"
+        },
+        "properti": [
+          {
+            "jenis": "wall",
+            "pada": "a"
+          }
+        ],
+        "gelembung_a": "Gimana caranya?",
+        "gelembung_b": "Gampang banget!",
+        "efek": [
+          "break"
+        ],
+        "sfx": [
+          "break"
+        ],
+        "klimaks": true,
+        "teks_klimaks": "Artifact terbuka!"
+      },
+      {
+        "t": 19.0,
+        "durasi": 5.0,
+        "aksi_a": {
+          "nama": "idle",
+          "x": 0.3,
+          "y": 0.6,
+          "hadap": "kanan"
+        },
+        "aksi_b": {
+          "nama": "celebrate",
+          "x": 0.7,
+          "y": 0.5,
+          "hadap": "kanan"
+        },
+        "properti": [],
+        "gelembung_a": "Mau coba juga!",
+        "gelembung_b": "Yuk cobain sekarang!",
+        "efek": [
+          "glow"
+        ],
+        "sfx": [
+          "cheer"
+        ],
+        "klimaks": false,
+        "teks_klimaks": ""
+      }
+    ],
+    "klimaks": {
+      "t": 14.0,
+      "jenis": "break_wall",
+      "pemenang": "b"
+    },
+    "narasi_penuh": "",
+    "pakai_vo": false,
+    "moral": "Gunakan fitur tepat untuk hasil maksimal"
+  },
+  "judul": "Skill Tersembunyi Claude AI",
+  "hook": "Bukan cuma ngetik biasa!",
+  "angle": "Banyak orang pakai AI cuma buat nanya biasa, padahal fitur tersembunyi ini bisa hemat waktu kerja berjam-jam.",
+  "bahasa": "id",
+  "durasi_target_detik": 24,
+  "narasi_penuh": "",
+  "adegan": [],
+  "caption": "Masih bingung soal Skill Tersembunyi Claude AI? Ini cara praktis yang bisa kamu coba.\n\nGunakan fitur tepat untuk hasil maksimal\n\nSimpan video ini, biar kamu ingat saat mau nyerah.\n\n#KreatorAI #PoChai #Motivasi #ReelsIndonesia #TipsAI",
+  "cta": "Simpan video ini, biar kamu ingat saat mau nyerah.",
+  "hashtag": [
+    "#KreatorAI",
+    "#PoChai",
+    "#Motivasi"
+  ],
+  "fakta_yang_wajib_dicek": [
+    "Fitur utama dan update terbaru pada Claude AI skills/artifacts"
+  ],
+  "is_ai_generated": true,
+  "cover_text": "CLAUDE SKILLS",
+  "image_query": "",
+  "llm_provider": "gemini",
+  "storyboard_fallback": false,
+  "pakai_vo": false,
+  "moral": "Gunakan fitur tepat untuk hasil maksimal"
+}
